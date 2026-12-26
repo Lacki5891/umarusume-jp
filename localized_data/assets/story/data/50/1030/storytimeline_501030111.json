@@ -2,49 +2,49 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The first three years of every racer's\ncareer are\nincredibly important. During\nthose years, Rice\nShower has achieved\nsome incredible feats.",
+            "text": "Первые три года карьеры особенно<n> важны для\nкаждой бегуньи.<n> За это время Райс Шауэр<n>\nдобилась поразительных успехов.",
             "name": "Монолог"
         },
         {
-            "text": "People all over have praised her efforts.",
+            "text": "Её старания получили признание повсюду.",
             "name": "Монолог"
         },
         {
-            "text": "...An a-award ceremony?",
+            "text": "...Ц-церемония награждения?",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "That's right! You did help make the\nTakarazuka\nKinen happen, after all.",
+            "text": "Именно! Ведь ты помогла<n> провести Takarazuka\nKinen.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "So many people in the URA want to\ncelebrate you\nby holding a ceremony in\nyour honor.",
+            "text": "Многие сотрудники URA<n> хотят устроить<n> церемонию\nв твою честь.",
             "name": "Тазуна Хаякава",
             "choice_data_list": [
                 "That's incredible!"
             ]
         },
         {
-            "text": "I-I'm happy to hear it, but...",
+            "text": "М-мне очень приятно, но...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "By all means, please grace them with\nyour\npresence.",
+            "text": "Пожалуйста,<n> обязательно приходите.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "The staff from the Hanshin and Kyoto\n\nRacecourses are looking forward to\nseeing you\nthere as well.",
+            "text": "Сотрудники ипподромов<n> Хансин и Киото тоже\nочень<n> ждут встречи с вами.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Oh... They're the ones who did\neverything in their\npower when I asked\nfor help.",
+            "text": "Они ведь сделали всё<n> возможное, когда я<n>\nпопросила их о помощи...",
             "name": "Райс Шоуэр",
             "choice_data_list": [
                 "You should go see them."
             ]
         },
         {
-            "text": "You're right. I have to thank them in\nperson.",
+            "text": "Да. Нужно поблагодарить<n> их лично.",
             "name": "Райс Шоуэр"
         },
         {
@@ -52,15 +52,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Th-there are so many people... And it's\nnot even a\nraceday…",
+            "text": "С-столько людей... Хотя<n> сегодня даже нет\nзабегов...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Wow, look, it's Rice! Oooh, she's so\ncute!",
+            "text": "Ого, смотрите! Райс!<n> О-о-о, какая милая!",
             "name": "Наблюдатель A"
         },
         {
-            "text": "Rice! It's so great to see you!",
+            "text": "Райс! Как здорово тебя видеть!",
             "name": "Spectator B"
         },
         {
@@ -68,23 +68,23 @@
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Long time no see, you two!",
+            "text": "Давненько вас двоих не было!",
             "name": "Staff A"
         },
         {
-            "text": "I-it's nice to see you again! But, um...\nwhat's going\non?",
+            "text": "Р-рада снова вас видеть! Но,<n> эм... Что здесь\nпроисходит?",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Oh this? Well, the original plan was just\na\ncelebration with the staff, but...",
+            "text": "А, это? Сначала мы собирались устроить<n>\nпраздник только для сотрудников, но...",
             "name": "Staff A"
         },
         {
-            "text": "Rice! Look over here!",
+            "text": "Райс! Посмотри сюда!",
             "name": "Spectator C"
         },
         {
-            "text": "As you can see, there were lots of fans\nthat also\nwanted to see you.",
+            "text": "Как видите, многие поклонники тоже<n> захотели с\nтобой встретиться.",
             "name": "Staff A",
             "choice_data_list": [
                 "Makes sense. Everyone loves you."
@@ -95,31 +95,31 @@
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Yes, exactly. So we changed our plans\nand pulled\na few strings.",
+            "text": "Именно. Поэтому мы изменили<n> планы и кое о чём\nдоговорились.",
             "name": "Staff A"
         },
         {
-            "text": "As a result, the award ceremony is now\nopen to\nthe general public.",
+            "text": "Теперь на церемонию награждения<n> может прийти\nлюбой желающий.",
             "name": "Staff A"
         },
         {
-            "text": "I see... Then all these people... came to\nsee me?",
+            "text": "Вот как... Значит, все эти<n> люди... Пришли ради\nменя?",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "That's right... By the way, may we ask\nyou to do\nwhat you weren't able to do\nlast time?",
+            "text": "Верно... Кстати, можно попросить<n> тебя сделать\nто, что не<n> получилось в прошлый раз?",
             "name": "Staff A"
         },
         {
-            "text": "Here, in front of all the people excited\nto see\nyou?",
+            "text": "Здесь, перед всеми, кто<n> так ждал встречи с\nтобой?",
             "name": "Staff A"
         },
         {
-            "text": "...Yes, of course!",
+            "text": "...Да, конечно!",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Uh, um... Hi, everyone.",
+            "text": "Э-эм... Здравствуйте, все.",
             "name": "Райс Шоуэр"
         },
         {
@@ -131,31 +131,31 @@
             "name": "Монолог"
         },
         {
-            "text": "H-haha... sorry. The mic is kind of...",
+            "text": "Х-ха-ха... Простите. Микрофон что-то...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "I'm sorry. I hope I didn't hurt your ears.",
+            "text": "Простите... Надеюсь, я вас не оглушила.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Don't worry! We're okay!",
+            "text": "Не волнуйся! Всё хорошо!",
             "name": "Spectators"
         },
         {
-            "text": "Th-thank you. Ummm, well...",
+            "text": "С-спасибо. Эм, ну...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "I would like to thank everyone for\ncoming here to\nsee me today.",
+            "text": "Спасибо всем, кто сегодня<n> пришёл меня увидеть.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "I've never seen anything like this before,\nand... I'm\nso happy.",
+            "text": "Со мной никогда ничего подобного<n> не\nслучалось... Я так счастлива.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "So, so happy... <i>Sniffle...</i>",
+            "text": "Так, так счастлива... <i>Всхлип...</i>",
             "name": "Райс Шоуэр"
         },
         {
@@ -163,31 +163,31 @@
             "name": "Spectators"
         },
         {
-            "text": "R-right! Sorry... I won't cry.",
+            "text": "Д-да! Простите... Не буду плакать.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Because today, I want to be able to look\nyou all\nin the eye while I talk to you.",
+            "text": "Ведь сегодня я хочу говорить<n> с вами, глядя вам\nв глаза.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "...I used to be really lonely. I was stuck\ncowering\nin a dark place, always hiding\naway.",
+            "text": "...Раньше мне было очень одиноко.<n> Я пряталась\nв тёмном<n> уголке и боялась оттуда выйти.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "But... I'm not alone anymore.",
+            "text": "Но... Теперь я больше не одна.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "It's because of all of you that I'm able to\nstand\nhere.",
+            "text": "Я стою здесь<n> благодаря вам всем.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "You brought me light, and gave me a\nplace to\nbelong to...",
+            "text": "Вы подарили мне свет и место,<n> где я могу быть\nсобой...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Thank you, from the bottom of my heart!",
+            "text": "Спасибо вам от всего сердца!",
             "name": "Райс Шоуэр"
         },
         {
@@ -195,7 +195,7 @@
             "name": "Монолог"
         },
         {
-            "text": "We'll now move on to presenting the\ncertificate\nof our gratitude as well as the\naward. Please turn\nyour attention to the\nscreen!",
+            "text": "А теперь перейдём к<n> вручению благодарственной<n>\nграмоты и награды.<n> Внимание на экран!",
             "name": "Staff A"
         },
         {
@@ -203,7 +203,7 @@
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Hi, everyone! Hi, Rice!",
+            "text": "Всем привет! Привет, Райс!",
             "name": "Хару Урара"
         },
         {
@@ -211,51 +211,51 @@
             "name": "Михоно Бурбон"
         },
         {
-            "text": "Come on, Bourbon! Don't be shy!",
+            "text": "Ну же, Бурбон! Не стесняйся!",
             "name": "Хару Урара"
         },
         {
-            "text": "I have analyzed the script thoroughly.\nYou are the\nonly one who is supposed to\nspeak.",
+            "text": "Сценарий тщательно<n> проанализирован. Говорить<n>\nдолжна только ты.",
             "name": "Михоно Бурбон"
         },
         {
-            "text": "It's fiiine! Don't worry about the script!",
+            "text": "Ничего страшного! Забудь про сценарий!",
             "name": "Хару Урара"
         },
         {
-            "text": "Anyway, there's tons of Rice fans over\nhere too!",
+            "text": "В общем, здесь тоже<n> полным-полно поклонников\nРайс!",
             "name": "Хару Урара"
         },
         {
-            "text": "Data indicates plans for a\ncommemorative plaque\nare currently\nunderway as well.",
+            "text": "По имеющимся данным,<n> также ведётся подготовка<n>\nпамятной таблички.",
             "name": "Михоно Бурбон"
         },
         {
-            "text": "Whoa, hey! Don't ruin the surprise,\nBourbon!\nShhh! Shhh!",
+            "text": "Ой-ой! Не выдавай сюрприз,<n> Бурбон! Тс-с-с!\nТс-с-с!",
             "name": "Хару Урара"
         },
         {
-            "text": "Broadcast time has elapsed. Back to you,\n\nHanshin.",
+            "text": "Время трансляции истекло.<n> Передаю слово\nХансину.",
             "name": "Михоно Бурбон"
         },
         {
-            "text": "What, time's up?! Bye-bye, Rice!",
+            "text": "Что, уже всё?! Пока-пока, Райс!",
             "name": "Хару Урара"
         },
         {
-            "text": "...Hehe. I'm sorry... I said that I wouldn't\ncry, but...",
+            "text": "...Хе-хе. Простите... Я<n> обещала не плакать,\nно...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Miss Rice, do you have anything you'd\nlike to\nadd?",
+            "text": "Райс, хочешь ещё<n> что-нибудь добавить?",
             "name": "Staff A"
         },
         {
-            "text": "Everyone... I'm going to continue\nworking hard,\nso...",
+            "text": "Я... Я и дальше буду стараться<n> изо всех сил,\nтак что...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Please... please continue to support me!",
+            "text": "Пожалуйста... Пожалуйста, продолжайте меня\nподдерживать!",
             "name": "Райс Шоуэр"
         },
         {
@@ -263,19 +263,19 @@
             "name": "Монолог"
         },
         {
-            "text": "On the bus home...",
+            "text": "В автобусе по дороге домой...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Yawn...</i> That was fun... I didn't think\ntoday would\nbe so memorable.",
+            "text": "<i>Зевок...</i> Было так весело... Не думала,<n> что\nэтот день так запомнится.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Thank you, Big Brother. Because of\nyou...",
+            "text": "Спасибо, братик.<n> Благодаря тебе...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Thank you, Big Sister. Because of you...",
+            "text": "Спасибо, сестрёнка. Благодаря тебе...",
             "name": "Райс Шоуэр"
         },
         {
@@ -286,23 +286,23 @@
             ]
         },
         {
-            "text": "Hehe... Yeah... <i>Sniff...</i>",
+            "text": "Хе-хе... Да... <i>Шмыг...</i>",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "...I was always so useless, but now I've\nbecome a\nblue rose.",
+            "text": "...Я всегда была такой бесполезной,<n> а теперь\nстала синей розой.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "Unlike the book, I know bad things will\nstill\nprobably happen sometimes.",
+            "text": "Это не книжка. Наверное,<n> неприятности ещё\nбудут случаться.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "But this blue rose's wish is to keep\nblooming and\nto bring happiness to\neveryone, forever and ever.",
+            "text": "Но эта синяя роза мечтает<n> цвести и приносить\nвсем<n> счастье. Всегда-всегда.",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "...Alongside my favorite person in the\nwhole wide\nworld.",
+            "text": "...Рядом с самым дорогим<n> мне человеком во всём\nмире.",
             "name": "Райс Шоуэр"
         }
     ]

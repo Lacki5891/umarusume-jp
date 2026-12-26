@@ -2,36 +2,44 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Today is the Japanese Derby, and tens\nof\nthousands of fans have packed into\nthe Tokyo\nRacecourse for this event."
+            "text": "Сегодня Японское дерби.<n> Десятки тысяч\nболельщиков<n> заполнили токийский ипподром.",
+            "name": "Монолог"
         },
         {
-            "text": "They're all here to see last month's top\nthree of\nthe Satsuki Sho—the so-called\n\"BNW.\""
+            "text": "Все пришли посмотреть на тройку лидеров<n>\nпрошлого Сацуки Сё — так называемое трио<n> BNW.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "BNW"
+            ]
         },
         {
             "text": "\"From two major prospects to three,\nBiwa\nHayahide, Нарита Таисин, and\nУиннинг Тикит\nhave entered the hearts\nof many as fan favorites.\"",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Wow, they even gave us an acronym.\n\"BNW,\"\nhuh?",
+            "text": "Надо же, нам даже придумали сокращение.<n> BNW,\nзначит?",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "You've got a lot of eyes on you now."
             ]
         },
         {
-            "text": "Hm, there certainly were more reporters\nthan\nusual at last week's public training\nsession, but...",
+            "text": "Хм, на открытой тренировке на прошлой<n> неделе\nжурналистов и правда было больше<n> обычного,\nно...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hey, didja hear about Tickezo?",
-            "name": "Умамусумэ А"
+            "text": "Слушай, слышала про Тикезо?",
+            "name": "Умамусумэ А",
+            "color_text_info_list": [
+                "Тикезо"
+            ]
         },
         {
-            "text": "Yeah! She's been turning down\ninterviews and\nrefusing to talk with fans,\nright?",
+            "text": "Ага! От интервью отказывается<n> и с болельщиками\nговорить не хочет,<n> да?",
             "name": "Умамусумэ Б"
         },
         {
-            "text": "It's weird. She's not acting like the\nTickezo we all\nknow and love.",
+            "text": "Странно. Совсем не похожа на ту Тикезо,<n>\nкоторую мы знаем и любим.",
             "name": "Умамусумэ А"
         },
         {
@@ -42,7 +50,7 @@
             ]
         },
         {
-            "text": "What is it?",
+            "text": "Что такое?",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "If you're worried about something, talk to me."
@@ -57,15 +65,15 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "It's nothing serious. I just feel nervous,\nlike when\nI'm waiting for my test to be\nhanded back.",
+            "text": "Ничего серьёзного. Просто волнуюсь,<n> как перед\nвыдачей проверенной<n> контрольной.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "It's like when you don't know the right\nanswer to a\nquestion and you can't stop\nthinking about it.",
+            "text": "Знаете, когда не уверен в ответе на<n> вопрос и\nникак не можешь перестать<n> о нём думать.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But I <i>know</i> my winning equation must\nlead to a\nsolution. And I intend to find\nthe best answer that\nI can in this race.",
+            "text": "Но я <i>знаю:</i> моё уравнение победы<n> должно\nпривести к решению. И в этом забеге<n> я намерена\nнайти наилучший ответ.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -73,7 +81,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "(The strange feeling I had at the Satsuki\nSho...)",
+            "text": "(То странное чувство на Сацуки<n> Сё...)",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -81,23 +89,23 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "(The strange feeling I've had <i>since</i> the\nSatsuki\nSho...)",
+            "text": "(То странное чувство, что не покидает меня <i>с\nсамого</i><n> Сацуки Сё...)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "(Does it mean anything? Or perhaps...)",
+            "text": "(Оно что-то значит? Или, возможно...)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "You can do it, Ticket! I know you can\nbecome the\nDerby Champion!",
+            "text": "Ты справишься, Тикет! Знаю, ты<n> станешь\nчемпионкой дерби!",
             "name": "Spectator"
         },
         {
-            "text": "Got that right! Just you watch me win\nthis!",
+            "text": "Ещё как! Только смотрите, как я<n> выиграю!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "(...I'd better focus on the race right\nnow.)",
+            "text": "(...Сейчас лучше сосредоточиться на<n> забеге.)",
             "name": "Бива Хаяхидэ"
         }
     ]

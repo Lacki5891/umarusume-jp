@@ -6,12 +6,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Taishin, though reluctant to admit it,\nseems to\nhave gained a new respect for\nTicket's\nwholehearted efforts.",
+            "text": "Тайшин не хочет этого признавать, но,<n> похоже,\nсамоотверженность Тикет<n> вызывает у неё новое\nуважение.",
             "name": "Монолог"
         },
         {
             "text": "Уиннинг Тикит begins training once\nagain, in\norder to win against her rivals\nat the Satsuki Sho.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Сацуки Сё"
+            ]
         }
     ]
 }

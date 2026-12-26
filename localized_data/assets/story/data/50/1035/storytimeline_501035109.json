@@ -2,68 +2,68 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "A couple of days before the most festive\nnight of\nthe year...",
+            "text": "За несколько дней до самой праздничной<n> ночи в\nгоду...",
             "name": "Монолог"
         },
         {
-            "text": "I return to my office to find that\nsomeone's\ndecorated it for the holidays!",
+            "text": "Возвращаюсь в кабинет — а<n> его кто-то украсил к\nпраздникам!",
             "name": "Монолог"
         },
         {
-            "text": "Yaaaay! Happy Holidays, Trainer!",
+            "text": "Ура-а-а! С праздником, тренер!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I remember she got the date for\nValentine's Day\nmixed up too. Does she\nactually think it's...",
+            "text": "Помнится, она и с Днём святого<n> Валентина\nперепутала дату. Неужели правда<n> считает, что\nсегодня...",
             "name": "Монолог",
             "choice_data_list": [
                 "Um, you <i>do</i> know today's not..."
             ]
         },
         {
-            "text": "Tsk, tsk! I'm not wrong this time!",
+            "text": "Тц-тц! В этот раз я ничего не перепутала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "We've got the Arima Kinen race on the\n25th,\nright? So we gotta celebrate early!",
+            "text": "У нас ведь Арима Кинэн двадцать пятого?<n>\nЗначит, нужно отпраздновать заранее!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "(What surprising consideration coming from\nher!)"
             ]
         },
         {
-            "text": "That's what Hayahide recommended!",
+            "text": "Хаяхиде так посоветовала!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "(Oh, that makes more sense.)"
             ]
         },
         {
-            "text": "So that's why today, I've got the most\namazing\npresent for you!",
+            "text": "Поэтому сегодня у меня для тебя самый<n>\nзамечательный подарок!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Saying that, she dramatically reveals...",
+            "text": "С этими словами она торжественно показывает...",
             "name": "Монолог"
         },
         {
-            "text": "Ta-da-DAAA! A winter sports\nguidebook!",
+            "text": "Та-да-да-а-а! Путеводитель по<n>зимнему спорту!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "This one book covers everything from\nnecessities\nto popular spots for the\nwinter season!",
+            "text": "В одной книге есть всё: от<n> нужных вещей до\nпопулярных<n> зимних мест!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Skiing, snowboarding, snowmobiling... It\neven has\nbiathlons and snowball fights!",
+            "text": "Лыжи, сноуборд, снегоходы... Даже<n> биатлон и\nснежные бои есть!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Browsing through, I can tell the\ninformation inside\nis pretty thorough.",
+            "text": "Листаю книгу и вижу, что<n> информации в ней\nдействительно много.",
             "name": "Монолог"
         },
         {
-            "text": "It has advice for beginners too, so it's\ngreat if you\nwanna try something new!",
+            "text": "И советы для начинающих есть! В самый раз,\nесли<n> захочется попробовать что-нибудь новое!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -74,49 +74,55 @@
             ]
         },
         {
-            "text": "Hehe... I want you to go and get\nreenergized!",
+            "text": "Хе-хе... Хочу, чтобы у тебя тоже была\nвозможность отдохнуть<n> и набраться сил!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I like all sports, so I'll come along any\ntime you\nwant!",
+            "text": "Я люблю любой спорт, так что всегда составлю<n>\nкомпанию!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ta-da-DAAA! A snowman-shaped cake!",
+            "text": "Потом мы вместе рассматриваем книгу и<n>\nзамечательно проводим предпраздничное<n> время.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "She shows me a magnificent holiday\ncake in the\nshape of a cute snowman.",
+            "text": "Та-да-да-а-а! Торт в виде снеговика!",
             "name": "Монолог"
         },
         {
-            "text": "It snowed last night, so that's where I\ngot the\ncrash of inspiration!",
+            "text": "Она показывает мне великолепный<n> праздничный\nторт в форме милого снеговика.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "(Did she mean \"flash\" of inspiration?)"
             ]
         },
         {
-            "text": "The whipped cream wouldn't stay in\nplace, so it\nwas pretty hard to make!",
+            "text": "Вчера ночью выпал снег — вот на меня и<n>\nобрушился приступ вдохновения!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "(Она хотела сказать «прилив вдохновения»?)"
+            ]
+        },
+        {
+            "text": "Взбитые сливки всё время сползали,<n> так что\nпришлось повозиться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But I kept at it, and it turned out pretty\nwell,\ndidn't it? Heh-heh!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "She did all this while also preparing for\nthe Arima\nKinen?!",
+            "text": "Но я не сдавалась. Неплохо получилось,<n> правда?\nХе-хе!",
             "name": "Монолог",
             "choice_data_list": [
                 "Thank you, Ticket!"
             ]
         },
         {
-            "text": "Heh heh! No, I gotta thank you, Trainer!",
-            "name": "Уиннинг Тикит"
+            "text": "И она всё это сделала, одновременно готовясь<n> к\nАрима Кинэн?!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Спасибо, Тикет!"
+            ]
         },
         {
-            "text": "All right, let's slice this thing up!",
+            "text": "Хе-хе! Нет, это я должна тебя благодарить,\nтренер!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -128,33 +134,39 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Uwaaaah! I can't do it! I can't cut it!",
+            "text": "...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Huh?"
             ]
         },
         {
-            "text": "This little guy was born just yesterday...\nIt's too\nsad!",
-            "name": "Уиннинг Тикит"
+            "text": "Уа-а-а! Не могу! Не могу его разрезать!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "А?"
+            ]
         },
         {
-            "text": "In the end, it takes two hours to\nconvince her that\nthe snowman would be\nhappier if eaten, and we\nfinally cut the\ncake.",
+            "text": "Этот малыш только вчера родился...<n>Так грустно!",
             "name": "Монолог"
         },
         {
-            "text": "<i>Sniff...</i> Snowman... I hope you're happy\nthat we\nate you...",
+            "text": "В итоге мне приходится два часа<n> убеждать её,\nчто снеговик будет счастлив,<n> если его съедят.\nНаконец мы разрезаем<n> торт.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "I'm sure he is!"
             ]
         },
         {
-            "text": "Whether that's true or not, the cake\nitself is\nvelvety and perfectly delicious.",
-            "name": "Монолог"
+            "text": "<i>Шмыг...</i> Снеговичок... Надеюсь, тебе хорошо от<n>\nтого, что мы тебя съели...",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Даже не сомневайся!"
+            ]
         },
         {
-            "text": "So yummyyyy! Thanks, snowmaaan!",
+            "text": "Так это или нет, сам торт<n> получается нежным и\nочень вкусным.",
             "name": "Уиннинг Тикит"
         },
         {
@@ -162,7 +174,7 @@
             "name": "Монолог"
         },
         {
-            "text": "After that, we look through the book\nand spend a\ngreat year-end holiday\ntogether.",
+            "text": "Вот такой запоминающийся зимний<n> праздник мы\nпроводим с Уиннинг Тикет.",
             "name": "Монолог"
         }
     ]

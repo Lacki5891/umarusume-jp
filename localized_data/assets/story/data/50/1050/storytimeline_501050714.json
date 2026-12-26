@@ -9,18 +9,18 @@
             ]
         },
         {
-            "text": "I can hear just fine without you yelling in\nmy ear.",
+            "text": "Я прекрасно слышу, даже если ты не орёшь мне<n> в\nухо.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "This is nothing! It doesn't even hurt\nanymore. I'm\ngood.",
+            "text": "Пустяки! Уже даже не болит.<n> Всё нормально.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Taishin."
             ]
         },
         {
-            "text": "There's nothing wrong so I can jump\nright back\ninto trainin—",
+            "text": "Раз всё нормально, можно сразу<n> вернуться к\nтрени...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Taishin!"
@@ -47,11 +47,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "We don't have the time to be resting!\nYou of all\npeople should know that!",
+            "text": "Некогда отдыхать! Уж<n> ты-то должен понимать!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "If I keep getting held back like this, I'll\nbe stuck\nas a weakling forever!",
+            "text": "Если всё время так тормозить, навсегда<n>\nслабачкой останусь!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "You need to rest or else you'll never recover."
@@ -62,22 +62,22 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Shut up, shut up, SHUT UP! Knock it off\nwith your\nstupid reasoning!",
+            "text": "Заткнись, заткнись, ЗАТКНИСЬ! Хватит<n> своей\nдурацкой логики!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Would you rather I lie and only say what you\nwant to hear?"
             ]
         },
         {
-            "text": "Hell no! I'm not some dummy who wants\nthat\nnonsense!",
+            "text": "Чёрта с два! Я не такая дура, чтобы<n> хотеть\nэтой чуши!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Damn it! This injury'd better heal at light\n\nspeed—or else!",
+            "text": "Чёрт! Пусть эта травма заживает со скоростью\nсвета, иначе я<n> за себя не отвечаю!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm struck by the way she tries to get\nback on her\nfeet despite her injury. I\nreassure her that I'll\nsupport her with all\nof my being.",
+            "text": "Нарита Тайшин соглашается лечь отдыхать,<n> пусть\nи крайне неохотно.",
             "name": "Монолог"
         },
         {
@@ -85,7 +85,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "That's good to hear, but sheesh... You're\nso\nirritating.",
+            "text": "Эм... Ладно.",
             "name": "Нарита Таисин"
         },
         {
@@ -96,27 +96,33 @@
             ]
         },
         {
-            "text": "Ugh, be quiet! You're making me lose\nfocu—",
-            "name": "Нарита Таисин"
+            "text": "<i>Ха... ха...</i>",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Ты справишься, Тайши-и-ин!"
+            ]
         },
         {
             "text": "OUCH!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm just getting started!",
+            "text": "АЙ!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "I can't hear you! Louder!"
             ]
         },
         {
-            "text": "Tch! I'm not Ticket, you know!",
+            "text": "В итоге на тренировке Нарита<n> Тайшин усугубляет\nтравму. Теперь ей<n> придётся отдыхать.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "(Then again, shouting does make it hurt\nless, and\nI feel more fired up... This is\nreally dumb, but...)",
-            "name": "Нарита Таисин"
+            "text": "Я только начинаю!",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Не слышу! Громче!"
+            ]
         },
         {
             "text": "Raaaaah!",

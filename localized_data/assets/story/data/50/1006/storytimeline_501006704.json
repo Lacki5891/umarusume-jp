@@ -3,11 +3,11 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "Oguri Cap and I are on our way back from buying \nnew cleats."
+            "text": "Мы с Огури Кап возвращаемся после<n>покупки\nновых шиповок."
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh, I remember that shop...",
+            "text": "О, я помню эту лавку...",
             "choice_data_list": [
                 "That's the store where you helped out that time.",
                 "That's the store where you helped out that time."
@@ -15,19 +15,19 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Sure brings back memories. Working there was \npretty fun."
+            "text": "Сколько воспоминаний. Работать там<n>было очень\nвесело."
         },
         {
             "name": "Umamusume A",
-            "text": "Umm, excuse me... Are you by any chance Oguri \nCap?"
+            "text": "Эм-м, прошу прощения... Вы<n>случайно не Огури\nКап?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh... Um, yes..."
+            "text": "Ой... Эм, да..."
         },
         {
             "name": "Umamusume B",
-            "text": "We're huge fans—always cheering for you!"
+            "text": "Мы ваши преданные фанатки — всегда<n>болеем за\nвас!"
         },
         {
             "name": "Oguri Cap",
@@ -39,31 +39,31 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...I'm happy to hear that."
+            "text": "...Мне очень приятно это слышать."
         },
         {
             "name": "Oguri Cap",
-            "text": "Your support really means a lot. So... thank you \nfor cheering for me."
+            "text": "Ваша поддержка невероятно важна<n>для меня. Так\nчто... спасибо вам за<n>тёплые слова."
         },
         {
             "name": "Umamusume C",
-            "text": "Of course! And thanks for always being so \ninspiring!"
+            "text": "Конечно! Спасибо тебе за то, что<n>ты так\nвдохновляешь!"
         },
         {
             "name": "Umamusume B",
-            "text": "Yeah! Good luck in all your future races!"
+            "text": "Да! Удачи тебе во всех будущих<n>забегах!"
         },
         {
             "name": "Oguri Cap",
-            "text": "...Right. Thank you again for your support."
+            "text": "...Спасибо вам ещё раз за<n>поддержку."
         },
         {
             "name": "Monologue",
-            "text": "She might still be slightly awkward, but Oguri Cap \nis much more relaxed when it comes to interacting \nwith her fans now."
+            "text": "Пусть Огури Кап всё ещё держится<n>чуточку\nскованно, но общаться с<n>поклонниками ей теперь\nкуда легче и<n>спокойнее."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sorry to keeping you waiting.",
+            "text": "Прости, что заставила ждать.",
             "choice_data_list": [
                 "Looks like all the practice has paid off.",
                 "Looks like all the practice has paid off.",
@@ -75,7 +75,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Sorry to keeping you waiting.",
+            "text": "Прости, что заставила ждать.",
             "choice_data_list": [
                 "Looks like all the practice has paid off.",
                 "Looks like all the practice has paid off.",
@@ -87,48 +87,48 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...It's all thanks to you."
+            "text": "...Это всё благодаря тебе."
         },
         {
             "name": "Oguri Cap",
-            "text": "If not for your advice, I don't know if I would've \nbeen able to talk to my fans at all."
+            "text": "Если бы не твои советы, я вряд ли<n>вообще\nсмогла бы заговорить с фанатами."
         },
         {
             "name": "Oguri Cap",
-            "text": "Having you by my side gave me the confidence I \nneeded. I really appreciate it.",
+            "text": "Твоё присутствие рядом придало\nмне<n>уверенности. Я правда очень ценю это.",
             "choice_data_list": [
                 "Any time."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "...Actually, I told Tama about how I helped out at \nthat store."
+            "text": "...Кстати, я рассказала Таме о<n>том, как\nподрабатывала в той лавке."
         },
         {
             "name": "Oguri Cap",
-            "text": "And guess what she said? She called you \"Poppa \nTrainer.\""
+            "text": "И угадай, как она тебя назвала?<n>«Папаша-\nтренер»."
         },
         {
             "name": "Oguri Cap",
-            "text": "And guess what she said? She called you \"Momma \nTrainer.\""
+            "text": "И угадай, как она тебя назвала?<n>«Мамаша-\nтренер»."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Should I call you \"Poppa\" from now on?",
+            "text": "...Может, мне теперь тоже звать<n>тебя «папой»?",
             "choice_data_list": [
                 "N-no need to fix what isn't broken!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "...Should I call you \"Momma\" from now on?",
+            "text": "...Может, мне теперь тоже звать<n>тебя «мамой»?",
             "choice_data_list": [
                 "N-no need to fix what isn't broken!"
             ]
         },
         {
             "name": "Monologue",
-            "text": "Feeling pleased that Oguri Cap has placed so \nmuch trust in me, we start making our way back."
+            "text": "Радуясь тому, какое глубокое<n> доверие питает ко\nмне Огури Кап, мы<n> отправляемся в обратный\nпуть."
         },
         {
             "name": "Oguri Cap",
@@ -140,56 +140,56 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "You sounded like Shige just now."
+            "text": "Ты сейчас сказал в точности как<n>Сигэ."
         },
         {
             "name": "Oguri Cap",
-            "text": "You sounded like Tome just now."
+            "text": "Ты сейчас сказал в точности как<n>Томэ."
         },
         {
             "name": "Oguri Cap",
-            "text": "I always found it strange how I feel so calm \ntalking to you..."
+            "text": "Мне всегда казалось странным,<n>почему рядом с\nтобой мне так спокойно<n>на душе..."
         },
         {
             "name": "Oguri Cap",
-            "text": "But I think I know why. You remind me of \nShige—actually, no... You remind me of home.",
+            "text": "Но, кажется, я поняла. Ты<n> напоминаешь мне\nСигэ... точнее нет...<n> Ты напоминаешь мне о\nдоме.",
             "choice_data_list": [
                 "Is that the vibe I give off?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "But I think I know why. You remind me of \nTome—actually, no... You remind me of home.",
+            "text": "Но, кажется, я поняла. Ты<n> напоминаешь мне\nТомэ... точнее нет...<n> Ты напоминаешь мне о\nдоме.",
             "choice_data_list": [
                 "Is that the vibe I give off?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah... I'd love for you to visit my hometown one \nday. I'm sure you'd like it."
+            "text": "Да... Мне бы очень хотелось, чтобы<n>ты однажды\nприехал в мой родной город.<n>Уверена, тебе там\nпонравится."
         },
         {
             "name": "Monologue",
-            "text": "I'm flooded with pride for how far Oguri Cap has \ncome—not just in her racing, but as a person. If \nonly everyone else could witness this moment."
+            "text": "Меня переполняет гордость за то,<n> как далеко\nшагнула Огури Кап — не<n> только на беговой\nдорожке, но и как<n> личность. Жаль, что земляки\nне видят её<n> прямо сейчас."
         },
         {
             "name": "Oguri Cap",
-            "text": "Well, I'm still working on it, but I think I've made \nsome good progress. Hey, do you mind if I ask \nyou something?"
+            "text": "Ну, я пока ещё учусь, но, думаю,<n>прогресс уже\nесть. Слушай, можно кое о<n>чём тебя спросить?"
         },
         {
             "name": "Oguri Cap",
-            "text": "If I ever need any more advice, do you think it'd \nbe okay for me to come to you?",
+            "text": "Если мне снова понадобится совет,<n>я смогу\nприйти к тебе за помощью?",
             "choice_data_list": [
                 "Of course!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "...Thanks. I'm glad to know that I can rely on you \nfor more than just racing."
+            "text": "...Спасибо. Приятно знать, что я<n>могу\nполагаться на тебя не только в<n>забегах."
         },
         {
             "name": "Monologue",
-            "text": "Reminded of our undeniable bond, the two of us \nbegin making our way back."
+            "text": "Вновь ощутив нерушимость нашей<n>связи, мы\nвдвоём шагаем обратно."
         }
     ],
     "title": "Oguri Matures"

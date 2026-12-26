@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Awww yeah! It's here, it's here! Today's\nthe day!",
+            "text": "О да-а-а! Свершилось, свершилось!<n>Сегодня тот\nсамый день!",
             "name": "Репортёр A"
         },
         {
@@ -10,7 +10,7 @@
             "name": "Репортёр A"
         },
         {
-            "text": "You're delusional if you don't believe\nthis is the\nrace of the century! I better\nnot blink!",
+            "text": "Вы бредите, если не верите, что<n>это забег\nвека! Лучше мне не моргать!",
             "name": "Репортёр A"
         },
         {
@@ -22,27 +22,30 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Hey, Spe! Come here! ♪",
+            "text": "Эй, Спе! Иди сюда! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "Oh... Maruzen! You came!",
+            "text": "Ох... Марузен! Ты пришла!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Of course! How could I miss a rad race\nlike this?",
+            "text": "Ну конечно! Как я могла пропустить<n>такой\nпотрясный забег?",
             "name": "Марузенски"
         },
         {
             "text": "Right, Rudolf? ♪",
-            "name": "Марузенски"
+            "name": "Марузенски",
+            "color_text_info_list": [
+                "Рудольф"
+            ]
         },
         {
             "text": "So, you're here as well, Спешл Уик.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Whoa whoa! Y-you too, P-President?!",
+            "text": "Воу-воу! В-вы тоже, П-президент?!",
             "name": "Спешл Уик"
         },
         {
@@ -50,7 +53,7 @@
             "name": "Симболи Рудольф"
         },
         {
-            "text": "You should come join us. The view is\nwonderful\nfrom here.",
+            "text": "Тебе стоит присоединиться к нам.<n>Отсюда\nоткрывается прекрасный вид.",
             "name": "Симболи Рудольф"
         },
         {
@@ -58,11 +61,11 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Hey now, Spe. Don't hold out on us. Get\non over\nhere!",
+            "text": "Эй-эй, Спе. Не ломайся. Иди сюда!",
             "name": "Марузенски"
         },
         {
-            "text": "You're going to want to remember this\nrace.",
+            "text": "Тебе точно захочется запомнить<n>этот забег.",
             "name": "Марузенски"
         },
         {
@@ -81,23 +84,26 @@
             ]
         },
         {
-            "text": "Yes, very much so.",
+            "text": "Да, более чем.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "My resurrection from burnt ash is\ncomplete. All\nthat remains is to spread\nmy wings and fly.",
+            "text": "Моё воскрешение из пепла<n>завершено. Осталось\nлишь расправить<n>крылья и взлететь.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'll soar past the Otherworldly\nFront-Runner and\nthe Phantom Bird, all\nthe way to the top.",
+            "text": "Я промчусь мимо Потусторонней<n>Бегуньи\nАвангарда и Призрачной Птицы<n>прямо на самую\nвершину.",
             "name": "Грасс Вандер"
         },
         {
             "text": "I am Грасс Вандер, the\nPhoenix—nothing can\nhold me back!",
-            "name": "Грасс Вандер"
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Феникс"
+            ]
         },
         {
-            "text": "Grass! I've been waitin'!",
+            "text": "Грасс! Я заждалась!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -105,15 +111,15 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hehe... What happened to your usual\nbattle cry?",
+            "text": "Хе-хе... Что случилось с твоим<n>обычным боевым\nкличем?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Don't need words anymore, not here!",
+            "text": "Слова больше не нужны, только не<n>здесь!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Everything's on the line! So don't hold\nback!",
+            "text": "На кону стоит всё! Так что не<n>сдерживайся!",
             "name": "Эль Кондор Паса"
         }
     ]

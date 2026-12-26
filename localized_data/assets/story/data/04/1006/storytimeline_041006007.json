@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Summer rolls around, and we arrive at the\nacademy's seaside facilities\nto begin our\nsummer training session. Right before we\nstart,\nhowever...",
+            "text": "Наступает лето, и мы прибываем на<n>приморскую базу\nакадемии, чтобы начать<n>летние сборы. Однако прямо\nперед<n>стартом...",
             "name": "Монолог"
         },
         {
-            "text": "Do you have a moment before we start\ntraining? I wanted to give you\nsomething.",
+            "text": "Найдётся минутка перед тем, как мы<n>начнём тренировку?\nЯ хотела кое-что<n>тебе дать.",
             "name": "Огури Кэп"
         },
         {
@@ -14,30 +14,30 @@
             "name": "Монолог"
         },
         {
-            "text": "Could you fill this out while I'm warming\nup? It shouldn't take long.",
+            "text": "Не мог бы ты заполнить её, пока я<n>разминаюсь? Это не\nзаймёт много времени.",
             "name": "Огури Кэп"
         },
         {
-            "text": "I quickly glance over the questions.",
+            "text": "Я быстро пробегаю глазами по вопросам.",
             "name": "Монолог"
         },
         {
-            "text": "\"Do you like sweet food?\" \"Do you like\nspicy food?\" \"Do you have\nany food\nallergies?\" ...All the questions seem to be\nabout food.",
+            "text": "«Любишь ли ты сладкое?» «Любишь ли ты<n>острое?» «Есть\nли у тебя пищевая<n>аллергия?» ...Похоже, все\nвопросы<n>касаются еды.",
             "name": "Монолог"
         },
         {
-            "text": "They're mostly yes-no questions, so you\nshouldn't have to think too\nhard about\nyour answers.",
+            "text": "В основном там нужно просто ответить<n>«да» или «нет»,\nтак что долго<n>раздумывать не придётся.",
             "name": "Огури Кэп"
         },
         {
-            "text": "You'll do it, right?",
+            "text": "Заполнишь, ладно?",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Sure... I don't mind."
             ]
         },
         {
-            "text": "Thanks. I'll leave you to it then.",
+            "text": "Спасибо. Тогда оставляю это на тебя.",
             "name": "Огури Кэп"
         },
         {
@@ -45,40 +45,40 @@
             "name": "Монолог"
         },
         {
-            "text": "Thanks. I'll check your answers later\ntonight and see if there's\nanything to be\navoided.",
+            "text": "Спасибо. Я посмотрю твои ответы вечером<n>и проверю,\nчего стоит избегать.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Avoided?"
             ]
         },
         {
-            "text": "Yep, don't worry about it. You filled\neverything out, so I should have\na pretty\ngood grasp.",
+            "text": "Ага, не переживай. Ты всё заполнил, так<n>что теперь я\nвсё примерно понимаю.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Let's focus on training for now. I need to\nbe sure I'm prepped for\ntonight.",
+            "text": "Пока давай сосредоточимся на<n>тренировке. Мне нужно\nкак следует<n>подготовиться к сегодняшнему вечеру.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Work hard, play hard. I'll push through\ntoday's training and make sure\nI expend as\nmuch energy as possible.",
+            "text": "Делу время, потехе час. Я выложусь на<n>сегодняшней\nтренировке и постараюсь<n>потратить как можно больше\nэнергии.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Are we... doing something tonight?"
             ]
         },
         {
-            "text": "Don't you know? Tonight is... Hmmm, wait\na sec.",
+            "text": "Ты разве не знаешь? Сегодня вечером<n>будет... Хммм,\nпостой-ка.",
             "name": "Огури Кэп"
         },
         {
-            "text": "It's better I keep this a secret, right?",
+            "text": "Наверное, лучше пока подержать это в<n>секрете, да?",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Ummm..."
             ]
         },
         {
-            "text": "Hmm, certainly a dilemma. Well, I'll think\nabout it a bit more after we\nfinish training.",
+            "text": "Хм, непростая дилемма. Ладно, подумаю<n>об этом чуть\nпозже, когда закончим<n>тренировку.",
             "name": "Огури Кэп"
         },
         {
@@ -86,56 +86,56 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Pant, pant...</i> Phew.",
+            "text": "<i>Фух, фух...</i> Уф.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Is that the last of our regimen? I feel like I\ncan do a bit more...",
+            "text": "Это всё из нашей программы? Мне<n>кажется, я могу\nсделать ещё немного...",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "That's enough for today."
             ]
         },
         {
-            "text": "I guess you're right. I don't want to push\nmyself <i>too</i> hard today.",
+            "text": "Пожалуй, ты прав. Не стоит сегодня<n>выматывать себя\n<i>слишком</i> сильно.",
             "name": "Огури Кэп"
         },
         {
-            "text": "I still have to go over your answers and get\nready for later.",
+            "text": "Мне ещё нужно просмотреть твои ответы и<n>подготовиться\nк вечеру.",
             "name": "Огури Кэп"
         },
         {
-            "text": "I took a peek at the paper earlier, but I've\nnever done this before, so\nit's better to\nplay it safe and have extra time...",
+            "text": "Я мельком глянула на листок раньше, но<n>никогда раньше\nтакого не делала,<n>поэтому лучше перестраховаться\nи<n>оставить побольше времени...",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Are we going somewhere?"
             ]
         },
         {
-            "text": "Yeah, there's a place I'd like to take you.\nLet's wash up and meet in\nfront of the\ntraining hall.",
+            "text": "Да, есть одно место, куда я хочу тебя<n>отвести. Давай\nпомоемся и встретимся<n>перед тренировочным залом.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Shouldn't we eat first?"
             ]
         },
         {
-            "text": "No. No eating.",
+            "text": "Нет. Никакой еды.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Don't get me wrong. I just finished\ntraining. I'm starving. But as much\nas I'd\nlike to eat, we can't. Not yet, at least.",
+            "text": "Не пойми меня неправильно. Я только что<n>закончила\nтренировку и умираю с голоду.<n>Но как бы ни\nхотелось поесть, нам<n>нельзя. По крайней мере, пока.",
             "name": "Огури Кэп"
         },
         {
-            "text": "The training hall is especially fragrant\naround this time. Dinner today\nis fried\nchicken and boiled vegetables, so I expect\nthe halls to be\nespecially aromatic.",
+            "text": "Возле тренировочного зала в это время<n>пахнет особенно\nвкусно. Сегодня на ужин<n>жареная курица и варёные\nовощи, так что<n>коридоры наверняка\nпропахнут<n>аппетитными ароматами.",
             "name": "Огури Кэп"
         },
         {
-            "text": "But we must overcome this temptation.\nThere's something we <i>need</i> to\ndo. And if\nthat means skipping a meal or two, then so\nbe it.",
+            "text": "Но мы должны побороть это искушение.<n>Есть кое-что,\nчто нам <i>необходимо</i><n>сделать. И если ради\nэтого придётся<n>пропустить один-два приёма пищи,\nпусть<n>будет так.",
             "name": "Огури Кэп"
         },
         {
-            "text": "So... Please, no eating.",
+            "text": "Так что... Пожалуйста, ничего не ешь.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "A-all right, if you say so..."
@@ -146,11 +146,11 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "...I think I'll make a quick stop by the\ncafeteria and ask if they can\nsave me some\nfood for later though.",
+            "text": "...Хотя, пожалуй, я быстренько загляну<n>в столовую и\nпопрошу отложить мне<n>немного еды на потом.",
             "name": "Огури Кэп"
         },
         {
-            "text": "In any case, I'll see you soon.",
+            "text": "В любом случае, скоро увидимся.",
             "name": "Огури Кэп"
         },
         {
@@ -158,11 +158,11 @@
             "name": "Монолог"
         },
         {
-            "text": "We're finally here.",
+            "text": "Вот мы и на месте.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Look at all these food stalls. Amazing, isn't\nit?",
+            "text": "Посмотри на все эти палатки с едой.<n>Здорово, правда?",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "There's a festival today?"
@@ -173,22 +173,22 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "As you can see, there are so many food\noptions available to us. I'm\nsure you'll find\nsomething you like.",
+            "text": "Как видишь, выбор блюд тут огромный.<n>Уверена, ты\nнайдёшь что-нибудь себе по<n>вкусу.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Eat as much as you like—my treat. I\nwanted to thank you for\neverything you've\ndone for me.",
+            "text": "Ешь сколько влезет — я угощаю. Я хотела<n>отблагодарить\nтебя за всё, что ты для<n>меня сделал.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Is this what the questionnaire was about?"
             ]
         },
         {
-            "text": "Yeah. I realized that you know way more\nabout me than I do about\nyou. It's only fair\nthat I at least find out what your culinary\nlikes and\ndislikes are.",
+            "text": "Да. Я поняла, что ты знаешь обо мне<n>гораздо больше,\nчем я о тебе. Будет<n>честно, если я хотя бы узнаю\nтвои<n>вкусовые предпочтения.",
             "name": "Огури Кэп"
         },
         {
-            "text": "In any case, you do so much to support\nme. I just wanted to return the\nfavor in my\nown way. So dinner's on me.",
+            "text": "В любом случае, ты так много делаешь,<n>чтобы\nподдержать меня. Мне просто<n>хотелось отплатить\nтебе по-своему. Так<n>что ужин за мой счёт.",
             "name": "Огури Кэп"
         },
         {
@@ -196,70 +196,70 @@
             "name": "Монолог"
         },
         {
-            "text": "Besides... whenever I'm with you,\neverything tastes great no matter\nwhat I'm\neating. So I wanted to come here\ntogether...",
+            "text": "К тому же... когда я с тобой, всё<n>кажется вкусным,\nчто бы я ни ела.<n>Поэтому я и хотела прийти сюда\nвместе...",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Always a pleasure to share a meal with you!"
             ]
         },
         {
-            "text": "Great. If you're happy, I'm happy.",
+            "text": "Отлично. Если ты рад, то и я рада.",
             "name": "Огури Кэп"
         },
         {
-            "text": "All right, then. Shall we begin? We'll start\nwith all the jumbo-sized\nfoods.",
+            "text": "Ну что ж, тогда приступим? Начнём со<n>всех блюд\nразмера «джамбо».",
             "name": "Огури Кэп"
         },
         {
-            "text": "Everything here is so big. \"Jumbo\" doesn't\neven cover it.",
+            "text": "Здесь всё такое огромное. Слово<n>«джамбо» этого даже\nне передаёт.",
             "name": "Огури Кэп"
         },
         {
-            "text": "There's enough shaved ice to fill a bucket,\nand the okonomiyaki's big\nenough to serve\nas cushions. And the takoyaki? They're the\nsize of\nbaseballs.",
+            "text": "Тёртого льда хватит, чтобы наполнить<n>ведро,\nокономияки такие большие, что<n>сойдут за подушки. А\nтакояки? Они<n>размером с бейсбольный мяч.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Aren't these way too big?!"
             ]
         },
         {
-            "text": "You say that, but shaved ice is mostly\nwater. And look at the\nokonomiyaki. It's all\ncabbage.",
+            "text": "Так кажется, но тёртый лёд — это почти<n>одна вода. А\nты посмотри на окономияки.<n>Там же сплошная капуста.",
             "name": "Огури Кэп"
         },
         {
-            "text": "You couldn't call any of this a meal. This is\nmore like... an appetizer.",
+            "text": "Это даже полноценной едой не назовёшь.<n>Так... лёгкая\nзакуска.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "All of this?! An appetizer?!"
             ]
         },
         {
-            "text": "Heh, I'm glad you're as excited as I am. I\nfeel ya. I can't wait to start\neating.",
+            "text": "Хех, рада, что ты в таком же<n>предвкушении, как и я.\nПонимаю тебя.<n>Самой не терпится начать.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Excuse me, mister! Can I get two servings\nof shaved ice and four\nokonomiyaki?",
+            "text": "Простите, дяденька! Можно мне две<n>порции тёртого льда\nи четыре окономияки?",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "<i>Four?!</i>"
             ]
         },
         {
-            "text": "Uh-huh. I want to try out the other stalls\ntoo, so we're starting off\nlight. If you want\nmore, we can come back later.",
+            "text": "Угу. Я хочу попробовать еду и из других<n>палаток,\nпоэтому начинаем с малого.<n>Если захочешь добавки,\nпотом вернёмся.",
             "name": "Огури Кэп"
         },
         {
-            "text": "No need to hold back. Feel free to eat to\nyour heart's content.",
+            "text": "Не нужно стесняться. Ешь, сколько душа<n>пожелает.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "There's no way I can eat all of thi—"
             ]
         },
         {
-            "text": "Whenever I need anything, you're always\nthe first person to provide\nit. This is my\nway of saying thank you.",
+            "text": "Что бы мне ни понадобилось, ты всегда<n>первый, кто это\nприносит. Это мой<n>способ сказать тебе спасибо.",
             "name": "Огури Кэп"
         },
         {
-            "text": "I've never done anything like this before,\nso it's kind of\nembarrassing... but please\naccept my gratitude.",
+            "text": "Я никогда раньше ничего подобного не<n>делала, поэтому\nнемного неловко... но,<n>пожалуйста, прими мою\nблагодарность.",
             "name": "Огури Кэп"
         },
         {

@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, in the central plaza...",
+            "text": "Однажды на центральной площади...",
             "name": "Монолог"
         },
         {
-            "text": "Huh, looks like I've got a message from\nmy agent.\nLet's see... they need me for\nsome detail shots\nafter this, huh?",
+            "text": "Хм, похоже, пришло сообщение от моего<n>агента.\nПосмотрим... после этого я нужна<n>им для\nнескольких детальных кадров, да?",
             "name": "Голд Сити"
         },
         {
-            "text": "Urk, but I have training then! Why do\nthese\nscheduling conflicts keep\nhappening...",
+            "text": "Кх, но у меня же в это время тренировка!<n>Почему\nрасписания вечно так накладываются<n>друг на\nдруга...",
             "name": "Голд Сити",
             "choice_data_list": [
                 "You seem pretty busy. Everything okay?"
             ]
         },
         {
-            "text": "Oh, it's just you. Thanks for the concern,\nbut I was\nthe one who decided to take\nall this on, so it's\nfine.",
+            "text": "А, это всего лишь ты. Спасибо за заботу,<n>но я\nсама решила за все это взяться, так<n>что все\nнормально.",
             "name": "Голд Сити"
         },
         {
-            "text": "My race is coming up soon, though, so\nI'm gonna\nhave a lot on my plate...",
+            "text": "Хотя забег уже скоро, так что дел у меня<n>будет\nпо горло...",
             "name": "Голд Сити",
             "choice_data_list": [
                 "Focus on what's at hand for now!",
@@ -29,19 +29,19 @@
             ]
         },
         {
-            "text": "...Yeah, you're right. I don't have time to\nbe\nindecisive.",
+            "text": "...Да, ты прав. У меня нет времени сидеть<n>и\nсомневаться.",
             "name": "Голд Сити"
         },
         {
-            "text": "Huh? For real? You're a lifesaver.\nShowing up to a\nshoot like a zombie\ndoesn't exactly scream\nprofessional.",
+            "text": "Нужно просто разбираться с делами по<n>очереди...\nЛадно, я справлюсь. Спасибо за<n>совет.",
             "name": "Голд Сити"
         },
         {
-            "text": "I've just gotta get things done one at a\ntime...\nOkay, I've got this. Thanks for the\ntip.",
+            "text": "А? Серьезно? Ты просто спаситель.<n>Заявиться на\nсъемку в виде зомби — это не<n>особо-то\nпрофессионально.",
             "name": "Голд Сити"
         },
         {
-            "text": "Nice, I'm ready to take on the world\nnow. Thanks\nagain for the drink. I'll do\nmy best at the shoot\nand my race.",
+            "text": "Отлично, теперь я готова горы свернуть.<n>Еще раз\nспасибо за напиток. Выложусь на<n>полную и на\nсъемках, и на забеге.",
             "name": "Голд Сити"
         }
     ]

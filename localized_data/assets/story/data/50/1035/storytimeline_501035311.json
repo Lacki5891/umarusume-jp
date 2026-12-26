@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The front pack rounds the fourth corner!\nThey're\nentering the final straight! Which\nof them will\nconquer the Kikuka Sho?!",
+            "text": "Лидеры выходят из четвёртого<n> поворота! Впереди\nфинишная прямая!<n> Кому покорится Кикка Сё?!",
             "name": "Комментатор"
         },
         {
@@ -14,11 +14,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "(Hayahide... Her aura's incredible!)",
+            "text": "(Хаяхиде... Какая же от неё исходит сила!)",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The battle between BNW comes to a\nhead! And\nthe winner is... Winning\nTicket!",
+            "text": "Поединок BNW достигает кульминации!<n> И\nпобеждает... Уиннинг<n> Тикет!",
             "name": "Комментатор"
         },
         {
@@ -26,19 +26,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Tickezo! You were amazing!",
+            "text": "Тикезо! Ты была великолепна!",
             "name": "Fan A"
         },
         {
-            "text": "The BNW girls are the best! I couldn't\nlook away\nfor a single moment!",
+            "text": "Девчонки из BNW — лучшие! Ни на<n> секунду\nоторваться было нельзя!",
             "name": "Fan B"
         },
         {
-            "text": "Haha! Thank you!",
+            "text": "Ха-ха! Спасибо!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll do my best to give you another great\nrace next\ntime!",
+            "text": "В следующий раз я постараюсь показать вам ещё\nодин<n> классный забег!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -46,39 +46,46 @@
             "name": "Монолог"
         },
         {
-            "text": "Trainer, did you see that?! My fans were\nall super\nexcited!",
+            "text": "Тренер, ты видел?! Болельщики все были<n> в таком\nвосторге!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "That's what happens when you show them a\ngreat race!"
             ]
         },
         {
-            "text": "Hehehe! Everyone got so fired up, I feel\n\noverwhelmed myself!",
+            "text": "Хе-хе-хе! Все так загорелись, что меня саму<n>\nпрямо захлёстывает!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You know, it would never have been this\nexciting\nwithout Taishin and Hayahide!",
+            "text": "Знаешь, без Тайшин и Хаяхиде<n> ничего бы такого\nне получилось!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I could feel my skin tingle from their\nintensity!",
+            "text": "От их напора у меня аж мурашки по коже<n>бежали!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm sure that we'll have even more\nawesome races\ntogether!",
+            "text": "Уверена, вместе мы покажем ещё<n> более\nпотрясающие забеги!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hey, is my next race decided already? I\nwanna\nrun with them again!",
+            "text": "Слушай, а мой следующий забег уже выбрали? Я<n>\nхочу снова с ними пробежать!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "If the fan nominations go our way, the\nArima\nKinen will be a strong contender,\nbut it's too\nearly to say that for sure.",
-            "name": "Монолог"
+            "text": "Если болельщики поддержат нас в<n> голосовании,\nхорошим вариантом будет<n> Арима Кинэн. Но пока\nзагадывать рано.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Арима Кинэн"
+            ]
         },
         {
-            "text": "For now, a good target might be the\nOsaka Hai,\noften said to be the race that\ndecides the\ngreatest senior\nmedium-distance runner of the\nspring\nseason.",
-            "name": "Монолог"
+            "text": "Сейчас стоит нацелиться на Осака<n> Хай:\nсчитается, что этот забег определяет<n> лучшую\nбегунью старшего<n> сезона на средних дистанциях<n>\nвесной.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "старшего сезона",
+                "Осака Хай"
+            ]
         },
         {
             "text": "There's a fair chance Нарита Таисин and\nBiwa\nHayahide will enter as well.",
@@ -88,11 +95,11 @@
             ]
         },
         {
-            "text": "The Osaka Hai? Sure, I'm in!",
+            "text": "Осака Хай? Хорошо, я за!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right, I'll go full speed at the Osaka\nHai and\ngive my fans a great show!",
+            "text": "Та-а-ак! На Осака Хай понесусь на полной\nскорости<n> и покажу болельщикам настоящее\nзрелище!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -101,10 +108,10 @@
         },
         {
             "text": "...",
-            "name": "Taishin and Hayahide"
+            "name": "Тайшин и Хаяхиде"
         },
         {
-            "text": "Meanwhile, two figures are quietly\nwatching her.",
+            "text": "А в это время за ней молча наблюдают<n> две\nдевушки.",
             "name": "Монолог"
         }
     ]

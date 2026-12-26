@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "...I'm terribly sorry. This was completely\nmy fault. I\nwasn't good enough.",
+            "text": "...Прости меня. Это целиком и<n>полностью моя\nвина. Я была недостаточно<n>хороша.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "As a member of the Mejiro family, I\nregret making\nsuch an embarrassing\ndisplay.",
+            "text": "Как представительница семьи<n>Мэджиро, я\nглубоко сожалею о столь<n>постыдном выступлении.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm sorry... I utterly failed to live up to\nyour\nexpectations.",
+            "text": "Прости... Я совершенно не<n>оправдала твоих\nожиданий.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Turn that regret into motivation!",
@@ -18,37 +18,40 @@
             ]
         },
         {
-            "text": "You're right. If I don't use this as a\nstepping\nstone, then it will have all been\nmeaningless.",
+            "text": "Ты прав. Если я не сделаю этот<n>опыт ступенью\nк росту, то всё это было<n>бессмысленно.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Regret is a bitter pill, indeed. I will not\ntake such\na pill again.",
+            "text": "Сожаление — поистине горькая<n>пилюля. Больше я\nтакую не приму.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Next time, we'll savor the sweet taste of victory!"
             ]
         },
         {
-            "text": "The sweet taste of victory. Yes... As a\nMejiro, I\nmust experience it for myself.",
+            "text": "Сладость победы... Да. Как<n>представительница\nрода Мэджиро, я<n>обязана её познать.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...What?! Unthinkable!",
+            "text": "Поэтому, Тренер... Прошу, сделай<n>меня ещё\nсильнее!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The very idea of running away is\npreposterous. It\nwould be a further\ndisgrace to the Mejiro name!",
+            "text": "...Что?! Немыслимо!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Then let's look to the future."
             ]
         },
         {
-            "text": "...Yes, of course. Next time, I will win for\ncertain. I\nabsolutely will!",
-            "name": "Мэдзиро МакКуин"
+            "text": "Сама мысль о побеге нелепа! Это<n>стало бы ещё\nбольшим позором для имени<n>Мэджиро!",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Тогда давай смотреть в будущее."
+            ]
         },
         {
-            "text": "Therefore, Trainer... Please, make me\neven\nstronger!",
+            "text": "...Да, разумеется. В следующий раз<n>я\nнепременно одержу победу. Вне всяких<n>сомнений!",
             "name": "Мэдзиро МакКуин"
         }
     ]

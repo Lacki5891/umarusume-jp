@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day in the academy hallway...",
+            "text": "Однажды в коридоре академии...",
             "name": "Монолог"
         },
         {
-            "text": "That should be all of it.",
+            "text": "Похоже, это всё.",
             "name": "Эйр Грув"
         },
         {
@@ -17,18 +17,18 @@
             ]
         },
         {
-            "text": "Do not even think of approaching me\nwith such\nimprudence. I shall put these\nboxes away myself.\nYour concern is not\nrequired.",
+            "text": "Даже не думай подходить ко мне с<n>подобным\nлегкомыслием. Я сама уберу эти<n>коробки. Твоя\nзабота излишня.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "What's in them anyway?"
             ]
         },
         {
-            "text": "An accumulation of superfluous notices,\nreturned\nloan umbrellas, and damaged\nacademy\nequipment.",
+            "text": "Скопившиеся ненужные объявления,<n>возвращённые\nпрокатные зонты и<n>повреждённый инвентарь академии.",
             "name": "Эйр Грув"
         },
         {
-            "text": "As part of the student council, I will\nre-sort these\nitems in another room.",
+            "text": "Как представитель студсовета, я<n>рассортирую\nэти вещи в другом кабинете.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "Will you be all right carrying all that by\nyourself?",
@@ -36,7 +36,7 @@
             ]
         },
         {
-            "text": "As part of the student council, I will\nre-sort these\nitems in another room.",
+            "text": "Как представитель студсовета, я<n>рассортирую\nэти вещи в другом кабинете.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "Will you be all right carrying all that by\nyourself?",
@@ -44,7 +44,7 @@
             ]
         },
         {
-            "text": "Hmph. Are you attempting to express\nconcern for\nme? This poses no challenge\nto one who trains on\na daily basis.",
+            "text": "Хм. Пытаешься проявить заботу обо<n>мне? Для\nтого, кто тренируется каждый<n>день, это плёвое дело.",
             "name": "Эйр Грув"
         },
         {
@@ -52,15 +52,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Hmph. If I cannot handle this trifling pile\nin a\ntimely manner...",
+            "text": "По её уверенной походке сразу<n>заметно,\nнасколько безупречно<n>натренирован каждый мускул её\nтела.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Then I do not deserve to show my face\nto others\nas the Empress or the vice\npresident of the school\ncouncil.",
+            "text": "Хм. Если я не могу вовремя<n>справиться с этой\nпустяковой кучей...",
             "name": "Эйр Грув"
         },
         {
-            "text": "Enough pointless chatter. I'm sure you\nhave more\nimportant things to do than\nconcern yourself with\nme. Be off, then.",
+            "text": "То недостойна показываться на<n>глаза\nокружающим в качестве Императрицы<n>или\nвице-президента студсовета.",
             "name": "Эйр Грув"
         },
         {
@@ -68,11 +68,11 @@
             "name": "Монолог"
         },
         {
-            "text": "It is evident by how steady her steps are\nthat she\nhas trained every inch of her\nbody.",
+            "text": "Эйр Грув поднимает стопку<n>картонных коробок\nлегко, словно<n>пушинку, и уходит.",
             "name": "Монолог"
         },
         {
-            "text": "She doesn't waste a single movement as\nshe\ncarries the large boxes, attesting to\nthe\nthoroughness she applies to\neveryday life.",
+            "text": "Она несёт огромные коробки без<n>единого\nлишнего движения, что лишний<n>раз доказывает её\nпредельную<n>собранность во всём.",
             "name": "Монолог"
         }
     ]

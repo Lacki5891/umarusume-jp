@@ -11,19 +11,19 @@
 
     "plural_form": "n == 1 ? 0 : 1",
     "ordinal_form": "(((n+9)%10)<3 && ((n+90)%100)>10) ? ((n+9)%10) : 3",
-    "ordinal_types": ["$-ое", "$-ое", "$-ье", "$-ое", "-ое", "-ое", "-ое", "-ое", "-ое", "-ое"],
-    "months": ["Янв.", "Фев.", "Мар.", "Апр.", "Май.", "Июнь.", "Июль.", "Авг.", "Сен.", "Окт.", "Ноя.", "Дек."],
+    "ordinal_types": ["$-е", "$-е", "$-е", "$-е"],
+    "months": ["Янв.", "Фев.", "Мар.", "Апр.", "Мая", "Июн.", "Июл.", "Авг.", "Сен.", "Окт.", "Ноя.", "Дек."],
     "month_text_format": "$(half) $(month)",
     
     "text_wrapper": 1,
     "use_text_wrapper": true,
-    "line_width_multiplier": 2,
+    "line_width_multiplier": 1.75,
 
     "auto_adjust_story_clip_length": true,
     "story_line_count_offset": 1,
-    "text_frame_line_spacing_multiplier": 0.52,
-    "text_frame_font_size_multiplier": 0.75,
-    "skill_list_item_desc_font_size_multiplier": 0.5,
+    "text_frame_line_spacing_multiplier": 1.0,
+    "text_frame_font_size_multiplier": 0.85,
+    "skill_list_item_desc_font_size_multiplier": 0.9,
     "now_loading_comic_title_ellipsis": true,
 
     "remove_ruby": true,

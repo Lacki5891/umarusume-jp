@@ -2,45 +2,48 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Our senior-year summer has come.\nDespite\nregional races on the horizon,\n\nMatikanefukukitaru dives headfirst into\nsummer\ncamp.",
-            "name": "Монолог"
+            "text": "Наступило лето нашего выпускного<n>года.\nНесмотря на грядущие региональные<n>забеги,\nМатиканэфукукитару с головой<n>ныряет в летний\nлагерь.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "выпускного года"
+            ]
         },
         {
-            "text": "Summer has come once more. Oh, how\nthe\ncicadas cry—loud enough to shatter\nrocks. What\na sight to behold.",
+            "text": "Лето снова пришло. Ох, как кричат<n>цикады —\nдостаточно громко, чтобы<n>расколоть камни. Какое\nудивительное<n>зрелище.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You seem pretty relaxed."
             ]
         },
         {
-            "text": "That should be no surprise. This year is\nnothing\nlike last year, when I struggled\nso much at the\n\ncompletely-out-of-my-league Kikuka\nSho.",
+            "text": "Это неудивительно. Этот год совсем<n> не похож на\nпрошлый, когда я так<n> мучилась на\nсовершенно-не- моего-уровня<n> Kikuka Sho.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I was so overcome with fear back then\nthat even\nyour neutral expression looked\nas stony as a\nBuddhist monk statue to\nme.",
+            "text": "Тогда я была так охвачена страхом,<n> что даже\nтвоё нейтральное выражение<n> лица казалось мне\nтаким же каменным,<n> как статуя буддийского\nмонаха.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "That doesn't mean I'm about to let my\nguard\ndown. I'm still going to do what I\nplanned to do!",
+            "text": "Это не значит, что я собираюсь<n>расслабляться.\nЯ всё равно сделаю то,<n>что планировала!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What's that?"
             ]
         },
         {
-            "text": "Let's see. I'll steel my spirits under a\nwaterfall,\npractice Zen meditation, climb\nup a mountain and\nblow a conch shell at\nthe peak... Things like that.",
+            "text": "Дай-ка подумать. Я закалю свой дух<n>под\nводопадом, займусь дзен-медитацией,<n>заберусь на\nгору и подую в раковину на<n>вершине... И всё в\nтаком духе.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "And after that, I hope to drop by the\nrickety\npenny candy store on the\noutskirts of town and\nwin me a candy\nraffle.",
+            "text": "А после этого я надеюсь заглянуть<n> в ветхий\nмагазинчик копеечных сладостей<n> на окраине\nгорода и выиграть себе<n> конфетную лотерею.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Once there's nothing more to do, I'll let\nluck take\nthe wheel! Or, as they say...",
+            "text": "Как только больше не останется<n>дел, я позволю\nудаче взять управление в<n>свои руки! Или, как\nговорится...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "\"Do my best and let the gods do the\nrest.\"",
+            "text": "«Сделаю всё, что в моих силах, а<n>остальное\nпредоставлю богам».",
             "name": "Матиканэфукукитару"
         },
         {
@@ -51,15 +54,15 @@
             ]
         },
         {
-            "text": "Isn't it a little strange to wait for destiny\nto do its\nthing? It just feels kinda\npassive...",
+            "text": "Разве не немного странно ждать,<n> пока судьба\nсделает своё дело? Это<n> ощущается как-то\nпассивно...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Okay then, how does this sound? \"Do\nmy best to\nleave the gods impressed!\"",
+            "text": "Хорошо тогда, как звучит вот это?<n>«Сделаю\nвсё, что в моих силах, чтобы<n>впечатлить богов!»",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm gonna go out there and snatch all\nthe luck I\ncan! Our training starts now!",
+            "text": "Я собираюсь пойти туда и урвать<n>всю удачу,\nкакую только смогу! Наши<n>тренировки начинаются\nпрямо сейчас!",
             "name": "Матиканэфукукитару"
         },
         {

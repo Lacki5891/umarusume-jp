@@ -2,57 +2,57 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I hand a newly-delivered fan letter to\nGrass\nWonder.",
+            "text": "Я передаю Грасс Вандер недавно<n>доставленное\nписьмо от фаната.",
             "name": "Монолог"
         },
         {
-            "text": "Oh, I recognize the name on this one. So\nthey\nwere nice enough to write me\nagain!",
+            "text": "О, я узнаю имя на этом письме. Так<n>значит,\nони были достаточно любезны,<n>чтобы написать мне\nснова!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "They're always so proper with their\nsalutations\nand sign-offs. Hehe.",
+            "text": "Они всегда так корректны в своих<n>приветствиях\nи прощаниях. Хе-хе.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "And that caught your eye?"
             ]
         },
         {
-            "text": "Yes. They're quite formal for fan letters,\nbut\nthey're always so touching.",
+            "text": "Да. Они довольно формальны для<n>фанатских\nписем, но они всегда такие<n>трогательные.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Not to mention carefully crafted. I can\nsee the\nimprovement in their handwriting\nwith each one.",
+            "text": "Не говоря уже о том, что они<n> тщательно\nсоставлены. Я вижу улучшение<n> их почерка с\nкаждым разом.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "They've even started being creative,\n\nincorporating seasonal themes and\nsometimes\nwriting haikus.",
+            "text": "Они даже начали проявлять<n> творческий подход,\nвключая сезонные<n> темы, а иногда и сочиняя\nхайку.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Each letter they write demonstrates how\nin tune\nthey are with my interests.",
+            "text": "Каждое их письмо демонстрирует,<n>насколько они\nсозвучны моим интерерам.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "It warms my heart.",
+            "text": "Это согревает моё сердце.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I can tell how much this fan wants to\nmake Grass\nWonder happy.",
+            "text": "Я могу сказать, как сильно этот<n>фанат хочет\nсделать Грасс Вандер<n>счастливой.",
             "name": "Монолог"
         },
         {
-            "text": "It's not just this fan, either—I've received\na\nnumber of letters illustrating aspects\nof Japanese\nculture or explaining unique\nregional traditions...",
+            "text": "И дело не только в этом фанате — я<n>получила\nряд писем, иллюстрирующих<n>аспекты японской\nкультуры или<n>объясняющих уникальные\nрегиональные<n>традиции...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "When I receive letters like these from\npeople\naround the country, it makes me\nfeel like... like...",
+            "text": "Когда я получаю такие письма от<n>людей со всей\nстраны, это заставляет<n>меня чувствовать себя...\nкак будто...",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Like you don't want to let them down?"
             ]
         },
         {
-            "text": "Yes, that's right. It makes losing even\nless of an\noption.",
+            "text": "Да, именно так. Это делает<n>проигрыш ещё менее\nвозможным.",
             "name": "Грасс Вандер"
         },
         {
@@ -60,11 +60,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Through thick and thin, I'll remain\ncommitted. I'll\nbe relying on your\ndedication as well.",
+            "text": "Несмотря ни на что, я останусь<n>преданной\nсвоему делу. И я также буду<n>полагаться на твою\nсамоотдачу.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "It looks like the fan support has boosted\nGrass\nWonder's spirits.",
+            "text": "Похоже, поддержка фанатов подняла<n>настроение\nГрасс Вандер.",
             "name": "Монолог"
         }
     ]

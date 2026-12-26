@@ -2,57 +2,60 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, as we're walking through the\nshopping\ndistrict on the way home...",
+            "text": "Однажды по дороге домой мы проходим<n> через\nторговый квартал...",
             "name": "Монолог"
         },
         {
-            "text": "Geez, that's loud...",
+            "text": "Да сколько шума...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Step right up and try your luck with our\nNew\nYear's raffle! This year's grand prize\nis a hot\nspring vacation for two!",
+            "text": "Подходите, испытайте удачу в новогодней<n>\nлотерее! Главный приз этого года — поездка<n> на\nгорячие источники на двоих!",
+            "name": "Raffle Clerk",
+            "color_text_info_list": [
+                "поездка на горячие источники"
+            ]
+        },
+        {
+            "text": "Первый приз — отборный морковный<n> стейк! Второй\n— целая корзина<n> моркови! А за третий приз\nможно<n> унести домой одну морковку!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "First-prize winners get a deluxe carrot\nhamburger\nsteak! Second-prize winners\nget a bushel of\ncarrots! And third-prize\nwinners can take home a\nsingle carrot!",
+            "text": "Не упустите возможность! Берите<n> билет и\nкрутите барабан —<n> вдруг повезёт!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Don't let this opportunity pass you by!\nGet a\nticket now and spin for your\nchance to win!",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "I received a raffle ticket earlier when I\nbought\nsomething, which is perfect\nbecause...",
+            "text": "За недавнюю покупку мне дали лотерейный<n> билет.\nОчень кстати, потому<n> что...",
             "name": "Монолог",
             "choice_data_list": [
                 "We gotta give this a try, Taishin!"
             ]
         },
         {
-            "text": "Why don't you just do it yourself? I'm\ngonna head\nhome.",
+            "text": "Сам и крути. Я<n> домой.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Those things are always rigged so you\ndon't\nactually win anything.",
+            "text": "В этих штуках всё всегда подстроено,<n> чтоб\nникто ничего не выиграл.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "That grand prize is nothing but a pipe\ndream.",
+            "text": "А главный приз — пустая<n> мечта.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Oho! I see you've got your eyes on the\ngrand\nprize, miss! That's the spirit!\nDream big or go\nhome!",
+            "text": "Ого! Вижу, барышня нацелилась на<n> главный приз!\nВот это дух! Мечтать<n> нужно по-крупному!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Huh?! I wasn't even—",
+            "text": "А?! Да я даже...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "That grand prize is ours!"
             ]
         },
         {
-            "text": "Ugh! Shut your piehole, dummy!",
+            "text": "Ух! Закрой варежку, дурень!",
             "name": "Нарита Таисин"
         },
         {
@@ -60,30 +63,33 @@
             "name": "Монолог"
         },
         {
-            "text": "A small plastic ball drops from the\ntumbler's\nopening...",
+            "text": "Из отверстия выкатывается маленький<n>\nпластиковый шарик...",
             "name": "Монолог"
         },
         {
-            "text": "Holy mackerel! We've got ourselves a\ngrand-prize\nwinner! Come and get the\ncoupon for your hot\nspring vacation!\nCongratulations!",
+            "text": "Вот это да! У нас обладательница<n> главного\nприза! Забирайте<n> путёвку на горячие источники!<n>\nПоздравляем!",
             "name": "Raffle Clerk"
         },
         {
             "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "Huh? Seriously?",
+            "text": "А? Серьёзно?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I actually won the hot spring trip?",
+            "text": "Я правда выиграла поездку на источники?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Congratulations!"
             ]
         },
         {
-            "text": "Oh, uh, thanks...",
+            "text": "А, эм, спасибо...",
             "name": "Нарита Таисин"
         },
         {
@@ -91,7 +97,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Here. This belongs to you since it was\nyour raffle\nticket.",
+            "text": "Держи. Твоё, билет же<n> твой был.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "But you're the one who won the prize. You\nshould get to enjoy it."
@@ -106,15 +112,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ah, so that's why you're asking which of\nus would\nlike to join you on a trip.",
+            "text": "А, поэтому ты спрашиваешь, кто из<n> нас хочет\nпоехать с тобой.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Oooh, wow! A trip to a hot spring? I'd\n<i>love</i> to—",
+            "text": "О-о, здорово! Горячие источники? Я бы<n> <i>с\nрадостью...</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Now, hold on, Ticket.",
+            "text": "Погоди, Тикет.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -122,27 +128,27 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You really need to be more sensitive to\nyour friends'\nfeelings.",
+            "text": "Тебе нужно быть внимательнее к<n> чувствам\nподруг.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "My apologies, Taishin. The two of us will\nbe busy\nfor the foreseeable future, so\nI'm afraid we can't\ngo with you.",
+            "text": "Прости, Тайшин. В ближайшее<n> время мы обе\nзаняты. Боюсь,<n> поехать с тобой не сможем.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "There's much to do after the Twinkle\nSeries as\nwell.",
+            "text": "И после серии «Твинкл» дел<n> будет много.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Besides, I'm sure there's someone who\nwould\nmake a far more fitting travel\ncompanion.",
+            "text": "К тому же, уверена, найдётся<n> куда более\nподходящий<n> попутчик.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "A what now? Who are you even talking\nabout?",
+            "text": "Какой ещё попутчик? Ты вообще о<n> ком?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Which would be more embarrassing for\nyou?\nHaving everyone spell it out or\nhaving to figure it\nout yourself?",
+            "text": "Что смутит тебя больше: если<n> все объяснят\nпрямо или если<n> придётся догадаться самой?",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -150,11 +156,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I hate it when you do that, Hayahide.",
+            "text": "Ненавижу, когда ты так делаешь, Хаяхиде.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Hehe, do you? I love how awkward you\nare,\nthough.",
+            "text": "Хе-хе, правда? А мне нравится, какая<n> ты\nнеловкая.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -166,22 +172,22 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "If I can't find anyone to go with me by\nthe\nexpiration date, then...",
+            "text": "Если до конца срока не найду,<n> с кем поехать,\nто...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Then?"
             ]
         },
         {
-            "text": "Then nothing! Anyway!",
+            "text": "Ничего! В общем!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Just shelve it for now!",
+            "text": "Просто пока убери!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Looks like we have another first-prize\nwinner!\nCongratulations! You get one\ndeluxe carrot\nhamburger steak!",
+            "text": "Так путёвка на горячие<n> источники остаётся у\nменя.",
             "name": "Raffle Clerk"
         },
         {
@@ -189,15 +195,18 @@
             "name": "Монолог"
         },
         {
-            "text": "Geez, it's enormous...",
-            "name": "Нарита Таисин"
+            "text": "Получено:<n> <itemname>",
+            "name": "Нарита Таисин",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "Right?! It's big enough to satisfy even\nthe\nhungriest Umamusume! And I know\nhow much you\nguys like to eat!",
+            "text": "Ну и здоровенный...",
             "name": "Raffle Clerk"
         },
         {
-            "text": "(This is way too much for me...)",
+            "text": "Правда?! Хватит даже самой<n> голодной умамусумэ!\nА я знаю,<n> как вы любите поесть!",
             "name": "Нарита Таисин"
         },
         {
@@ -205,45 +214,52 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "That night, while I'm working in my\noffice...",
+            "text": "О, знаю.",
             "name": "Монолог"
         },
         {
-            "text": "Good, you're here. You have dinner yet?",
+            "text": "В тот вечер я работаю в<n> кабинете...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Not yet."
             ]
         },
         {
-            "text": "Yeah? You better not tell me you don't\nlike\nBolognese.",
-            "name": "Нарита Таисин"
+            "text": "Хорошо, что ты тут. Ужинал уже?",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Пока нет."
+            ]
         },
         {
-            "text": "Pre-cooked hamburger steaks are just\nground\nmeat once you smash them up...\nSo, yeah.",
+            "text": "Нет? Надеюсь, не скажешь, что болоньезе<n> не\nлюбишь.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "You made this with that carrot hamburger\nsteak?!"
             ]
         },
         {
-            "text": "Yeah. Is that a crime?",
+            "text": "Готовый стейк, если размять,<n> снова станет\nфаршем... Ну<n> вот.",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Ты приготовила это из того морковного\nстейка?!",
+                "Ты приготовила это из того морковного\nстейка?!"
+            ]
+        },
+        {
+            "text": "Ага. Это преступление?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "The raffle ticket was yours, so you\nshould have a\nshare of this too.",
+            "text": "Билет был твой. Значит, и<n> тебе доля\nполагается.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Anyway, hurry up and eat before it goes\ncold.",
+            "text": "В общем, ешь скорее, пока не<n> остыло.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "(I couldn't bring myself to cut the\nhamburger\nsteak in half and share it all\nchummy-like, but\nthis... This, I can do.)",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "We got a second-prize winner! It's your\nlucky day!\nYou're going home with a\nbushel of carrots!",
+            "text": "(Разрезать стейк пополам<n> и мило поделиться не\nсмогла<n> бы. А вот так... Так могу.)",
             "name": "Raffle Clerk"
         },
         {
@@ -251,77 +267,83 @@
             "name": "Монолог"
         },
         {
-            "text": "Holy crap, that's an insane amount of\ncarrots.\nWhat the hell am I supposed to\ndo with all these?",
+            "text": "Второй приз! Вот это удача!<n> Вы уносите домой\nцелую<n> корзину моркови!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ugh... I guess there's only one thing I can\ndo.",
-            "name": "Нарита Таисин"
+            "text": "Получено:<n> <itemname>",
+            "name": "Нарита Таисин",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "Whoooaaa! I've never seen so many\ncarrots!",
+            "text": "Чёрт, да тут целая<n> гора моркови. Куда мне<n> её\nдевать?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I can understand how it would've been a\nstruggle\nfor you two to finish this alone.",
+            "text": "Ух... Похоже, выход только<n> один.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hey, hey! Are we really allowed to take\nas much\nas we want?!",
+            "text": "Ого-о-о! Столько моркови никогда не<n> видела!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah, but don't come crying to me if you\neat too\nmany and get sick.",
+            "text": "Понимаю, вам двоим самим с<n> ней было бы\nнепросто справиться.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Woohoo! It's carrot party tiiiime!",
+            "text": "Эй-эй! Правда можно брать сколько<n> захочется?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Of course you aren't listening...",
+            "text": "Ага. Только не приходи реветь, если<n> объешься\nдо тошноты.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "In any case, I'll happily take some as\nwell.",
+            "text": "У-у-уху! Время морковной вечери-и-инки!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "This is actually a lifesaver. I was having\ntrouble\nthinking of side dishes to include\nin Brian's lunch.",
+            "text": "Ну конечно, не слушает...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I only won them because I used my\ntrainer's raffle\nticket, so don't thank me.",
+            "text": "В любом случае я тоже с радостью возьму<n>\nнемного.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "But you were the one who suggested that we\nshare them, Taishin."
             ]
         },
         {
-            "text": "<i>Thank you,</i> Taishin! I always knew you\nwere super\nnice at heart!",
+            "text": "Очень кстати. Как раз не<n> могла придумать\nгарнир к<n> обеду Брайан.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ughhh, stop that! I'm not nice at all!",
+            "text": "Я выиграла только потому, что билет<n> был\nтренерский. Меня благодарить не надо.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "You're super-duper nice, Taishin."
             ]
         },
         {
-            "text": "You looking to get punted into the sun?",
+            "text": "<i>Спасибо,</i> Тайшин! Я всегда знала:<n> в душе ты\nочень добрая!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Would you lookie here! You've won third\nprize!\nHere's your carrot!",
-            "name": "Raffle Clerk"
+            "text": "У-у-ух, хватит! Ничего я не добрая!",
+            "name": "Raffle Clerk",
+            "choice_data_list": [
+                "Ты очень-преочень добрая, Тайшин."
+            ]
         },
         {
             "text": "Вы получили:\n<itemname>",
             "name": "Монолог"
         },
         {
-            "text": "You heard 'em. Here.",
+            "text": "Благодаря удачному выигрышу мы устраиваем<n>\nвесёлую морковную вечеринку.",
             "name": "Нарита Таисин"
         },
         {
@@ -329,11 +351,14 @@
             "name": "Монолог"
         },
         {
-            "text": "That came from your raffle ticket, so it's\nyours.",
-            "name": "Нарита Таисин"
+            "text": "Получено:<n> <itemname>",
+            "name": "Нарита Таисин",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "Anyway, it's almost time for dinner, so\nlet's go\nhome and—",
+            "text": "Слышал? Держи.",
             "name": "Нарита Таисин"
         },
         {
@@ -355,19 +380,25 @@
             ]
         },
         {
-            "text": "Not even! I'm not hungry, and I don't\nwant the\ncarrot!",
+            "text": "<i>Ур-р-р...</i>",
             "name": "Нарита Таисин"
         },
         {
             "text": "<i>Gruuumble!</i>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "choice_data_list": [
+                "...Ты проголодалась?"
+            ]
         },
         {
             "text": "Urrrgh!",
-            "name": "Нарита Таисин"
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Хочешь морковку?"
+            ]
         },
         {
-            "text": "Ohhh, tough luck! Looks like you pulled\na blank\none! Take this pack of tissues as\na consolation\nprize.",
+            "text": "Ещё чего! Я не голодная, и морковка<n> мне не\nнужна!",
             "name": "Raffle Clerk"
         },
         {
@@ -382,42 +413,53 @@
             ]
         },
         {
-            "text": "It's not like I care. It was your raffle\nticket.",
+            "text": "Снова предлагаю Нарите Тайшин морковку.<n> Она\nмолча выхватывает её из<n> рук.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Besides, it's not like we <i>can't</i> go to a hot\nspring\nwithout winning some ticket at a\nraffle.",
+            "text": "О-ох, не повезло! Пустой шарик.<n> Вот вам\nупаковка бумажных салфеток<n> в утешение.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You being all sorry for me is what's\nmaking this\nawkward.",
+            "text": "Получено:<n> <itemname>",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "O-oh. Sorry."
+            ],
+            "color_text_info_list": [
+                "<itemname>"
             ]
         },
         {
-            "text": "Anyway, let's go home. You can have\nthe tissues.",
-            "name": "Нарита Таисин"
+            "text": "Салфетки...",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Жаль.",
+                "Жаль."
+            ]
         },
         {
             "text": "Нарита Таисин rushes off, but her\nexpression is\ntinged with frustration as\nshe brushes past me.",
             "name": "Монолог"
         },
         {
-            "text": "And that's how I end up holding onto\nthe ticket\nfor the hot spring vacation.",
+            "text": "И вообще, на источники можно поехать и <i>без</i>\nвыигрыша<n> в какой-то<n> лотерее.",
             "name": "Монолог"
         },
         {
-            "text": "Together, we eat the special Bolognese\npasta\nthat Taishin made, and it's\nabsolutely delicious.",
-            "name": "Монолог"
+            "text": "Неловко только оттого, что ты<n> меня жалеешь.",
+            "name": "Монолог",
+            "choice_data_list": [
+                "О-о. Прости.",
+                "О-о. Прости."
+            ]
         },
         {
             "text": "I offer the carrot to Нарита Таисин again,\nand she\nsnatches it from me without a\nword.",
             "name": "Монолог"
         },
         {
-            "text": "With our lucky raffle prize, we hold a\ndelightful\ncarrot party together.",
+            "text": "Нарита Тайшин поспешно уходит.<n> Но, пройдя мимо\nменя, не может скрыть<n> досады на лице.",
             "name": "Монолог"
         }
     ]

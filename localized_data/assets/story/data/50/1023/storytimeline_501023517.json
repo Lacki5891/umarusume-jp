@@ -2,21 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, I come across Бива Хаяхидэ in\nthe\nhallway, sighing at her reflection in a\nwindow."
+            "text": "One day, I come across Бива Хаяхидэ in\nthe\nhallway, sighing at her reflection in a\nwindow.",
+            "name": "Монолог"
         },
         {
-            "text": "<i>Sigh...</i> Ugh, I can't even get the sides to\nsettle\ndown.",
+            "text": "<i>Эх...</i> Даже по бокам никак не<n> пригладить.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "What're you up to?"
             ]
         },
         {
-            "text": "Same as ever, I'm afraid. Dealing with\nanother\nbad hair day. And today's\nhumidity has made\nthings particularly\nbad. <i>Sigh...</i>",
+            "text": "Боюсь, всё как обычно. Волосы<n> опять не\nслушаются. А из-за<n> сегодняшней влажности стало\nещё<n> хуже. <i>Эх...</i>",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm sorry to always ask, but would you\nmind\ntaking a look at the back, Tick—",
+            "text": "Прости, что постоянно прошу, но<n> не посмотришь\nсзади, Тик...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -24,15 +25,16 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "S-sorry! Please, don't worry about me. I\nthought\nyou were Ticket, for a moment.",
+            "text": "П-простите! Не обращайте внимания.<n> Мне на миг\nпоказалось, что вы Тикет.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "<i>Sigh...</i> What am I even doing?",
+            "text": "<i>Эх...</i> Ну что я вообще делаю?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Бива Хаяхидэ wanders off, still sighing\nall the\nwhile."
+            "text": "Бива Хаяхидэ wanders off, still sighing\nall the\nwhile.",
+            "name": "Монолог"
         }
     ]
 }

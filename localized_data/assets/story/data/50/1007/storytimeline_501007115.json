@@ -2,14 +2,21 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "A new year has dawned, and with it, the\nworld of\nsenior races opens up before us.",
-            "name": "Монолог"
+            "text": "Наступил новый год. Перед нами<n> открывается мир\nстарших забегов.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "старших"
+            ]
         },
         {
-            "text": "In fact, some big races like the spring\nTenno Sho\nand Takarazuka Kinen are\nright around the\ncorner.",
+            "text": "Более того, большие старты вроде<n> весеннего\nТэнно Сё и Такарадзука<n> Кинэн уже не за горами.",
             "name": "Монолог",
             "choice_data_list": [
                 "(I hope Голд Шипп can keep going strong this\nyear!)"
+            ],
+            "color_text_info_list": [
+                "весеннего Тэнно Сё",
+                "Такарадзука Кинэн"
             ]
         },
         {
@@ -17,51 +24,54 @@
             "name": "Монолог"
         },
         {
-            "text": "I have no choice but to search the\nacademy for\nher. After some time...",
+            "text": "Приходится искать её по академии.<n> Некоторое\nвремя спустя...",
             "name": "Монолог"
         },
         {
-            "text": "So I've got a question for you, Tickezo.",
+            "text": "У меня к тебе вопрос, Тикезо.",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "Тикезо"
+            ]
+        },
+        {
+            "text": "Сейчас мы ученицы. Но<n> однажды выйдем в большой<n>\nмир. Как думаешь, что тогда<n> понадобится?",
             "name": "Голд Шип"
         },
         {
-            "text": "Even though we're students now, we've\ngot to go\nout into the real world\nsomeday. What do you\nthink we'll need\nwhen the time comes?",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "Good question. Hmmmmm... I dunno.",
+            "text": "Хороший вопрос. Хм-м-м... Не знаю.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The answer's simple: we'll need normie\npower!",
+            "text": "Ответ прост: сила<n> нормисов!",
             "name": "Голд Шип"
         },
         {
-            "text": "What?! What's \"normie power\"?!",
+            "text": "Что?! Что такое «сила нормисов»?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll tell you! It's the ability to fit into\nsociety like a\ngear and get down to work\nlickety-split...",
+            "text": "Рассказываю! Умение вписаться в общество<n> как\nшестерёнка и живо включиться<n> в работу...",
             "name": "Голд Шип"
         },
         {
-            "text": "You can't go rocking the boat, y'know?\nYou\ngotta do what floats people's goats.",
+            "text": "Лодку раскачивать нельзя, ясно? Нужно,<n> чтоб и\nволки плавали, и овцы были сыты.",
             "name": "Голд Шип"
         },
         {
-            "text": "That makes sense! We wouldn't wanna\nsink any\ngoats!",
+            "text": "Понятно! Мы бы не хотели<n> утопить волков!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Exactly. Now that the preface's outta the\nway, I\nwanna test out my own normie\npower.",
+            "text": "Именно. С предисловием закончили. Теперь<n> хочу\nиспытать свою силу<n> нормиса.",
             "name": "Голд Шип"
         },
         {
-            "text": "Time to get my lickety-split on!",
+            "text": "Пора живо включаться!",
             "name": "Голд Шип"
         },
         {
-            "text": "Quick, come with me!",
+            "text": "Быстро за мной!",
             "name": "Голд Шип"
         },
         {
@@ -69,46 +79,46 @@
             "name": "Монолог"
         },
         {
-            "text": "Behold, a train station. The battlefield\nof the\nnormies.",
+            "text": "Зри: железнодорожная станция. Поле<n> боя\nнормисов.",
             "name": "Голд Шип"
         },
         {
-            "text": "B-battlefield?! How so?!",
+            "text": "П-поле боя?! Почему?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Isn't it obvious? There are rules for\nriding trains.\nNo matter what befalls you\nwithin those walls,\nyou can't make a\nscene.",
+            "text": "Разве не ясно? В поезде есть<n> правила. Что бы\nни случилось за этими<n> стенами, сцен устраивать<n>\nнельзя.",
             "name": "Голд Шип"
         },
         {
-            "text": "You may be starving or get the sudden\nurge to\nwhistle, but you have to endure\nthat suffering.\nThat's what normies do.",
+            "text": "Хоть голодай, хоть внезапно<n> захочется свистеть\n— терпи<n> страдания. Так поступают нормисы.",
             "name": "Голд Шип"
         },
         {
-            "text": "Wow! Normies sure have it rough!",
+            "text": "Ого! Несладко им живётся!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Today, we walk in their shoes. It's time\nto prove\nwe can fit into society.",
+            "text": "Сегодня побудем в их шкуре. Докажем,<n> что умеем\nвписываться в общество.",
             "name": "Голд Шип"
         },
         {
-            "text": "I challenge you to see who can stay\nquiet the\nlongest on the train!",
+            "text": "Вызываю тебя: кто дольше<n> промолчит в поезде!",
             "name": "Голд Шип"
         },
         {
-            "text": "Y-you're on! Sounds hard, but I'll do my\nbest!",
+            "text": "П-принимаю! Звучит трудно, но<n> постараюсь!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "And you, Trainer! Don't think I didn't\nnotice you\nstanding there, spying on us\nthe whole time!",
+            "text": "И ты, Тренер! Думаешь, не заметила,<n> как всё\nэто время за нами<n> подглядывал?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Busted!"
             ]
         },
         {
-            "text": "It's on you to see this battle to the end!\n\nDetermine the winner of our contest,\nand\ntherefore who fits into society\nbetter!",
+            "text": "Проследи битву до конца! Определи<n>\nпобедительницу — кто из<n> нас лучше вписывается\nв<n> общество!",
             "name": "Голд Шип"
         },
         {
@@ -116,7 +126,7 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Click clack... Click clack...</i>",
+            "text": "<i>Тудух-ту-дум... Тудух-ту-дум...</i>",
             "name": "Монолог"
         },
         {
@@ -128,55 +138,55 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Fifteen seconds in...",
+            "text": "Через пятнадцать секунд...",
             "name": "Монолог"
         },
         {
-            "text": "...I-I have to focus... Crab, shrimp, squid,\n\noctopus...",
+            "text": "...С-сосредоточиться... Краб, креветка,\nкальмар,<n> осьминог...",
             "name": "Голд Шип"
         },
         {
-            "text": "Ngggh... I'm a normie! I'm a normie!",
+            "text": "Нгх... Я нормис! Я нормис!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Thirty seconds in...",
+            "text": "Через тридцать секунд...",
             "name": "Монолог"
         },
         {
-            "text": "Scallop, sea bream, shrimp, dolphin...\nCrap!\nDolphins are mammals!",
+            "text": "Гребешок, морской лещ, креветка, дельфин...<n>\nЧёрт! Дельфины — млекопитающие!",
             "name": "Голд Шип"
         },
         {
-            "text": "Normies don't panic. Play it cool, nice\nand easy,\nsmooth and steady!",
+            "text": "Нормисы не паникуют. Спокойно,<n> легко, плавно,\nровно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Forty-five seconds in...",
+            "text": "Через сорок пять секунд...",
             "name": "Монолог"
         },
         {
-            "text": "How could a self-proclaimed marine\nbiology\nexpert like myself make such a\nrookie mistake?!\nThe shame! The\nshaaammme...",
+            "text": "Как я, объявившая себя знатоком<n> морской\nбиологии, могла допустить<n> ошибку новичка?!\nПозор!<n> Позо-о-ор...",
             "name": "Голд Шип"
         },
         {
-            "text": "I gotta hold still! Hold still, hold still,\n<i>hold still!</i>\nNrghhh!",
+            "text": "Не шевелиться! Не шевелиться, не шевелиться,<n>\n<i>не шевелиться!</i> Нгх!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Finally, after just one minute...",
+            "text": "Наконец, всего через минуту...",
             "name": "Монолог"
         },
         {
-            "text": "GAAAAAH!\nI can't take it anymooore!",
+            "text": "ГА-А-А! Больше не могу!",
             "name": "Голд Шипп and Уиннинг Тикит"
         },
         {
-            "text": "The doors have hardly begun to open\nbefore\nthey're squeezing themselves out\nonto the\nplatform.",
+            "text": "Двери едва начинают открываться,<n> а они уже\nпротискиваются<n> на платформу.",
             "name": "Монолог"
         },
         {
-            "text": "<i>Wheeze... Wheeze...</i>",
+            "text": "<i>Ха-ах... Ха-ах...</i>",
             "name": "Голд Шип"
         },
         {
@@ -184,55 +194,58 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I-I couldn't <i>breathe</i> in there! I thought I\nwas a\ngoner for suuure!",
+            "text": "Я там <i>дышать</i> не могла! Думала,<n> всё, конец!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah, I'll never take breathing for\ngranted ever\nagain!",
+            "text": "Ага. Больше никогда не буду воспринимать<n>\nдыхание как должное!",
             "name": "Голд Шип"
         },
         {
-            "text": "And if there's just one more thing that'll\nstick with\nme after today...",
+            "text": "И ещё одно я запомню после<n> сегодняшнего...",
             "name": "Голд Шип"
         },
         {
-            "text": "It's that dolphins are mammals! That's\none mix-up\nI won't be making again!",
+            "text": "Дельфины — млекопитающие!<n> Больше так не\nперепутаю!",
             "name": "Голд Шип"
         },
         {
-            "text": "The competition is over before I can\ndeclare a\nwinner...",
+            "text": "Состязание закончено прежде, чем я успеваю<n>\nобъявить победительницу...",
             "name": "Монолог"
         },
         {
             "text": "Голд Шипп vs. Уиннинг Тикит: draw! (To\nbe\ncontinued...)",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Уиннинг Тикет"
+            ]
         },
         {
             "text": "That night, Голд Шипп has yet another\nstrange\ndream.",
             "name": "Монолог"
         },
         {
-            "text": "\"Ship of gold, resting beneath the\nwaves...\"",
+            "text": "«Золотой корабль, покоящийся под<n> волнами...»",
             "name": "???"
         },
         {
-            "text": "\"Your quarry draws near... Radiant,\nuncharted\nterritory awaits your arrival...\"",
+            "text": "«Твоя цель всё ближе... Сияющий<n> неизведанный\nкрай ждёт твоего прибытия...»",
             "name": "???"
         },
         {
-            "text": "Mmm... What was that?",
+            "text": "М-м... Что это было?",
             "name": "Голд Шип"
         },
         {
-            "text": "Oh, I know. It was probably another\ndream about\nthat Eden thingy.",
+            "text": "А, знаю. Наверное, опять сон<n> про эту штуку,\nЭдем.",
             "name": "Голд Шип"
         },
         {
-            "text": "But man, I know I've heard that voice\n\nsomewhere...",
+            "text": "Но блин, где-то я этот голос уже<n> слышала...",
             "name": "Голд Шип"
         },
         {
-            "text": "Hmm... It makes me feel weirdly\nnostalgic...",
+            "text": "Хм... Почему-то так<n> ностальгично...",
             "name": "Голд Шип"
         },
         {
@@ -244,23 +257,26 @@
             "name": "Голд Шип"
         },
         {
-            "text": "(Funny... McQueen makes me feel the\nsame sense\nof nostalgia as my dream...)",
+            "text": "(Странно... МакКуин вызывает<n> такую же\nностальгию, как сон...)",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "МакКуин"
+            ]
+        },
+        {
+            "text": "Прямо как запах татами у<n> дедули дома...",
             "name": "Голд Шип"
         },
         {
-            "text": "It's just like the smell of the tatami mats\nat my\ngramps's place...",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "I beg your pardon?! I hope you're not\nspeaking\nabout <i>me!</i>",
+            "text": "Прошу прощения?! Надеюсь,<n> ты не обо <i>мне!</i>",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "(No, hang on. McQueen smells slightly\n\ndifferent...)",
+            "text": "(Нет, погоди. От МакКуин немного по-другому<n>\nпахнет...)",
             "name": "Голд Шип"
         },
         {
-            "text": "(If I had to say, my dream reminded me\nmore of\nlike... the smell of dirty socks\nafter a hard day's\nwork.)",
+            "text": "(Если точнее, сон скорее напомнил...<n> запах\nгрязных носков после<n> тяжёлого рабочего дня.)",
             "name": "Голд Шип"
         }
     ]

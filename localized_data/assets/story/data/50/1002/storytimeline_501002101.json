@@ -2,40 +2,40 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Hello, Trainer. I'm going to do some\nlight exercise\nbefore we start today's\ntraining.",
+            "text": "Здравствуй, Тренер. Я сделаю<n> лёгкую разминку\nперед тем, как мы<n> начнём сегодняшнюю\nтренировку.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's a few days into the new year and\nSilence\nSuzuka is aloof as always.\nRegardless, I try to\nstrike up a\nconversation.",
+            "text": "Прошло несколько дней с Нового<n> года, а Сайленс\nСузука как всегда<n> отстранена. Тем не менее я\nпытаюсь<n> завязать разговор.",
             "name": "Монолог",
             "choice_data_list": [
                 "Any new resolutions?"
             ]
         },
         {
-            "text": "New resolutions? Um... I suppose I'd like\nto run a\nlot more.",
+            "text": "Обещания на Новый год? Эм...<n>Полагаю, я\nхотела бы бегать намного<n>больше.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Could you be more specific?"
             ]
         },
         {
-            "text": "Well... I like to feel as though I'm not\nbeing held\nback...",
+            "text": "Ну... Мне нравится ощущение, когда<n>меня ничто\nне сдерживает...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "So I want to run in a lot of races where I\nhave the\nfreedom to be like that.",
+            "text": "Поэтому я хочу бежать во множестве<n>забегов,\nгде у меня будет свобода быть<n>именно такой.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Her passion is unmistakable, so I pitch\nher an\nidea. In reality, it's been on my\nmind for quite\nsome time.",
+            "text": "Её страсть очевидна, поэтому я<n> предлагаю ей\nодну идею. По правде<n> говоря, она крутилась у\nменя в голове<n> уже довольно давно.",
             "name": "Монолог",
             "choice_data_list": [
                 "What do you think about going for the Classics?"
             ]
         },
         {
-            "text": "Winning the Classics is no small feat, but\nwith the\nspeedy display Suzuka put on\nat her debut, she's\ngot a real chance.",
+            "text": "Победа в Классике — задача не из<n>лёгких, но с\nтой скоростью, которую<n>Сузука показала на своём\nдебюте, у неё<n>есть реальные шансы.",
             "name": "Монолог"
         },
         {
@@ -43,22 +43,25 @@
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Just imagine the scenery at the lead of those\nraces."
+            ],
+            "color_text_info_list": [
+                "Классику"
             ]
         },
         {
-            "text": "...It must be wonderful...",
+            "text": "...Это, должно быть, прекрасно...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "...Hehe. Of course I'll do it.",
+            "text": "...Хе-хе. Конечно, я согласна.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "With that said, I think I'll go for a run\nright now.",
+            "text": "И раз уж мы решили, думаю, я<n>побегаю прямо\nсейчас.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oh, but if there's anything I should focus\non to\nprepare, I'm happy to keep it in\nmind.",
+            "text": "О, но если есть что-то, на чём мне<n> стоит\nсосредоточиться при подготовке, я<n> с радостью\nучту это.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Let's focus on upping your speed!",
@@ -71,51 +74,51 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's true that only the best Umamusume\ncan race\nin the Classics.",
+            "text": "И правда, ведь только лучшие Умы<n>могут\nучаствовать в Классике.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I won't be able to take the lead if I'm\nnot running\nat peak agility... will I?",
+            "text": "Я не смогу захватить лидерство,<n> если не буду\nбежать на пике своей<n> ловкости и скорости...\nверно?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "All right then. I want to become faster.",
+            "text": "Тогда решено. Я хочу стать ещё<n>быстрее.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You think I should rest?",
+            "text": "Приняв решение, мы работаем над<n>беговой\nформой и скоростью Сайленс<n>Сузуки.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Well... I suppose I could go for a walk.\nThe\nweather <i>is</i> very nice today.",
+            "text": "Думаешь, мне стоит отдохнуть?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe. Well, I'll see you at training.",
+            "text": "Что ж... Пожалуй, я могла бы<n>прогуляться.\nПогода сегодня <i>и<n>правда</i> чудесная.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oh! I completely forgot!",
+            "text": "Хе-хе. Ну, увидимся на тренировке.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Happy New Year! Here's to another year\n\ntogether!",
+            "text": "Похоже, ей удалось достаточно<n>отдохнуть и\nрасслабиться, так как<n>тренировка начинается\nболее<n>непринуждённо, чем обычно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "...Oh! So, that's why you asked about my\n\nresolutions.",
+            "text": "Ой! Я совсем забыла!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It seems she was able to rest and relax\n\nsufficiently, as training starts more\nlaid-back than\nusual.",
+            "text": "С Новым годом! Пусть этот год<n>вместе будет\nзамечательным!",
             "name": "Монолог"
         },
         {
-            "text": "Now that Suzuka has remembered the\nNew Year,\nwe decide to visit a shrine\ntogether.",
+            "text": "...Ой! Так вот почему ты спросил<n>про мои\nобещания на Новый год.",
             "name": "Монолог"
         },
         {
-            "text": "With that decided, we work on Silence\nSuzuka's\nrunning form and speed.",
+            "text": "Теперь, когда Сузука вспомнила о<n>Новом годе,\nмы решаем вместе сходить в<n>святилище.",
             "name": "Монолог"
         }
     ]

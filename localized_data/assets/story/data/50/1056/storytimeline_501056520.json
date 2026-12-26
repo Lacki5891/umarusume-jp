@@ -6,89 +6,89 @@
             "name": "Монолог"
         },
         {
-            "text": "Sorry for springing this on you at the last\nminute,\nbut I brought a friend along. Is\nthat okay?",
+            "text": "Прости, что сообщаю об этом в<n> последний\nмомент, но я взяла с собой<n> подругу. Всё в\nпорядке?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Howdy, Trainer!",
+            "text": "Привет, тренер!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "I just love me a bit of shoppin'! ♪",
+            "text": "Я просто обожаю шопинг! ♪",
             "name": "Тайки Шаттл",
             "choice_data_list": [
                 "Fine by me. Why the sudden change of plans?"
             ]
         },
         {
-            "text": "Well, you see... The great Shiraoki\nrevealed a\nprophecy to me. \"On this\nday, you shall deepen\nyour connections\nwith the ones close to you.\"",
+            "text": "Ну понимаешь... Великая Шираоки<n> открыла мне\nпророчество: «В этот день<n> ты укрепишь свои\nсвязи с теми, кто тебе<n> близок».",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Holy moly... Is this \"Shiraoki\" some kinda\nprophet\nor somethin'?!",
+            "text": "О божечки... Неужели эта «Шираоки»<n>— какой-то\nпророк или типа того?!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "I say we ought to trust the prophet's\njudgment!",
+            "text": "Я считаю, нам стоит довериться<n>мнению пророка!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "I'm not quite up to speed, but the three\nof us end\nup going together.",
+            "text": "Я не совсем в курсе дела, но в<n>итоге мы\nотправляемся втроём.",
             "name": "Монолог"
         },
         {
-            "text": "Hehe, this is some pretty cool gear. It\nhas fifty\nlucky stars on it!",
+            "text": "Хе-хе, отличная одежда. На ней<n>пятьдесят\nсчастливых звёзд!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ayy, nice one! Put that on and you'll\nlook just like\nan American racer!",
+            "text": "О-е, классная штука! Надень её, и<n>будешь\nвыглядеть прямо как американский<n>гонщик!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Looks like we've got a little extra time\non our\nhands...",
+            "text": "Похоже, у нас есть немного<n>свободного\nвремени...",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Oh, Trainer. Look over there! See that\nmovie\nposter?",
+            "text": "О, тренер. Посмотри туда! Видишь<n>ту киноафишу?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "There's a western playing!",
+            "text": "Там показывают вестерн!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Yeehaw, a spaghetti western! Makes me\nwanna\nsee a good ol' fashioned Mexican\nstandoff. <i>Bang\nbang!</i>",
+            "text": "Иха! Спагетти-вестерн! Так и<n>хочется увидеть\nстарую добрую дуэль на<n>пистолетах! Пиф-паф!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Let's all go see it! From the looks of it, I\nreckon\nit's sure to be exciting!",
+            "text": "Давайте все пойдём посмотрим! Судя<n>по всему,\nфильм обещает быть<n>захватывающим!",
             "name": "Тайки Шаттл",
             "choice_data_list": [
                 "Sounds like a plan."
             ]
         },
         {
-            "text": "I knew you'd say that! Thanks a million!",
+            "text": "Я знала, что ты так скажешь!<n>Огромное спасибо!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "It looks like they're playing the same\nmovie on\ntwo different screens.",
+            "text": "Похоже, один и тот же фильм<n>показывают в двух\nразных залах.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "There's a normal one and an \"audience\n\nparticipation version.\" ...Whatever that\nmeans.",
+            "text": "Есть обычный сеанс, а есть<n>«интерактивная\nверсия для зрителей»...<n>Что бы это ни значило.",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Oh, audience participation! That's pretty\npopular\nlately. You get to cheer while\nyou're watching the\nmovie.",
+            "text": "О, интерактивный сеанс! Это сейчас<n> очень\nпопулярно. Можно кричать и<n> подбадривать героев\nво время просмотра.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Now then, time to decide our fate!",
+            "text": "Ну что ж, время вершить нашу<n>судьбу!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Should we sit back and relax, or really\nimmerse\nourselves in the Wild West?",
+            "text": "Стоит ли нам просто посидеть и<n> расслабиться,\nили по-настоящему<n> погрузиться в атмосферу\nДикого Запада?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Let's go to the normal screening.",
@@ -96,39 +96,39 @@
             ]
         },
         {
-            "text": "Ahhh, I guess it's better to get into a\nno-nonsense\nmood and contemplate the\nstory. I get you.",
+            "text": "А-а-а, полагаю, лучше настроиться<n> на серьёзный\nлад и поразмышлять над<n> сюжетом. Я тебя поняла.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Okay! Let's get movin', Fukukitaru! I\nreckon we\nshould get ourselves a\nsupersize servin' of\npopcorn for two!",
+            "text": "Окей! Пошевеливайся, Фукукитару!<n>Думаю, нам\nстоит взять огромную порцию<n>попкорна на двоих!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "The movie is a classic tale of a band of\nheroes\ncoming together to bring peace\nto a lawless town.",
+            "text": "Этот фильм — классическая история<n>о группе\nгероев, объединившихся ради<n>наведения порядка в\nбеззаконном городке.",
             "name": "Монолог"
         },
         {
-            "text": "Whoa! That was super intense, huh?!",
+            "text": "Ого! Это было супер-круто, правда?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It shot a hole in my heart, and the winds\nof the\nWest are whistling right on\nthrough!",
+            "text": "Мне словно прострелили сердце, и<n>теперь\nсквозь него свистит ветер Дикого<n>Запада!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Same here! I wanna have a duel! And\nsoak in a\nbubble bath while shaving my\nfive o'clock\nshadow!",
+            "text": "У меня так же! Тоже хочу устроить<n>дуэль! И\nотмокать в ванне с пеной,<n>сбривая свою щетину!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Maybe we should start slingin' pistols\ntoo...",
+            "text": "Может, нам тоже стоит начать<n>палить из\nпистолетов...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh, that store over there sells gun\nholsters!",
+            "text": "О, в том магазине продаются кобуры<n>для\nпистолетов!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Let's snap up a matching pair! We can\nhang them\nfrom our belts and strut\naround like real cowboys!",
+            "text": "Давайте урвём одинаковые! Повесим<n>на ремни и\nбудем расхаживать как<n>настоящие ковбои!",
             "name": "Тайки Шаттл"
         },
         {
@@ -136,55 +136,55 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Two holsters, please! Also...",
+            "text": "Две кобуры, пожалуйста! А ещё...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Give me one of those auspicious-looking\nshrine\nropes, please. Wait, it's a lasso?",
+            "text": "Дайте мне вон ту счастливую<n>храмовую верёвку,\nпожалуйста. Стоп, это<n>лассо?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "All right, let's have a look. Though I am\nkind of\nworried the audience is gonna\nget real rowdy.",
+            "text": "Похоже, они обе невероятно рады<n>своим\nодинаковым покупкам!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It'll be fine, Fukukitaru! I'm sure we'll\nhave a blast!",
+            "text": "Ладно, давай посмотрим. Хотя я<n> немного\nволнуюсь, что зрители в зале<n> будут сильно\nшуметь.",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Inside the theater...",
+            "text": "Всё будет отлично, Фукукитару!<n>Уверена, мы\nоторвёмся по полной!",
             "name": "Монолог"
         },
         {
-            "text": "Over there, get 'em! Pew pew!",
+            "text": "Внутри кинозала...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hey! I'm talkin' to you, beardy! Once I\ncount to\nthree, it's night night!",
+            "text": "Вон там, лови их! Пиф-паф!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "The audience participation screening\nturns out to\nbe a lot of fun!",
+            "text": "Эй! Я с тобой говорю, бородач! Как<n>только\nсосчитаю до трёх, тебе крышка!",
             "name": "Монолог"
         },
         {
-            "text": "Phew, I really got into it! I feel like I've\nbecome a\nreal rootin'-tootin' gunslinger\nnow!",
+            "text": "Интерактивный сеанс оказывается<n>невероятно\nвесёлым!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hey, Fukukitaru. Who are the gunners\nrunning\nthis outpost here?",
+            "text": "Ух, я прям вошла во вкус! Чувствую<n>себя\nнастоящим лихим стрелком Дикого<n>Запада!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Hehe. Why, you and me, of course!\nWhen we\nteam up, the bad guys down in\nthe stronghold\nknow that they're all\noutta luck!",
+            "text": "Эй, Фукукитару. Кто эти стрелки,<n>что защищают\nнаш аванпост?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "They both seem to be really happy with\ntheir\nmatching merchandise!",
+            "text": "Хе-хе. Ну конечно же ты и я! Когда<n> мы\nобъединяемся, плохие парни из<n> бандитского\nлогова понимают, что их<n> удача подошла к концу!",
             "name": "Монолог"
         },
         {
-            "text": "They're really getting into their roles. It\nseems\nlike the movie has got them\nfeeling as tough as\nthe heroes of the\nWild West.",
+            "text": "Они не на шутку вжились в свои<n>роли. Похоже,\nфильм помог им<n>почувствовать себя такими же\nкрутыми,<n>как и герои Дикого Запада.",
             "name": "Монолог"
         }
     ]

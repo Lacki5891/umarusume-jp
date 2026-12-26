@@ -7,7 +7,10 @@
         },
         {
             "text": "Эйр Грув cautions her of the\ndifficulties that lie\nahead, and warns me\nnot to waste Silence\nSuzuka's talent.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Эйр Грув"
+            ]
         },
         {
             "text": "I take the warning to heart, firmly\ndetermined to\nbecome a pillar of\nsupport for Сайленс Судзука.",

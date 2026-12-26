@@ -2,19 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm watching some Umamusume train,\nwhen...",
+            "text": "Я наблюдаю за тренировкой умамусумэ,<n> и тут...",
             "name": "Монолог"
         },
         {
-            "text": "Hehe. ♪ Blue skies, a nice breeze... It's\ngoing to\nbe a great day! ♪",
+            "text": "Хе-хе. ♪ Голубое небо, приятный ветерок...<n>\nСегодня будет чудесный день! ♪",
             "name": "Fine Motion"
         },
         {
-            "text": "I feel like I could run forever! Wherever\nthe wind\ntakes me. ♪",
+            "text": "Кажется, могу бежать вечно! Куда<n> ветер\nповедёт. ♪",
             "name": "Fine Motion"
         },
         {
-            "text": "Really now? I was wondering who was\nmaking all\nthat noise, but to think it was\nyou, Fine.",
+            "text": "Вот как? Всё гадала, кто<n> тут шумит. Не\nожидала, что ты,<n> Файн.",
             "name": "Эйр Грув"
         },
         {
@@ -22,15 +22,15 @@
             "name": "Fine Motion"
         },
         {
-            "text": "We're supposed to be training. Where\ndo you\nthink you're going?",
+            "text": "Мы вообще-то тренируемся.<n> Куда ты собралась?",
             "name": "Эйр Грув"
         },
         {
-            "text": "Hehe. ♪ Well, if you're curious...",
+            "text": "Хе-хе. ♪ Что ж, раз тебе интересно...",
             "name": "Fine Motion"
         },
         {
-            "text": "I just found a bunch of clovers growing\nby the\ntrack over there!",
+            "text": "Я тут нашла целую полянку клевера<n> возле\nдорожки!",
             "name": "Fine Motion"
         },
         {
@@ -38,39 +38,39 @@
             "name": "Эйр Грув"
         },
         {
-            "text": "They look so nice! I feel like my runs\nhave just\nbecome three times as fun! ♪",
+            "text": "Он такой красивый! Теперь<n> бегать стало втрое\nвеселее! ♪",
             "name": "Fine Motion"
         },
         {
-            "text": "Oh, right! You like flowers, right,\nGroove?",
+            "text": "О, точно! Ты ведь любишь цветы,<n> Грув?",
             "name": "Fine Motion"
         },
         {
-            "text": "Why don't you come with me? We can\nlook for\nfour-leaf clovers together! ♪",
+            "text": "Пойдём со мной? Вместе поищем<n> четырёхлистный\nклевер! ♪",
             "name": "Fine Motion"
         },
         {
-            "text": "<i>...Sigh.</i> Just focus on your training!",
+            "text": "<i>...Эх.</i> Сосредоточься на тренировке!",
             "name": "Эйр Грув"
         },
         {
-            "text": "You know the kinds of speeds we can\nget up to.\nYou'll hurt yourself if you\ndon't watch the track!",
+            "text": "Сама знаешь, какую скорость мы<n> развиваем. Не\nбудешь смотреть на дорожку<n> — получишь травму!",
             "name": "Эйр Грув"
         },
         {
-            "text": "Oh... So you were acting so stern out of\nconcern.\nThat's so sweet of you,\nGroove! ♪",
+            "text": "О... Так ты строга со мной из заботы.<n> Как мило\nс твоей стороны,<n> Грув! ♪",
             "name": "Fine Motion"
         },
         {
-            "text": "...No. I'm telling you to stop goofing\naround and\nfocus!",
+            "text": "...Нет. Я велю тебе перестать валять дурака<n> и\nсосредоточиться!",
             "name": "Эйр Грув"
         },
         {
-            "text": "Huh? But it'd be a shame to not have\nfun, training\nor not!",
+            "text": "А? Но было бы жаль не повеселиться,<n> даже на\nтренировке!",
             "name": "Fine Motion"
         },
         {
-            "text": "Don't you agree? I'm talking to you over\nthere!",
+            "text": "Ты согласен? Да-да, я к тебе<n> обращаюсь!",
             "name": "Fine Motion",
             "choice_data_list": [
                 "Running with a friend is even more fun.",
@@ -79,7 +79,7 @@
             ]
         },
         {
-            "text": "Oh, you're right! Groove, mind taking a\nrun with\nme? ♪",
+            "text": "О, точно! Грув, пробежишься<n> со мной? ♪",
             "name": "Fine Motion"
         },
         {
@@ -87,35 +87,35 @@
             "name": "Эйр Грув"
         },
         {
-            "text": "I'll show you where the clovers are and\nrace you\nwhile we're at it! ♪",
+            "text": "Покажу, где клевер растёт, и<n> заодно\nпосоревнуемся! ♪",
             "name": "Fine Motion"
         },
         {
-            "text": "Only if you take it seriously. If you're not\none\nhundred percent in it, you'll lose.",
+            "text": "Только если отнесёшься серьёзно. Не<n> выложишься\nдо конца — проиграешь.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Okay! I'll do anything as long as it's\nfun! ♪",
+            "text": "Хорошо! Ради веселья я готова на<n> всё! ♪",
             "name": "Fine Motion"
         },
         {
-            "text": "Aww... You sound just like Groove!",
+            "text": "<i>...Эх.</i>",
             "name": "Fine Motion"
         },
         {
-            "text": "It's not \"just like\" me, it's exactly what I\nsaid. If\nyou don't take training seriously,\nyou'll never win.",
+            "text": "Ну вот... Говоришь совсем как Грув!",
             "name": "Эйр Грув"
         },
         {
-            "text": "Let me see if you have enough guts to\npass me!",
+            "text": "Не «как я», а ровно то же, что я сказала.<n>\nНесерьёзно относишься к тренировкам<n> — не\nпобедишь.",
             "name": "Эйр Грув"
         },
         {
-            "text": "To pass you? You mean...",
+            "text": "Покажи, хватит ли тебе духу меня<n> обойти!",
             "name": "Fine Motion"
         },
         {
-            "text": "Ah, okay! You want to play tag!",
+            "text": "Обойти тебя? То есть...",
             "name": "Fine Motion"
         },
         {
@@ -123,31 +123,31 @@
             "name": "Эйр Грув"
         },
         {
-            "text": "You can be \"it\" first, so try and catch me!\nHere I\ngo! ♪",
+            "text": "...Что?",
             "name": "Fine Motion"
         },
         {
-            "text": "No, I just meant races in general...",
+            "text": "Тогда сначала водишь ты. Попробуй поймай! Я<n>\nпобежала! ♪",
             "name": "Эйр Грув"
         },
         {
-            "text": "Exactly! I want to make each training\nsession one\nto remember!",
+            "text": "Нет, я вообще-то о забегах...",
             "name": "Fine Motion"
         },
         {
-            "text": "Oh, I know! Why don't I grab my\ncamera? I bet I\ncould take some really\ndynamic shots!",
+            "text": "Ладно, неважно. Если будешь<n> бежать в полную\nсилу, я<n> подыграю.",
             "name": "Fine Motion"
         },
         {
-            "text": "I'll go get set up on the sidelines. ♪ I'll\nsee you\naround, Groove!",
+            "text": "Вот именно! Хочу, чтобы каждая<n> тренировка\nзапоминалась!",
             "name": "Fine Motion"
         },
         {
-            "text": "Wait, Fine! ...I can never keep up with\nher.",
+            "text": "О, знаю! Возьму-ка фотоаппарат!<n> Наверняка\nполучатся замечательные снимки<n> в движении!",
             "name": "Эйр Грув"
         },
         {
-            "text": "Well, whatever. As long as you're going\nto run\nwith everything you've got, I'll\nplay along.",
+            "text": "Пойду устроюсь у дорожки. ♪ Ещё<n> увидимся,\nГрув!",
             "name": "Эйр Грув"
         },
         {

@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "One day, while out and about with Oguri Cap..."
+            "text": "Однажды во время прогулки с Огури<n>Кап..."
         },
         {
             "name": "Oguri Cap",
@@ -11,7 +11,7 @@
         },
         {
             "name": "Monologue",
-            "text": "She's staring at a claw machine full of \nUmamusume plushies.",
+            "text": "Она заворожённо смотрит на автомат-<n>хватайку,\nдоверху набитый плюшевыми<n>Умами.",
             "choice_data_list": [
                 "Do you want a plushie?",
                 "Do you want a plushie?"
@@ -19,33 +19,33 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "They just remind me of the plushies Masa used to \ngive me."
+            "text": "Они напоминают мне об игрушках,<n>которые мне\nдарил Маса."
         },
         {
             "name": "Oguri Cap",
-            "text": "Whenever I won a race, Masa would bring me a \nplushie to motivate me to keep up the good \nwork."
+            "text": "Каждый раз, когда я побеждала в<n>забеге, Маса\nприносил мне игрушку,<n>чтобы вдохновить меня\nпродолжать в том<n>же духе."
         },
         {
             "name": "Oguri Cap",
-            "text": "They were weirdly shaped, homemade plushies, \nbut they really made me happy.",
+            "text": "Это были самодельные игрушки<n>странноватой\nформы, но они приносили<n>мне столько радости.",
             "choice_data_list": [
                 "All right, let's get one!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "A-are you sure? I guess I do kinda want one, but... \nwhy?",
+            "text": "П-правда достанешь? Мне, конечно,<n>хочется\nодну, но... зачем?",
             "choice_data_list": [
                 "I want to keep you motivated!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh... Thanks. It makes me happy to hear you say \nthat. In that case, I'll be cheering for you."
+            "text": "Ох... Спасибо. Мне очень приятно<n>слышать\nтакие слова. В таком случае я<n>буду изо всех сил\nболеть за тебя!"
         },
         {
             "name": "Monologue",
-            "text": "There's no way I can fail."
+            "text": "Я просто не имею права ударить в<n>грязь лицом."
         }
     ],
     "title": "Claw Machine!"

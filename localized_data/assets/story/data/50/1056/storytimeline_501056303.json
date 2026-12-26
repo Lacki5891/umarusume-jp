@@ -2,40 +2,40 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Yay! Trainer, see that? I got through the\nwhole\nrace. My lucky powers went to\nwork right away!\nSweet victory!",
+            "text": "Ура! Тренер, ты видел? Я прошла<n> весь забег.\nМои силы удачи сразу же<n> взялись за работу!\nСладкая победа!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Your luck was great today."
             ]
         },
         {
-            "text": "It sure was! It was like a path of light was\nguiding\nme on the turf, saying, \"Come\nthis way! Woof,\nwoof!\"",
+            "text": "Ещё бы! Как будто путь из света<n>вёл меня по\nгазону, говоря: «Сюда! Гав-<n>гав!»",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I've made my debut... But that means I'm\nonly just\ngetting started, right?",
+            "text": "Я совершила свой дебют... Но это<n>значит, что\nя только начинаю, верно?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Exactly!"
             ]
         },
         {
-            "text": "Okay, then. Please do me the honor of\ndeciding\nthe next race.",
+            "text": "Тогда ладно. Пожалуйста, окажи мне<n>честь\nвыбрать следующий забег.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "...That's probably what you expected me\nto say,\nright? But why don't we let\ndivination do the work\nfor us?",
+            "text": "...Ты, наверное, ожидал, что я это<n>скажу, да?\nНо почему бы нам не<n>позволить предсказаниям\nсделать всю<n>работу за нас?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You're going to use divination?!"
             ]
         },
         {
-            "text": "That's right! I guess you could say this is\nhow I like\nto spice things up.",
+            "text": "Верно! Можно сказать, что так мне<n>нравится\nдобавлять остроты.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Okay, here goes. Whatever it says on\nthe fortune\nslip, that'll be my next race.\nIt's all up to luck\ntoday!",
+            "text": "Ладно, погнали. Что бы ни было<n>написано в\nпредсказании, это и будет<n>мой следующий забег.\nСегодня всё<n>зависит от удачи!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -43,46 +43,61 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ooh! Look what it says!",
+            "text": "О-о-о! Смотри, что там написано!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It looks like our next goal is the Yayoi\nSho.",
+            "text": "Похоже, наша следующая цель —<n>Yayoi Sho.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Yayoi Sho"
+            ]
+        },
+        {
+            "text": "Yayoi Sho! Пробежав 2000 метров<n>через\nвесеннюю зелень Накаямы, я<n>распущусь, как\nпрекрасный цветок!",
             "name": "Монолог"
         },
         {
-            "text": "It looks like our next goal is the Spring\nStakes.",
-            "name": "Монолог"
+            "text": "Похоже, наша следующая цель —<n>Spring Stakes.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Spring Stakes"
+            ]
         },
         {
-            "text": "It looks like our next goal is the Mainichi\nHai.",
-            "name": "Монолог"
+            "text": "Spring Stakes! Кто первым<n>преодолеет эти 1800\nметров в Накаяме и<n>заберёт корону из\nраспускающихся цветов?",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Spring Stakes"
+            ]
         },
         {
-            "text": "The Yayoi Sho! After running 2,000\nmeters\nthrough the Nakayama spring\ngreenery, I'll\nemerge as a beautiful\nflower!",
-            "name": "Матиканэфукукитару"
+            "text": "Похоже, наша следующая цель —<n>Mainichi Hai.",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Mainichi Hai"
+            ]
         },
         {
-            "text": "The Mainichi Hai! A 1,800-meter race in\nHanshin.\nSince it's a G3 race, it should\nbe within reach.\nThis is a chance to put\nall that everyday hard\nwork to the test!",
-            "name": "Матиканэфукукитару"
+            "text": "Mainichi Hai! Забег на 1800 метров<n> в Хансине.\nПоскольку это забег G3, он<n> должен быть в\nпределах нашей<n> досягаемости. Это шанс\nпроверить все<n> наши каждодневные упорные труды!",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "G3"
+            ]
         },
         {
-            "text": "The Spring Stakes! Who will be first to\ncover\nthose 1,800 meters in Nakayama\nand take the\ncrown of budding flowers?",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "Let's go with that! Hehehe, I'm starting\nto get all\npumped up!",
+            "text": "Давай выберем этот! Хе-хе-хе, я<n>начинаю по-\nнастоящему заводиться!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "This seems a bit... arbitrary."
             ]
         },
         {
-            "text": "It's not arbitrary! We're not doing this\nfor show,\nyou know!",
+            "text": "Это не случайно! Мы же не ради шоу<n>всё это\nделаем, знаешь ли!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We are following the will of the gods to\nthe\n<i>letter.</i> Besides, you're the one who\npulled the slip!",
+            "text": "",
             "name": "Матиканэфукукитару"
         }
     ]

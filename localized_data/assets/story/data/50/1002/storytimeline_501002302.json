@@ -6,69 +6,72 @@
             "name": "Монолог"
         },
         {
-            "text": "Wow, it's so crowded.",
+            "text": "Ого, как здесь многолюдно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Step right up and try your luck with our\nNew\nYear's raffle! This year's grand-prize\nis a hot\nspring vacation for two!",
+            "text": "Подходите, испытайте удачу в нашей<n>новогодней\nлотерее! Главный приз в этом<n>году — поездка на\nгорячие источники на<n>двоих!",
+            "name": "Raffle Clerk",
+            "color_text_info_list": [
+                "поездка на горячие источники"
+            ]
+        },
+        {
+            "text": "За первое место — роскошный<n> морковный\nбифштекс! За второе — корзина<n> моркови! А за\nтретье место вы унесёте<n> домой морковку!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "First-prize winners get a deluxe carrot\nhamburger\nsteak! Second-prize winners\nget a bushel of\ncarrots! And third-prize\nwinners can take home a\ncarrot!",
+            "text": "Не упустите свой шанс! Возьмите<n>билет и\nкрутите колесо удачи!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Don't let this opportunity pass you by!\nGet a\nticket now and spin for your\nchance to win!",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "Oh, there's a raffle. No wonder.",
+            "text": "О, здесь лотерея. Неудивительно,<n>что столько\nнароду.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Which reminds me, I'm pretty sure we\ngot a ticket\nearlier when we were\nshopping.",
+            "text": "И тут я вспоминаю, что за покупки<n>нам как раз\nдали лотерейный билет.",
             "name": "Монолог",
             "choice_data_list": [
                 "We have a ticket, so why not give it a shot?"
             ]
         },
         {
-            "text": "They gave the ticket to you, so you\nshould be the\none to try!",
+            "text": "Билет дали тебе, так что ты и<n>должен крутить!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Clang-clang! Clang-clang!</i>",
+            "text": "<i>Динь-дон! Динь-дон!</i>",
             "name": "Монолог"
         },
         {
-            "text": "Well, would you look at that! We've got\na lucky\nfirst-prize winner! You get to\nwalk away with the\ndeluxe carrot\nhamburger steak! Congratulations!",
+            "text": "Вы только посмотрите! У нас<n>счастливый\nобладатель первого места! Вы<n>забираете\nвеликолепный морковный<n>бифштекс! Поздравляем!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Oh... That bell sounds so familiar...",
+            "text": "О... Этот колокольчик звучит так<n>знакомо...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe, it kind of takes me back.",
+            "text": "Хе-хе, это навевает воспоминания.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Oh yeah?"
             ]
         },
         {
-            "text": "Yeah... Back in my hometown, there was\nthis little\nrace I ran in as a kid.",
+            "text": "Да... В моём родном городке в<n>детстве я\nучаствовала в одном небольшом<n>забеге.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It was called the Kiddy Race. It was so\nsmall and\ninformal, we didn't even have\na proper finish line.",
+            "text": "Он назывался Детский забег. Он был<n>таким\nскромным и простым, что у нас<n>даже не было\nнастоящей финишной черты.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Instead, one of the adults would ring a\nhandbell\nwhen one of us finished.",
+            "text": "Вместо этого взрослые звенели в<n> ручной\nколокольчик, когда кто-то из нас<n> добегал до\nфиниша.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It sounded exactly like the one the clerk\njust rang.",
+            "text": "Звук был в точности таким же, как<n>у того, в\nкоторый только что позвонил<n>сотрудник.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Then let's get first place and hear the bell\nagain!"
@@ -82,38 +85,41 @@
             ]
         },
         {
-            "text": "Hehe. Is that right?",
+            "text": "Хе-хе. Вот как?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Are you sure I can use your ticket,\nthough?",
+            "text": "Но ты уверен, что я могу<n>воспользоваться\nтвоим билетом?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Of course!"
             ]
         },
         {
-            "text": "Thank you very much. I'll go get first\nplace, then!",
+            "text": "Большое спасибо. Тогда я пойду и<n>займу первое\nместо!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She goes to the clerk, exchanges the\nticket, and\nturns the handle on the raffle\nspinner.",
+            "text": "Она подходит к сотруднику, отдаёт<n>билет и\nкрутит ручку лотерейного<n>барабана.",
             "name": "Монолог"
         },
         {
-            "text": "A small plastic ball drops from the\nspinner's\nopening...",
+            "text": "Из отверстия барабана выпадает<n>маленький\nпластиковый шарик...",
             "name": "Монолог"
         },
         {
-            "text": "Holy mackerel! We've got ourselves a\ngrand-prize\nwinner! Come and get the\ncoupon for your hot\nspring vacation!\nCongratulations!",
+            "text": "Святые угодники! У нас победитель<n>главного\nприза! Получите купон на<n>поездку на горячие\nисточники!<n>Поздравляем!",
             "name": "Raffle Clerk"
         },
         {
             "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "<i>Gasp!</i> I placed even higher than first?!",
+            "text": "<i>Ах!</i> Я заняла место даже<n>выше первого?!",
             "name": "Сайленс Судзука"
         },
         {
@@ -124,30 +130,30 @@
             ]
         },
         {
-            "text": "Breaking a record...",
+            "text": "Побить рекорд...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe, that's a fun way to think of it.",
+            "text": "Хе-хе, забавно об этом так думать.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "What am I supposed to do with this\ncoupon,\nthough?",
+            "text": "Но что же мне теперь делать с этим<n>купоном?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I've only ever gone on vacation with my\nfamily, so\nI don't know what to do...",
+            "text": "Я ездила отдыхать только с семьёй,<n>так что\nдаже не знаю...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You can go with a friend too. Why not invite\nsomeone?"
             ]
         },
         {
-            "text": "Oh, that's certainly an idea...",
+            "text": "О, это интересная мысль...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Then... who should I invite? Vacations\nare such\nspecial occasions, after all...",
+            "text": "Тогда... кого же мне позвать?<n>Отпуск — это\nведь такое особенное<n>событие...",
             "name": "Сайленс Судзука"
         },
         {
@@ -158,26 +164,26 @@
             ]
         },
         {
-            "text": "That's true. In that case...",
+            "text": "И то верно. В таком случае...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Do you think you could hold on to this\ncoupon\nfor me, please?",
+            "text": "Не мог бы ты подержать этот купон<n>у себя,\nпожалуйста?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I can, but why?"
             ]
         },
         {
-            "text": "If I kept it, I'd constantly worry about\nwho I\nshould invite.",
+            "text": "Если он останется у меня, я буду<n>непрерывно\nпереживать о том, кого же<n>пригласить.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Once I've decided, I'll be sure to get it\nfrom you.\nCould you please keep it safe\nuntil then?",
+            "text": "Как только я решу, я обязательно<n> заберу его у\nтебя. Сохранишь его в<n> надёжном месте до тех\nпор?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Looks like we have another first-prize\nwinner!\nCongratulations! You get one\ndeluxe carrot\nhamburger steak!",
+            "text": "Я выполняю её просьбу и забираю<n>купон на\nхранение.",
             "name": "Raffle Clerk"
         },
         {
@@ -185,33 +191,43 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh! I got first place! Hehe.",
+            "text": "Получено: <itemname>",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Congrats!"
+            ],
+            "color_text_info_list": [
+                "<itemname>"
             ]
         },
         {
             "text": "Thank you!",
-            "name": "Сайленс Судзука"
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Поздравляю!"
+            ]
         },
         {
-            "text": "Even if it's just a raffle, I'm so glad I got\nfirst.",
+            "text": "Спасибо!",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Well, it is a tasty-looking hamburger steak."
             ]
         },
         {
-            "text": "It certainly is.",
+            "text": "Пусть это всего лишь лотерея, я<n>очень рада,\nчто пришла первой.",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Что ж, этот бифштекс выглядит весьма\nаппетитно.",
+                "Что ж, этот бифштекс выглядит весьма\nаппетитно."
+            ]
+        },
+        {
+            "text": "И правда.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But it's a bit much considering I've still\ngot dinner\nat the dorm to think about...\nSo would you like to\nsplit it with me?",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "We got a second-prize winner! It's your\nlucky day!\nYou're going home with a\nbushel of carrots!",
+            "text": "Но для меня одной это многовато,<n>учитывая,\nчто меня ещё ждёт ужин в<n>общежитии... Не хочешь\nразделить его со<n>мной?",
             "name": "Raffle Clerk"
         },
         {
@@ -219,61 +235,36 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh... I was so close to winning first...",
+            "text": "У нас обладатель второго приза!<n>Сегодня ваш\nсчастливый день! Вы уносите<n>домой целую корзину\nморкови!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But wow, what an incredible amount of\ncarrots.",
-            "name": "Сайленс Судзука"
+            "text": "Получено: <itemname>",
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "What should I do with them all?",
+            "text": "Ох... Я была так близка к первому<n>месту...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Why don't you share them with the others at the\ndorm?"
             ]
         },
         {
-            "text": "Oh! That's a good idea. I'll do that.",
+            "text": "Но ого, какое невероятное<n>количество моркови.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe, Spe will be so excited when she\nsees them.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "Would you lookie here! You've won the\n\nthird-prize! Here's your carrot!",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
-        },
-        {
-            "text": "Oh... Third place...",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "Sorry, Trainer. I guess I didn't have\nenough luck\nto take first today...",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "Maybe I should have asked Fukukitaru\nfor a good\nluck charm first.",
+            "text": "Что же мне со всем этим делать?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
-                "A good luck charm?"
+                "Почему бы не поделиться с остальными в\nобщежитии?"
             ]
         },
         {
-            "text": "Apparently, she has one that's meant to\nboost\nyour luck for drawing fortune slips\nand such.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "I can't say for sure how effective it is,\nthough.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "Ohhh, tough luck! It's the consolation\nprize for\nyou—a pack of tissues.",
+            "text": "О! Отличная мысль. Так и сделаю.",
             "name": "Raffle Clerk"
         },
         {
@@ -281,35 +272,78 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh no! I didn't even place in the top\nthree!",
+            "text": "Я помогаю Сайленс Сузуке донести<n>морковь до\nобщежития.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "This is terrible!",
+            "text": "Вы только поглядите! Вы выиграли<n>третий приз!\nДержите вашу морковку!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Trainer, we need to start training right\naway!",
+            "text": "Получено: <itemname>",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "A good luck charm?"
+            ],
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Ох... Третье место...",
+            "name": "Сайленс Судзука"
+        },
+        {
+            "text": "Прости, Тренер. Кажется, сегодня<n>мне не\nхватило удачи, чтобы занять<n>первое...",
+            "name": "Сайленс Судзука"
+        },
+        {
+            "text": "Может, мне стоило сначала<n>попросить талисман\nна удачу у<n>Фукукитару?",
+            "name": "Raffle Clerk",
+            "choice_data_list": [
+                "Талисман на удачу?"
+            ]
+        },
+        {
+            "text": "Вы получили:\n<itemname>",
+            "name": "Монолог"
+        },
+        {
+            "text": "Хотя я не могу точно сказать,<n>насколько он\nэффективен.",
+            "name": "Сайленс Судзука"
+        },
+        {
+            "text": "Мы кладём её призовую морковку в<n>пакет и\nотправляемся обратно в<n>академию, наблюдая, как\nсолнце садится<n>за горизонт.",
+            "name": "Сайленс Судзука"
+        },
+        {
+            "text": "Ох, не повезло! Вам достаётся<n>утешительный\nприз — пачка салфеток.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "It's okay! It's just a raffle!"
             ]
         },
         {
-            "text": "Oh, yeah! Y-you're right.",
+            "text": "Получено: <itemname>",
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "О нет! Я даже в тройку лидеров не<n>попала!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Sigh...</i> Sorry, I got a bit caught up in the\nmoment.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "I'm more than happy to, so I agree to\nshare the\nhamburger steak with her.",
+            "text": "Какой кошмар!",
             "name": "Монолог"
         },
         {
-            "text": "We plop her third-prize carrot into a\nshopping\nbag, and head back to the\nacademy as we watch\nthe sun set\nbeyond the horizon.",
-            "name": "Монолог"
+            "text": "Тренер, нам нужно немедленно<n>приступить к\nтренировкам!",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Всё хорошо! Это всего лишь лотерея!"
+            ]
         },
         {
             "text": "I help Сайленс Судзука carry her carrots\nback to the\ndorm.",
@@ -320,7 +354,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I do as she requests and take the coupon\nfor\nsafekeeping.",
+            "text": "Сайленс Сузука выглядит весьма<n>раздосадованной\n, пока мы идём домой,<n>глядя на заходящее за\nгоризонт солнце.",
             "name": "Монолог"
         }
     ]

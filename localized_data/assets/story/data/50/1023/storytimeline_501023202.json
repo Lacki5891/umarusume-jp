@@ -2,22 +2,23 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Wooooo!"
+            "text": "Wooooo!",
+            "name": "Монолог"
         },
         {
             "text": "What a crowd...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "The stands of the Nakayama Racecourse\nare\nabsolutely packed. Everyone can't\nwait to see the\nlong-awaited Satsuki\nSho!",
+            "text": "Трибуны ипподрома Накаяма заполнены<n> до отказа!\nВсе с нетерпением<n> ждут долгожданного Сацуки<n>\nСё!",
             "name": "Комментатор"
         },
         {
-            "text": "Of course! And didja hear that Biwa\nHayahide's\nracing today? She's Narita\nBrian's older sister!",
+            "text": "Ещё бы! А слышал, сегодня Бива<n> Хаяхиде бежит?\nСтаршая сестра<n> Нариты Брайан!",
             "name": "Наблюдатель A"
         },
         {
-            "text": "Say, who was it that was in the magazine\nagain?\nYou know, the little cute one!",
+            "text": "Слушай, а кто там в журнале был?<n> Ну, маленькая\nтакая, миленькая!",
             "name": "Spectator B"
         },
         {
@@ -29,7 +30,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Yeah, I dunno about her. She's a little\ntoo small.\nMight have more of a fighting\nchance if she was a\nbit sturdier...",
+            "text": "Ага, не знаю насчёт неё.<n> Мелковата. Была бы\nпокрепче, может,<n> и шанс появился бы...",
             "name": "Наблюдатель A"
         },
         {
@@ -41,57 +42,58 @@
             "name": "Наблюдатель A"
         },
         {
-            "text": "Yeah? I'll keep that in mind.",
+            "text": "Правда? Буду знать.",
             "name": "Spectator B"
         },
         {
-            "text": "Seriously? I wouldn't even be here if I\nwasn't\n\"sturdy\" enough. I'll show you who\nthe top two\nare...",
+            "text": "Серьёзно? Не была бы достаточно «крепкой»<n> —\nменя бы тут не было. Я вам покажу, кто<n> тут\nглавные две...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Clueless idiots!",
+            "text": "Бестолковые идиоты!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Well... Here we are—the Satsuki Sho.",
+            "text": "Что ж... Вот и Сацуки Сё.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'll be up against Ticket and Taishin,\nwhich\nmeans...",
+            "text": "Против меня Тикет и Тайшин, а<n> значит...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "You're in for a fight."
             ]
         },
         {
-            "text": "Exactly. This is going to be a close\nbattle for sure.",
+            "text": "Именно. Без сомнения, борьба<n> будет упорной.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But this is the first race of the Classic\nTriple\nCrown tour. I can't afford to lose.",
+            "text": "Но это первый забег классической<n> Тройной\nкороны. Проигрывать нельзя.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "A loss here wipes out any chance of\nbeing\nconsidered the greatest of my\ngeneration.",
+            "text": "Поражение здесь лишит меня<n> шанса считаться\nлучшей в своём<n> поколении.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Then let's get out there and win!"
             ]
         },
         {
-            "text": "You'd better believe I will!",
+            "text": "Будьте уверены, я так и сделаю!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm glad I participated in the Asahi Hai\nF.S. and\nlearned how to deal with my\nnerves.",
+            "text": "Хорошо, что на Асахи Хай FS я<n> научилась\nсправляться с<n> волнением.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Time to head over to the paddock...",
+            "text": "Пора идти в паддок...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "<i>Step, step, stЭпизод..</i>"
+            "text": "<i>Step, step, stЭпизод..</i>",
+            "name": "Монолог"
         },
         {
             "text": "Hm? That's...",
@@ -102,11 +104,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Taishin? She looks unusually stiff.",
+            "text": "Тайшин? Необычно скованная.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hehe, she won't be able to run at her\nbest if she's\nall wound up like that. I\nshould talk with her and\nhelp her relax.",
+            "text": "Хе-хе, в таком напряжении лучший<n> результат не\nпокажешь. Стоит<n> поговорить с ней и помочь\nрасслабиться.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -122,15 +124,15 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "(What happened to her? She looks\nincredibly\nfierce...)",
+            "text": "(Что с ней случилось? Взгляд<n> такой\nсвирепый...)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "The competitors are coming up to the\npaddock!\nNext up is...",
+            "text": "Участницы выходят в паддок!<n> Следующая...",
             "name": "Комментатор"
         },
         {
-            "text": "Oh! It's already my turn. I'd better hurry!",
+            "text": "О! Уже моя очередь. Надо поспешить!",
             "name": "Бива Хаяхидэ"
         }
     ]

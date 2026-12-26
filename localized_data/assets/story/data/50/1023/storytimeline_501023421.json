@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "After being defeated in the Satsuki Sho,\nBiwa\nHayahide decides to recalculate\nher equation\nfrom scratch.",
+            "text": "После поражения на Сацуки Сё Бива<n> Хаяхиде\nрешает пересчитать своё<n> уравнение с самого\nначала.",
             "name": "Монолог"
         },
         {
@@ -15,7 +15,10 @@
         },
         {
             "text": "Can we rebuild Бива Хаяхидэ's winning\nequation\nin time for the Japanese Derby,\nwhere both of her\nindomitable rivals will\nbe?",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Японскому дерби"
+            ]
         }
     ]
 }

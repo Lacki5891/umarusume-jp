@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Oh nooo... I... I lost...",
+            "text": "Ну не-е-ет... Я... я проиграла...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "After I worked so hard to train for this...\nAnd I ran\nso hard in the race today...",
+            "text": "Столько тренировалась... И сегодня<n> в забеге\nтак старалась...",
             "name": "Уиннинг Тикит"
         },
         {
@@ -14,7 +14,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Aaaarghhhh! This is the wooooorst!",
+            "text": "А-а-а! Как же оби-и-идно!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Let's make sure we win next time!",
@@ -22,7 +22,7 @@
             ]
         },
         {
-            "text": "Aaaarghhhh! This is the wooooorst!",
+            "text": "А-а-а! Как же оби-и-идно!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Let's make sure we win next time!",
@@ -30,11 +30,11 @@
             ]
         },
         {
-            "text": "<i>Sniffle...</i> Next time...",
+            "text": "<i>Шмыг...</i> В следующий раз...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah, you're right. This isn't the end!",
+            "text": "Да, ты прав. Это ещё не конец!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Exactly!"
@@ -45,11 +45,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right! I gotta get back into the swing\nof things!",
+            "text": "Ладно! Надо снова<n>собраться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "From here on, I think only about the\nnext race! I'll\nwork harder than ever to\nwin it!",
+            "text": "С этой минуты думаю только о следующем<n> забеге!\nБуду стараться ещё больше, чтобы<n> победить!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -57,30 +57,34 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You're upset too... I see—it isn't just me.",
+            "text": "...Тренер?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Let's use this feeling as a springboard!"
             ]
         },
         {
-            "text": "You mean use this frustration... to leap\nforward?!",
+            "text": "Тебе тоже обидно... Значит, не мне одной.",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Пусть это чувство станет нашим трамплином!",
+                "Пусть это чувство станет нашим трамплином!"
+            ]
+        },
+        {
+            "text": "То есть пусть эта обида... поможет нам\nпрыгнуть<n> вперёд?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Okay, got it!",
+            "text": "Хорошо, поняла!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll hold on tight to this feeling! And\nthen...",
+            "text": "Я крепко-накрепко запомню это чувство! И<n>\nтогда...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll give it everything I have—full power\nfor total\nvictory! And then we'll both\nsmile and laugh!\nWoooo!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "I'll make absolutely sure I never make\nyou feel\nthis way again!",
+            "text": "Обязательно сделаю так, чтобы тебе больше\nникогда<n> не пришлось его испытывать!",
             "name": "Уиннинг Тикит"
         }
     ]

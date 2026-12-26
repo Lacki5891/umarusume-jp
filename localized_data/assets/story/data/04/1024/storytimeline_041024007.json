@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's our first day of summer camp, and\nwe've arrived at the seaside\nfacility where\neveryone has gathered for some\nsummertime training.",
+            "text": "Первый день нашего летнего лагеря, и мы<n>прибыли\nна морскую базу, где все собрались<n>для летних\nтренировок.",
             "name": "Монолог"
         },
         {
@@ -10,96 +10,96 @@
             "name": "Монолог"
         },
         {
-            "text": "I'm <i>finally</i> done! Freeeeeedom!",
+            "text": "Я <i>наконец-то</i> закончила! Свобоооода!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Gosh, isn't this supposed to be a summer\ncamp? Why are they even\ngiving out\nregular school homework?",
+            "text": "Боже, это же вроде летний лагерь? Почему<n>они\nвообще задают обычную школьную<n>домашку?",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "You did your homework? By yourself? Without\nanyone telling you to?"
             ]
         },
         {
-            "text": "Hm? Oh, it's you!",
+            "text": "А? О, это ты!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Mmhmm, that's exactly right! It was\nsuuuuuper boring, but I did it! ♪",
+            "text": "Мгм, именно! Это было тааак скууучно, но я\n<n>сделала её! ♪",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "Fantastic work, Mayano!"
             ]
         },
         {
-            "text": "Ehehe, right? Keep the praise coming!",
+            "text": "Эхе-хе, правда? Продолжай меня хвалить!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "I mean, you said I might discover\nsomething new, but I don't think I\nhave...\nNot yet, at least.",
+            "text": "В смысле, ты говорил, что я могу открыть<n> для\nсебя что-то новое, но я не думаю, что<n>\nоткрыла... По крайней мере, пока.",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "But still, you might be right, so I thought\nI'd keep at it for now!",
+            "text": "Но всё равно, может, ты и прав, поэтому я<n>\nрешила пока продолжать в том же духе!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Oh, right! Since I did my homework, can\nwe do something together? I\nwanna go to\nthe beach! That's okay with you, right?!",
+            "text": "О, точно! Раз уж я сделала домашку,<n>может,\nподелаем что-нибудь вместе? Я хочу на<n>пляж! Ты\nведь не против, да?!",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "Fine by me. Let's go!"
             ]
         },
         {
-            "text": "Yaaaay! Then let's—",
+            "text": "Ура-а-а! Тогда давай—",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Hey, Mayano! The teacher told us about\nyou! Pretty impressive, I\nhave to say.",
-            "name": "Serious Umamusume"
+            "text": "Эй, Маяно! Учительница рассказала нам о<n>тебе!\nДолжна сказать, довольно<n>впечатляюще.",
+            "name": "Серьёзная Умамусумэ"
         },
         {
-            "text": "Huh? What are you talking about?",
+            "text": "А? О чём ты?",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Y'know, the pop quiz we had the other\nday? You used your own\nformula to solve\nthe problems, didn't you?",
-            "name": "Serious Umamusume"
+            "text": "Ну, про ту контрольную на днях. Ты ведь<n>\nиспользовала свою собственную формулу,<n>чтобы\nрешить задачи, так?",
+            "name": "Серьёзная Умамусумэ"
         },
         {
-            "text": "Our teacher was like, \"She always finishes\nher tests so quickly. What's\nup with that?\"\nShe even said it's a surprisingly efficient\nway of solving\nthe problem.",
-            "name": "Serious Umamusume"
+            "text": "Наша учительница сказала: «Она всегда<n>\nзаканчивает тесты так быстро. Как это у неё\n<n>получается?» Она даже добавила, что это<n>\nудивительно эффективный способ решения<n>задачи.",
+            "name": "Серьёзная Умамусумэ"
         },
         {
-            "text": "R-really? I thought I was doing it the same\nway as everyone else...",
+            "text": "П-правда? Я думала, что делаю это так же,<n>как и\nвсе остальные...",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "That's probably because you're always\nsleeping during lessons. She\neven wants to\nshow the class how you did it next time.",
-            "name": "Serious Umamusume"
+            "text": "Это, наверное, потому, что ты вечно спишь<n>на\nуроках. Учительница даже хочет в<n>следующий раз\nпоказать классу, как ты это<n>сделала.",
+            "name": "Серьёзная Умамусумэ"
         },
         {
-            "text": "Actually, if you don't mind... I wanted to\nask if you could study with\nme sometime.\nMaybe teach me a thing or two?",
-            "name": "Serious Umamusume"
+            "text": "На самом деле, если ты не против... я<n> хотела\nспросить, не могла бы ты как-нибудь<n>\nпозаниматься со мной? Может, научишь меня<n>\nкое-чему?",
+            "name": "Серьёзная Умамусумэ"
         },
         {
-            "text": "Oh, uh... S-sure! Yeah, that sounds good!\nLet's do it!",
+            "text": "О, э-э... К-конечно! Да, звучит неплохо!<n>Давай!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Yay! Thanks a bunch! Y'know, I was always\nafraid of talking to you,\nsince the two of us\nseem so different.",
-            "name": "Serious Umamusume"
+            "text": "Ура! Огромное спасибо! Знаешь, я всегда<n>боялась\nс тобой заговаривать, потому что мы<n>с тобой\nтакие разные.",
+            "name": "Серьёзная Умамусумэ"
         },
         {
-            "text": "But I'm glad I reached out to you today,\nMayano! I'll see you again\nsoon!",
-            "name": "Serious Umamusume"
+            "text": "Но я рада, что подошла к тебе сегодня,<n>Маяно!\nУвидимся скоро!",
+            "name": "Серьёзная Умамусумэ"
         },
         {
-            "text": "Um... I guess we should go?",
+            "text": "Э-эм... Полагаю, нам пора?",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Mayano grabs my hand and drags me away\nfrom the camp.",
+            "text": "Маяно берёт меня за руку и утаскивает из<n>\nлагеря.",
             "name": "Монолог"
         },
         {
@@ -107,126 +107,126 @@
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Ahhhh! Hey, were you listening to what\nshe said earlier?",
+            "text": "А-а-а! Эй, ты слышал, что она сказала<n>раньше?",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "No one's ever praised me for <i>studying</i>\nbefore! And I even made a new\nfriend!",
+            "text": "Меня ещё никто никогда не хвалил за<n><i>учёбу</i>! И я\nдаже завела нового друга!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "I think I get it now though. My teacher\ntold me to show my work\n'cause she\nwanted to know how I solve the problems!",
+            "text": "Кажется, теперь я поняла. Учительница<n> велела\nмне расписывать решение, потому что<n> хотела\nузнать, как я решаю задачи!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Y'know, until now, whenever other people\nsaid they didn't get\nsomething, in my head\nI was always like, \"Why don't you get it?\nWhat\nis there not to get?\"",
+            "text": "Знаешь, раньше, когда другие говорили, что<n>им\nчто-то непонятно, я всегда думала про<n>себя:\n«Почему вам непонятно? Что тут<n>непонятного?»",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "But now I see that it's just 'cause we're\ndoing things differently!",
+            "text": "Но теперь я вижу, что это просто потому,<n>что мы\nделаем всё по-разному!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "There are different kinds of formulas just\nlike there are different kinds\nof running!\nThat's why people worry... 'Cause everyone\nhas their own\nstyle!",
+            "text": "Существуют разные виды формул, так же как\n<n>существуют разные стили бега! Вот почему<n>люди\nволнуются... Потому что у каждого свой<n>подход!",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "And if you learn about these different methods\nof doing things, you'll be all the wiser, right?"
             ]
         },
         {
-            "text": "Yeah, exactly! It feels like my vision was\nall fuzzy from some silly\nclouds, but then\nthey went <i>woosh,</i> and <i>bam</i>! Blue skies as\nfar as the\neye can see!",
+            "text": "Да, именно! Такое чувство, будто моё<n> зрение\nбыло затуманено глупыми облаками, но<n> потом они\nсделали <i>вжух</i>, и <i>бах</i>! Синее небо,<n> куда ни\nглянь!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Hm... Maybe <i>my</i> reason for doing\nhomework is different from\neverybody\nelse's too!",
+            "text": "Хм... Может быть, <i>моя</i> причина делать<n>домашку\nтоже отличается от всех остальных!",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "How so?"
             ]
         },
         {
-            "text": "Uhhh... So my teacher can know more\nabout me! \"This is how Maya\nwould solve\nthe problem.\" That's what I wanna show\nher!",
+            "text": "У-у-у... Чтобы учительница узнала обо мне\n<n>больше! «Вот как Майя решит эту задачу». Я<n>хочу\nпоказать ей именно это!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "And then! And then! Once she gets to\nknow me better, she can tell\neverybody\nabout me and how I solve my problems!",
+            "text": "А потом! А потом! Как только она узнает<n> меня\nполучше, она расскажет всем обо мне и о<n> том,\nкак я решаю задачи!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "And then I can make even more friends!",
+            "text": "И тогда я смогу найти ещё больше друзей!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Hey, I know I already have my friends and\nteachers asking me to do\nstuff, but... do\nyou think you could give me some too?",
+            "text": "Эй, я знаю, что у меня уже есть друзья и<n>\nучителя, которые просят меня что-то<n>сделать,\nно... как думаешь, ты мог бы<n>давать мне задания\nтоже?",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "Some stuff? As in homework?"
             ]
         },
         {
-            "text": "Yeah! You could give me, like,\nrunning-related homework or\nsomething!",
+            "text": "Ага! Ты мог бы давать мне, типа, задания,\n<n>связанные с бегом или что-то в этом роде!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Some kinda special homework just for me...",
+            "text": "Что-то вроде специальной домашки только для\n<n>меня...",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "It'll be like you're with me even when we're\napart! Our own special\nconnection!",
+            "text": "Это будет значить, что ты со мной, даже<n> когда\nмы врозь! Наша собственная особая<n> связь!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "If I think of homework like that, I'm sure\nit'll feel a little less boring!\nStill boring,\nbut not as much!",
+            "text": "Если я буду думать о домашке так,<n>уверенна, она\nбудет казаться чуть менее<n>скучной! Всё ещё\nскучной, но не настолько!",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "You're one step closer to becoming a grown-up."
             ]
         },
         {
-            "text": "Really? You think so? Was I being super\nmature or something?",
+            "text": "Правда? Ты так думаешь? Я была очень<n>зрелой или\nтипа того?",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Heh-heh... Ehehehehehe... That's right. I'm\none step closer to\nbecoming a grown-up\nwoman!",
+            "text": "Хе-хе... Эхехехехе... Точно. Я на шаг<n>ближе к\nтому, чтобы стать взрослой<n>женщиной!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Hey, can I ask you something?",
+            "text": "Эй, можно тебя спросить?",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "Ask away."
             ]
         },
         {
-            "text": "Since I'm being mature... could you give\nme a grown-up reward? ♪",
+            "text": "Раз уж я веду себя зрело... не мог бы ты<n>\nсделать мне взрослый подарок? ♪",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "I agree to her request and follow Mayano\nto the nearby beach that\nnight.",
+            "text": "Я соглашаюсь на её просьбу и той же ночью<n>\nследую за Маяно на ближайший пляж.",
             "name": "Монолог"
         },
         {
-            "text": "Whoaaaa! The stars are so pretty! And\nlook at that ocean!",
+            "text": "Вау-у-у! Звёзды такие красивые! И<n>посмотри на\nэтот океан!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Even the waves! The <i>splish-splash</i> is so\nquiet now! This is the perfect\ngrown-up\natmosphere!",
+            "text": "Даже волны! <i>Плюх-плюх</i> теперь такие тихие!<n>Это\nидеальная взрослая атмосфера!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "I think I saw a nice rock to sit on earlier.\nLet's go there!",
+            "text": "Кажется, раньше я видела симпатичный<n>камень, на\nкотором можно посидеть. Давай<n>туда!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "We can have a nice little chat! Like\ngrown-ups do!",
+            "text": "Мы можем мило поболтать! Как это делают<n>\nвзрослые!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "We head over to the rock, only to find...",
+            "text": "Мы направляемся к камню, только чтобы<n>\nобнаружить...",
             "name": "Монолог"
         },
         {
-            "text": "Close your eyes, my dear...",
+            "text": "Закрой глаза, дорогая...",
             "name": "Boyfriend"
         },
         {

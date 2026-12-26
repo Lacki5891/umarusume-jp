@@ -6,23 +6,26 @@
             "name": "Монолог"
         },
         {
-            "text": "Whoaa! Look at that, Trainer!",
+            "text": "Ого! Посмотри, тренер!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Step right up and try your luck with our\nNew\nYear's raffle! This year's grand-prize\nis a hot\nspring vacation for two!",
+            "text": "Подходите, испытайте удачу в новогодней<n>\nлотерее! Главный приз в этом году — поездка<n> на\nгорячие источники на двоих!",
+            "name": "Raffle Clerk",
+            "color_text_info_list": [
+                "поездка на горячие источники"
+            ]
+        },
+        {
+            "text": "Первый приз — отборный морковный<n> стейк! Второй\n— целая корзина<n> моркови! А за третий приз\nможно<n> унести домой одну морковку!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "First-prize winners get a deluxe carrot\nhamburger\nsteak! Second-prize winners\nget a bushel of\ncarrots! And third-prize\nwinners can take home a\nsingle carrot!",
+            "text": "Эй, вы двое! Не хотите испытать<n>удачу?",
             "name": "Raffle Clerk"
         },
         {
-            "text": "You two over there! Care to try your\nluck?",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "Did you hear that? A vacation! And to a\nhot\nspring!",
+            "text": "Слышишь? Поездка! Да ещё и на горячие<n>\nисточники!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "You'd like to go?"
@@ -33,79 +36,82 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You can have fun, eat, and soak in the\nhot spring!\nAll while becoming better\nfriends!",
+            "text": "Можно веселиться, вкусно есть и купаться<n> в\nисточниках! И заодно ещё крепче<n> подружиться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Isn't that amazing?! Viva la hot springs!",
+            "text": "Разве не потрясающе?! Да здравствуют горячие\nисточники!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Don't speak too soon. You haven't won yet."
             ]
         },
         {
-            "text": "Well said! You can't win the prize if you\ndon't\nplay the game!",
+            "text": "Вот именно! Не поучаствуешь —<n>не выиграешь!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Young lady, do you have any tickets?",
+            "text": "Девушка, у вас есть лотерейный билет?",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Oh, yeah! The cashier gave us one at\nthat shop!",
+            "text": "А, да! Кассир в том магазине нам<n>дал один!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I know! Trainer, let's spin this thing\ntogether!",
+            "text": "Придумала! Тренер, давай покрутим эту штуку<n>\nвместе!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "If we put all our spirit into it, we'll\ndefinitely win\nthat grand-prize!",
+            "text": "Если вложим всю душу, точно<n> выиграем главный\nприз!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "All right! One, two..."
             ]
         },
         {
-            "text": "On my count, we spin the tumbler. And\nthe result\nis...",
+            "text": "По моему счёту мы крутим барабан.<n>Результат...",
             "name": "Монолог"
         },
         {
-            "text": "Holy mackerel! We've got ourselves a\ngrand-prize\nwinner! Come and get the\nticket for your hot\nspring vacation!\nCongratulations!",
+            "text": "Вот это да! У нас главный<n> приз! Получите\nпутёвку<n> на горячие источники!<n> Поздравляю!",
             "name": "Raffle Clerk"
         },
         {
             "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "NO WAAAY! Did we really win?!",
+            "text": "НЕ МОЖЕТ БЫТЬ! Мы правда выиграли?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Trainer, he really said \"grand-prize,\"\nright? I'm\nnot dreaming or anything?",
+            "text": "Тренер, он ведь сказал «главный<n> приз», да? Мне\nне снится?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Congratulations!"
             ]
         },
         {
-            "text": "Waaaah! I'm so happyyy!",
+            "text": "Уа-а-а! Я так счастлива-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Haha! After seeing a reaction like that,\nI'm feeling\npretty over the moon myself!",
+            "text": "Ха-ха! После такой реакции<n> я и сам на седьмом\nнебе!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Mister, you're the best! I'll use this\nspecial ticket\nwith my trainer.",
+            "text": "Дяденька, вы лучший! Этой особенной путёвкой<n> я\nвоспользуюсь вместе с тренером.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Huh? With me?"
             ]
         },
         {
-            "text": "Yeah! We spun the raffle tumbler\ntogether, so the\nprize belongs to both of\nus, right?",
+            "text": "Ага! Мы же вместе крутили<n> барабан. Значит, и\nприз наш<n> общий, да?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Well, I can't say no to that."
@@ -116,26 +122,26 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "When should we go? I wonder when the\nbest time\nis!",
+            "text": "Когда поедем? Интересно, какое время<n> лучше\nвыбрать!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oh, I got it! Let's go once the Twinkle\nSeries is\nover, to celebrate!",
+            "text": "О, знаю! Поедем, когда закончится<n> серия\n«Твинкл», — отметим!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Steaming hot springs after all those\nblazing-hot\nbattles! I bet that'll feel\nawesome!",
+            "text": "После жарких поединков — в<n> горячие источники!\nНаверняка будет<n> здорово!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Sounds good! I can't wait!"
             ]
         },
         {
-            "text": "WOOO! I gotta win lots of races so we\ncan have\nthe funnest time on vacation!",
+            "text": "У-у-у! Нужно выиграть побольше забегов,<n> чтобы\nотдых получился самым весёлым!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Looks like we have another first-prize\nwinner!\nCongratulations! You get one\ndeluxe carrot\nhamburger steak!",
+            "text": "По просьбе Уиннинг Тикет я оставляю<n> у себя\nнашу общую путёвку на горячие<n> источники.",
             "name": "Raffle Clerk"
         },
         {
@@ -143,33 +149,43 @@
             "name": "Монолог"
         },
         {
-            "text": "Wonder Luck's carrot hamburger steak?!",
+            "text": "Получено:<n><itemname>",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "No, <i>one deluxe</i> carrot hamburger steak!"
+            ],
+            "color_text_info_list": [
+                "<itemname>"
             ]
         },
         {
-            "text": "Hahaha! You two are funny!",
+            "text": "Морковный стейк удачи?!",
+            "name": "Raffle Clerk",
+            "choice_data_list": [
+                "Нет, <i>один отборный</i> морковный стейк!"
+            ]
+        },
+        {
+            "text": "Ха-ха-ха! Забавные вы двое!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "You ain't wrong though—it sure is a\nlucky prize to\nwin! This juicy delicacy\neven comes with a famous\ngourmet's seal\nof approval!",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "Ooh! Sounds yummy!",
+            "text": "Впрочем, выиграть его — и<n> правда удача! Этот\nсочный<n> деликатес одобрил даже знаменитый<n>\nгурман!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "That's great!"
             ]
         },
         {
-            "text": "Yeah! Let's cook it up tonight!",
-            "name": "Уиннинг Тикит"
+            "text": "О-о-о! Звучит вкусно!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Вот здорово!",
+                "Вот здорово!"
+            ]
         },
         {
-            "text": "Grill it over a hot flame, drizzle it with\nlots of oil,\nthen add globs of sauce...",
+            "text": "Ага! Давай сегодня вечером приготовим!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Uhh, maybe I could help you with that?"
@@ -177,18 +193,21 @@
         },
         {
             "text": "You wanna eat some too, Тренер? Cool,\ncool!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Эм, может, я тебе помогу?"
+            ]
+        },
+        {
+            "text": "Тоже хочешь попробовать, тренер?<n>Хорошо-хорошо!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I hope the cafeteria kitchen's still open!\nLet's\nhurry back before it closes! Go, go,\ngooo!",
+            "text": "Надеюсь, кухня в столовой ещё открыта! Скорее<n>\nназад, пока не закрыли! Бегом, бегом,<n>\nбего-о-ом!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "GOOO! I'm on fire right now, and that's\njust what\nwe need to grill this\nhamburger!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "We got a second-prize winner! It's your\nlucky day!\nYou're going home with a\nbushel of carrots!",
+            "text": "ВПЕРЁД! Я сейчас вся горю, а нам как<n> раз огонь\nнужен, чтобы стейк<n> приготовить!",
             "name": "Raffle Clerk"
         },
         {
@@ -196,15 +215,18 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Wow!</i> That's a whole bunch of carrots!",
+            "text": "Второй приз! Вот это удача!<n> Вы уносите домой\nцелую<n> корзину моркови!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "How is this not the grand-prize?! You're\ngiving\naway this many carrots just for\ngetting second\nplace?!",
-            "name": "Уиннинг Тикит"
+            "text": "Получено:<n><itemname>",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "Of course! They're all yours!",
+            "text": "<i>Ух ты!</i> Сколько моркови!",
             "name": "Raffle Clerk",
             "choice_data_list": [
                 "That's great!"
@@ -215,15 +237,19 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "One, two, three... Whoa! Even if I ate\nthem every\nday for a whole week,\nthere'd still be some left!",
+            "text": "Конечно! Всё ваше!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Вот здорово!",
+                "Вот здорово!"
+            ]
+        },
+        {
+            "text": "Ага!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "This might actually be too much for me...",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "I know! You can have half of them,\nTrainer!",
+            "text": "Одна, две, три... Ого! Даже если<n> есть каждый\nдень целую неделю,<n> всё равно останется!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Are you sure?"
@@ -234,15 +260,19 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "If we share carrots, we share the\nhappiness! It'll\nmake our friendship even\nbetter!",
+            "text": "Придумала! Половина тебе,<n>тренер!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Ты уверена?",
+                "Ты уверена?"
+            ]
+        },
+        {
+            "text": "Конечно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "We got something greater than even the\n\ngrand-prize. <i>Sniffle...</i> Our bond!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "Would you lookie here! You won\nthird-prize!\nHere's your carrot!",
+            "text": "Поделимся морковью — поделимся<n> счастьем! И ещё\nкрепче<n> подружимся!",
             "name": "Raffle Clerk"
         },
         {
@@ -250,30 +280,37 @@
             "name": "Монолог"
         },
         {
-            "text": "A single carrot...",
+            "text": "Уиннинг Тикет растрогана до слёз, пока<n> я\nпринимаю половину моркови.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Better luck next time."
             ]
         },
         {
-            "text": "No, this is fine!",
+            "text": "А вот и третий приз!<n>Получите морковку!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "After all, I won this carrot with my luck\nand your\nsupport!",
+            "text": "Получено:<n><itemname>",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Одна морковка...",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "В следующий раз повезёт больше.",
+                "В следующий раз повезёт больше."
+            ]
+        },
+        {
+            "text": "Нет, всё хорошо!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Get it? It's proof of our fiery friendship!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "Awwww! I'm getting moved to tears!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "Let's preserve this carrot forever, to\nremember\ntoday!",
+            "text": "Ведь эта морковка досталась мне благодаря моей\nудаче<n> и твоей поддержке!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "You can't—it'll go bad."
@@ -284,87 +321,106 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You mean we can't keep it as a symbol\nof our fun\ntimes together? <i>Sob...</i>",
+            "text": "А-а-а! Я сейчас расплачусь от чувств!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "It'll stay in our memory if we eat it together."
             ]
         },
         {
-            "text": "Oh, you're RIGHT!",
-            "name": "Уиннинг Тикит"
+            "text": "Давай сохраним её навсегда на память о<n>\nсегодняшнем дне!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Нельзя — она испортится."
+            ]
         },
         {
-            "text": "Okay then, here's half!",
+            "text": "Правда?!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Uh, thanks..."
             ]
         },
         {
-            "text": "Yummm! That's tasty!",
-            "name": "Уиннинг Тикит"
+            "text": "Значит, нельзя оставить её как символ того,<n>\nкак нам было весело вместе? <i>Хнык...</i>",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "А если вместе съедим, она останется в нашей\nпамяти."
+            ]
         },
         {
-            "text": "Ohhh, tough luck! Looks like you pulled\na blank\none! Take this pack of tissues as\na consolation\nprize.",
+            "text": "О, ТОЧНО!",
             "name": "Raffle Clerk"
         },
         {
             "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "choice_data_list": [
+                "Эм, спасибо..."
+            ]
         },
         {
             "text": "Whaaaaat?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "O-one more time! Let me try again! I'll\nget the\ngrand-prize—I know it!",
+            "text": "Мы вдумчиво смакуем морковку — пожалуй,<n> даже\nчересчур вдумчиво — и отправляемся<n> домой.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm sorry, if you don't have another raffle\nticket, I\ncan't let you.",
+            "text": "О-ох, не повезло! Пустой шарик.<n> Вот вам\nупаковка бумажных салфеток<n> в утешение.",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Waaaahh! What a bummeeeerrr!",
+            "text": "Получено:<n><itemname>",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "There, there..."
+            ],
+            "color_text_info_list": [
+                "<itemname>"
             ]
         },
         {
-            "text": "Since Ticket happens to be crying, I\nhand her a\ntissue from the consolation\nprize.",
+            "text": "ЧТО-О-О?!",
             "name": "Монолог"
         },
         {
-            "text": "<i>Sob, sniffle...</i> This tissue... is so soft...",
+            "text": "Е-ещё раз! Дайте попробовать ещё раз! Я\nвыиграю<n> главный приз — точно выиграю!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Their featherlight feel is their charm!\nThey're\nextra soft and comforting!",
+            "text": "Простите, без ещё одного лотерейного<n> билета\nнельзя.",
             "name": "Raffle Clerk",
             "choice_data_list": [
                 "Do you feel better now?"
             ]
         },
         {
-            "text": "<i>Sniffle...</i> A little...",
+            "text": "Уа-а-а! Как оби-и-идно!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Ну-ну..."
+            ]
+        },
+        {
+            "text": "Раз уж Тикет плачет, я протягиваю<n> ей салфетку\nиз утешительного<n> приза.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "B-but... I would've really liked to win the\ngrand\npriiize! Waaaah!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "I make sure she doesn't burn the\nhamburger steak\nto a crisp, and once it's\ndone, we eat the\ndelicious meal\ntogether.",
+            "text": "<i>Хнык, шмыг...</i> Какая мягкая... салфетка...",
             "name": "Монолог"
         },
         {
             "text": "Уиннинг Тикит is moved to tears as I\naccept half\nof the carrots.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "choice_data_list": [
+                "Уже немного легче?",
+                "Уже немного легче?"
+            ]
         },
         {
-            "text": "We reflect deeply on the flavor of the\n\ncarrot—perhaps too deeply—and head\nback\nhome.",
+            "text": "<i>Шмыг...</i> Немножко...",
             "name": "Монолог"
         },
         {

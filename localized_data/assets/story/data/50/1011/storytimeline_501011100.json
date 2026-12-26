@@ -3,42 +3,55 @@
     "text_block_list": [
         {
             "text": "Today, Грасс Вандер officially begins\nher quest\nthrough the Twinkle Series!",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Грасс Вандер",
+                "Twinkle Series"
+            ]
+        },
+        {
+            "text": "Сгорая от нетерпения обсудить наши<n> планы, я\nнаправляюсь к ней в класс,<n> чтобы лично\nпроводить её до кабинета.",
             "name": "Монолог"
         },
         {
-            "text": "Eager to discuss what lies ahead, I head\nto her\nclassroom so I can walk her to the\noffice myself.",
-            "name": "Монолог"
+            "text": "О Боже... Спе? Этот иероглиф<n>написан не\nсовсем верно.",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Спе"
+            ]
         },
         {
-            "text": "Oh dear... Spe? That kanji character isn't\nquite\nright.",
-            "name": "Грасс Вандер"
-        },
-        {
-            "text": "Huh?! Wh-which one?! Where?!",
+            "text": "А?! К-какой?! Где?!",
             "name": "Спешл Уик"
         },
         {
-            "text": "(Looks like she's talking to Special\nWeek—an\nUmamusume from Hokkaido\nwho's in the same\nyear as her.)",
-            "name": "Монолог"
+            "text": "(Кажется, она разговаривает со<n>Спешл Уик —\nУмой с Хоккайдо, которая<n>учится с ней на одном\nкурсе.)",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Спешл Уик"
+            ]
         },
         {
-            "text": "Hold on, hold on. First, let's try and chill\nfor a\nsecond. I can't see the paper with\nyour hands in\nthe way.",
+            "text": "Погоди, погоди. Для начала давай<n>немного\nостынем. Из-за твоих рук я не<n>вижу листок.",
             "name": "Сэйун Скай"
         },
         {
             "text": "(And that's Сэйун Скай, who is also\nmaking her\ndebut soon. Her manner of\ncommunication can be\na tad indirect at\ntimes.)",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Сэюн Скай"
+            ]
         },
         {
-            "text": "You have the wrong radical on the left\nside of\n\"whirlpool.\" The one you've\nwritten makes the\nkanji for \"disaster.\"",
+            "text": "У тебя неправильный радикал в<n> левой части\nслова «водоворот». То, что<n> ты написала,\nобразует иероглиф<n> «катастрофа».",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Um, um, um... So, I need to do it like...\nthis?!",
+            "text": "Эм, эм, эм... Значит, мне нужно<n>сделать это\nвот... так?!",
             "name": "Спешл Уик"
         },
         {
-            "text": "What chicken scratch is that, Spe?! I've\nseen\nbetter handwritin' from a six year\nold!",
+            "text": "Что это за каракули, Спе?! Я<n>видела почерк\nполучше у шестилеток!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -46,19 +59,25 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Dear me. If even El is correcting your\n\npenmanship, I fear you may have a long\nway to\ngo...",
-            "name": "Грасс Вандер"
+            "text": "Ох. Если уж Эль исправляет твой<n>почерк,\nбоюсь, тебе предстоит ещё<n>долгий путь...",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Эль"
+            ]
         },
         {
             "text": "Hey!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "(Another classmate in the same year, El\nCondor\nPasa is an Umamusume with a\nbig and bright\npersonality. She also\nshares a room with Grass\nWonder.)",
-            "name": "Монолог"
+            "text": "(Ещё одна её однокурсница, Эль<n>Кондор Паса —\nУма с яркой и выдающейся<n>индивидуальностью. Она\nтакже живёт в<n>одной комнате с Грасс Вандер.)",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Эль Кондор Паса"
+            ]
         },
         {
-            "text": "Don't worry, Spe, there's plenty of time.\nJust take\na few deep breaths and correct\nthe mistake.",
+            "text": "Не волнуйся, Спе, времени ещё<n>предостаточно.\nПросто сделай пару<n>глубоких вдохов и исправь\nошибку.",
             "name": "Грасс Вандер"
         },
         {
@@ -69,72 +88,78 @@
             ]
         },
         {
-            "text": "Oh, Trainer! I didn't realize you were\nhere.",
+            "text": "Ой, тренер! Я не заметила, как ты<n>пришёл.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ahhh! You're Grass's trainer! Is she late\nfor\ntraining?!",
-            "name": "Спешл Уик"
+            "text": "А-а-а! Ты тренер Грасс! Она<n>опаздывает на\nтренировку?!",
+            "name": "Спешл Уик",
+            "color_text_info_list": [
+                "Грасс"
+            ]
         },
         {
-            "text": "Ngh... I'm so sorry! It's all my faaault!",
+            "text": "Угх... Мне так жаль! Это всё моя<n>вина-а-а!",
             "name": "Спешл Уик",
             "choice_data_list": [
                 "Wh-what do you mean?"
             ]
         },
         {
-            "text": "Urgh... You see... I scored so bad on our\nquiz that\nI have to do extra homework!",
+            "text": "Угх... Видишь ли... Я так плохо<n> написала наш\nтест, что теперь мне нужно<n> делать\nдополнительное домашнее задание!",
             "name": "Спешл Уик"
         },
         {
-            "text": "She's not allowed to train until it gets\ndone,\neither.",
+            "text": "И ей нельзя тренироваться, пока<n>она его не\nзакончит.",
             "name": "Сэйун Скай"
         },
         {
-            "text": "However, with our debuts coming up,\nshe can't\nafford to miss a single session.",
+            "text": "Однако, учитывая наши грядущие<n>дебюты, она не\nможет позволить себе<n>пропустить ни одной\nтренировки.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "So you're all pitching in?"
+            ],
+            "color_text_info_list": [
+                "дебюты"
             ]
         },
         {
-            "text": "Exactamente! So, less tears and more\nwriting,\nSpe!",
+            "text": "Exactamente! Так что меньше слёз и<n>больше\nпиши, Спе!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Spirit! Guts! Effooort!",
+            "text": "Дух! Характер! Уси-и-илия!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "A little effort <i>before</i> the test would've\nbeen nice\ntoo, though.",
+            "text": "Хотя было бы неплохо приложить<n>немного усилий\n<i>до</i> теста.",
             "name": "Сэйун Скай"
         },
         {
-            "text": "I know, I knooow!",
+            "text": "Я знаю, я зна-а-аю!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Ahaha... Well, that is the situation,\nTrainer.\nWould you mind waiting a little\nlonger?",
+            "text": "Ахаха... Вот такая ситуация,<n>тренер. Не\nпротив подождать ещё немного?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Sure thing!"
             ]
         },
         {
-            "text": "Thank you. Now, let's continue, Spe.",
+            "text": "Спасибо. А теперь давай продолжим,<n>Спе.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Haste makes waste. This is the perfect\n\nopportunity to refocus and learn from\nyour\nmistake.",
+            "text": "Поспешишь — людей насмешишь. Это<n>отличная\nвозможность собраться и<n>извлечь урок из своей\nошибки.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Think about what a whirlpool is made of.\nWater,\nright? So the correct kanji should\nhave the\n\"water\" radical.",
+            "text": "Подумай, из чего состоит<n>водоворот. Из воды,\nверно? Значит, в<n>правильном иероглифе должен\nбыть<n>радикал «вода».",
             "name": "Грасс Вандер"
         },
         {
-            "text": "O-oh! That makes sense! I can remember\nthat!",
+            "text": "О-ох! Логично! Это я смогу<n>запомнить!",
             "name": "Спешл Уик"
         },
         {
@@ -142,42 +167,42 @@
             "name": "Монолог"
         },
         {
-            "text": "Thank you for waiting, Trainer.",
+            "text": "Спасибо, что подождал, тренер.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You all seem like good friends."
             ]
         },
         {
-            "text": "Hehe. I really value our friendship. Each\nof them\nis quite different, which makes\nour time together\nenjoyable.",
+            "text": "Хе-хе. Я очень дорожу нашей<n> дружбой. Все они\nтакие разные, и оттого<n> проводить время вместе\nтак весело.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Though of course, that isn't all...",
+            "text": "Хотя, конечно, это ещё не всё...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "As members of the same generation, we\nare\nbound to face one another many\ntimes on the\ntrack as rivals.",
+            "text": "Как представительницам одного<n>поколения, нам\nсуждено множество раз<n>встречаться на беговой\nдорожке в<n>качестве соперниц.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Her expression remains calm as she says\nthis.",
+            "text": "Произнося это, она сохраняет<n>спокойное\nвыражение лица.",
             "name": "Монолог"
         },
         {
-            "text": "But something about her aura makes my\nskin\nprickle ever so slightly.",
+            "text": "Но от её ауры по моей коже<n>пробегают лёгкие\nмурашки.",
             "name": "Монолог"
         },
         {
-            "text": "Now, you wanted to discuss our plans\nfrom here\non, right?",
+            "text": "Итак, ты хотел обсудить наши<n>дальнейшие\nпланы, верно?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I know we need to talk about things like\ntraining\nand our race agenda.",
+            "text": "Я знаю, что нам нужно поговорить\nо<n>тренировках и расписании наших забегов.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But I have something to give you first.",
+            "text": "Но сначала я должна тебе кое-что<n>передать.",
             "name": "Грасс Вандер"
         },
         {
@@ -185,7 +210,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I unfold it and see confident, bold lines\nthat spell\nout...",
+            "text": "Я разворачиваю его и вижу<n>уверенные, жирные\nштрихи, которые<n>складываются в слово...",
             "name": "Монолог"
         },
         {
@@ -193,34 +218,34 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I will follow the path I have chosen,\nnever backing\ndown, until I reach the\ntop.",
+            "text": "Я буду следовать по выбранному<n>пути, никогда\nне отступая, пока не<n>достигну вершины.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "This... is my promise in writing.",
+            "text": "Это... моё письменное обещание.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Trainer. Would you carry it with you?",
+            "text": "Тренер. Не мог бы ты носить его с<n>собой?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Of course!"
             ]
         },
         {
-            "text": "It's just a folded piece of paper, but it's\nas if I can\nfeel the weight of the\nconviction she's poured\ninto it. I\ncarefully tuck it away.",
+            "text": "Это всего лишь сложенный лист<n>бумаги, но я\nсловно чувствую всю<n>тяжесть её убеждений,\nвложенных в него.<n>Я осторожно прячу его к себе.",
             "name": "Монолог"
         },
         {
-            "text": "I'll be counting on you, Trainer.",
+            "text": "Я буду рассчитывать на тебя,<n>тренер.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Let's begin the ascent.",
+            "text": "Давай начнём наше восхождение.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And with that, our journey is underway.\nDebut\nrace, here we come!",
+            "text": "И на этом наше путешествие<n>начинается.\nДебютный забег, мы уже идём!",
             "name": "Монолог"
         }
     ]

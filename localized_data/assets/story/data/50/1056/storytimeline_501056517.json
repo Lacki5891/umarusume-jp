@@ -2,34 +2,34 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm taking a stroll in the park on my day\noff,\nwhen...",
+            "text": "В свой выходной я гуляю по парку,<n>как вдруг...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Yawn...</i> Hm? That squawking...",
+            "text": "<i>Зевает...</i> Хм? Этот<n>каркающий звук...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Argh?! Y-you have to be kidding me...\nAm I in the\nfirst circle of hell?!",
+            "text": "Арх?! Да вы издеваетесь надо<n>мной... Неужели\nя на первом круге ада?!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What's wrong?"
             ]
         },
         {
-            "text": "Ah, my salvation! I beg you, Trainer,\nrescue me\nfrom the misery of these dark\ndepths before I\nsuccumb to misfortune!",
+            "text": "Ах, моё спасение! Умоляю тебя,<n> тренер, вызволи\nменя из страданий этих<n> тёмных глубин, пока я\nне пала жертвой<n> несчастья!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I was feeling groggy and dozed off on\nthe\nbench... I only just woke up! That's\nwhen...",
+            "text": "Я чувствовала себя сонной и<n> задремала на\nскамейке... и только<n> сейчас проснулась! Вот\nтогда- то...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I heard a crow caw four times above my\nhead!\nThat's definitely a sign things will\ntake a turn for\nthe worse!",
+            "text": "Я услышала, как ворона каркнула<n> четыре раза\nпрямо над моей головой! Это<n> определённо знак,\nчто дела пойдут<n> наперекосяк!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "My mom always used to warn me to\ncome back\nhome before the crow's first\ncaw! It means danger\nis just around the\ncorner!",
+            "text": "Мама всегда предупреждала меня<n> возвращаться\nдомой до первого вороньего<n> карканья! Это\nзначит, что опасность уже<n> за углом!",
             "name": "Матиканэфукукитару"
         },
         {

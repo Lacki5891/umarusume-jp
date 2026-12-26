@@ -6,14 +6,14 @@
             "name": "Монолог"
         },
         {
-            "text": "Ow... My head...",
+            "text": "Ай... Голова...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Are you okay?"
             ]
         },
         {
-            "text": "Oh, Trainer. I'm all right. I just have a\nlittle\nheadache.",
+            "text": "Ох, Тренер. Всё в порядке. Просто<n>голова\nнемного разболелась.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Why don't you rest for a while?"
@@ -24,7 +24,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I was thinking a nice run would make me\nfeel\nbetter. I don't wan—",
+            "text": "Я думала, хорошая пробежка поможет<n>мне\nпочувствовать себя лучше. Я не хо—",
             "name": "Сайленс Судзука"
         },
         {

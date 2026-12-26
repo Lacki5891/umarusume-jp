@@ -2,67 +2,70 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Happy New Year, Trainer! I hope this\nyear will be\nan auspicious one!",
+            "text": "С Новым годом, тренер! Надеюсь,<n>этот год\nбудет благоприятным!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Happy New Year! What's your New Year's\nresolution?"
             ]
         },
         {
-            "text": "My resolution? Hmm... Good question. I\nhaven't\nthought of anything yet.",
+            "text": "Мои обещания? Хм... Хороший<n>вопрос. Я пока\nничего не придумала.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What about pulling a fortune slip with\nthe luckiest\noutcome? Wait, I'm pretty\nsure that was my\nresolution last year\ntoo...",
+            "text": "Как насчет того, чтобы вытянуть<n>записку с\nсамым удачным исходом<n>гадания? Погоди, я почти\nуверена, что<n>это было моим обещанием и в\nпрошлом<n>году...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I know! How about pulling a fortune slip\nthat says\n\"One more fortune, on the\nhouse\"?",
+            "text": "Я знаю! Как насчет того, чтобы<n>вытянуть\nпредсказание, в котором<n>говорится: «Ещё одно\nгадание за счет<n>заведения»?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Let's see... Winning the grand-prize in a\nraffle is\npretty high on my list of goals\ntoo. Howzabout\nthem for some\nresolutions?",
+            "text": "Давай посмотрим... Выиграть<n>главный приз в\nлотерею тоже находится<n>довольно высоко в моём\nсписке целей.<n>Как тебе такие обещания на год?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "..."
             ]
         },
         {
-            "text": "Ugh, I just can't come up with anything\ngood.\nWhat's a good resolution?",
+            "text": "Ух, я просто не могу придумать<n>ничего\nтолкового. Какое обещание будет<n>хорошим?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Well, you're about to start your classic year..."
             ]
         },
         {
-            "text": "<i>Gasp?!</i> You're right. I'm not a junior\nanymore.\nThen, what about...",
-            "name": "Матиканэфукукитару"
+            "text": "<i>Ах?!</i> Ты прав. Я больше не<n>юниорка.\nТогда, как насчет...",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "юниорка"
+            ]
         },
         {
-            "text": "I want to win some big race! I know\nthat's pretty\nvague, but still.",
+            "text": "Я хочу выиграть какой-нибудь<n>крупный забег!\nЗнаю, звучит довольно<n>размыто, но всё же.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "I think that's fine."
             ]
         },
         {
-            "text": "Really?! Well, I guess I'm going with\nthat, then!\nNow that I've got a goal in\nmind, it really makes\nme want to put my\nluck to the test.",
+            "text": "Правда?! Что ж, думаю, на этом я\nи<n>остановлюсь! Теперь, когда у меня есть<n>цель,\nмне в самом деле хочется испытать<n>свою удачу.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I know! I've got somewhere I want to\ntake you!",
+            "text": "Я знаю! У меня есть одно место,<n>куда я хочу\nтебя отвести!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hehehe, bet you thought I was talking\nabout a\nshrine. Sorry to disappoint, but\neven the\nshopping district becomes a\nplace to test your\nluck around New\nYear's.",
+            "text": "Хе-хе-хе, держу пари, ты подумал,<n> что я говорю\nпро храм. Прости, что<n> разочаровываю, но на\nНовый год даже<n> торговый квартал становится\nместом для<n> проверки удачи.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Look, lucky bags! Pick one, and we can\nsee if luck\nis on our side this year.",
+            "text": "Смотри, мешочки на удачу! Выбирай<n> один, и мы\nпосмотрим, на нашей ли<n> стороне удача в этом\nгоду.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Which bag are you gonna choose?",
+            "text": "Какой мешок ты выберешь?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "The plastic bag.",
@@ -71,55 +74,55 @@
             ]
         },
         {
-            "text": "The plastic bag? Oh yeah, that's the\nonly one\nthat's see-through.",
+            "text": "Полиэтиленовый пакет? О да, он<n>единственный\nпрозрачный.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "You can already see what's inside, so\nthere's no\nchance of ending up with a\ndud! You never\ndisappoint, Trainer!",
+            "text": "Сразу видно, что внутри, так что<n>нет ни\nмалейшего шанса получить<n>пустышку! Ты никогда\nне<n>разочаровываешь, тренер!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "That would have never occurred to me.\nWow, I\nfeel like my smarts just went up!",
+            "text": "Мне бы такое и в голову не пришло.<n>Вау, я\nчувствую, что стала умнее!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The super stuffed one? It definitely\nlooks like\nthey've packed a lot of things\ninside. That's what\nyou want?",
+            "text": "Зачем полагаться на удачу, если<n> есть верный\nметод? Похоже, сегодня<n> Матиканэфукукитару\nусвоила ценный урок.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I open the bag and look inside...",
+            "text": "Супер-набитый? Он определённо<n> выглядит так,\nсловно внутрь упаковали<n> много всего. Это то,\nчего ты хочешь?",
             "name": "Монолог"
         },
         {
-            "text": "Hmph, it's just a bunch of unsold food.\nSnacks\nclose to their expiry date,\ncarrots, stuff like that.",
+            "text": "Я открываю мешок и заглядываю<n>внутрь...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But I can practically smell the luck\ncoming from\nthis stuff! I'm sure it will\nnourish our spirits, if not\nour health.",
+            "text": "Хмф, это просто куча<n> нераспроданной еды. Снэки\nс истекающим<n> сроком годности, морковь и всё в\nтаком<n> духе.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Foot bags? Ohhh, you mean those socks\nover\nthere.",
+            "text": "Но я буквально чую удачу,<n>исходящую от этих\nвещей! Я уверена, что<n>они напитают если не наше\nздоровье, то<n>наш дух.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm not sure what's supposed to be lucky\nabout\nthem, but I guess it wouldn't hurt\nto buy a pair...",
+            "text": "Я не совсем понимаю, что именно<n> она пытается\nсказать... но эта еда,<n> кажется, придаёт ей\nэнергии!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Actually, they might give my stride\nsomething\nspecial if I run in them. Let's\ngo for a New Year's\nrun and take 'em for\na spin!",
+            "text": "Мешки для ног? О-о-о, ты имеешь в<n>виду те\nноски вон там.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We have a new tool in our arsenal that\nwill\nbroaden the scope of her running. I\nhave a feeling\nour future training\nsessions will go a lot more\nsmoothly.",
+            "text": "Не уверена, что в них такого<n>удачливого, но\nдумаю, не повредит<n>купить парочку...",
             "name": "Монолог"
         },
         {
-            "text": "Why leave things to luck when there's a\n\nfool-proof method available to you? It\nseems\nMatikanefukukitaru has learned a\nvaluable lesson\ntoday.",
+            "text": "Вообще-то, они могут придать моему<n> шагу какую-\nто особенность, если я<n> побегу в них. Давай\nотправимся на<n> новогоднюю пробежку и обкатаем\nих!",
             "name": "Монолог"
         },
         {
-            "text": "I'm not sure what exactly she's trying to\nsay... but\nthe food does seem to give her\nsome energy!",
+            "text": "В нашем арсенале появился новый<n> инструмент,\nкоторый расширит её беговые<n> возможности. У\nменя такое чувство, что<n> наши будущие\nтренировки будут проходить<n> куда более гладко.",
             "name": "Монолог"
         }
     ]

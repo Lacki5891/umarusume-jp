@@ -3,10 +3,13 @@
     "text_block_list": [
         {
             "text": "Голд Шипп is cool as a cucumber right\nbefore the\nKikuka Sho, the longest of\nthe Classic races.\nMaybe a little too\ncool.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Kikuka Sho"
+            ]
         },
         {
-            "text": "As she leisurely sips tea and munches on\ncrackers,\nI can't help but be concerned\nabout how she'll do\nin the race proper.",
+            "text": "Пока она не спеша потягивает чай и<n>хрустит\nкрекерами, я невольно начинаю<n>переживать, как же\nона покажет себя в<n>самом забеге.",
             "name": "Монолог"
         }
     ]

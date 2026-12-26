@@ -2,12 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "On a very particular day for auspicious\nwonders,\nMatikanefukukitaru gains an\nabundance of good\nluck.",
-            "name": "Монолог"
+            "text": "В один совершенно особенный день<n>для\nблагоприятных чудес<n>Матиканэфукукитару обретает\nвеликое<n>изобилие удачи.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Матиканэфукукитару"
+            ]
         },
         {
-            "text": "Believing this to be the grace of the\ngreat\nShiraoki, she begins preparing for\nthe Twinkle\nSeries.",
-            "name": "Монолог"
+            "text": "Веря, что это милость великой<n>Шираоки, она\nначинает подготовку к<n>Twinkle Series.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Twinkle Series"
+            ]
         }
     ]
 }

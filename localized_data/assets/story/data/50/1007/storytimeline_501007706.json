@@ -2,50 +2,50 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I hear something curious on my way\nhome.",
+            "text": "По дороге домой я слышу нечто<n>любопытное.",
             "name": "Монолог"
         },
         {
-            "text": "<i>Blip! Blip! Blip!</i>",
+            "text": "<i>Пип! Пип! Пип!</i>",
             "name": "Голд Шип"
         },
         {
-            "text": "We've got a bogey! I repeat: we've got a\nbogey!\nTeam Golshi, deploy\nimmediately!",
+            "text": "Засечён неопознанный объект!<n>Повторяю:\nзасечён неопознанный объект!<n>Команде Голши —\nнемедленная высадка!",
             "name": "Голд Шип"
         },
         {
-            "text": "Roger! Let's go, Trainer! Boo-yah!",
+            "text": "Вас поняла! Погнали, Тренер! Йе-е-<n>ха!",
             "name": "Голд Шип"
         },
         {
-            "text": "And with that, she promptly stuffs me\ninto a\nburlap sack and trundles me off...",
+            "text": "С этими словами она быстренько<n>запихивает\nменя в холщовый мешок и<n>волочёт за собой...",
             "name": "Монолог"
         },
         {
-            "text": "We're in the right spot now! No doubt\nabout it!\nThe air is ripe with mystery!",
+            "text": "Мы на месте! Сомнений нет! Воздух<n>буквально\nпропитан тайной!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What mystery?"
             ]
         },
         {
-            "text": "The mystery around Nessie's existence,\nof course!",
+            "text": "Тайной существования Несси, ясное<n>дело!",
             "name": "Голд Шип"
         },
         {
-            "text": "Chupacabras, mermaids, kappas—you\nname an\nUnidentified Mysterious\nAnimal, and Team\nGolshi's confirmed it!",
+            "text": "Чупакабры, русалки, каппы — назови<n>любое\nНеопознанное Таинственное<n>Животное, и Команда\nГолши уже<n>подтвердила его существование!",
             "name": "Голд Шип"
         },
         {
-            "text": "Our rep as the best cryptid hunters\naround is on\nthe line! We're not going\nhome tonight till we get\nNessie on\ncamera!",
+            "text": "Наша репутация лучших<n>криптозоологов на кону!\nСегодня мы не<n>вернёмся домой, пока не заснимем\nНесси<n>на камеру!",
             "name": "Голд Шип"
         },
         {
-            "text": "Now let's get cracking on a plan that'll\ndraw it out\nin the open!",
+            "text": "А теперь живо за дело — нужен<n>план, как\nвыманить её на сушу!",
             "name": "Голд Шип"
         },
         {
-            "text": "I have no idea what's going on, but I\ndon't have\nmuch choice but to play\nalong.",
+            "text": "Я понятия не имею, что происходит,<n>но ничего\nдругого не остаётся, кроме<n>как подыграть.",
             "name": "Монолог",
             "choice_data_list": [
                 "Let's do an all-night stakeout.",
@@ -53,26 +53,26 @@
             ]
         },
         {
-            "text": "Ugh, that's literally the boring-est\nsuggestion you\ncould've come up with!\nI'd rather watch paint dry!",
+            "text": "Фу-у, это буквально самое тухлое<n>предложение\nиз всех возможных! Я скорее<n>пойду смотреть, как\nкраска сохнет!",
             "name": "Голд Шип"
         },
         {
-            "text": "If we wanna see Nessie, we've gotta\nshow it we\nreally mean business! Unless\nwe do air squats the\nwhole time or\nsomething, it'll never show its face!",
+            "text": "Если мы хотим увидеть Несси, надо<n>показать ей\nвсю серьёзность наших<n>намерений! Пока мы не будем\nбез<n>передышки приседать, она и носа не<n>покажет!",
             "name": "Голд Шип"
         },
         {
-            "text": "Actually, you know what? You might be\nonto\nsomething! Let our thrilling squat\nshowdown\nbegin! C'mon, it's you and\nme!",
+            "text": "Хотя знаешь что? В твоих словах<n>что-то есть!\nДа начнётся захватывающая<n>битва на приседаниях! Ну\nдавай, ты и я!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Wha—?!"
             ]
         },
         {
-            "text": "Lemme show you what the world's most\nawesome\nquads can do!",
+            "text": "Я покажу тебе, на что способны<n>самые крутые\nквадрицепсы в мире!",
             "name": "Голд Шип"
         },
         {
-            "text": "Ten minutes later...",
+            "text": "Десять минут спустя...",
             "name": "Монолог"
         },
         {
@@ -80,7 +80,7 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Twenty minutes later...",
+            "text": "Двадцать минут спустя...",
             "name": "Монолог"
         },
         {
@@ -88,26 +88,26 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Thirty minutes later...",
+            "text": "Тридцать минут спустя...",
             "name": "Монолог"
         },
         {
-            "text": "Huh, how about that? Apparently, these\nweeds\nare edible if you boil them.",
+            "text": "О как, прикинь! Оказывается, эти<n>сорняки\nсъедобны, если их сварить.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What happened to our squat competition?!"
             ]
         },
         {
-            "text": "What competition? Anyway, let's grab\nsome of\nthis purslane to cultivate at the\nacademy so we\ncan make namul.",
+            "text": "Какая ещё битва? Короче, нарвём<n>этого\nпортулака и разведём в академии,<n>чтобы сделать\nнамуль.",
             "name": "Голд Шип"
         },
         {
-            "text": "Oooh! I like how you think! No one can\nresist a\nneat dance number!",
+            "text": "Мы тайком высаживаем собранный<n>портулак в\nцветочный горшок в кабинете<n>студсовета, но влипаем\nв крупные<n>неприятности, когда его обнаруживают...",
             "name": "Голд Шип"
         },
         {
-            "text": "Hey, hey, hey! ♪ Shimmy on forward!\nAnd shimmy\non back! ♪",
+            "text": "О-о-о! Мне нравится ход твоих<n>мыслей! Никто\nне устоит перед<n>зажигательным танцем!",
             "name": "Голд Шип"
         },
         {
@@ -119,31 +119,31 @@
             "name": "Голд Шип"
         },
         {
-            "text": "When she finishes, a large crowd has\ngathered\nabout.",
+            "text": "У-ху-у!",
             "name": "Монолог"
         },
         {
-            "text": "Nice footwork and rhythm! Bravo!",
-            "name": "Male Passerby A"
-        },
-        {
-            "text": "Your energy is infectious!",
-            "name": "Female Passerby A"
-        },
-        {
-            "text": "Thanks, everyone! Wake up, Tracen\nAcademy\ndance club! It's time for us\nunderdogs to rise up\nand take back our\nthrones!",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "The spirit of Yamaoka lives in me!\nToday, we take\nJapan! Tomorrow, the\nworld!",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "We secretly plant our harvested\npurslane in the\nstudent council office's\nflower pot, but get in\nmajor hot water\nwhen it's discovered...",
+            "text": "Когда она заканчивает, вокруг уже<n>собирается\nцелая толпа.",
             "name": "Монолог"
         },
         {
-            "text": "Although no one has any idea what she's\ntalking\nabout—myself included—the\ncrowd gathered here\nis moved to tears.",
+            "text": "Какая работа ног и чувство ритма!<n>Браво!",
+            "name": "Прохожий А"
+        },
+        {
+            "text": "Какая бешеная энергетика!",
+            "name": "Голд Шип"
+        },
+        {
+            "text": "Спасибочки всем! Проснись,<n>танцевальный клуб\nакадемии Трейсен!<n>Настало время нам,\nаутсайдерам,<n>восстать и вернуть законные троны!",
+            "name": "Голд Шип"
+        },
+        {
+            "text": "Дух Ямаоки живёт во мне! Сегодня<n>мы покорим\nЯпонию! Завтра — весь мир!",
+            "name": "Монолог"
+        },
+        {
+            "text": "Пусть никто понятия не имеет, о<n>чём она\nтолкует — включая меня самого, —<n>собравшаяся толпа\nрастрогана до слёз.",
             "name": "Монолог"
         }
     ]

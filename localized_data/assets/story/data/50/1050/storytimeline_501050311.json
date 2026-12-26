@@ -6,7 +6,7 @@
             "name": "Комментатор"
         },
         {
-            "text": "Yes! My calculations were right!",
+            "text": "Да! Мои расчёты верны!",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -18,27 +18,27 @@
             "name": "Fan A"
         },
         {
-            "text": "She must have trained a lot. There's no\ndoubt\nshe's the strongest BNW member!",
+            "text": "Наверняка много тренировалась.<n> Она точно\nсильнейшая в BNW!",
             "name": "Fan B"
         },
         {
-            "text": "Nooooo! I looooost!",
+            "text": "Не-е-ет! Я проигра-а-ала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But that was an amazing race... I have no\nregrets!",
+            "text": "Но забег был потрясающий... Ни о чём не<n> жалею!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hayahide! I'm gonna get even stronger\nuntil our\nnext race! We <i>have</i> to race\nagain!",
+            "text": "Хаяхиде! К следующему разу<n> стану ещё сильнее!\n<i>Обязательно</i> снова<n> побегаем!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ticket... Yes, absolutely!",
+            "text": "Тикет... Да, непременно!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We must run together once more—all\nthree of us.",
+            "text": "Нам нужно снова бежать вместе.<n> Всем троим.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -49,37 +49,38 @@
             ]
         },
         {
-            "text": "I'm sure you can see... that I'm not okay.",
+            "text": "Сам... видишь... что не в порядке.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Haha... I'm pathetic.",
+            "text": "Ха-ха... Какая же я жалкая.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I help her stand once she manages to\nstagger up,\nand we make it back to the\nwaiting room."
+            "text": "Она с трудом поднимается. Я помогаю<n> ей\nустоять, и мы добираемся до комнаты<n> ожидания.",
+            "name": "Монолог"
         },
         {
-            "text": "Sorry for... you know, ruining everything.",
+            "text": "Прости... Ну, что всё испортила.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "You didn't ruin anything!"
             ]
         },
         {
-            "text": "Come on. You and I both know I did.",
+            "text": "Да брось. Мы оба знаем, что испортила.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "When I saw how Hayahide and Ticket\nwere\ngetting stronger and stronger, I\npanicked and got\nreckless and messed\nup all your plans.",
+            "text": "Увидела, как Хаяхиде и Тикет<n> всё сильнее,\nзапаниковала,<n> наделала глупостей и сорвала<n> все\nтвои планы.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "And look at what happened.",
+            "text": "И вот к чему пришли.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "No wonder everyone looks down on me.\nI'm just a\ntiny weakling...",
+            "text": "Неудивительно, что все смотрят на меня<n>\nсвысока. Просто мелкая слабачка...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "No one thinks that!"
@@ -90,52 +91,52 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Okay? I know the others at school\nbelieve in me\nand there are people\ncheering for me.",
+            "text": "Ясно? Знаю, что в академии<n> в меня верят. И что\nза<n> меня болеют.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "They've always believed in me—in what I\ncan do.",
+            "text": "Они всегда верили в меня. В то, что<n> я могу.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I've always known that!",
+            "text": "Я всегда это знала!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
-            "text": "I get it... That's not what I mean though...\nIt's me.",
+            "text": "Понимаю... Но я не об этом... Дело во<n> мне.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "The one who doesn't believe in me, who\ncalls me\nshort, spineless, and messed\nup—who thinks I'm\ncompletely\nworthless...",
+            "text": "Та, кто в меня не верит, называет<n> мелкой,\nбезвольной и ненормальной,<n> считает совсем<n>\nникчёмной...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "It's always been me!",
+            "text": "Это всегда была я сама!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Taishin..."
             ]
         },
         {
-            "text": "...This was all pointless.",
+            "text": "...Всё было бессмысленно.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm the one who doesn't believe in\nmyself. So\nrunning to show other people\nthat there's more to\nme than what they\nsee... It was all for nothing!",
+            "text": "Я сама в себя не верю.<n> Значит, бегать, чтобы\nпоказать<n> другим, что я не такая, какой<n>\nкажусь... Всё было зря!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "That's not—"
             ]
         },
         {
-            "text": "Look, I'm sorry. I'm just tired.",
+            "text": "Слушай, прости. Я просто устала.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I need a break from training... and from\nracing.",
+            "text": "Мне нужен перерыв. От тренировок... и от<n>\nзабегов.",
             "name": "Нарита Таисин"
         }
     ]

@@ -2,12 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Now we're moving along in our Career\n\npreparations.",
+            "text": "Мы уверенно продвигаемся в нашей<n>\nподготовке к Карьере.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Let's head over to the Three Goddesses\n\nstatue for a moment.",
-            "name": "Тазуна Хаякава"
+            "text": "Давайте ненадолго заглянем к статуе<n>\nТрех Богинь.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "статуе Трех Богинь"
+            ]
         }
     ]
 }

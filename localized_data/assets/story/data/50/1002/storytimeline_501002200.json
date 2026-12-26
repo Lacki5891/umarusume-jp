@@ -2,22 +2,25 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's finally time. We're moments from\nSilence\nSuzuka's debut race.",
-            "name": "Монолог"
+            "text": "Настал решающий момент. Считанные<n> минуты\nотделяют нас от дебютного забега<n> Сайленс\nСузуки.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "дебютного"
+            ]
         },
         {
-            "text": "<i>Inhale... exhale...</i>",
+            "text": "<i>Вдох... выдох...</i>",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Are you nervous?"
             ]
         },
         {
-            "text": "No. I'm really excited.",
+            "text": "Нет. Я в предвкушении.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "For this race, and for what comes after.",
+            "text": "И этого забега, и всего того, что<n>будет после.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Me too."
@@ -28,7 +31,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe. Well, I guess it's time.",
+            "text": "Хе-хе. Что ж, кажется, пора.",
             "name": "Сайленс Судзука"
         }
     ]

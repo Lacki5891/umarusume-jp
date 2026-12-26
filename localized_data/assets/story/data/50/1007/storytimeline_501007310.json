@@ -2,31 +2,31 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I beat you, you beat me not! I beat you,\nyou beat\nme not!",
+            "text": "Я тебя уделала, а ты меня нет! Я<n>тебя\nуделала, а ты меня нет!",
             "name": "Голд Шип"
         },
         {
-            "text": "I BEAT YOU! Hah! How do ya like that? I\nwon!",
+            "text": "Я ТЕБЯ УДЕЛАЛА! Ха! Ну как тебе<n>такое? Я\nпобедила!",
             "name": "Голд Шип"
         },
         {
-            "text": "I can't believe I lost to a weirdo like you!\nUghhh,\nthis <i>sucks.</i>",
+            "text": "Поверить не могу, что продула<n>такой чудилке,\nкак ты! Тьфу, это<n><i>отстой.</i>",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Oh? You mad, bro? Wanna go again?\n'Cause I'm\ndown.",
+            "text": "Опа? Бомбит, подруга? Хочешь ещё<n>разок? Я\nтолько за!",
             "name": "Голд Шип"
         },
         {
-            "text": "You are literally the worst! This is <i>not</i>\nover!",
+            "text": "Ты просто невыносима! Это ещё<n><i>не</i> конец!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Next time, I'm gonna take you on in one\nof those\nbig races, and you're gonna be\ntoast.",
+            "text": "В следующий раз я брошу тебе вызов<n>в каком-\nнибудь крупном забеге, и тебе<n>крышка!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Oho! One of the big 'uns, huh? Sure,\nyou're on!",
+            "text": "О-хо! В крупном, говоришь? Да без<n>б, я в деле!",
             "name": "Голд Шип"
         },
         {
@@ -34,34 +34,34 @@
             "name": "Монолог"
         },
         {
-            "text": "And before I forget, here.",
+            "text": "И пока я не забыла, на.",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Huh? What's this?",
+            "text": "А? Это ещё что?",
             "name": "Голд Шип"
         },
         {
-            "text": "Like I know. Someone just told me to\ngive it to\nyou. Later.",
+            "text": "Без понятия. Мне просто велели<n>передать это\nтебе. Бывай.",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Well then, let's have a look-see.",
+            "text": "Ну-ка, давай поглядим, что тут у<n>нас.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Is that another clue?"
             ]
         },
         {
-            "text": "Yeah. This one says \"QUA.\"",
+            "text": "Ага. Тут написано «QUA».",
             "name": "Голд Шип"
         },
         {
-            "text": "The paper Flash gave me had \"UM,\" and\nnow I've\ngot \"QUA.\" It's all clear now...",
+            "text": "На бумажке от Флэш было «UM», а<n>теперь у меня\nесть «QUA». Теперь-то мне<n>всё ясно...",
             "name": "Голд Шип"
         },
         {
-            "text": "Clear that I've got no clue what this\nmeans, that\nis!",
+            "text": "Ясно, что я ни черта не врубаюсь,<n>что это\nзначит!",
             "name": "Голд Шип"
         },
         {
@@ -69,14 +69,14 @@
             "name": "Монолог"
         },
         {
-            "text": "It must mean someone is orchestrating\nthis and\ngiving them the information.",
+            "text": "Значит, за всем этим кто-то стоит<n>и снабжает\nих сведениями.",
             "name": "Монолог",
             "choice_data_list": [
                 "(But who could it be?)"
             ]
         },
         {
-            "text": "Who's the mastermind behind this\n\"Eden\" Gold\nShip is pursuing, and what\nis their agenda? I can't\nhelp but be\nintrigued.",
+            "text": "Кто же этот тайный кукловод,<n>стоящий за\nпоисками «Эдема», и какие<n>цели он преследует? Я не\nмогу не<n>задаваться этим вопросом.",
             "name": "Монолог"
         },
         {
@@ -84,7 +84,7 @@
             "name": "Наблюдатель A"
         },
         {
-            "text": "I was on the edge of my seat, worried\nyou might\nstumble! But you did it again!",
+            "text": "Я как на иголках сидел, боялся,\nты<n>оступишься! Но ты снова сделала это!",
             "name": "Spectator B"
         },
         {
@@ -92,14 +92,14 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Hold on... Again? What did I do again?",
+            "text": "Погодь... Снова? А что я такого<n>сделала снова?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "You won the Takarazuka Kinen last year too,\nremember?"
             ]
         },
         {
-            "text": "Huh? Seriously? Wow, I'm actually really\n\nawesome.",
+            "text": "А? Серьёзно? Вау, а я и впрямь<n>нереально\nкрута.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Really, really awesome.",
@@ -107,27 +107,27 @@
             ]
         },
         {
-            "text": "C'mon now. If you're gonna celebrate\nme,\ncelebrate me like you <i>mean</i> it.",
+            "text": "Да ладно тебе. Если уж восхваляешь<n>меня,\nделай это от <i>всей</i> души.",
             "name": "Голд Шип"
         },
         {
-            "text": "Bwahaha! Etched into history, huh?!",
+            "text": "Пойду возьму красно-белых булочек<n>с фасолью.\nТебе могу отдать тесто.",
             "name": "Голд Шип"
         },
         {
-            "text": "What a monumental achievement!\nHahaha!",
+            "text": "Гва-ха-ха! Вошла в историю,<n>говоришь?!",
             "name": "Голд Шип"
         },
         {
-            "text": "It's official! I flourish when showered with\n\ncompliments!",
+            "text": "Какое монументальное свершение! Ха-<n>ха-ха!",
             "name": "Голд Шип"
         },
         {
-            "text": "But you know, when you say it that way,\nit really\nsets my soul on fire!",
+            "text": "Это официально! От потока<n>комплиментов я\nпрямо-таки расцветаю!",
             "name": "Голд Шип"
         },
         {
-            "text": "I'll come back burning even hotter next\nyear!\nFrom the second the race\nstarts—no, even better,\nthe second I\nwalk through the gate, I'll unleash my\n\nblazing intensity!",
+            "text": "Так что и впредь не скупись на<n>похвалу, ясно\nтебе?",
             "name": "Голд Шип"
         },
         {
@@ -135,19 +135,19 @@
             "name": "Монолог"
         },
         {
-            "text": "BURN BABY, BUUURN!",
+            "text": "В следующем году я вернусь и буду<n>пылать ещё\nжарче! С первой секунды<n>старта забега — нет, даже\nлучше: с той<n>секунды, как я зайду в стартовые\nбоксы,<n>я высвобожу свою пылающую мощь!",
             "name": "Голд Шип"
         },
         {
-            "text": "I have a feeling she might do something\nrash...",
+            "text": "Голд Шип уже на старшем году.<n>Никакого\n«следующего года» в её<n>дебютной серии нет. Да и к\nто―",
             "name": "Монолог"
         },
         {
-            "text": "Make sure you really heap 'em on in the\nfuture\ntoo, okay?",
+            "text": "ГОРИ, ДЕТКА, ГОРИ-И-И!",
             "name": "Голд Шип"
         },
         {
-            "text": "I'm gonna pick up some red and white\nbean buns.\nYou can have the doughy\npart.",
+            "text": "У меня такое чувство, что она<n>может натворить\nглупостей...",
             "name": "Голд Шип"
         }
     ]

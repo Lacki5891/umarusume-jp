@@ -6,15 +6,15 @@
             "name": "Монолог"
         },
         {
-            "text": "I see just a flicker of hesitation in Grass\nWonder's\neyes, and then she's back to\nacting her prim,\npracticed self.",
+            "text": "Я замечаю лишь мимолётную тень<n>сомнения в\nглазах Грасс Вандер, а затем<n>она снова\nвозвращается к своему<n>привычному, сдержанному\nповедению.",
             "name": "Монолог"
         },
         {
-            "text": "Well, now that all the preparations are\ncomplete,\nit's about time.",
+            "text": "Что ж, раз все приготовления<n>завершены,\nдумаю, пора.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I glance at her feet and notice she has\nher\ntraining shoes on.",
+            "text": "Я смотрю на её ноги и замечаю, что<n>на ней всё\nещё тренировочная обувь.",
             "name": "Монолог",
             "choice_data_list": [
                 "Shouldn't you change into your racing cleats?"
@@ -25,7 +25,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "M-my apologies. I'll put them on right\naway.",
+            "text": "П-прошу прощения. Я сейчас же<n>переобуюсь.",
             "name": "Грасс Вандер"
         },
         {
@@ -33,7 +33,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Even so, the crowd roars—for the gates\nmust\nopen, and the Arima Kinen must go\non.",
+            "text": "Но несмотря ни на что, толпа ревёт<n> — ибо\nстартовые ворота должны<n> открыться, и Arima\nKinen должен<n> продолжаться.",
             "name": "Монолог"
         },
         {
@@ -41,35 +41,35 @@
             "name": "Сэйун Скай"
         },
         {
-            "text": "Hello there, Sei. How are you feeling?",
+            "text": "Привет, Сэй. Как себя чувствуешь?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Decent, I guess? Same old, same old.",
+            "text": "Неплохо, наверное? Всё по-старому.",
             "name": "Сэйун Скай"
         },
         {
-            "text": "Hehe. So you're in peak condition, then.",
+            "text": "Хе-хе. Значит, ты в идеальной<n>форме.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'll keep my guard up.",
+            "text": "Я буду начеку.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "...? Hey, Grass? Um...",
+            "text": "...? Эй, Грасс? Эм...",
             "name": "Сэйун Скай"
         },
         {
-            "text": "What is it?",
+            "text": "Что такое?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "...Nah, forget it.",
+            "text": "...Не бери в голову.",
             "name": "Сэйун Скай"
         },
         {
-            "text": "See you on the track.",
+            "text": "Увидимся на дорожке.",
             "name": "Сэйун Скай"
         },
         {
@@ -77,7 +77,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I should be off as well.",
+            "text": "Мне тоже пора.",
             "name": "Грасс Вандер"
         }
     ]

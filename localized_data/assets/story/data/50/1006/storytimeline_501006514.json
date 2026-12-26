@@ -3,153 +3,153 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "On our way back from training, Oguri Cap and I \nspot Tamamo Cross consoling a crying child."
+            "text": "Возвращаясь с тренировки, мы с<n> Огури Кап\nзамечаем Тамамо Кросс,<n> утешающую плачущего\nребёнка."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Leave this to me! No matter how many doggies \nare missin', I'll find 'em in a flash!"
+            "text": "Предоставь это мне! Сколько бы<n>собачек ни\nпропало, я мигом всех отыщу!"
         },
         {
             "name": "Oguri Cap",
-            "text": "...What's going on?"
+            "text": "...Что здесь происходит?"
         },
         {
             "name": "Monologue",
-            "text": "The child tells Oguri Cap about how Tamamo \nCross has gone in search of his missing dog that \nran off into the forest."
+            "text": "Ребёнок рассказывает Огури Кап,<n>что Тамамо\nКросс отправилась искать его<n>пропавшую собаку,\nубежавшую в лес."
         },
         {
             "name": "Oguri Cap",
-            "text": "...It's almost dark. And dark forests can be \ndangerous. I'll go and help.",
+            "text": "...Уже скоро стемнеет. А тёмный<n>лес может\nбыть опасен. Я пойду помогу.",
             "choice_data_list": [
                 "I'll come with you."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "That would be great. Come on, let's hurry."
+            "text": "Было бы здорово. Пойдём, нужно<n>поторопиться."
         },
         {
             "name": "Oguri Cap",
-            "text": "I found some footprints. Fresh ones. They're \nprobably Tama's, so let's follow them.",
+            "text": "Я нашла следы. Совсем свежие.<n>Наверное, это\nследы Тамы, пойдём по ним.",
             "choice_data_list": [
                 "We need to mark where we've been."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "There's no need. The trees can guide us back."
+            "text": "В этом нет нужды. Деревья укажут<n>нам дорогу\nназад."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap marches on without hesitation. I \nanxiously follow, making sure not to get \nseparated. And then..."
+            "text": "Огури Кап шагает вперёд без<n> малейших\nколебаний. Я с тревогой следую<n> за ней,\nстараясь не отставать. И тут..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Drat... I found the pup, but I got no clue where \nthe heck I am now. At this rate, the search party's \ngonna come lookin' for me too."
+            "text": "Вот незадача... Щенка-то я нашла,<n> но ума не\nприложу, где сама очутилась.<n> Так ведь и меня\nсаму скоро искать<n> придётся."
         },
         {
             "name": "Tamamo Cross",
-            "text": "And anyone that hears 'em yelling, \"Here, puppy! \nHere, Tama!\" is gonna assume I'm a cat!"
+            "text": "А если кто услышит, как зовут:<n>«Сюда, пёсик!\nСюда, Тама!», решит ещё,<n>что я кошка!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "They'll be tellin' me to meow, but I'm an \nUmamusume, not a cat!"
+            "text": "Будут звать меня мяукать, но я же<n>Ума, а не\nкошка!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Sounds like you're having fun."
+            "text": "Похоже, тебе весело."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Whoa! O-Oguri? You two can't just sneak up on \npeople like dat! Say somethin' first!"
+            "text": "Ой! О-Огури?! Нельзя же вот так<n>подкрадываться\nсо спины! Подали бы<n>голос сначала!"
         },
         {
             "name": "Monologue",
-            "text": "The dog is sitting by Tamamo Cross's feet. We \nexplain that we heard about the situation and \ncame to help."
+            "text": "Щенок сидит у ног Тамамо Кросс. Мы<n>объясняем,\nчто узнали обо всём и пришли<n>на помощь."
         },
         {
             "name": "Tamamo Cross",
-            "text": "So now we're all lost, huh? That's my bad.",
+            "text": "Значит, теперь мы все заблудились?<n>Виновата,\nмоя оплошность.",
             "choice_data_list": [
                 "Actually, Oguri Cap knows the way..."
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "That don't sound promisin'. Oguri gets lost all the \ntime just around town. Heck, even at the \nacademy!"
+            "text": "Звучит не особо обнадёживающе.<n> Огури постоянно\nтеряется в городе. Да<n> что там в городе, даже\nна территории<n> академии!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ah well. I needa figure this out for myself. This \npup's super friendly, but it's not like he can lead \nthe way back."
+            "text": "Эх, ладно. Придётся выкручиваться<n> самой. Этот\nпёсик хоть и ласковый, но<n> дорогу обратно\nуказать не сможет."
         },
         {
             "name": "Oguri Cap",
-            "text": "I've got it. This way!"
+            "text": "Я вспомнила. Нам сюда!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "You gotta be kiddin' me! With you leadin' the \nway, we're gonna end up even <i>more</i> lost!"
+            "text": "Ты шутишь, что ли?! Если ты<n>поведёшь, мы\nзаблудимся ещё<n><i>сильнее</i>!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Judging by the trees, the shrubbery, and the way \nthe soil feels underfoot, this is definitely the path \nwe took earlier. Follow me."
+            "text": "Судя по деревьям, кустам и тому,<n> как почва\nпружинит под ногами, мы точно<n> шли по этой\nтропе. Идите за мной."
         },
         {
             "name": "Oguri Cap",
-            "text": "It's too dark to see our footprints, but... I \nrecognize this tree trunk from earlier. Next, we \nhave to turn this way."
+            "text": "Следов в темноте уже не<n> разглядеть, но... этот\nствол дерева я<n> запомнила. Теперь поворачиваем\nсюда."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Huh?! Look at you, bein' all reliable and stuff! \nRight, Trainer?",
+            "text": "Ха?! А ты, оказывается, бываешь<n>такой\nнадёжной! Скажи ведь, Тренер?",
             "choice_data_list": [
                 "She really is!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "R-really? Thank you."
+            "text": "П-правда? Спасибо."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Yeah. It's fine, I can handle this. I'll show you \nthe way."
+            "text": "...Да. Всё хорошо, я справлюсь. Я<n>покажу вам\nдорогу."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap seems extremely confident, so we \ndecide to follow her."
+            "text": "Огури Кап держится очень уверенно,<n>поэтому мы\nрешаем следовать за ней."
         },
         {
             "name": "Monologue",
-            "text": "To my surprise, we find ourselves back at the \nforest entrance."
+            "text": "К моему удивлению, мы благополучно<n>выходим к\nопушке леса."
         },
         {
             "name": "Tamamo Cross",
-            "text": "We made it! I gotta say, I'm impressed, Oguri!",
+            "text": "Выбрались! Должна признать, я<n>поражена, Огури!",
             "choice_data_list": [
                 "Amazing! Thank you so much!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "The trees and plants are different shapes... \ndepending on where you are. And the ground \nfeels different too. Far easier to navigate than a \ntown."
+            "text": "У деревьев и растений разная<n> форма... в\nзависимости от того, где<n> находишься. И земля\nощущается иначе.<n> Здесь ориентироваться куда\nпроще, чем в<n> городе."
         },
         {
             "name": "Tamamo Cross",
-            "text": "You're our hero, Oguri! You're really somethin' \nwhen ya put your mind to it."
+            "text": "Ты наш герой, Огури! Когда<n>берёшься за дело,\nты просто невероятна."
         },
         {
             "name": "Oguri Cap",
-            "text": "...It really wasn't anything special."
+            "text": "...Ничего особенного я не сделала."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ya don't gotta be so modest! You were a total \nlifesaver! Thanks a bunch!",
+            "text": "Не скромничай! Ты нас буквально<n>спасла!\nСпасибо огромное!",
             "choice_data_list": [
                 "Great work, Oguri Cap!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Did I really help everyone out? ...That's a first, I \nthink.",
+            "text": "Я правда помогла всем? ...Кажется,<n>такое со\nмной впервые.",
             "choice_data_list": [
                 "You always help me out.",
                 "I'll be counting on you from here on out."
@@ -157,55 +157,55 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Do you really mean that? And here I thought it \nwas me who always needed help..."
+            "text": "Ты говоришь искренне? А я-то<n>думала, что это\nмне вечно нужна чья-то<n>помощь..."
         },
         {
             "name": "Oguri Cap",
-            "text": "But that's nice to hear from you. It's good \nknowing that I've returned the favor."
+            "text": "Но услышать такое от тебя очень<n>приятно. Рада\nзнать, что смогла<n>отплатить добром."
         },
         {
             "name": "Oguri Cap",
-            "text": "Hm... I really do wanna give back to everyone \nwho's supported me, so let me know if there's \never anything I can do!"
+            "text": "Хм... Мне правда хочется<n>отблагодарить всех,\nкто поддерживал<n>меня, так что скажи мне, если я\nсмогу<n>чем-то помочь!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Counting on... me?"
+            "text": "Полагаться... на меня?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Maybe I'm more dependable than I realized... I \nalways thought racing was the only way I could \nmake people happy."
+            "text": "Может, я надёжнее, чем думала...<n>Мне всегда\nказалось, что только победы<n>в забегах способны\nрадовать людей."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Well, in that case, feel free to ask me for help \nat any time."
+            "text": "...Что ж, в таком случае смело<n>обращайся ко\nмне за помощью в любое<n>время."
         },
         {
             "name": "Tamamo Cross",
-            "text": "You betcha! I look forward to it."
+            "text": "Ещё бы! Буду иметь в виду."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Anyhoo, let's get this pup back home! His house is \nnear the station, so from here..."
+            "text": "Ладно, давайте вернём щенка домой!<n>Хозяева\nживут возле станции, так что<n>отсюда..."
         },
         {
             "name": "Oguri Cap",
-            "text": "It's this way."
+            "text": "Нам сюда."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hey, where d'ya think you're goin'? That's the \nwrong way!"
+            "text": "Эй, ты куда собралась? Это<n>совершенно не в ту\nсторону!"
         },
         {
             "name": "Oguri Cap",
-            "text": "O-oh. I guess it's this way, then."
+            "text": "А-ах. Тогда, наверное, сюда."
         },
         {
             "name": "Tamamo Cross",
-            "text": "That's the total opposite direction! How come ya \ncan find your way out of a forest, but can't find \nyour way down the street?!"
+            "text": "Это же прямо в противоположную<n> сторону! Почему\nты запросто находишь<n> выход из глухой чащи, но\nне можешь<n> сориентироваться на обычной улице?!"
         },
         {
             "name": "Monologue",
-            "text": "In the end, the dog is safely returned home—with \nTamamo Cross leading the way."
+            "text": "В конце концов собаку благополучно<n>возвращают\nдомой — под чутким<n>руководством Тамамо Кросс."
         }
     ],
     "title": "Oguri the Forest Guide?"

@@ -2,14 +2,17 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The Satsuki Sho is over, and the\nJapanese Derby\nis fast approaching\nwhen...",
+            "text": "Сацуки Сё позади. Японское<n> дерби стремительно<n>\nприближается...",
             "name": "Монолог"
         },
         {
-            "text": "What is this? A \"BNW Special Feature\"?\nWhat\ndoes BNW mean?",
+            "text": "Это что? «Спецвыпуск о BNW»?<n> Что такое BNW?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Isn't it self-explanatory?"
+            ],
+            "color_text_info_list": [
+                "BNW"
             ]
         },
         {
@@ -17,7 +20,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Pfft. Talk about unimaginative.",
+            "text": "Пф-ф. Ну и фантазия.",
             "name": "Нарита Таисин"
         },
         {
@@ -36,7 +39,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Can we end the meeting now? Cool, I'm\ngonna\nget going.",
+            "text": "На этом встречу закончим? Отлично,<n> я пошла.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "See you, Taishi—"
@@ -51,15 +54,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "You again! Learn to dial down that\ndefeaning\nvoice of yours!",
+            "text": "Опять ты! Научись уже говорить<n> потише,\nоглушишь же!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Sorry! But I really...",
+            "text": "Прости! Но я очень...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Reeeaaally</i> wanna have a scrimmage with\nyou!",
+            "text": "<i>О-о-очень</i> хочу устроить с тобой тренировочный<n>\nзабег!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -75,7 +78,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Stop worrying so much. It's just a\nscrimmage. I've\ngot enough energy left\nfor one more.",
+            "text": "Хватит так переживать. Просто<n> тренировочный\nзабег. На ещё один<n> сил хватит.",
             "name": "Нарита Таисин"
         },
         {
@@ -86,19 +89,19 @@
             ]
         },
         {
-            "text": "Ticket might be the biggest dum-dum in\nthe\nworld...",
+            "text": "Тикет, может, и самая большая дурёха<n> на\nсвете...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But the way she puts her heart and soul\ninto the\nDerby is the real deal.",
+            "text": "Но в дерби она и правда<n> вкладывает всю душу.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Don't you think it'd be worthwhile to see\nwhat she\ncan do?",
+            "text": "Разве не полезно посмотреть, на что<n> она\nспособна?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Taishin! I'm ready—let's gooo!",
+            "text": "Тайшин! Я готова! Давай начнём!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -106,7 +109,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'll be back.",
+            "text": "Я скоро вернусь.",
             "name": "Нарита Таисин"
         },
         {
@@ -122,7 +125,7 @@
             "name": "Монолог"
         },
         {
-            "text": "She seems to be on the offensive as she\nraces\ndown the track.",
+            "text": "Она явно настроена<n> атаковать.",
             "name": "Монолог"
         },
         {
@@ -134,7 +137,7 @@
             "name": "Монолог"
         },
         {
-            "text": "You're not gonna get the better of me!",
+            "text": "Не позволю себя обойти!",
             "name": "Нарита Таисин"
         },
         {
@@ -150,11 +153,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Derby! Derby, Derby, <i>Deeerrrbyyy!</i>",
+            "text": "Дерби! Дерби, дерби, <i>де-е-ерби!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I won't let you take the Derby crown\naway from\nmeee!",
+            "text": "Не дам тебе забрать у меня корону<n> де-е-ерби!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -162,7 +165,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "The dust clears...",
+            "text": "Пыль оседает...",
             "name": "Монолог"
         },
         {
@@ -170,23 +173,23 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Huff... puff... huff...</i>",
+            "text": "<i>Ха... фух... ха...</i>",
             "name": "The Two"
         },
         {
-            "text": "<i>Wheeze... Huff...</i> Phew! Thank you,\nTaishiiin!",
+            "text": "<i>Ха-ах... Фух...</i> Уф! Спасибо,<n> Тайши-и-ин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Sigh.</i> Who thanks their opponent after\nroyally\nthrashing them? Way to tick me\noff.",
+            "text": "<i>Эх.</i> Кто благодарит соперницу после<n> того, как\nеё уделал? Вот умеешь ты<n> взбесить.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Yeah... I managed to win today, but you\nknow\nwhat?!",
+            "text": "Ага... Сегодня я смогла выиграть. Но<n> знаешь\nчто?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I was only able to do it because I saw\nyou race at\nthe Satsuki Sho.",
+            "text": "Только потому, что видела твой<n> забег на Сацуки\nСё.",
             "name": "Уиннинг Тикит"
         },
         {
@@ -194,27 +197,27 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "You really are amazing, Taishin! You're\n\nsuper-duper strong! But that's why I\ngotta get\nstrong too!",
+            "text": "Ты правда потрясающая, Тайшин!<n> Очень-преочень\nсильная! Поэтому и мне<n> нужно стать сильнее!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I need to become strong enough to beat\nyou if I\nwanna fulfill my dream and\nbecome a Derby\nchampion!",
+            "text": "Чтобы осуществить мечту и стать чемпионкой<n>\nдерби, нужно стать достаточно сильной,<n> чтобы\nпобедить тебя!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "When I train, all I think about is beating\n\nyou—about winning no matter what!",
+            "text": "На тренировках думаю только о том, как тебя\nобогнать.<n> Как выиграть во что бы то ни стало!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hmph. Then you must be happy with\nyour win\ntoday.",
+            "text": "Хм. Тогда сегодняшней победе ты<n> должна быть\nрада.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Not at <i>all!</i> This wasn't the real Derby,\nand I only\nbarely won.",
+            "text": "Ничуть <i>не</i> рада! Это не настоящее дерби.<n> И я\nедва выиграла.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Besides! You're totally gonna get even\nfaster by\nthe time the Derby comes\naround!",
+            "text": "К тому же! К дерби ты ведь<n> точно станешь ещё<n>\nбыстрее!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -222,46 +225,46 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Raaaaah! That's why I gotta, gotta, <i>gotta</i>\ntrain\nmore too!",
+            "text": "Ра-а-а! Поэтому мне тоже нужно, нужно, <i>нужно</i><n>\nбольше тренироваться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Later, Taishiiiiin!",
+            "text": "Пока, Тайши-и-ин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "How can she still run like that? Where\ndoes she\nkeep all that energy?",
+            "text": "Как она ещё бегает?<n> Откуда столько сил?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Hey, you were watching, right? You saw\nhow fast\nTicket was?",
+            "text": "Эй, ты же смотрел? Видел, какая<n> Тикет быстрая?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Good. I'll see you at tomorrow's meeting.",
+            "text": "Хорошо. Тогда увидимся завтра на встрече.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "We've gotta come up with a training\nregimen to\ndefeat her!",
+            "text": "Нужно придумать программу, с<n> которой я её\nодолею!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Right!"
             ]
         },
         {
-            "text": "To challenge and be challenged—they\npush each\nother further ahead. Having a\nrival who so\nearnestly pursues her dream\nis a great influence\non Taishin.",
+            "text": "Бросая вызов друг другу,<n> они движутся вперёд.\nСоперница,<n> так искренне идущая к мечте,<n> хорошо\nвлияет на Тайшин.",
             "name": "Монолог"
         },
         {
-            "text": "At least, that's what I thought.",
+            "text": "По крайней мере, мне так казалось.",
             "name": "Монолог"
         },
         {
-            "text": "Raaaaah! Deeerbyyyyy!",
+            "text": "Ра-а-а! Де-е-ерби-и-и!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Just a dream, huh...",
+            "text": "Просто мечта, значит...",
             "name": "Нарита Таисин"
         }
     ]

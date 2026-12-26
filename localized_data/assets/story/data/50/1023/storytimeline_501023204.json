@@ -2,30 +2,31 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Today presents a new opportunity to put\nmy\nwinning equation to the test.",
+            "text": "Сегодня новая возможность проверить<n> моё\nуравнение победы.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Imperfect though it may yet be, I <i>will</i>\ncomplete it\nand use it to beat every\nsingle opponent I face.",
+            "text": "Пусть оно ещё несовершенно, я <i>обязательно</i><n>\nзавершу его и одолею<n> любую соперницу.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "And even if the probability of winning is\na mere\none percent, I still intend to beat\nthem.",
+            "text": "И даже если шанс на победу — всего один<n>\nпроцент, я всё равно намерена<n> выиграть.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I take it you're on my side?",
+            "text": "Полагаю, вы на моей стороне?",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Of course!"
             ]
         },
         {
-            "text": "Good. I'll be off, then.",
+            "text": "Хорошо. Тогда я пошла.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "<i>Step, step, stЭпизод..</i>"
+            "text": "<i>Step, step, stЭпизод..</i>",
+            "name": "Монолог"
         },
         {
             "text": "Heh.",
@@ -36,7 +37,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Folks, it's time for the Kikuka Sho, the\nfinal race\nof the Classic Triple Crown!\nBiwa Hayahide has\nmade her way to the\npaddock now...",
+            "text": "Пришло время Кикка Сё — последнего<n> забега\nклассической Тройной<n> короны! В паддок выходит\nБива<n> Хаяхиде...",
             "name": "Комментатор"
         },
         {
@@ -44,11 +45,11 @@
             "name": "Commentator"
         },
         {
-            "text": "Hmph. You'd better believe I've been\ntraining\nhard. I'm here to win.",
+            "text": "Хм. Будьте уверены, я тренировалась<n> усердно. Я\nпришла побеждать.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "My winning equation is just what it\nsounds like—a\nformula for victory!",
+            "text": "Моё уравнение победы — именно то, чем<n> должно\nбыть. Формула, ведущая к победе!",
             "name": "Бива Хаяхидэ"
         }
     ]

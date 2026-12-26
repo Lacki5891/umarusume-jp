@@ -2,19 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Relying on her own strength,\nMatikanefukukitaru\nmakes her mark on\nthe Kokura Kinen.",
+            "text": "Полагаясь на собственные силы,<n>Матиканэфукукит\nару оставляет свой след<n>на Kokura Kinen.",
             "name": "Монолог"
         },
         {
-            "text": "As promised, she takes me to Fukuoka's\nother\n\"sacred\" spot—Hakata's street\nfood district.\nThere, she reveals there's a\ncertain race she hopes\nto run in.",
+            "text": "<size=34>Как и обещала, она отводит меня во<n> второе\n«священное» место Фукуоки —<n> квартал уличной еды\nв Хакате. Там она<n> признаётся, что есть один\nзабег, в<n> котором она надеется принять участие.</size>",
             "name": "Монолог"
         },
         {
-            "text": "Instead of letting her fortune slips do\nthe honors,\nMatikanefukukitaru chooses\nto aim for the Arima\nKinen.",
-            "name": "Монолог"
+            "text": "Вместо того чтобы доверить выбор<n>предсказаниям\n, Матиканэфукукитару<n>решает нацелиться на Arima\nKinen.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Arima Kinen"
+            ]
         },
         {
-            "text": "She stokes her passion, determined to\nearn her\nspot on her own merits, unlike\nwhat happened\nwith the Takarazuka\nKinen.",
+            "text": "Она разжигает свою страсть, полная<n>решимости\nзаслужить это место<n>собственными заслугами, в\nотличие от<n>того, как это произошло на\nTakarazuka<n>Kinen.",
             "name": "Монолог"
         }
     ]

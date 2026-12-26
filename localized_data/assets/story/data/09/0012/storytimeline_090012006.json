@@ -2,28 +2,28 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "name": "Sky's Classmate",
-            "text": "Hey, Sei-chan! Can't believe the <i>Droite</i> is tomorrow! \nI figured I'd go too. Good luck!"
+            "name": "Одноклассница Скай",
+            "text": "О, привет, Сэй! Droit уже завтра, да?<n>Я решила\nтоже пойти! Удачи!"
         },
         {
             "name": "Senior Умамусумэ",
-            "text": "Sky-san, I'm a little jealous that you get to duet with Fuji-san. \nI'm excited to see what kind of dance it'll be."
+            "text": "Скай, я слышала, ты выступаешь с<n>Фудзи. Так\nзавидую. Жду не дождусь<n>увидеть ваш танец."
         },
         {
             "name": "Сэйун Скай",
-            "text": "Wow, talk about pressure! \nMaybe I <i>should</i> run for it."
+            "text": "Ого, вот это давление. Может, мне<n>стоит сделать\nноги."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "So that everyone can start the year fresh and have fun… \nI want to do absolutely everything I can."
+            "text": "Все должны начать этот год весело... И<n>я сделаю\nвсё возможное, чтобы это<n>произошло."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Anyway, with you as my partner, I realized I could make \neveryone's smiles that much brighter."
+            "text": "Но не бери в голову. Я знала, что<n>вместе мы\nсможем подарить всем самые<n>широкие улыбки."
         },
         {
             "name": "Сэйун Скай",
-            "text": "I really don't care about this stuff. I'm okay with not living up \nto people's expectations, and whether they have a good time or \nnot isn't my problem. Much less if they're smiling."
+            "text": "(Это просто не в моём стиле. Мне<n>нравится\n<i>обманывать</i> ожидания, а<n>не веселить людей, и\nуж тем более не<n>заставлять их улыбаться...)"
         },
         {
             "name": "Сэйун Скай",
@@ -35,15 +35,15 @@
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Well, the honeymoon is almost over. \nUnfortunately, this will be our last lesson. \nToday, we'll refine the details, and prepare for the big day."
+            "text": "Ну что ж... наш медовый месяц подошёл<n>к концу. К\nсожалению, это будет наш<n>последний урок. Сегодня\nмы уладим все<n>детали и подготовимся к завтрашнему\nдню."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "We've gone along with the form I suggested initially, \nAnd everything's gone well until now. \nSky, is there anything you'd like to do?"
+            "text": "Мы неплохо справились с той связкой,<n>которую я\nпредложила изначально. Есть<n>что-нибудь, что ты\nхотела бы повторить,<n>пока не стало слишком поздно?"
         },
         {
             "name": "Сэйун Скай",
-            "text": "When you put it that way… Can we stop?"
+            "text": "Конечно, только одно. Мы можем всё<n>отменить?"
         },
         {
             "name": "Фудзи Кисэки",
@@ -51,11 +51,11 @@
         },
         {
             "name": "Сэйун Скай",
-            "text": "I just don't want to do it anymore, see."
+            "text": "Да так, знаешь, мне просто хочется всё<n>бросить."
         },
         {
             "name": "Сэйун Скай",
-            "text": "I don't like the idea of meeting people's expectations. \nDo you mind if I do it my way instead?"
+            "text": "Я правда не люблю оправдывать чужие<n>ожидания. Я\nбы лучше... исполнила<n>танец, в котором будет\nбольше<n><i>меня.</i>"
         },
         {
             "name": "Фудзи Кисэки",
@@ -63,19 +63,19 @@
         },
         {
             "name": "Сэйун Скай",
-            "text": "I might end up changing stuff based on my ideas, \nBut if you're fine with that… \nI'll return the question. Won't you be my date?"
+            "text": "Нам придётся начать всё с чистого<n>листа, если ты\nне против. Так что,<n>пойдёшь со мной на танцы?"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Of course, it's my pleasure. \nWe'll suprise and delight everyone with our dancing!"
+            "text": "Да! С удовольствием! Всем точно<n>понравится этот\nтанец-сюрприз!"
         },
         {
             "name": "Air Shakur",
-            "text": "So they're legit."
+            "text": "(...Они <i>и правда</i> танцуют.<n>Странно...)"
         },
         {
             "name": "Air Shakur",
-            "text": "But, they're dancing as a pair? \nHuh."
+            "text": "Это парный танец? ...Ого."
         },
         {
             "name": "Сэйун Скай",
@@ -83,35 +83,35 @@
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Yeah! That was <i>great!</i> It'll certainly surprise them too! I \nreally enjoy dancing like this."
+            "text": "Да! Это было фантастически! В этом<n><i>правда</i>\nкроется сюрприз!<n>Хе-хе, думаю, мне это\nможет очень<n>понравиться."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "The only problem is the music… The style we have \nnow is classical. But our dancing is more precise \nto the rhythm now, so it doesn't fit."
+            "text": "Осталась только песня. Обычно<n>используется\nклассика, но... она<n>слишком строгая для того\nтанца, что мы<n>сейчас исполнили."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "But on the other hand, if we go too far pop… \nIt won't match the atmosphere of the <i>Droite.</i>\nIt would be nice if we could find a middle ground."
+            "text": "Хотя что-то слишком попсовое совсем не<n>подойдёт\nдля Droit. Должна же быть<n>какая-то золотая\nсередина..."
         },
         {
             "name": "Air Shakur",
-            "text": "Maybe if I did some sampling, \nWith an undertone of classical… \nI'll have to keep the strings tight."
+            "text": "(Может, сэмплирование? Нужен<n>классический вайб...\nтак что им не<n>стоит отказываться от струнных.)"
         },
         {
             "name": "Air Shakur",
-            "text": "Wait, it'd go well with the track I'm making \nnow, actually. Calling it an instrumental might \nbe a little much, but if I arrange it…"
+            "text": "(Вообще-то трек, который я сейчас<n>делаю, мог бы\nподойти. Если только они<n>не попросят живой оркестр\nили что-то в<n>этом роде, нужно только немного\nего<n>подправить...)"
         },
         {
             "name": "Сэйун Скай",
-            "text": "Then, how about we forget the music?"
+            "text": "Знаешь, нам даже песня не нужна."
         },
         {
             "name": "Air Shakur",
-            "text": "How the hell could you?!"
+            "text": "Что значит вам не нужна песня?!"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Shakur! What's wrong, for you to be so agitated?"
+            "text": "Шакур! Ты в порядке? Не ожидала тебя<n>здесь\nувидеть."
         },
         {
             "name": "Air Shakur",
@@ -119,14 +119,15 @@
         },
         {
             "name": "Сэйун Скай",
-            "text": "Huh? Um, yeah. \nI guess…"
+            "text": "О, эм, да, в смысле..."
         },
         {
             "name": "Air Shakur",
-            "text": "I can tell you right now that's too hardcore. It's basically a \nrule. No sound and there's no rhythm to follow. If I can just \nsync this up real quick…"
+            "text": "Это уже <i>слишком</i>. Некоторые<n>правила\nсуществуют не просто так. Без<n>звука невозможно\nпоймать ритм. Если вы<n>ищете что-то подходящее под\nтот танец,<n>что вы исполнили..."
         },
         {
-            "text": "(～♪)"
+            "text": "(～♪)",
+            "name": "Монолог"
         },
         {
             "name": "Shakur",
@@ -134,7 +135,7 @@
         },
         {
             "name": "Air Shakur",
-            "text": "Try dancing, so I can fix the timing."
+            "text": "Попробуйте станцевать под это. А я всё<n>доработаю."
         },
         {
             "name": "Shakur",
@@ -142,15 +143,15 @@
         },
         {
             "name": "Air Shakur",
-            "text": "(This might actually…)"
+            "text": "(Да... Это то, что нужно.)"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "It worked! Really well, actually. \nDancing to that felt good. \nRight, Sky?"
+            "text": "Это так здорово! Под<n>это так приятно\nтанцевать. Верно, Скай?"
         },
         {
             "name": "Сэйун Скай",
-            "text": "Shakur-san, you write music? I had no clue. \nDon't tell me you upload it somewhere online…?"
+            "text": "Я и не знала, что ты пишешь музыку.\nТы<n>случайно... не выкладываешь ничего в<n>интернет?"
         },
         {
             "name": "Air Shakur",
@@ -158,54 +159,55 @@
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Now that Shakur is helping, we're a hundred times better off. \nThere isn't much time left, \nSo let's practice 'til we have it down!"
+            "text": "Помощь Шакур в этом деле просто<n>неоценима! Нельзя\nтерять ни минуты.<n>Давайте репетировать изо всех\nсил!"
         },
         {
-            "text": "The new direction for the dance, as well as your announcement…"
+            "text": "Вечер Ligne Droite...",
+            "name": "Монолог"
         },
         {
-            "name": "Member of Student Council",
-            "text": "…have resulted in many more students attending this year!"
+            "name": "Главный менеджер студсовета",
+            "text": "И вот, благодаря нововведениям и<n>дополнительным\nобъявлениям, у нас<n>больше посетителей, чем\nкогда-либо<n>прежде!"
         },
         {
             "name": "Симболи Рудольф",
-            "text": "I see. \nThank you for your report. \nI suppose it's time we get going as well."
+            "text": "Отлично... Спасибо за отчёт. Давайте<n>пройдём\nв зал."
         },
         {
             "name": "Student Host",
-            "text": "Everyone, may I have your attention! \nIt's almost time for the <i>Ligne Droite's</i> famous event… \nWithout further ado, the paired dance!"
+            "text": "Минуточку внимания, пожалуйста! Почти<n>пришло\nвремя для главного события<n>вечера — парного танца!"
         },
         {
             "name": "Student Host",
-            "text": "…That's what I'd normally say, \nBut the <i>Droite</i> will be a little different this year! \nLet me introduce the dancers participating in the exhibition."
+            "text": "Но перед этим кое-что ещё... В этом<n>году Droit\nбудет немного отличаться от<n>предыдущих!\nПредставляю вам пару,<n>которая исполнит\nспециальный<n>показательный танец!"
         },
         {
             "name": "Student Host",
             "text": "Our pair will be Фудзи Кисэки and Сэйун Скай!"
         },
         {
-            "name": "Sirius Symboli",
-            "text": "There must be some worth, for you to be involved. \nShow me what you've got."
+            "name": "Сириус Симболи",
+            "text": "Окупятся ли все твои усилия? Время<n>узнать."
         },
         {
-            "name": "Sirius Symboli",
+            "name": "Сириус Симболи",
             "text": "… Ah"
         },
         {
             "name": "Air Shakur",
-            "text": "Damn it, I shouldn't have bothered. \nI was stuck there while they wasted my time."
+            "text": "(Проклятье. И зачем я только<n>высунулась? Эти двое\nне давали мне<n>покоя до самого последнего момента!)"
         },
         {
             "name": "Air Shakur",
-            "text": "I finished off my ramen putting together an instrumental for you. \nDon't half-ass it, alright?"
+            "text": "Мне пришлось съесть тонну рамена,<n>чтобы\nзаполучить этот живой оркестр.<n>Надеюсь, оно того\nстоило."
         },
         {
             "name": "Сэйун Скай",
-            "text": "Then, shall we begin? What do you say, my date?"
+            "text": "Ну что... Готова идти, моя прекрасная<n>партнёрша?"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Let's make it fun."
+            "text": "Хе-хе, давай повеселимся!"
         }
     ]
 }

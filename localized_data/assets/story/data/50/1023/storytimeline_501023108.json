@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Today is the Spring Fan Fest, and plenty\nof\nactivities are being held for fans to\nenjoy.",
+            "text": "Сегодня весенний фестиваль болельщиков.<n> Для\nгостей подготовили множество<n> развлечений.",
             "name": "Монолог"
         },
         {
-            "text": "What's wrong, Ticket?",
+            "text": "Что случилось, Тикет?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Waaaaah! Help me, Hayahideee!",
+            "text": "Уа-а-а! Помоги, Хаяхиде-е-е!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "You seem to be in a bind..."
             ]
         },
         {
-            "text": "I am! I'm in a <i>huge</i> bind, and I need\nHayahide's\nhelp!",
+            "text": "Да! Я в <i>огромной</i> беде, и мне нужна<n> помощь\nХаяхиде!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -25,7 +25,7 @@
             "name": "Монолог"
         },
         {
-            "text": "It's time for the brain strain trivia game!\nMake\nsome noise, everyone! We're\nabout to find out\nwho will receive the\nTrivia Crown!",
+            "text": "Пора пораскинуть мозгами на нашей<n> викторине!\nПошумите, друзья!<n> Сейчас узнаем, кому\nдостанется корона<n> эрудита!",
             "name": "Inari One"
         },
         {
@@ -37,31 +37,31 @@
             "name": "Симболи Рудольф"
         },
         {
-            "text": "A-actually, yes...",
+            "text": "В-вообще-то да...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm so sorry. But we do sincerely\nappreciate an\nUmamusume of your\nstature joining the\nproceedings.",
+            "text": "Прошу прощения. Но мы искренне<n> благодарны, что\nумамусумэ твоего<n> уровня согласилась\nучаствовать.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "There were some issues with the\nequipment for\nthe event planned for this\ntime slot, so a trivia\nshow was created to\nfill the gap.",
+            "text": "Для запланированного на это<n> время мероприятия\nподвело оборудование.<n> Чтобы заполнить паузу,\nпридумали<n> викторину.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "I see... So that's why Ticket was so\ndesperate for\nmy help.",
+            "text": "Понятно... Поэтому Тикет так отчаянно<n> просила\nо помощи.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "It's just a little diversion until the\nequipment is\nrepaired. There's nothing\nto it, so let's take it\neasy and enjoy\nourselves, shall we?",
+            "text": "Это лишь небольшое развлечение, пока<n>\nоборудование чинят. Ничего<n> серьёзного.\nРасслабимся и получим<n> удовольствие, хорошо?",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "You've got this, Prez!",
+            "text": "Ты справишься, президент!",
             "name": "Токай Тэйо"
         },
         {
-            "text": "First question! How many courses have a\nturf\ntrack with a height difference of\nthree me—",
+            "text": "Первый вопрос! На скольких ипподромах<n> травяная\nтрасса имеет перепад высот<n> три ме...",
             "name": "Inari One"
         },
         {
@@ -69,63 +69,63 @@
             "name": "Монолог"
         },
         {
-            "text": "Five. The courses with a height\ndifference of three\nmeters or more are\nNakayama, Kyoto, Chukyo,\nKokura, and\nHakodate.",
+            "text": "На пяти. Перепад высот от трёх<n> метров имеют\nтрассы ипподромов<n> Накаяма, Киото, Тюкё, Кокура\nи<n> Хакодате.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "That's... correct! The question was, \"How\nmany\ncourses have a turf track with a\nheight difference\nof three meters or\nmore?\" And the answer is five!",
+            "text": "И это... верно! Вопрос был: «На<n> скольких\nипподромах травяная трасса<n> имеет перепад высот\nот трёх<n> метров?» Ответ — пять!",
             "name": "Inari One"
         },
         {
-            "text": "Wow! You're amazing!",
+            "text": "Ого! Ты потрясающая!",
             "name": "Токай Тэйо"
         },
         {
-            "text": "Hehe. Now, now, Teio. Audience\nmembers must\nremain in their seats.",
+            "text": "Хе-хе. Ну-ну, Тейо. Зрителям<n> следует\nоставаться на своих местах.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Yes, ma'am!",
+            "text": "Есть!",
             "name": "Токай Тэйо"
         },
         {
-            "text": "(Who's the one who said we should \"take\nthis\neasy\" again? She's obviously playing\nto win!)",
+            "text": "(И кто тут предлагал<n> «расслабиться»? Она явно\nиграет на<n> победу!)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Rudolf is incredible! Come on, Hayahide!\nYou can\ndo it!",
+            "text": "Рудольф невероятная! Давай, Хаяхиде!<n> Ты\nсможешь!",
             "name": "Fan"
         },
         {
-            "text": "(I can't back down now, though. I don't\nwant to\nlet my fans down.)",
+            "text": "(Но отступать нельзя. Не хочу разочаровать<n>\nсвоих болельщиков.)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hayahideee! You can do it! Look, I\nbrought some\nsupport!",
+            "text": "Хаяхиде-е-е! Давай! Смотри, я<n> привела\nподдержку!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I came like you asked and she saw me...\nSo can I\nleave now?",
+            "text": "Пришла, как ты просила, она меня увидела...<n>\nТеперь можно уйти?",
             "name": "Нарита Брайан"
         },
         {
-            "text": "(Brian?! What's she doing here?)",
+            "text": "(Брайан?! Что она тут делает?)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Aw, come on! She needs our support!\nLet's cheer\nfor her together! Ready,\nand...",
+            "text": "Ну же! Ей нужна наша поддержка!<n> Давай вместе!\nПриготовились<n> и...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You can do it, Hayahideee!",
+            "text": "Ты справишься, Хаяхиде-е-е!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What incredibly loud cheering... Oh, is\nthat Brian?",
+            "text": "Какое громкое скандирование... О,<n> это Брайан?",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Question number two! How long is the\nTo—",
+            "text": "Вопрос номер два! Какова длина<n> то...",
             "name": "Inari One"
         },
         {
@@ -133,11 +133,11 @@
             "name": "Монолог"
         },
         {
-            "text": "525.9 meters. If you're asking about the\nlength of\nthe track at Tokyo Racecourse,\nthat is.",
+            "text": "Пятьсот двадцать пять целых девять десятых<n>\nметра. Если речь о прямой токийского<n>\nипподрома.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Correct! The answer is indeed 525\nmeters!\nHayahide's not to be outdone\nwith that\nlightning-fast answer!",
+            "text": "Верно! Ответ — пятьсот двадцать<n> пять метров!\nХаяхиде тоже не<n> сдаётся и отвечает\nмолниеносно!",
             "name": "Inari One"
         },
         {
@@ -145,23 +145,23 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Sigh...</i> I can't believe you dragged me\ninto this,\nTicket.",
+            "text": "<i>Эх...</i> Не верится, что ты меня в это<n> втянула,\nТикет.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "The battle for the Trivia Crown rages on\nuntil,\nfinally, a winner is decided.",
+            "text": "Битва за корону эрудита продолжается, пока<n>\nнаконец не определяется победительница.",
             "name": "Монолог"
         },
         {
-            "text": "And the winner of the Trivia Crown is...\nPresident\nRudolf!",
+            "text": "И корона эрудита достаётся...<n> президенту\nРудольф!",
             "name": "Inari One"
         },
         {
-            "text": "Yaaay! I knew you'd win, Prez!",
+            "text": "Ура-а-а! Я знала, что ты победишь, президент!",
             "name": "Токай Тэйо"
         },
         {
-            "text": "Hehe, you're too much, Teio. Don't you\nneed to\nprepare for the next event?",
+            "text": "Хе-хе, захвалишь меня, Тейо. Тебе не нужно<n>\nготовиться к следующему мероприятию?",
             "name": "Симболи Рудольф"
         },
         {
@@ -172,7 +172,7 @@
             ]
         },
         {
-            "text": "Thank you... But if I'd only gotten one\nmore\nquestion right...",
+            "text": "Спасибо... Но если бы я ответила ещё хотя<n> бы\nна один вопрос...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -184,15 +184,15 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "<i>Sigh...</i> I can't believe you dragged me\ninto this,\nTicket.",
+            "text": "Бива Хаяхиде снова вздыхает. В<n> её лице досада\nи лёгкая<n> усталость.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "The battle for the Trivia Crown rages on\nuntil,\nfinally, a winner is decided.",
+            "text": "<i>Эх...</i> Не верится, что ты меня в это<n> втянула,\nТикет.",
             "name": "Монолог"
         },
         {
-            "text": "And the winner of the Trivia Crown is...\nBiwa\nHayahide!",
+            "text": "Битва за корону эрудита продолжается, пока<n>\nнаконец не определяется победительница.",
             "name": "Inari One"
         },
         {
@@ -203,15 +203,18 @@
             ]
         },
         {
-            "text": "Hehe! I couldn't have done it without\neveryone\nrooting for me.",
-            "name": "Бива Хаяхидэ"
+            "text": "У-у-у-у!",
+            "name": "Бива Хаяхидэ",
+            "choice_data_list": [
+                "Ты победила, Хаяхиде!"
+            ]
         },
         {
-            "text": "Hayahide, you <i>nailed</i> it! And thanks\nsooooo much\nfor agreeing to join!",
+            "text": "Хе-хе! Без вашей поддержки у меня<n> бы не\nполучилось.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Goodness... Just so you know, the next\ntime\nyou're in trouble, I won't agree to\nhelp before I\nsqueeze every last detail\nout of you!",
+            "text": "Хаяхиде, ты <i>великолепна!</i> И огромное<n>\nспаси-и-ибо, что согласилась!",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -219,7 +222,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Are you by yourself right now?",
+            "text": "И ещё, эм...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -231,11 +234,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "<i>But!</i> Brian was with me until just a little\nwhile ago!",
+            "text": "Хм, понятно...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I saw her kinda smile a little when you\nwon!",
+            "text": "<i>Но!</i> Брайан была со мной почти до самого<n> конца!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -243,7 +246,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hehe. That's nice to hear.",
+            "text": "...!",
             "name": "Бива Хаяхидэ"
         },
         {

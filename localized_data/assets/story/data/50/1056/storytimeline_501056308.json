@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Praise be! Grace has granted me fortune\nagain on\nthe chrysanthemum stage!",
+            "text": "Слава небесам! Благодать снова<n>даровала мне\nудачу на сцене хризантем!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Did you see how my lucky stride blew\nright past\nall the other runners? I didn't\neven recognize\nmyself!",
+            "text": "Ты видел, как мой удачливый шаг<n>пронёсся\nпрямо мимо всех остальных<n>участниц? Я даже саму\nсебя не узнала!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "All the luck I've gathered has set\nsomething\naflame within me... Just what\nis becoming of me?!",
+            "text": "Вся удача, которую я собрала,<n>разожгла во мне\nпламя... Что же со мной<n>происходит?!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Maybe you're possessed?"
             ]
         },
         {
-            "text": "Of course! There's no other explanation!\nI could\nnever run like that normally.",
+            "text": "Ну конечно! Другого объяснения<n>просто нет! Я\nбы никогда не смогла так<n>пробежать в нормальном\nсостоянии.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Then, today I must be the incarnation of\n\nhappiness! Just like a plump, happy\nBuddha!",
+            "text": "Тогда сегодня я, должно быть, само<n>воплощение\nсчастья! Прямо как пухлый,<n>счастливый Будда!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -29,41 +29,48 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Mwahahaha! This is the power of the\ngods! Luck\nwill take me to the highest\npeaks!",
+            "text": "Мва-ха-ха-ха! Вот она, сила богов!<n>Удача\nвознесёт меня на самые высокие<n>вершины!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "If we simply ride this cresting wave of\nfortune, our\nfuture will certainly be\nassured!",
+            "text": "Если мы просто оседлаем эту<n>набирающую силу\nволну удачи, наше<n>будущее определённо будет\nобеспечено!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Now then, Trainer, what shall our next\nchallenge\nbe?",
+            "text": "Итак, тренер, каким будет наш<n>следующий вызов?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Shall we let our momentum carry us\nforward,\nsmashing our way right through\nthe Japan Cup\nand the Arima Kinen?!",
+            "text": "Позволим ли мы нашей инерции нести<n>нас\nвперёд, прорываясь прямиком через<n>Japan Cup и\nArima Kinen?!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "I-I don't think that's in the cards just yet..."
+            ],
+            "color_text_info_list": [
+                "Japan Cup",
+                "Arima Kinen"
             ]
         },
         {
-            "text": "Oh? Now that I've been reborn, those\nraces are\npractically a walk in the park.",
+            "text": "О? Теперь, когда я переродилась,<n>эти забеги —\nпрактически лёгкая<n>прогулка.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "If not there, where do we go?",
+            "text": "Если не туда, то куда мы пойдём?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Let's shoot for next year's Kinko Sho!"
             ]
         },
         {
-            "text": "The Kinko Sho... Isn't that next spring?\nThat's\npretty far off...",
-            "name": "Матиканэфукукитару"
+            "text": "Kinko Sho... Разве он не следующей<n>весной?\nЭто довольно далеко...",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Kinko Sho"
+            ]
         },
         {
-            "text": "Very well! This year's accomplishments\nwill just\nhave to satisfy me for now!",
+            "text": "Очень хорошо! Пока что мне<n>придётся\nдовольствоваться достижениями<n>этого года!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -74,15 +81,15 @@
             ]
         },
         {
-            "text": "Eh? What do you mean? I've reached\n\nenlightenment. I'm doing much better\nthan simply\n\"okay.\"",
+            "text": "А? Что ты имеешь в виду? Я<n> достигла\nпросветления. У меня всё куда<n> лучше, чем\nпросто «в порядке».",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Anyway, I'm off for my interview. I\nwonder what I\nshould say... Maybe I'll\ntell them about meeting\nthe gods! ♪",
+            "text": "В любом случае, я побежала на<n> интервью.\nИнтересно, что мне следует<n> сказать... Может\nбыть, я расскажу им о<n> встрече с богами! ♪",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "She skips away with an\nuncharacteristically\nexaggerated spring\nin her step,",
+            "text": "Она ускакивает прочь с<n>нехарактерно\nпреувеличенной<n>пружинистостью в шаге.",
             "name": "Монолог"
         },
         {

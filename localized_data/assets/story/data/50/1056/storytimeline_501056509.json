@@ -2,34 +2,34 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I happen to hear a gloomy voice coming\nfrom the\nback of the school building as\nI'm walking by.",
+            "text": "Проходя мимо, я случайно слышу<n>мрачный голос,\nдоносящийся из-за<n>школьного здания.",
             "name": "Монолог"
         },
         {
-            "text": "I've... reached my limit.",
+            "text": "Я... достигла своего предела.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Wh-what do you mean?"
             ]
         },
         {
-            "text": "Hoho? Hehe... are you in need of\n\nMati-kan't-get-any-luck-itaru?!",
+            "text": "О-хо? Хе-хе... неужели тебе нужна<n>Матикан-без-\nудачи-итару?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "You heard that right... I've got a new\nname. My\nmotivation, my energy, my\nluck... it's all gone...",
-            "name": "Mati-kan't-get-any-luck-itaru(?)"
+            "text": "Всё верно... У меня новое имя. Моя<n>мотивация,\nмоя энергия, моя удача...<n>всё исчезло...",
+            "name": "Матикан-без-удачи-итару(?)"
         },
         {
-            "text": "The great Shiraoki did say, \"The more\nyou run,\nthe more possibilities will come\nupon you.\" But...\nall this running has only\nmade me all weak and\nfloppy.",
-            "name": "Mati-kan't-get-any-luck-itaru(?)"
+            "text": "Великая Шираоки действительно<n>говорила: «Чем\nбольше ты бежишь, тем<n>больше возможностей перед\nтобой<n>откроется». Но... весь этот бег\nсделал<n>меня совсем слабой и вялой.",
+            "name": "Матикан-без-удачи-итару(?)"
         },
         {
-            "text": "None of my spells or prayers are\nworking. I don't\nknow what to do\nanymore...",
-            "name": "Mati-kan't-get-any-luck-itaru(?)"
+            "text": "Ни одно из моих заклинаний или<n>молитв не\nработает. Я уже не знаю, что<n>делать...",
+            "name": "Матикан-без-удачи-итару(?)"
         },
         {
-            "text": "Running back-to-back races recently is\ntaking its\ntoll on her. I'd better adjust\nher race schedule...",
+            "text": "Недавние забеги один за другим<n>дают о себе\nзнать. Мне лучше<n>скорректировать её график...",
             "name": "Монолог"
         }
     ]

@@ -3,11 +3,18 @@
     "text_block_list": [
         {
             "text": "Грасс Вандер displays incredible skill in\na\npre-debut scrimmage.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "★★★"
+            ]
         },
         {
             "text": "The media in attendance compare her to\n\nМарузенски, a racer known as the\n\"Beast.\"",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Зверь",
+                "Марузенски"
+            ]
         },
         {
             "text": "Грасс Вандер refuses to play second\nfiddle, and\nresolves to overcome her\nupperclassman.",

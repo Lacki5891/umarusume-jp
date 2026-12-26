@@ -11,7 +11,10 @@
         },
         {
             "text": "The next race is the spring Tenno Sho.\nThere,\nwe'll have our rematch with\nНарита Таисин.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "весенний Тэнно Сё"
+            ]
         },
         {
             "text": "Бива Хаяхидэ vows to win it with a\nsmile that is\nmuch, much brighter than it\nhas been recently.",

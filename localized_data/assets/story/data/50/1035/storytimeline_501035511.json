@@ -2,78 +2,78 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "As I walk into a local restaurant, I hear\nan\nanimated discussion coming from one\nof the\ntables...",
+            "text": "Захожу в местный ресторан и слышу<n> оживлённый\nразговор за одним из<n> столиков...",
             "name": "Монолог"
         },
         {
-            "text": "It's all right, Tickezo! It was my fault!",
+            "text": "Всё нормально, Тикезо! Это я виновата!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Urghh... No... I don't wanna give up!",
+            "text": "У-у-ух... Нет... Я не хочу сдаваться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You don't, like, have to prove yourself\nhere!\nSeriously!",
+            "text": "Да не надо тебе тут ничего доказывать!<n>\nСерьёзно!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "On their table is something like a huge\nwall... But\non second glance, I realize it's\na giant, half-eaten\nhamburger.",
+            "text": "На столе у них возвышается словно целая<n>\nстена... Приглядевшись, я понимаю: это\nгигантский,<n> наполовину съеденный бургер.",
             "name": "Монолог",
             "choice_data_list": [
                 "What are you doing?"
             ]
         },
         {
-            "text": "Oh, Trainer... This is... urp!",
+            "text": "А, тренер... Тут это... урп!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yikes! I'll explain—close that mouth!",
+            "text": "Ой! Лучше я объясню. Рот закрой!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "So this place, they do these food\nchallenges,\nright? I <i>slightly</i> encouraged\nher to try it.",
+            "text": "Тут, короче, устраивают соревнования<n> по\nпоеданию. Ну, я её <i>слегка</i> подбила<n>\nпоучаствовать.",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "As a joke though, you know? But\nTickezo doesn't\nreally <i>do</i> jokes, yeah?",
+            "text": "В шутку, понимаешь? Только<n> Тикезо в шутки\nособо <i>не умеет,</i> да?",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Urgh... but... it sounded fun.",
+            "text": "Ух... Но... звучало весело.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah, but like, that's why I suggested it.\nTotally\ndidn't think it'd be this huge!",
+            "text": "Ага, потому и предложила. Вообще не думала,<n>\nчто он будет настолько здоровенный!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "She has a point. The size of this burger is\nfar\nbeyond what anyone would expect\nfrom a food\nchallenge.",
+            "text": "В этом она права. Размер бургера<n> превосходит\nлюбые ожидания от<n> такого испытания.",
             "name": "Монолог"
         },
         {
-            "text": "Just give in. I even said we can eat it\ntogether—",
+            "text": "Да сдайся уже. Я же даже предложила вместе<n>\nдоесть...",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "I'll never give up!",
+            "text": "Никогда не сдамся!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm only halfway through the race! This is\nwhere a\nlate surger like me shines!",
+            "text": "Только половина дистанции позади! Я сильна в<n>\nпоздних рывках — сейчас как раз мой выход!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I can't... lose... <i>Gulp...</i>",
+            "text": "Я не могу... проиграть... <i>Глоть...</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "This isn't your kind of track! You'd need,\nlike, an\nOguri-tier stomach to finish that\nthing!",
+            "text": "Это не твоя дистанция! Тут нужен желудок<n>\nуровня Огури, чтобы с таким<n> справиться!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "C'mon, you're her trainer! Don't just\nstand\nthere—you gotta tell her too!",
+            "text": "Ну ты же её тренер! Чего просто<n> стоишь? Скажи\nей тоже!",
             "name": "Тосэн Джордан",
             "choice_data_list": [
                 "Get pumped up and finish it all!",
@@ -81,7 +81,7 @@
             ]
         },
         {
-            "text": "C'mon, you're her trainer! Don't just\nstand\nthere—you gotta tell her too!",
+            "text": "Ну ты же её тренер! Чего просто<n> стоишь? Скажи\nей тоже!",
             "name": "Тосэн Джордан",
             "choice_data_list": [
                 "Get pumped up and finish it all!",
@@ -89,47 +89,47 @@
             ]
         },
         {
-            "text": "YESSS! You're right, Trainer! I gotta get\npumped!",
+            "text": "ДА-А-А! Точно, тренер! Нужно<n>настроиться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Whoa, mind blown! Where'd all <i>that</i>\nenergy come\nfrom?",
+            "text": "Ого, вот это поворот! Откуда <i>столько</i><n> энергии\nвзялось?",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "With my trainer's support, I <i>know</i> I can\nwin this!",
+            "text": "С поддержкой тренера я <i>точно</i> смогу<n>выиграть!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Already halfway to the finish! Here I\ngooo!",
+            "text": "До финиша уже полпути пройдено!<n>Поеха-а-али!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yikes! How's she actually speeding up\nthis late in\nthe game?!",
+            "text": "Ничего себе! Как она ещё и ускоряться<n>\nумудряется на таком этапе?!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "The remaining half of the hamburger\ntower gets\nsmaller and smaller.",
+            "text": "Оставшаяся половина бургерной<n> башни\nстремительно уменьшается.",
             "name": "Монолог"
         },
         {
-            "text": "That's insane... She can do all this just by\ngetting\npumped?",
+            "text": "Жесть... И всё это просто потому, что<n>\nнастроилась?",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "You know, witnessing this is getting me\nhyped!",
+            "text": "Знаешь, я смотрю — и сама<n>завожусь!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Go for it, Tickezo! You got this!",
+            "text": "Давай, Тикезо! Ты сможешь!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Ticket continues to eat with incredible\n\nmomentum, until...",
+            "text": "Тикет продолжает есть с невероятным<n> напором,\nпока...",
             "name": "Монолог"
         },
         {
-            "text": "One... more... bite!",
+            "text": "Ещё... один... кусочек!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -137,50 +137,54 @@
             "name": "Тосэн Джордан"
         },
         {
-            "text": "RAAAAAAH! I win! Victoryyyy!",
+            "text": "РА-А-А! Я выиграла! Побе-е-еда!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I did it... I finished it! I won against the\ngiant\nhamburger!",
+            "text": "Получилось... Я доела! Я победила<n> гигантский\nбургер!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Congrats, Tickezo! I'm super touched\nright now!",
+            "text": "Поздравляю, Тикезо! Я сейчас прямо<n>растрогана!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Huh? What do you mean?",
+            "text": "Со слезами радости на глазах девушки<n> крепко\nобнимаются.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Smash the burger down first!"
             ]
         },
         {
-            "text": "Oh, I get it! That's, like, such a pro\nmove!",
-            "name": "Тосэн Джордан"
+            "text": "А? В каком смысле?",
+            "name": "Тосэн Джордан",
+            "choice_data_list": [
+                "Сначала сплющи бургер!",
+                "Сначала сплющи бургер!"
+            ]
         },
         {
-            "text": "Wh-what?! Why're we squishing the\nburger now?\nWhat's that gonna do?!",
+            "text": "А, поняла! Вот это, короче, профессиональный<n>\nподход!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You know, like you see in movies and\nwhatever.\nSmash it down flat!",
+            "text": "Ч-что?! Зачем мы теперь<n> давим бургер? Что это\nдаст?!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "That way it'll get, like, way less bulky!\nIt'll take\nless bites to eat it all up!",
+            "text": "Ну, как в кино показывают.<n>Сплющить его надо!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Ohhhh, I get it! Trainer, you're a genius!",
+            "text": "Так он гораздо меньше места займёт! И укусов<n>\nменьше понадобится, чтобы всё доесть!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Okay, I'll smoosh it real good! Here I go!",
+            "text": "А-а-а, поняла! Тренер, ты гений!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Jordan, let me climb on your back!",
+            "text": "Ладно, сплющу его как следует! Ну, держись!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -188,43 +192,43 @@
             "name": "Тосэн Джордан"
         },
         {
-            "text": "This hamburger's too tall! I can't reach\nthe top\nfrom here! So you gotta lift me!",
+            "text": "Что?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah, uh, no. Absolutely no way!",
+            "text": "Этот бургер слишком высокий! Отсюда до<n>\nверхушки не достать! Подними меня!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "After quite a lot of trial and error...",
+            "text": "Ага, сейчас. Нет. Ни за что!",
             "name": "Монолог"
         },
         {
-            "text": "Urgh... M-managed to eat it all... by\nmyself...",
+            "text": "После множества проб и ошибок...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Wooow, Tickezo, that was wild. I never\nthought\nyou'd actually finish it for reals.",
+            "text": "Ух... С-смогла всё съесть...<n>сама...",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "That sauce was dripping <i>everywhere</i>,\nand the\nbuns were about to pop out.",
+            "text": "Ого, Тикезо, ну ты дала. Не<n> думала, что ты и\nправда всё доешь.",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Still... I did it. And you know, I think I\nlearned\nsomething today.",
+            "text": "Соус летел <i>во все стороны,</i><n> а булочки чуть не\nповыпрыгивали.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You can overcome anything with power!\nYEAH!\nWOOOOO!",
+            "text": "Но всё-таки... получилось. И знаешь, кажется,<n>\nсегодня я кое-что поняла.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Whoa, you're a totally changed person\nnow... You\ngood?",
+            "text": "Силой можно преодолеть всё! ДА!<n>УРА-А-А!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "While crying tears of joy, the two give\neach other\na big hug.",
+            "text": "Ого, тебя прямо не узнать...<n>Ты в порядке?",
             "name": "Монолог"
         },
         {

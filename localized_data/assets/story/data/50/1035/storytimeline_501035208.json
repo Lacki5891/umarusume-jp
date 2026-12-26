@@ -2,27 +2,27 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The day of the Arima Kinen...",
+            "text": "День Арима Кинэн...",
             "name": "Монолог"
         },
         {
-            "text": "The stands are full of fans ready to\nwatch the\nBNW showdown.",
+            "text": "Трибуны заполнены болельщиками,<n> пришедшими\nна поединок BNW.",
             "name": "Монолог"
         },
         {
-            "text": "I can't wait to see them! I've been a fan\nsince the\nJapanese Derby!",
+            "text": "Не могу дождаться! Болею за них ещё<n> с\nЯпонского дерби!",
             "name": "Fan A"
         },
         {
-            "text": "That was such a legendary race! I cry\nevery time I\nwatch the video.",
+            "text": "Легендарный был забег! Каждый раз плачу,<n> когда\nпересматриваю запись.",
             "name": "Fan B"
         },
         {
-            "text": "It's been a year and a half since then... I\nwonder\nhow much they've improved!",
+            "text": "Уже полтора года прошло... Интересно,<n>\nнасколько они прибавили!",
             "name": "Fan A"
         },
         {
-            "text": "Okay, you two—here we go! The ARIMA!",
+            "text": "Та-а-ак, девочки, поехали! АРИМА!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -31,10 +31,10 @@
         },
         {
             "text": "...",
-            "name": "Taishin and Hiyahide"
+            "name": "Тайшин и Хаяхиде"
         },
         {
-            "text": "Huh? Come on, say it with me!",
+            "text": "А? Ну давайте, вместе со мной!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -42,7 +42,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Yeah, to get ourselves all hyped! You\nknow,\nhuddle up and motivate each\nother!",
+            "text": "Ага, чтобы настроиться! Ну, знаете,<n> собраться\nв кружок и подбодрить друг<n> друга!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -50,15 +50,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Whaaaat? Today's the <i>Arima Kinen,</i>\nguys!",
+            "text": "Ну что-о-о? Девочки, сегодня же <i>Арима Кинэн!</i><n>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm sorry, but I don't intend to get you\nany more\nenergetic than you already are.",
+            "text": "Прости, но я не собираюсь<n> добавлять тебе ещё\nбольше энергии.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Even small factors that could aid your\nvictory\nmust be avoided.",
+            "text": "Следует избегать даже мелочей, которые<n> могут\nпомочь тебе победить.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -66,76 +66,76 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Aw, come <i>oooon!</i>",
+            "text": "Ну <i>пожа-а-алуйста!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Fine! I get you're both serious! But I\ndon't wanna\nlose either, you know?",
+            "text": "Ладно! Вижу, вы обе настроены серьёзно!<n> Но я\nведь тоже не хочу проигрывать!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll just get pumped by myself! And I'll\nwin too!",
+            "text": "Тогда сама себя подбодрю! И выиграю тоже<n>сама!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Haha... Yes, that's the spirit.",
+            "text": "Ха-ха... Да, вот это настрой.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We'll see who wins.",
+            "text": "Ещё посмотрим, кто выиграет.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "YEAH! Now this is some real\ncompetition!",
+            "text": "АГА! Вот теперь настоящее<n>соперничество!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I call out to the only person yelling in\ntheir little\ngang of three.",
+            "text": "Я окликаю единственную, кто кричит в этой<n>\nкомпании из трёх девушек.",
             "name": "Монолог",
             "choice_data_list": [
                 "Ticket!"
             ]
         },
         {
-            "text": "Oh, Trainer! Come to see me off?",
+            "text": "О, тренер! Провожаешь меня?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Keep your eyes wide open! Today I'm\ngonna get\none heck of a victory!",
+            "text": "Смотри внимательно! Сегодня я<n> одержу такую\nпобеду — ух!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Then you'll be inspired to dream big too!",
+            "text": "И тебе тоже захочется мечтать по-крупному!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I can't help but smile at her brave\ndeclaration.",
+            "text": "Её смелые слова невольно вызывают у<n> меня\nулыбку.",
             "name": "Монолог",
             "choice_data_list": [
                 "Yeah, you've got this!"
             ]
         },
         {
-            "text": "It's time, Ticket.",
+            "text": "Пора, Тикет.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "The buzz of excitement outside for the\nrace is\ntangible.",
+            "text": "Снаружи слышен взволнованный<n>гул трибун.",
             "name": "Монолог",
             "choice_data_list": [
                 "(Go and show them a real BNW race!)"
             ]
         },
         {
-            "text": "HERE WE GOOO!",
+            "text": "ПОГНА-А-АЛИ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "They dash away...",
+            "text": "Они устремляются вперёд...",
             "name": "Монолог"
         },
         {
-            "text": "...and the audience welcomes BNW with\nan\nexplosion of cheers!",
+            "text": "...и трибуны встречают BNW взрывом<n>\nвосторженных криков!",
             "name": "Монолог"
         }
     ]

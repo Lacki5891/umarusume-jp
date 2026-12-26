@@ -2,33 +2,33 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Having woken up early, I take my time\nheading to\nthe academy so as to enjoy\nall I can of the fresh\nmorning air.",
+            "text": "Проснувшись пораньше, я не спеша<n> иду в\nакадемию, чтобы сполна<n> насладиться свежим\nутренним воздухом.",
             "name": "Монолог"
         },
         {
-            "text": "Good morning, Trainer. Isn't the weather\n\nbeautiful this morning?",
+            "text": "Доброе утро, Тренер. Правда ведь<n>сегодня\nпрекрасная погода?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Someone seems chipper today."
             ]
         },
         {
-            "text": "Yes. I had a relaxing day yesterday. Or\nmaybe it's\nbecause of the nice dream I\nhad last night...",
+            "text": "Да. Вчера я хорошо отдохнула. А<n>может, всё\nдело в приятном сне, который<n>мне приснился этой\nночью...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "What did you dream about?"
             ]
         },
         {
-            "text": "Well, in the dream, I was the wind,\nblowing across\na huge plain...",
+            "text": "Ну, во сне я была ветром, летящим<n>над\nбескрайней равниной...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "My body was as light as air, and I could\nfly for as\nlong and as far as I wanted.",
+            "text": "Моё тело было лёгким, словно<n>воздух, и я\nмогла лететь так долго и<n>далеко, как только\nпожелаю.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe. I bet I can run like the wind today.",
+            "text": "Хе-хе. Уверена, сегодня я смогу<n>бежать\nбыстрее ветра.",
             "name": "Сайленс Судзука"
         },
         {

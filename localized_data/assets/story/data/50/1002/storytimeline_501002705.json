@@ -6,11 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Uh-oh... Rain?",
+            "text": "Ой-ой... Дождь?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Without so much as a warning, rain\nbegins to\npour.",
+            "text": "Без малейшего предупреждения<n>хлынул ливень.",
             "name": "Монолог"
         },
         {
@@ -18,19 +18,19 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "We dash inside the academy to escape\nthe\nsudden deluge.",
+            "text": "Мы забегаем в здание академии,<n>спасаясь от\nвнезапного потопа.",
             "name": "Монолог"
         },
         {
-            "text": "<i>Sigh...</i> It came out of nowhere.",
+            "text": "<i>Вздыхает...</i> Ливанул как из<n>ведра.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "What should I do now? I was planning to\ngo for a\nrun.",
+            "text": "Что же мне теперь делать? Я ведь<n>планировала\nпобегать.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I could go back to my dorm, but it's so\nboring.",
+            "text": "Можно вернуться в общежитие, но<n>там так\nскучно.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Is there nothing you can do indoors?"
@@ -41,7 +41,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I can't think of anything in particular. Do\nyou\nhave any ideas?",
+            "text": "Ничего конкретного в голову не<n>приходит. У\nтебя есть идеи?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "What about studying?",
@@ -49,7 +49,7 @@
             ]
         },
         {
-            "text": "You're right. Now that you mention it,\nwe did get\na lot of homework today.",
+            "text": "Ты прав. Если подумать, нам<n>сегодня задали\nмного домашней работы.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You could focus on that today, then."
@@ -60,18 +60,18 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I was so excited to run in the nice\nweather, I\nwasn't paying much attention\nin class...",
+            "text": "Я так предвкушала пробежку в<n>хорошую погоду,\nчто почти не слушала на<n>уроках...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "So... would you mind helping me out?",
+            "text": "Так что... ты не поможешь мне?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Me?"
             ]
         },
         {
-            "text": "Yes. I'm not very good at studying on my\nown...",
+            "text": "Да. У меня не очень хорошо<n>получается учиться\nв одиночку...",
             "name": "Сайленс Судзука"
         },
         {
@@ -79,18 +79,18 @@
             "name": "Монолог"
         },
         {
-            "text": "Ummm... Let me make sure I understand.",
+            "text": "Эм-м-м... Дай проверю, правильно<n>ли я поняла.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "To find the length, I have to apply this\nformula,\nright?",
+            "text": "Чтобы найти длину, нужно применить<n>эту\nформулу, верно?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Exactly! You've got this!"
             ]
         },
         {
-            "text": "Thank you. Um... Now, let's see...",
+            "text": "Спасибо. Эм... Так, посмотрим...",
             "name": "Сайленс Судзука"
         },
         {
@@ -98,18 +98,18 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Um, maybe I'll have a bit of a mental\nreset after\nthis question—",
+            "text": "Эм, может, после этой задачи<n>сделаем\nнебольшую перезагрузку—",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "It's still raining outside."
             ]
         },
         {
-            "text": "...So it is.",
+            "text": "...И правда.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "...Oh. I think... I've solved it...",
+            "text": "...Ой. Кажется... я решила...",
             "name": "Сайленс Судзука"
         },
         {
@@ -120,26 +120,26 @@
             ]
         },
         {
-            "text": "Thank you. I think I can solve the rest of\nthe\nproblems in the same way.",
+            "text": "Спасибо. Думаю, остальные примеры<n>я смогу\nрешить точно так же.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But, um... Would you mind helping me\nwith\nanother subject?",
+            "text": "Но, эм... Ты не поможешь мне ещё с<n>одним\nпредметом?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'd like to finish everything today so that\nI can\nmake up for today's run tomorrow.",
+            "text": "Хотелось бы закончить всё сегодня,<n>чтобы\nзавтра наверстать сегодняшнюю<n>пробежку.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "If you're here helping me, getting it all\nout of the\nway should be a piece of\ncake.",
+            "text": "С твоей помощью разделаться со<n>всем этим\nбудет проще простого.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Sure, I've got all day!"
             ]
         },
         {
-            "text": "Thank you. Though I should warn you,\nthere is a\nlot left.",
+            "text": "Спасибо. Хотя должна предупредить,<n>осталось\nещё очень много.",
             "name": "Сайленс Судзука"
         },
         {
@@ -151,41 +151,44 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I usually only make rice balls to eat\nwhile I run.",
+            "text": "Готовка?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I don't think I can make anything more\n\ncomplicated than that.",
+            "text": "Обычно я делаю только рисовые<n>шарики, чтобы\nперекусывать на бегу.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Balancing your diet is an important part of your\ntraining!"
             ]
         },
         {
-            "text": "You're right... If it will help me run\nfaster, I should\ndo it.",
+            "text": "Не думаю, что смогу приготовить<n>что-то\nсложнее этого.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Why don't you try making something new?"
             ]
         },
         {
-            "text": "Gladly, if you would teach me.",
+            "text": "Ты прав... Если это поможет мне<n>бегать\nбыстрее, я должна попробовать.",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Почему бы не попробовать приготовить\nчто-нибудь новое?"
+            ]
+        },
+        {
+            "text": "С радостью, если ты меня научишь.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I see. So running too much can cause\nanemia...",
+            "text": "Понятно. Значит, чрезмерный бег<n>может\nприводить к анемии...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And that means I should ensure I'm\nconsuming\nlots of iron.",
+            "text": "И это значит, что мне нужно<n>потреблять много\nжелеза.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Okay. I'll go home and try it\nimmediately.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "The next morning...",
+            "text": "Хорошо. Я вернусь в общежитие и<n>сразу же\nпопробую.",
             "name": "Монолог"
         },
         {
@@ -193,15 +196,15 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I tried what you told me and found this\nrecipe for\nstir-fried liver and spinach. It\nwas easy to make,\nand it's full of iron.",
+            "text": "Тренер! Эм...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You should have some. It's good for you.",
+            "text": "Я последовала твоему совету и<n> нашла рецепт\nжареной печени со<n> шпинатом. Готовить было\nпросто, и там<n> полно железа.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I try out the food right away.",
+            "text": "Угощайся. Это полезно.",
             "name": "Монолог"
         },
         {
@@ -212,34 +215,41 @@
             ]
         },
         {
-            "text": "Natural? You mean...",
+            "text": "<i>Жуёт, жуёт...</i>",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Вкус очень... натуральный!",
+                "Вкус очень... натуральный!"
+            ]
+        },
+        {
+            "text": "Натуральный? В смысле...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oh! I-I'm so sorry!",
+            "text": "Ой! П-прости пожалуйста!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I should have seasoned it for you.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "After a run, I tend to just focus on\ngetting the\nnutrition I need. I guess that\nmindset became the\nnorm for my\ncooking.",
+            "text": "Мне стоило добавить приправ.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "That's very <i>you.</i>"
             ]
         },
         {
-            "text": "Y-you think so?",
+            "text": "После пробежки я обычно думаю<n>только о том,\nчтобы получить нужные<n>питательные вещества.\nВидимо, этот<n>подход перенёсся и на готовку.",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Это так в <i>твоём духе.</i>"
+            ]
+        },
+        {
+            "text": "Т-ты так считаешь?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'll try making it again. I'll have Spe\ntaste-test it\ntoo.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "So, I hope you'll agree to give it another\ntry.",
+            "text": "Я попробую приготовить снова. И<n>дам Спе\nпродегустировать.",
             "name": "Сайленс Судзука"
         },
         {
@@ -247,11 +257,11 @@
             "name": "Монолог"
         },
         {
-            "text": "We manage to finish all of her\nhomework, despite\nit taking us until well\npast sundown.",
+            "text": "Спустя несколько дней на обед я ем<n>жареную\nпечень со шпинатом от Сайленс<n>Сузуки.",
             "name": "Монолог"
         },
         {
-            "text": "It's turned out quite tasty this time. I can\n\ndefinitely say she's made an\nimprovement.",
+            "text": "На этот раз получилось весьма<n> вкусно.\nОпределённо могу сказать, что<n> она сделала\nзаметный шаг вперёд.",
             "name": "Монолог"
         }
     ]

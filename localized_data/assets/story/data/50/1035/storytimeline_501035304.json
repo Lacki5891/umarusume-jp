@@ -2,25 +2,25 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I did it! Yeah! I did it, Trainer!",
+            "text": "Получилось! Ура! Получилось, тренер!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "You did great!"
             ]
         },
         {
-            "text": "<i>Sniffle...</i> Waaagh! Thanks so muuuch!",
+            "text": "<i>Шмыг...</i> Уа-а-а! Спаси-и-ибо!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "This is a great result for a G1 race. It\nbodes well\nfor the Japanese Derby!",
+            "text": "Отличный результат для забега G1.<n> Хороший знак\nперед Японским дерби!",
             "name": "Монолог",
             "choice_data_list": [
                 "Let's keep working hard into the Classics!"
             ]
         },
         {
-            "text": "YESSS! Next year's gonna be the best\nyear ever!\nPromise!",
+            "text": "ДА-А-А! Следующий год будет самым<n> лучшим!\nОбещаю!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -28,19 +28,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Can you, like, maybe chill a little while\nyou're in\nthe tunnel?",
+            "text": "Может, хоть в туннеле будешь<n>вести себя потише?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "TAISHIIIN! HAYAHIDEEE!",
+            "text": "ТАЙШИ-И-ИН! ХАЯХИДЕ-Е-Е!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Well done, Ticket. That was a good\nrace.",
+            "text": "Молодец, Тикет. Хороший был<n>забег.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Why, when you made that last dash for\nthe\nfinishing line, I think Taishin actually\nstopped\nbreathing.",
+            "text": "Когда ты рванула к финишу,<n> Тайшин, кажется,\nдаже дышать<n> перестала.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -48,23 +48,23 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Whoa, you're such a great friend! That's\nREAL\nfriendship! THANKS, TAISHIIIN!",
+            "text": "Ого, какая ты хорошая подруга! Вот это<n>\nНАСТОЯЩАЯ дружба! СПАСИБО, ТАЙШИ-И-ИН!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Geez, just stop yelling already!",
+            "text": "Да хватит уже орать!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "In any case, I'm glad you placed well.\nNext year\nshould be interesting.",
+            "text": "В любом случае рада, что ты хорошо выступила.<n>\nСледующий год обещает быть интересным.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Yeah! It'll be the Japanese Derby at last!\nLet's all\ntry really hard there!",
+            "text": "Ага! Наконец-то Японское дерби! Давайте<n> все\nтам постараемся изо всех сил!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Indeed. I won't hand you the victory that\neasily.",
+            "text": "Разумеется. Просто так победу я тебе не<n>отдам.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -72,11 +72,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "All riiight! Let's give it all we've got for\nthe\nJapanese Derby! YEAH!",
+            "text": "Та-а-ак! Выложимся на полную ради<n> Японского\nдерби! УРА!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "We'll probably race each other before\nthat.",
+            "text": "Мы, скорее всего, ещё до него<n>встретимся.",
             "name": "Нарита Таисин"
         },
         {
@@ -84,15 +84,22 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What about the Classic Triple Crown?\nYou have\nyour eyes on it too, right?",
-            "name": "Нарита Таисин"
+            "text": "А Классическая Тройная корона?<n> Ты ведь на неё\nтоже нацелилась?",
+            "name": "Нарита Таисин",
+            "color_text_info_list": [
+                "Классическая"
+            ]
         },
         {
-            "text": "The Classic Triple Crown—a prestigious\n\nachievement requiring a racer to win all\nthree of\nthe Satsuki Sho, the Japanese\nDerby, and the\nKikuka Sho. It's one of\nthe highest honors in\nracing!",
-            "name": "Монолог"
+            "text": "Классическая Тройная корона —<n> почётное\nдостижение, для которого<n> нужно выиграть Сацуки\nСё, Японское<n> дерби и Кикка Сё. Одна из высших<n>\nнаград в мире забегов!",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Сацуки Сё",
+                "Кикка Сё"
+            ]
         },
         {
-            "text": "The Triple Crown! R-right! Actually, I\nwasn't\nthinking about anything but the\nDerby...",
+            "text": "Тройная корона! Т-точно! Вообще-то<n> я ни о чём,\nкроме Дерби, и не<n> думала...",
             "name": "Уиннинг Тикит"
         },
         {
@@ -100,57 +107,60 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "This is the perfect chance to tell her the\nplan I\nwas about to suggest for next\nyear.",
+            "text": "Отличный момент рассказать о плане на\nследующий<n> год, который я как раз собирался<n>\nпредложить.",
             "name": "Монолог",
             "choice_data_list": [
                 "Hey, about that..."
             ]
         },
         {
-            "text": "She's been single-mindedly focused on\nthe\nJapanese Derby, but any racer\nworthy of the\nDerby deserves to prove\nherself in the Satsuki\nSho as well.",
+            "text": "Все её мысли — о Японском<n> дерби. Но Уме,<n>\nдостойной Дерби, стоит проявить<n> себя и на\nСацуки Сё.",
             "name": "Монолог"
         },
         {
-            "text": "It'll help her get used to running in the\nbig Classic\nraces too, so the Satsuki Sho\nshould definitely be\non our agenda.",
+            "text": "Заодно она освоится в крупных забегах<n>\nклассического сезона. Поэтому Сацуки Сё<n>\nобязательно нужно включить в наш план.",
             "name": "Монолог"
         },
         {
-            "text": "In which case, our first step should be\none of the\npreliminaries leading up to\nthat race...",
+            "text": "В таком случае первым шагом<n> станет один из\nотборочных<n> забегов...",
             "name": "Монолог",
             "choice_data_list": [
                 "How about entering the Yayoi Sho?"
             ]
         },
         {
-            "text": "The Yayoi Sho...",
-            "name": "Уиннинг Тикит"
+            "text": "Яёй Сё...",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Яёй Сё"
+            ]
         },
         {
             "text": "As Уиннинг Тикит whispers those words,\nNarita\nTaishin visibly tenses up.",
             "name": "Монолог"
         },
         {
-            "text": "Then that'll be where we face off.",
+            "text": "Значит, там и встретимся.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Huh?! Are you entering too?!",
+            "text": "А?! Ты тоже участвуешь?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I won't go easy on you, got it?",
+            "text": "Учти, я поддаваться не буду.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I don't care who I'm up against—I'll be\nfinishing\nfirst.",
+            "text": "Мне всё равно, кто будет рядом.<n>Первой приду я.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Whoooa! You said it! I'm all fired up\nnow! LET'S\nGO, YAYOI SHO!",
+            "text": "У-у-ух! Вот это слова! Я уже вся<n> горю! ВПЕРЁД,\nНА ЯЁЙ СЁ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So with that settled, we begin practicing\nin\nearnest for our next goal!",
+            "text": "Решение принято. Мы всерьёз берёмся за<n>\nподготовку к следующей цели!",
             "name": "Монолог"
         }
     ]

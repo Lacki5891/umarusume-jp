@@ -2,53 +2,56 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Our senior-year summer has come to an\nend—one\nI spent running around with\nMatikanefukukitaru.",
-            "name": "Монолог"
+            "text": "Наше лето на последнем году<n> обучения подошло к\nконцу — лето,<n> которое я провёл, бегая вокруг\nда около<n> вместе с Матиканэфукукитару.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "последнем году обучения"
+            ]
         },
         {
-            "text": "Wow, we really gave 110 percent out\nthere, huh,\nTrainer!",
+            "text": "Вау, мы и правда выложились там на<n>все 110\nпроцентов, а, тренер!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "With my time at summer camp and the\nregional\nraces, I've had lots of\nopportunities to take in the\nwonders of\nnature!",
+            "text": "Благодаря моему времени в летнем<n>лагере и\nрегиональным забегам у меня<n>было полно\nвозможностей насладиться<n>чудесами природы!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What I really want to say is, gods exist in\nall kinds\nof different places.",
+            "text": "На самом деле я хочу сказать, что<n>боги\nсуществуют в самых разных местах.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What do you mean?"
             ]
         },
         {
-            "text": "Hm, I don't know how best to put it, but\ngods\nexist in every mountain, every\nocean, and every\ntown...",
+            "text": "Хм, не знаю, как лучше это<n>выразить, но боги\nсуществуют в каждой<n>горе, в каждом океане и в\nкаждом<n>городе...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "By connecting with them, I feel more\nand more\nenergized.",
+            "text": "Связываясь с ними, я чувствую себя<n>всё более\nи более заряженной энергией.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh, but that doesn't just apply to gods. I\nthink it\nhelps me to connect with other\npeople too.",
+            "text": "Ох, но это относится не только к<n>богам. Я\nдумаю, это также помогает мне<n>связываться с\nдругими людьми.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "People exist in all corners of this world,\nmost of\nthem strangers. By trusting in\nthem and having\nthem do the same in\nreturn, we can all lift our\nspirits\ntogether.",
+            "text": "Люди существуют во всех уголках<n>этого мира, и\nбольшинство из них —<n>незнакомцы. Доверяя им и\nзаставляя их<n>делать то же самое в ответ, мы\nвсе<n>можем вместе поднять наш дух.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "That's what faith is all about—the power\nof\nbelieving.",
+            "text": "В этом и заключается суть веры — в<n>силе\nверить.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Fukukitaru..."
             ]
         },
         {
-            "text": "Whoa, that sounded pretty deep! I can't\nbelieve I\njust said that!",
+            "text": "Ого, прозвучало довольно глубоко!<n>Поверить не\nмогу, что я только что это<n>сказала!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I don't know if I'm making any sense, but\nnever\nmind that. Let's head back home!\nThe Arima\nKinen is waiting for us!",
+            "text": "Не знаю, имеет ли это какой-то<n> смысл, но не\nбери в голову. Пойдём<n> домой! Arima Kinen ждёт\nнас!",
             "name": "Матиканэфукукитару"
         }
     ]

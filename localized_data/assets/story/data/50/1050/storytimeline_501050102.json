@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm visiting a shrine on the first day of\nthe new\nyear to renew my resolve to\nsupport Narita\nTaishin when...",
+            "text": "В первый день нового года я прихожу в храм,<n>\nчтобы вновь укрепить решимость<n> поддерживать\nНариту Тайшин. И тут...",
             "name": "Монолог"
         },
         {
-            "text": "Ohhh! Taishin, look! It's your trainer!\nHiiiii!",
+            "text": "О-о! Тайшин, смотри! Твой тренер!<n> Приве-е-ет!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -17,59 +17,62 @@
             ]
         },
         {
-            "text": "She hates crowds, so I wasn't expecting\nto bump\ninto her at a shrine crowded\nwith people making\ntheir first visit of the\nyear.",
+            "text": "Она ненавидит толпы. Не ожидал<n> встретить её в\nхраме, куда<n> все пришли впервые в новом<n> году.",
             "name": "Монолог"
         },
         {
-            "text": "It's not like I wanted to come, but these\ntwo kept\nbugging me about it.",
+            "text": "Не то чтобы я хотела. Просто<n> эти двое не\nотставали.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Now that we're finally senior racers, we\ncouldn't\njust <i>not</i> come!",
+            "text": "Мы наконец<n> стали <i>старшими</i> Умами! Как можно\nбыло не прийти!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "старшими"
+            ]
+        },
+        {
+            "text": "Те, кто дебютировал после нас,<n> всё сильнее. Но\nмы тоже будем<n> становиться сильнее!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The Umamusume who debuted after us\nkeep\ngetting stronger, but we're gonna\nget stronger\ntoo!",
+            "text": "А для этого нужно зарядиться<n> с самого начала\nгода!<n> У-у-у!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "And to do that, we gotta get fired up\nfrom the\nvery beginning of the year!\nWooooo!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "I feel as though you're always fired\nup—but I do\nagree with you for the most\npart.",
+            "text": "По-моему, ты заряжена<n> всегда. Но в целом я<n>\nсогласна.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Let's go, Taishin. I still have to pray for\nyour good\nhealth.",
+            "text": "Пойдём, Тайшин. Мне ещё нужно помолиться о<n>\nтвоём здоровье.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "...No one asked you to.",
+            "text": "...Тебя никто не просил.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "They chat more freely than when the\nKikuka Sho\nwas looming over them.\nWatching the three\ninteract makes me\nsmile.",
+            "text": "Они общаются свободнее, чем перед<n> нависавшим\nнад ними Кикка Сё.<n> Глядя на эту троицу, я\nневольно<n> улыбаюсь.",
             "name": "Монолог"
         },
         {
-            "text": "Now that we're done here—hm? Taishin,\nare you\nokay?",
+            "text": "Ну вот, здесь закончили... М-м? Тайшин,<n> ты в\nпорядке?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm out. I can't stand being here\nanymore. I'm\ngoing home.",
+            "text": "Всё. Больше здесь не<n> могу. Иду домой.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Whaaat?! But we don't get to hang out\nthat often!\nC'mon, stay with us a little\nlonger!",
+            "text": "Что-о-о?! Мы же так редко выбираемся<n> вместе!\nНу побудь с нами ещё<n> немного!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Quick! You gotta help us change her\nmind!",
+            "text": "Скорее! Помоги нам её<n> уговорить!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "She's dragging me into it! Still, Taishin\nreally does\nlook like she's in bad shape,\nso it might be good\nto go elsewhere.",
+            "text": "Теперь втянули и меня! Но Тайшин<n> и правда\nвыглядит неважно.<n> Пожалуй, стоит сменить\nместо.",
             "name": "Монолог",
             "choice_data_list": [
                 "I'll treat you to something tasty.",
@@ -82,94 +85,94 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "What in the actual hell are we doing\nhere?! Is this\nthe kinda cafe you're into?!",
+            "text": "Какого чёрта мы здесь делаем?!<n> Тебе такие кафе\nнравятся?!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "No, that's not it!"
             ]
         },
         {
-            "text": "It's just, this was the only place that\ndidn't have a\nline out the door!",
+            "text": "Просто это оказалось единственное место<n> без\nочереди до самой улицы!",
             "name": "Монолог"
         },
         {
-            "text": "Grrr, welcome! ♪ Just give me a roar\nwhen you're\nrawr-dy to order! ♪",
-            "name": "Bear-eared Maid"
+            "text": "Гр-р-р, добро пожаловать! ♪ Будете<n> готовы\nзаказать — рыкните! ♪",
+            "name": "Официантка-медвежонок"
         },
         {
-            "text": "Rawr-ger that... I think?",
+            "text": "Р-р-решено... кажется?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "What kind of rules do they have here?!",
+            "text": "Что за порядки в этом заведении?!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Ahahaha! This cafe's so fun! Okay, I\nknow what I\nwant!",
+            "text": "А-ха-ха! Какое весёлое кафе!<n> Всё, я выбрала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Rawr! Excuse meee! I'd like a Bear-y\nBerry\nPancake Plate, please!",
+            "text": "Р-р-р! Простите-е-е! Мне ягодные<n>\nмедвеблинчики, пожалуйста!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Grrr-eat choice! ♪ And what would you\nlike?",
-            "name": "Bear-eared Maid"
+            "text": "Медвеликолепный выбор! ♪ А что желаете<n> вы?",
+            "name": "Официантка-медвежонок"
         },
         {
-            "text": "Er... I'll just have a hot tea with lemon...",
+            "text": "Эм... Просто горячий чай с лимоном...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Hm? Sorry, I can bear-ly hear you.",
-            "name": "Bear-eared Maid"
+            "text": "М-м? Простите, почти не слышно вашего рычания.",
+            "name": "Официантка-медвежонок"
         },
         {
             "text": "Ugh...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I-I'd like the Brewin' Bruin Lemon Tea.",
+            "text": "М-мне лимонный чай «Медвежий уют».",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Got it, rawr! ♪",
-            "name": "Bear-eared Maid"
+            "text": "Принято, р-р-р! ♪",
+            "name": "Официантка-медвежонок"
         },
         {
             "text": "Nnngh!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Are you serious?",
+            "text": "«...И зашвырну этого придурка<n> на другой конец\nсвета!» Вспоминаются<n> слова Тайшин ещё до<n>\nдебюта...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Haha! On New Year's Day? I admire your\n\nenthusiasm!",
+            "text": "Ты серьёзно?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Then again, that's a very fitting activity\nfor us to\ndo.",
+            "text": "Ха-ха! В первый день года? Восхищаюсь<n> таким\nрвением!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We might as well. Let's run until we find\n\nsomewhere we can take a quiet break.",
+            "text": "Впрочем, занятие как раз<n> для нас.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Whoooaaa! It's the first sunrise of the\nnew\nyeaaaar!",
+            "text": "Раз уж так, побежим, пока не<n> найдём тихое\nместо для отдыха.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah, if we'd been here hours ago. It's\npractically\nnoon already.",
+            "text": "Ого-о-о! Первый восход нового<n> го-о-ода!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But this place still feels great! I had no\nidea it\nexisted!",
+            "text": "Ага, если бы мы пришли несколько часов<n> назад.\nПочти полдень уже.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The view truly is fantastic. Do you come\nhere\noften, Taishin?",
+            "text": "Но здесь всё равно так здорово! Даже не знала<n>\nоб этом месте!",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -177,19 +180,19 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ohhh! I can see the racecourse! Taishin,\n\nHayahide! Over here!",
+            "text": "Ну да.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oooh! That's an <i>awesome</i> idea! Hey,\nhey, hey!\nYou like arcades, right,\nTaishin?!",
+            "text": "О-о! Вижу ипподром! Тайшин,<n> Хаяхиде! Сюда!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "No... I like playing games to kill time,\nbut I don't\nreally go to arcades.",
+            "text": "(Кажется, здесь впервые<n> так шумно.)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But Taishiiiiin...",
+            "text": "О-о! <i>Отличная</i> идея!<n> Эй-эй-эй! Ты ведь любишь\nигровые залы,<n> Тайшин?!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -197,11 +200,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Really? Yaaaay!",
+            "text": "Ну Тайши-и-ин...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You're rather indulgent today.",
+            "text": "Ух, ладно.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -209,31 +212,31 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Yaaaaah! I won't let a single one of you\nescape\nmy wrath!",
+            "text": "Какая ты сегодня уступчивая.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Bonehead! Don't use your shotgun on\nthe\nweaklings! You need to save it for\nthe big one\ncoming after this—",
+            "text": "Заткнись!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Gaaah! What do I do, what do I do?! It's\nbiting\nme—I don't wanna become a\nzombiiie!",
+            "text": "Йа-а-а! Никто не уйдёт от<n> моего гнева!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ugh... Shoot them in the head to kill\nthem\ninstantly!",
+            "text": "Дурёха! Не трать дробовик на<n> слабых! Береги\nего для здоровяка,<n> который будет дальше...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Whoa! Wow, Taishin... You're nailing\nevery one of\n'em with headshots!",
+            "text": "Га-а-а! Что делать, что делать?! Он<n> меня\nкусает! Не хочу быть<n> зо-о-омби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "(I'm pretty sure this is the first time it's\nbeen so\nnoisy here.)",
+            "text": "Ух... В голову стреляй —<n> сразу убьёшь!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "It's nice seeing them having fun.",
+            "text": "Ого! Тайшин, ты их всех<n> в голову снимаешь!",
             "name": "Бива Хаяхидэ"
         },
         {

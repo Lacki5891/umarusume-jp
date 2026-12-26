@@ -2,19 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Dang it! This sucks so bad! I hate this!",
+            "text": "Чёрт подери! Какой же отстой!<n>Терпеть не могу\nтакое!",
             "name": "Голд Шип"
         },
         {
-            "text": "Waaaaah! <i>Sob... Sob...</i>",
+            "text": "Уа-а-а-а! <i>Хнык... Хнык...</i>",
             "name": "Голд Шип"
         },
         {
-            "text": "Ahaha! This is so sad, it's almost funny!\nC'mon,\nme, you gotta smile! You can't\njust...",
+            "text": "А-ха-ха! Это настолько грустно,<n>что даже\nсмешно! Ну же, соберись,<n>улыбнись! Нельзя просто\nтак...",
             "name": "Голд Шип"
         },
         {
-            "text": "Waaaaah! Nope, it still stings!",
+            "text": "Уа-а-а-а! Не-а, всё равно обидно!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "You'll get them next time!",
@@ -22,7 +22,7 @@
             ]
         },
         {
-            "text": "Waaaaah! Nope, it still stings!",
+            "text": "Уа-а-а-а! Не-а, всё равно обидно!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "You'll get them next time!",
@@ -30,7 +30,7 @@
             ]
         },
         {
-            "text": "You're right! I'm going to ask for a\nrematch right\nnow!",
+            "text": "Твоя правда! Пойду сию же секунду<n>потребую\nреванша!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Maybe a little bit of a wait is in order..."
@@ -41,45 +41,51 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Fine, I'll just have to do what I <i>can</i> do\nfor now!",
+            "text": "Ладно, тогда пока займусь тем,\nчем<n><i>могу</i>!",
             "name": "Голд Шип"
         },
         {
-            "text": "And that's learn everything I can about\nmy\nopponents!",
+            "text": "А именно — разузнаю всё до мелочей<n>о своих\nсоперницах!",
             "name": "Голд Шип"
         },
         {
-            "text": "From what they say in their sleep to\nwhen they\nlike to eat the strawberry off\ntheir shortcake, I'll\npry into every detail\nof their lives!",
+            "text": "От того, что они бормочут во сне,<n>до того,\nкогда именно они съедают<n>клубничку с торта — я\nвыведаю каждую<n>подробность их жизни!",
             "name": "Голд Шип"
         },
         {
-            "text": "Yeah! That's the kind of response I\nexpect from\nmy very own hand-picked\ntrainer!",
+            "text": "Разумеется, зайти настолько далеко<n>я ей не\nпозволю, но видеть её такой<n>воодушевлённой —\nхороший знак.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "We'd better come up with a training schedule,\nstat!"
             ]
         },
         {
-            "text": "You really think the great Golshi didn't\npick up\non that? Heh, you have much to\nlearn...",
-            "name": "Голд Шип"
+            "text": "Ага! Вот такого ответа я и жду от<n>своего\nлично отобранного тренера!",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "Надо срочно составить график тренировок!"
+            ]
         },
         {
-            "text": "Why, I'm already devising no fewer than\na\nthousand strategies for the next race!\nOhoho!",
+            "text": "Ты всерьёз думал, что великая<n>Голши сама до\nэтого не допёрла? Хех,<n>учиться тебе ещё и\nучиться...",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What strategies have you thought up?"
             ]
         },
         {
-            "text": "Uh, hello? I'm still devising them? A bit\nof\ntraining, and they'll come to me!",
-            "name": "Голд Шип"
+            "text": "Да я уже сочиняю не меньше тысячи<n>стратегий\nдля следующего забега! О-хо-<n>хо!",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "И какие же стратегии ты придумала?"
+            ]
         },
         {
-            "text": "So we hold a training session and\nbrainstorm a\nfew ideas for how to\napproach the next race.",
+            "text": "Эй, приём! Я же сказала — сочиняю!<n>Чуток\nпотренируюсь, и они сами в голову<n>придут!",
             "name": "Монолог"
         },
         {
-            "text": "I won't let her go that far, of course, but\nseeing\nher so motivated is a good sign.",
+            "text": "В итоге мы проводим тренировку и<n>набрасываем\nпару идей, как подойти к<n>следующему забегу.",
             "name": "Монолог"
         }
     ]

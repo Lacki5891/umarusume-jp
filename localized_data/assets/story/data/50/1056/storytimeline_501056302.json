@@ -2,50 +2,53 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One evening, after a bit of shopping,\n\nMatikanefukukitaru and I are walking\nthrough the\nshopping district when...",
+            "text": "Однажды вечером, после небольшого<n>шопинга, мы\nс Матиканэфукукитару шли по<n>торговому кварталу,\nкак вдруг...",
             "name": "Монолог"
         },
         {
-            "text": "Oh... Look at all those people. Do you\nthink a\nfortune teller has set up shop or\nsomething?",
+            "text": "Ох... Посмотри на всех этих людей.<n> Как\nдумаешь, там обосновалась гадалка<n> или типа\nтого?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Step right up and try your luck with our\nNew\nYear's raffle! This year's grand-prize\nis a hot\nspring vacation for two!",
+            "text": "Подходите и попытайте удачу в<n> нашей новогодней\nлотерее! В этом году<n> главный приз — это\nпоездка на горячие<n> источники на двоих!",
+            "name": "Raffle Clerk",
+            "color_text_info_list": [
+                "поездка на горячие источники"
+            ]
+        },
+        {
+            "text": "Победители первой премии получат<n>роскошный\nморковный гамбургер!<n>Победители второй премии —\nкорзину<n>моркови! А победители третьей\nпремии<n>смогут забрать домой целую морковку!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "First-prize winners get a deluxe carrot\nhamburger\nsteak! Second-prize winners\nget a bushel of\ncarrots! And third-prize\nwinners can take home a\nsingle carrot!",
+            "text": "Как насчёт тебя, эй, там, с куклой<n>дарума на\nголове? Не хочешь крутануть<n>барабан?",
             "name": "Raffle Clerk"
         },
         {
-            "text": "How about you over there with the\ndaruma charm\non your head? Care to\ngive it a spin?",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "A raffle? A game that tests our luck?!\nMwahaha!\nThe gods must have wanted\nme to see this!",
+            "text": "Лотерея? Игра, которая проверяет<n> нашу удачу?!\nМва-ха-ха! Боги, должно<n> быть, хотели, чтобы я\nэто увидела!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's like drawing a fortune slip with a\nprize\nattached! There's no way we can\npass this up!",
+            "text": "Это всё равно что вытянуть<n> предсказание с\nприкреплённым к нему<n> призом! Мы ни за что не\nможем это<n> пропустить!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Trainer, some change please... No, you\nhave a\nraffle ticket, don't you?!",
+            "text": "Тренер, немного мелочи,<n>пожалуйста... Нет, у\nтебя же есть<n>лотерейный билет, верно?!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Yeah, I think I got one while we were shopping."
             ]
         },
         {
-            "text": "Wooo! Okay, let's join hands and fuse\nour\nenergies into one!",
+            "text": "Ууух! Ладно, давай возьмёмся за<n>руки и сольём\nнаши энергии воедино!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "With our luck combined, there's nothing\nto fear! I\njust know it!",
+            "text": "С нашей объединённой удачей нам<n>нечего\nбояться! Я просто знаю это!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Our spiritual energies channeled as one,\nwe reach\nout and grasp the handle of\nthe raffle spinner...",
+            "text": "Слив наши духовные энергии<n>воедино, мы\nпротягиваем руки и берёмся<n>за ручку лотерейного\nбарабана...",
             "name": "Монолог"
         },
         {
@@ -53,31 +56,34 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "She belts out a rattling cry as we give it\na strong\ncrank.",
+            "text": "Она издаёт дребезжащий крик, пока<n>мы изо всех\nсил крутим его.",
             "name": "Монолог"
         },
         {
-            "text": "A small plastic ball drops from the\nspinner's\nopening...",
+            "text": "Небольшой пластиковый шарик<n>выпадает из\nотверстия барабана...",
             "name": "Монолог"
         },
         {
-            "text": "Holy mackerel! We've got ourselves a\ngrand-prize\nwinner! Come and get the\ncoupon for your hot\nspring vacation!\nCongratulations!",
+            "text": "Ёлки-иголки! У нас тут обладатель<n> главного\nприза! Подходите и забирайте<n> купон на поездку\nна горячие источники!<n> Мои поздравления!",
             "name": "Raffle Clerk"
         },
         {
             "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "Wooooo! Praise be! Receiving the\ngrand-prize is\njust like receiving a great\nblessing at the shrine!",
+            "text": "Ууууу! Слава небесам! Получение<n>главного\nприза — это всё равно что<n>получить великое\nблагословение в храме!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "With both the gods and Buddha in this\nworld, I\nguess we reap double the\nrewards for good\ndeeds!",
+            "text": "С богами и Буддой в этом мире,<n>полагаю, мы\nпожинаем двойную награду за<n>добрые дела!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Wahoo! Wahoo! Wa-wa-hurray!",
+            "text": "Ва-ху! Ва-ху! Ва-ва-ура!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -85,11 +91,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Woooo! We really won! That means we\ncan go\ntogether!",
+            "text": "Ууух! Мы правда выиграли! А<n>значит, мы можем\nпоехать вместе!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We just have to decide when. A lucky\ntrip like this\nneeds to have an\nappropriately auspicious day.",
+            "text": "Нам просто нужно решить, когда.<n>Такому\nсчастливому путешествию нужен<n>подобающий\nблагоприятный день.",
             "name": "Матиканэфукукитару"
         },
         {
@@ -100,77 +106,77 @@
             ]
         },
         {
-            "text": "All right then! Onward to today's second\nlucky\ndraw!",
+            "text": "Тогда ладно! Вперёд к сегодняшнему<n>второму\nсчастливому розыгрышу!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We head to a shrine to let the fortune\nslips\ndetermine the date for our\nvacation.",
+            "text": "Мы направляемся в храм, чтобы<n>позволить\nпредсказаниям определить дату<n>нашего отпуска.",
             "name": "Монолог"
         },
         {
-            "text": "The slips usually have a section on them\ndevoted\nto travel plans, so we decide to\nuse that for\nreference.",
+            "text": "В таких предсказаниях обычно есть<n> раздел,\nпосвящённый планам на поездки,<n> поэтому мы\nрешаем использовать его в<n> качестве ориентира.",
             "name": "Монолог"
         },
         {
-            "text": "All right, let's give this an unravel... And\nhere we\nare!",
+            "text": "Так-с, давай-ка развернём это... И<n>вот мы\nздесь!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Now, what do we have here...",
+            "text": "И что же тут у нас...",
             "name": "Монолог"
         },
         {
-            "text": "Gyahhhhh! What does this mean?!",
+            "text": "Гья-я-я-я! Что это значит?!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What does it say?"
             ]
         },
         {
-            "text": "I can't believe this! It usually says\nsomething like\n\"the present time is\nfortuitous\" or \"a location in\nthe northeast\nwould be favorable.\"",
+            "text": "Поверить не могу! Обычно там<n> написано что-то\nвроде «настоящее время<n> благоприятно» или\n«местоположение на<n> северо-востоке будет\nудачным».",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But look! It says, \"You're gonna want to\nwait a\nyear—trust me. ♪\"",
+            "text": "Но посмотри! Здесь сказано: «Тебе<n>захочется\nподождать годик — уж поверь<n>мне. ♪»",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Pretty direct for a fortune, don't you\nthink?",
+            "text": "Довольно прямолинейно для<n>предсказания, не\nнаходишь?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "One year... I guess the gods want us to\nwait a\nwhile.",
+            "text": "Один год... Полагаю, боги хотят,<n>чтобы мы\nнемного подождали.",
             "name": "Монолог"
         },
         {
-            "text": "Ah, what a shame. However, to ignore a\ndirection\nfrom the divine would be a\ngrave transgression.",
+            "text": "Ах, какая жалость. Однако<n>проигнорировать\nуказание свыше было бы<n>тяжким грехом.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Good things come to those who wait,\nafter all! I'm\nsure there's a very good\nreason for the delay.",
+            "text": "В конце концов, кто умеет ждать,<n>тот дождётся\nхорошего! Я уверена, что<n>для этой задержки есть\nочень веская<n>причина.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Trainer, it's only one year! Will you join\nme for\nthe hot springs when that time\ncomes?",
+            "text": "Тренер, это всего лишь один год!<n>Ты\nприсоединишься ко мне в поездке на<n>горячие\nисточники, когда придёт время?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Don't worry, the hot springs aren't going\n\nanywhere! And if they did, I'd chase\nthem down.",
+            "text": "Не волнуйся, горячие источники<n>никуда не\nденутся! А если бы и делись,<n>я бы за ними\nпогналась.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Sure. Let's go next year."
             ]
         },
         {
-            "text": "Okay, it's a promise! I'm gonna hold you\nto it!",
+            "text": "Окей, это обещание! Я буду ловить<n>тебя на\nслове!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "And when that day comes, we'll soak in\nthere for\nhours on end and feast on the\nfinest local\ndelicacies!",
+            "text": "А когда этот день настанет, мы<n>будем отмокать\nтам часами напролёт и<n>пировать лучшими местными\nделикатесами!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Put 'er there, Trainer!",
+            "text": "Давай пять, тренер!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -178,7 +184,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Looks like we have another first-prize\nwinner!\nCongratulations! You get one\ndeluxe carrot\nhamburger steak!",
+            "text": "Звук нашего рукопожатия эхом<n> разносится по\nокруге. С такой<n> предвкушаемой поездкой на\nгорячие<n> источники энтузиазм Матиканэфукукитару<n>\nпр осто зашкаливает.",
             "name": "Raffle Clerk"
         },
         {
@@ -186,50 +192,56 @@
             "name": "Монолог"
         },
         {
-            "text": "Ooh! It's not the grand-prize, but this\nisn't half\nbad! I'd compare it to pulling\n\"good fortune\" on a\nfortune slip!",
+            "text": "Вы получили:<n><itemname>",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "О-о-о! Это не главный приз, но<n> тоже весьма\nнеплохо! Я бы сравнила это<n> с вытягиванием\n«хорошей удачи» в<n> предсказании!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hehehe! It's so packed with nutrients,\njust one\nbite will probably take you\nstraight to heaven.",
+            "text": "Хе-хе-хе! Он так набит<n>питательными\nвеществами, что от одного<n>укуса ты, наверное,\nотправишься<n>прямиком на небеса.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "And the carrot's reddish hue looks\nawfully\nauspicious...",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "Hmm... But it's still missing something.",
+            "text": "И красноватый оттенок моркови<n>выглядит до\nужаса благоприятно...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What would that be?"
             ]
         },
         {
-            "text": "It's lacking the rich flavors befitting a\nNew Year's\nfeast. If we want this\nhamburger steak to be even\nmore\nauspicious...",
+            "text": "Хм... Но ему всё ещё чего-то не<n>хватает.",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "И чего же?"
+            ]
+        },
+        {
+            "text": "Ему не хватает богатого вкуса,<n> подобающего\nновогоднему пиршеству. Если<n> мы хотим, чтобы\nэтот гамбургер был ещё<n> более благоприятным...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I've got it! Come with me!",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "I decide to go along with whatever\n\nMatikanefukukitaru has in mind.",
+            "text": "Я поняла! Пошли со мной!",
             "name": "Монолог"
         },
         {
-            "text": "We can use the kitchen here to make a\ncream\nsauce to go on top of the\nhamburger steak!",
+            "text": "Я решаю подыграть тому, что бы там<n>ни\nзадумала Матиканэфукукитару.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Now it's ready! The reddish carrot and\nwhite\ncream sauce together give it a\ncelebratory flair!\nThat's a lucky color\ncombination, you know!",
+            "text": "Мы можем использовать здешнюю<n> кухню, чтобы\nприготовить сливочный соус<n> для нашего\nгамбургера!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What joy! What bliss! All right, Trainer,\nlet's dig\nin!",
+            "text": "Теперь он готов! Красноватая<n>морковь и белый\nсливочный соус вместе<n>придают ему праздничный\nколорит! Знаешь<n>ли, это счастливое сочетание\nцветов!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We got a second-prize winner! It's your\nlucky day!\nYou're going home with a\nbushel of carrots!",
+            "text": "Какая радость! Какое блаженство!<n>Хорошо,\nтренер, давай налетаем!",
             "name": "Raffle Clerk"
         },
         {
@@ -237,51 +249,57 @@
             "name": "Монолог"
         },
         {
-            "text": "Carrots, eh? Well, the sheer number of\nthem is\nnothing to scoff at, so I'd say this\nis about the\nsame as \"modest fortune\" on\na fortune slip.",
+            "text": "У нас есть обладатель второй<n>премии! Ваш\nсчастливый день! Вы пойдёте<n>домой с корзиной\nморкови!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We should definitely be accepting them\nwith\ngratitude in our hearts.",
+            "text": "Вы получили:<n><itemname>",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Морковь, да? Ну, над таким<n> огромным её\nколичеством грех смеяться,<n> так что я бы\nсказала, что это примерно<n> то же самое, что\n«скромная удача» в<n> предсказании.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Still, it wouldn't do to keep these all to\nourselves.",
+            "text": "Нам определённо следует принять её<n>с\nблагодарностью в наших сердцах.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I know! Trainer, why don't we go on a\npilgrimage\nof good fortune, sharing our\nblessings far and\nwide?",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "And so, we go around handing out\ncarrots to all\nthe Umamusume we meet.",
+            "text": "И всё же было бы неправильно<n>оставлять всё\nэто только для нас двоих.",
             "name": "Монолог"
         },
         {
-            "text": "Thank you, Fukukitaru. I'll eat it during\nmy break\nat training.",
+            "text": "Я знаю! Тренер, почему бы нам не<n>отправиться\nв паломничество доброй<n>удачи, делясь нашими\nблагословениями<n>повсюду?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oho! The heck do we have here? A\ncarrot? Don't\nmind if I do!",
+            "text": "Итак, мы ходим по округе и раздаём<n>морковку\nвсем Умам, которых встречаем.",
             "name": "Inari One"
         },
         {
-            "text": "I owe you one. And I always pay my\ndebts.",
-            "name": "Накаяма Феста"
+            "text": "Спасибо, Фукукитару. Я съем её во<n>время\nперерыва на тренировке.",
+            "name": "Накаяма Феста",
+            "color_text_info_list": [
+                "Фукукитару"
+            ]
         },
         {
-            "text": "After handing out three carrots...",
+            "text": "Ого! И что это у нас тут?<n>Морковка? Не\nоткажусь!",
             "name": "Монолог"
         },
         {
-            "text": "Hey, wait just a second! At this rate,\nwe'll be at\nthis until morning!",
+            "text": "Я у тебя в долгу. А я всегда плачу<n>по долгам.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Why don't we just eat the rest of them!",
+            "text": "Раздав три моркови...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Would you lookie here! You've won the\n\nthird-prize! Here's your carrot!",
+            "text": "Эй, погоди-ка секунду! Такими<n>темпами мы\nпроторчим здесь до самого<n>утра!",
             "name": "Raffle Clerk"
         },
         {
@@ -289,27 +307,30 @@
             "name": "Монолог"
         },
         {
-            "text": "Whaaat?! Just one measly carrot?! This\nmust be\nthe work of the demon-goddess\nKishimojin!",
+            "text": "Прервав наше паломничество после<n>трёх\nостановок, мы объедаемся<n>оставшейся морковью.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "If this were a fortune slip, maybe it\nwould be\n\"modest fortune.\" Eh, on\nsecond thought, it's\nmore like... \"meh\nfortune.\"",
+            "text": "Вы только посмотрите! Вы выиграли<n>третью\nпремию! Вот ваша морковка!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I don't remember ever seeing \"meh\nfortune\" on\none of those slips before,\nbut sure.",
+            "text": "Вы получили:<n><itemname>",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Что-о-о-о?! Всего одна жалкая<n> морковка?!\nДолжно быть, это дело рук<n> богини-демона\nКисимодзин!",
+            "name": "Матиканэфукукитару"
+        },
+        {
+            "text": "Если бы это было предсказание, то<n>это была бы\n«скромная удача». Э, хотя,<n>если подумать, это\nбольше похоже на...<n>«удача так себе».",
             "name": "Монолог"
         },
         {
-            "text": "Still, even one carrot makes for a\npreeetty good\nsnack. Let's dig in,\nTrainer.",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "We split the carrot in half and enjoy a\nsmall snack\ntogether.",
-            "name": "Монолог"
-        },
-        {
-            "text": "All finished? Okay. Let us bring our\nhumble feast\nto a close, and celebrate\nwith the traditional\nsingle clap!",
+            "text": "Не припомню, чтобы я когда-либо<n>видел «удача\nтак себе» в предсказаниях,<n>но ладно.",
             "name": "Матиканэфукукитару"
         },
         {
@@ -321,7 +342,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Ohhh, tough luck! Looks like you pulled\na blank\none! Take this pack of tissues as\na consolation\nprize.",
+            "text": "Всё доели? Окей. Давай же завершим<n> наше\nскромное пиршество и отпразднуем<n> это\nтрадиционным одиночным хлопком!",
             "name": "Raffle Clerk"
         },
         {
@@ -329,46 +350,52 @@
             "name": "Монолог"
         },
         {
-            "text": "Tissues?! Is this the malady that has\nbeen\nforewarned for centuries—do we\nhave a \"dud\" on\nour hands?!",
+            "text": "<i>Хлоп!</i>",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "This is just like receiving \"misfortune\" on\na fortune\nslip! No, make that \"<i>great</i>\nmisfortune\"! How could\nthis happen to\nus?! Waaaaah!",
+            "text": "Звук нашего хлопка эхом разносится<n>по округе.\nЭто каким-то образом делает<n>всё событие чуточку\nболее особенным.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "All right, let's turn this around and make\npaper\ndolls out of them!",
+            "text": "Ох-х-х, не повезло! Похоже, вы<n> вытянули\nпустышку! Возьмите эту пачку<n> салфеток в\nкачестве утешительного приза.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Paper dolls? But why?"
             ]
         },
         {
-            "text": "To ward off evil spirits. They'll take the\nbrunt of\nthe bad luck for us.",
+            "text": "Вы получили:<n><itemname>",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Салфетки?! Это та самая напасть, о<n>которой\nпредупреждали веками — неужели<n>мы вытащили\n«пустышку»?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "There's no time to waste! Let's get to\nfolding!\nChop-chop!",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "The sound of our clap echoes through\nthe air. It\nsomehow makes the whole\nevent feel a bit more\nspecial.",
+            "text": "Это всё равно что получить<n> «неудачу» в\nпредсказании! Нет, даже<n> скорее «<i>великую</i>\nнеудачу»! Как<n> это могло случиться с нами?!\nВа-а-а- а-а!",
             "name": "Монолог"
         },
         {
-            "text": "We enjoy the meal together. Her\nhomemade\nsauce really adds a rich,\ncreamy depth to the dish!",
+            "text": "Ладно, давай обернём всё в нашу<n>пользу и\nсделаем из них бумажных кукол!",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Бумажных кукол? Но зачем?"
+            ]
+        },
+        {
+            "text": "Чтобы отгонять злых духов. Они<n>примут на себя\nосновной удар невезения<n>вместо нас.",
             "name": "Монолог"
         },
         {
-            "text": "We make paper dolls out of all the\ntissues. Their\nfaces are crumpled with\nmisfortune.",
+            "text": "Нельзя терять ни минуты! Давай<n>складывать!\nЖиво-живо!",
             "name": "Монолог"
         },
         {
-            "text": "The clasp of our handshake echoes\nthrough the\nair. With a hot spring trip to\nlook forward to,\nMatikanefukukitaru's\nenthusiasm is at an all-time\nhigh.",
-            "name": "Монолог"
-        },
-        {
-            "text": "Cutting our pilgrimage short at three\nstops, we\ngorge on the rest of the\ncarrots.",
+            "text": "Мы делаем бумажных кукол из всех<n>салфеток. Их\nлица сморщены от невезения.",
             "name": "Монолог"
         }
     ]

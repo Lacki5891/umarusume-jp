@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Wow, the Beast's Successor killed it\nagain!",
+            "text": "Вау, Преемница Зверя снова всех<n>порвала!",
             "name": "Репортёр A"
         },
         {
@@ -14,24 +14,24 @@
             "name": "Репортёр A"
         },
         {
-            "text": "Grass Wondeeeer! You were awesome in\nthe\nTakarazuka Kinen!",
-            "name": "Child in the Stands"
+            "text": "Грасс Ванде-е-ер! Ты была<n>великолепна на\nTakarazuka Kinen!",
+            "name": "Ребёнок на трибунах"
         },
         {
-            "text": "The way you powered straight to the\ngoal was so,\nso, SO cool!",
-            "name": "Child in the Stands"
+            "text": "То, как ты рванула прямо к финишу,<n>было так,\nтак, ТАК круто!",
+            "name": "Ребёнок на трибунах"
         },
         {
-            "text": "Dad! Hey, Dad! I wanna come back and\nsee the\nnext race!",
-            "name": "Child in the Stands"
+            "text": "Пап! Эй, пап! Я хочу вернуться и<n>посмотреть\nследующий забег!",
+            "name": "Ребёнок на трибунах"
         },
         {
-            "text": "Hm? Oh... I see. You're a full-blown fan\nof hers\nnow, are you?",
+            "text": "Хм? О... Понятно. Теперь ты её<n>настоящий\nфанат, да?",
             "name": "Seasoned Fan"
         },
         {
             "text": "Yeah! I love Грасс Вандер! I can't wait\nto see how\nshe's gonna run next time!",
-            "name": "Child in the Stands"
+            "name": "Ребёнок на трибунах"
         },
         {
             "text": "...",
@@ -42,46 +42,46 @@
             "name": "Репортёр A"
         },
         {
-            "text": "I'm back, Trainer.",
+            "text": "Я вернулась, тренер.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You did great, Grass!"
             ]
         },
         {
-            "text": "Hehe. Thank you.",
+            "text": "Хе-хе. Спасибо.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Of course, I wouldn't claim it a perfect\nrun, but I\nhave no regrets to speak of.",
+            "text": "Конечно, я бы не назвала это<n>идеальным\nзабегом, но мне не о чем<n>сожалеть.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I demonstrated who I am at this moment\nin time.",
+            "text": "Я продемонстрировала то, кем я<n>являюсь в\nданный момент времени.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "All I can do is press on, and show who I\nwill\nbecome.",
+            "text": "Всё, что я могу сделать, это<n>продолжать\nдвигаться вперёд и показать,<n>кем я стану.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "That's exactly it!",
+            "text": "Вот именно!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Oh, hello there, El... I thought you might\npay me\na visit.",
+            "text": "Ох, привет, Эль... Я так и думала,<n>что ты\nможешь навестить меня.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Well, obviously! Of course I'd come to\nsee your\nrace!",
+            "text": "Ну, очевидно же! Конечно, я пришла<n>посмотреть\nтвой забег!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "And now I'm positively certain without a\ndoubt!",
+            "text": "И теперь я абсолютно уверена, без<n>всяких\nсомнений!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I can't take on the world if I don't beat\nyou first,\nGrass Wonder!",
+            "text": "Я не смогу бросить вызов миру,<n>если сначала\nне побью тебя, Грасс<n>Вандер!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -89,30 +89,45 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "That's why I'm givin' you an official\nchallenge!\nFace me, Grass!",
+            "text": "Поэтому я бросаю тебе официальный<n>вызов!\nСразись со мной, Грасс!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "At the Mainichi Okan!",
-            "name": "Эль Кондор Паса"
+            "text": "На Mainichi Okan!",
+            "name": "Эль Кондор Паса",
+            "color_text_info_list": [
+                "Mainichi Okan"
+            ]
         },
         {
-            "text": "The Mainichi Okan... Isn't that a G2\nrace? I would\nhave thought you'd pick\nsomething more\ngrandiose.",
-            "name": "Грасс Вандер"
+            "text": "Mainichi Okan... Разве это не<n> забег G2? Я бы\nподумала, что ты<n> выберешь что-то более\nграндиозное.",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "G2"
+            ]
         },
         {
-            "text": "No, this year's Mainichi Okan is special!\nThe\nOtherworldly Front-Runner will be\nthere!",
-            "name": "Эль Кондор Паса"
+            "text": "Нет, в этом году Mainichi Okan<n>особенный!\nПотусторонняя Лидерша будет<n>там!",
+            "name": "Эль Кондор Паса",
+            "color_text_info_list": [
+                "Потусторонняя Лидерша"
+            ]
         },
         {
-            "text": "You know who that is, right? Silence\nSuzuka!",
-            "name": "Эль Кондор Паса"
+            "text": "Ты ведь знаешь, кто это, да?<n>Сайленс Сузука!",
+            "name": "Эль Кондор Паса",
+            "color_text_info_list": [
+                "Сайленс Сузука"
+            ]
         },
         {
             "text": "...Сайленс Судзука?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "(...!)"
+            ],
+            "color_text_info_list": [
+                "Сайленс Сузука"
             ]
         },
         {
@@ -120,11 +135,11 @@
             "name": "Монолог"
         },
         {
-            "text": "She's got a distinctive runaway style,\nwhere she\ntakes a huge lead upfront and\ndoesn't let anyone\ncatch up. She's the\ntalk of the racing scene.",
+            "text": "У неё отличительный стиль отрыва,<n> при котором\nона берёт огромное<n> преимущество в самом начале\nи никому не<n> позволяет себя догнать. О ней\nгудит<n> весь гоночный мир.",
             "name": "Монолог"
         },
         {
-            "text": "Interesting. This could turn out to be a\nvery\nimportant race.",
+            "text": "Интересно. Это может оказаться<n>очень важным\nзабегом.",
             "name": "Грасс Вандер"
         },
         {
@@ -132,11 +147,11 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "The Marvelous Front Runner, Silence\nSuzuka! The\nBrazen Blue Ogre, Grass\nWonder! And the\nWorld's Strongest\nRacer, me!",
+            "text": "Чудесная Лидерша, Сайленс Сузука!<n>Наглый\nСиний Огр, Грасс Вандер! И Самая<n>Сильная Ума В\nМире — я!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "The time: this fall! The place: Fuchu! The\n\noccasion: the Mainichi Okan! You can't\nsay no,\nGrass!",
+            "text": "Время: этой осенью! Место: Fuchu!<n>Повод:\nMainichi Okan! Ты не можешь<n>отказаться, Грасс!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -144,11 +159,11 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Should something block my path, I will\novercome\nit, no matter what or who it is.",
+            "text": "Если что-то преградит мне путь, я<n>преодолею\nэто, неважно, кто или что это<n>будет.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "That includes you, El.",
+            "text": "И это касается тебя, Эль.",
             "name": "Грасс Вандер"
         },
         {
@@ -156,7 +171,7 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Welp, no reason to stand here dawdlin'\nany\nlonger. It's time to train, train, train!",
+            "text": "Ну ладно, нет причин торчать здесь<n>и дальше\nпрохлаждаться. Пора<n>тренироваться,\nтренироваться,<n>тренироваться!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -164,7 +179,7 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Ah. Wait a moment, El.",
+            "text": "Ах. Подожди минутку, Эль.",
             "name": "Грасс Вандер"
         },
         {
@@ -172,59 +187,59 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I was taken aback during the moment...\nbut who\ndo you think you're calling an\nogre, hm?",
+            "text": "Я немного растерялась на<n>мгновение... но кого\nэто, по-твоему, ты<n>называешь огром, м?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Eeegh! My tail! Ow, ow, OWWW!",
+            "text": "Ииигх! Мой хвост! Ау, ау, АУУУУ!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Grass, El... you both really are something\nelse.",
+            "text": "Грасс, Эль... вы обе и правда<n>нечто.",
             "name": "Спешл Уик"
         },
         {
-            "text": "Even today, I just...",
+            "text": "Даже сегодня, я просто...",
             "name": "Спешл Уик"
         },
         {
-            "text": "You raced well, Spe.",
+            "text": "Ты хорошо пробежала, Спэ.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Suzuka?! Whoa! You came today?!",
+            "text": "Сузука?! Ого! Ты пришла сегодня?!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Yes. I happened to be close by and\nremembered\nyou were racing.",
+            "text": "Да. Я случайно оказалась<n>поблизости и\nвспомнила, что у тебя<n>забег.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Wow... Thank you so much!",
+            "text": "Вау... Большое спасибо!",
             "name": "Спешл Уик"
         },
         {
-            "text": "But I didn't put up a very good show,\ndid I?\nHehe... I didn't stand a chance\nagainst Grass out\nthere.",
+            "text": "Но я не очень-то хорошо выступила,<n>да? Хе-\nхе... У меня не было ни единого<n>шанса против\nГрасс там.",
             "name": "Спешл Уик"
         },
         {
-            "text": "Oh! That reminds me! Is it true you're\ngoing to run\nin the Mainichi Okan?",
+            "text": "О! Кстати, об этом! Это правда,<n>что ты\nсобираешься участвовать в<n>Mainichi Okan?",
             "name": "Спешл Уик"
         },
         {
-            "text": "Yes, it's on my agenda... Why do you\nask?",
+            "text": "Да, это в моих планах... А почему<n>ты\nспрашиваешь?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I heard Grass and El talking about you.",
+            "text": "Я слышала, как Грасс и Эль<n>говорили о тебе.",
             "name": "Спешл Уик"
         },
         {
-            "text": "They're both aiming for the Mainichi\nOkan, too!",
+            "text": "Они обе тоже нацелены на Mainichi<n>Okan!",
             "name": "Спешл Уик"
         },
         {
-            "text": "...! Is that so?",
+            "text": "...! Вот как?",
             "name": "Сайленс Судзука"
         },
         {
@@ -236,15 +251,15 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Oh... Pardon me.",
+            "text": "Ох... Прости.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "After seeing how Grass raced today, I\ngot a little\nexcited.",
+            "text": "Посмотрев, как сегодня бежала<n>Грасс, я\nнемного разволновалась.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I wonder what new sights I'll see when I\nrun with\nthose two in my wake...",
+            "text": "Интересно, какие новые виды мне<n>откроются,\nкогда я побегу с этими двумя<n>за моей спиной...",
             "name": "Сайленс Судзука"
         },
         {
@@ -252,27 +267,27 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Ah... I'm sorry to keep you. You must be\ntired.",
+            "text": "Ах... Прости, что задерживаю тебя.<n>Ты, должно\nбыть, устала.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'll get going, then. See you at the dorm,\nSpe.",
+            "text": "Я пойду. Увидимся в общежитии, Спэ.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "S-sure... See you then.",
+            "text": "К-конечно... Увидимся.",
             "name": "Спешл Уик"
         },
         {
-            "text": "Excited about... what she'll see?",
+            "text": "Разволновалась из-за... видов,<n>которые ей\nоткроются?",
             "name": "Спешл Уик"
         },
         {
-            "text": "Would she feel the same way if I was\nracing\ninstead?",
+            "text": "Она бы почувствовала то же самое,<n>если бы\nвместо них бежала я?",
             "name": "Спешл Уик"
         },
         {
-            "text": "Especially after today. I didn't put up\nmuch of a\nfight against Grass at all...",
+            "text": "Особенно после сегодняшнего. Я<n>вообще не\nсмогла оказать должного<n>сопротивления Грасс...",
             "name": "Спешл Уик"
         }
     ]

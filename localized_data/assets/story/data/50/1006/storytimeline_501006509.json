@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "I take a walk with Oguri Cap during our lunch \nbreak, but she doesn't seem to have much energy."
+            "text": "Во время обеденного перерыва мы с<n>Огури Кап\nвыходим прогуляться, но в ней<n>совсем не видно\nпривычной энергии."
         },
         {
             "name": "Oguri Cap",
@@ -11,15 +11,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Sorry... Lately, no matter how much I sleep or eat, \nI always seem to be out of energy..."
+            "text": "Прости... В последнее время<n> сколько бы я ни\nспала и сколько бы ни<n> ела, сил всё равно ни на\nчто не<n> хватает..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Maybe I need to eat more... <i>Sigh...</i>"
+            "text": "Может, мне нужно есть ещё<n>больше?..\n<i>Эх...</i>"
         },
         {
             "name": "Monologue",
-            "text": "All those consecutive races must have taken their \ntoll. I should probably adjust her schedule to \navoid any further problems."
+            "text": "Череда забегов подряд дала о себе<n> знать.\nПожалуй, мне стоит<n> скорректировать её\nрасписание, пока не<n> начались проблемы\nпосерьёзнее."
         }
     ],
     "title": "After Repeated Races..."

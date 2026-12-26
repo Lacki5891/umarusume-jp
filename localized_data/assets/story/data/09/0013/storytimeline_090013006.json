@@ -3,87 +3,87 @@
     "text_block_list": [
         {
             "name": "Commentator",
-            "text": "Alright, we're starting this year's event！ \nThe Spring Fan Appreciation Festival！"
+            "text": "И так, мы начинаем — Весенний Фан-фест<n>этого года!"
         },
         {
             "name": "Commentator",
-            "text": "The Tracen Marathon is in a dead heat！ \nWhich Uma Musume will cross the goal here at the gate first！？"
+            "text": "В марафоне Трейсен идёт напряжённая<n>борьба! Кто первым\nдоберётся до ворот<n>академии и пересечёт финишную черту?!"
         },
         {
             "name": "Кинг Хало",
-            "text": "Everyone, next we'll go with the 『Fight O』 rhythmn！ Let's give \nour all to cheer them on！ One-two！！"
+            "text": "Итак, ребята. Наша следующая кричалка —<n>«Боритесь!».\nДавайте поддержим участниц<n>нашими лучшими\nголосами! Готовы, и—"
         },
         {
-            "name": "Festival Fans",
+            "name": "Фанаты",
             "text": "Fight Oー！！"
         },
         {
             "name": "Commentator",
-            "text": "Following on from the first place Uma Musume, \nthe rest approach the goal！ The final Uma Musume \nhas reached the gate and the goal！！"
+            "text": "Первое место определено! За ним по<n>пятам следует вся\nостальная группа! И с<n>этим, последняя участница\nуверенно<n>пересекает финишную черту!"
         },
         {
             "name": "Cat-eyed Умамусумэ",
-            "text": "Haaa…… haaa…… Ehehe. King, thanks for cheering. I was able to \nmake it to the end because of it. I could hear your voice the \nentire time I was running……"
+            "text": "<i>Пых, пых...</i> Хе-хе! Кинг, спасибо<n>за твою\nподдержку! Я и правда<n>финишировала! Твои кричалки\nпомогли мне<n>продолжать бежать!"
         },
         {
             "name": "Кинг Хало",
-            "text": "It wasn't just me cheering. The fans that wanted you to make it \nacross the goal, they helped with that."
+            "text": "Болела не только я. Все фанаты здесь<n>поддерживали\nтебя, чтобы ты смогла<n>пересечь финишную черту!"
         },
         {
-            "name": "Festival Fans",
+            "name": "Фанаты",
             "text": "Good workー！ Good job out thereー！ \nYou're an inspiration～！！"
         },
         {
             "name": "Cat-eyed Умамусумэ",
-            "text": "……eh？ Ehehe…… you're right. \nThere were a lot of people cheering for me……"
+            "text": "А? ...Хе-хе, ты права. Я не осознавала,<n>что у меня\nбыло так много болельщиков!"
         },
         {
             "name": "Кинг Хало",
-            "text": "……That's right, make sure you take it all in. Alright…… Cheer \nSquad, gather up！！ We're moving to the next event！！"
+            "text": "...Ну, они есть. Подумай об этом<n>хорошенько. А\nтеперь... Группа<n>поддержки, общий сбор! Мы\nпереходим к<n>следующему соревнованию!"
         },
         {
             "name": "Nature&Pearl",
-            "text": "Hurray！ Hurray！！ \nTr-a-ce-n！！"
+            "text": "Ура! Ура! Трейсен!"
         },
         {
-            "name": "Spectating Fan A",
-            "text": "Ooh～, this year they're goin' all out too～. Even the other \nparticipants too, looks like they're really having fun……"
-        },
-        {
-            "name": "Сикинг зе Пёрл",
-            "text": "You're welcome to join too～～♪ I can feel that you want to cheer \ntoo！ It's fine to just cheer as you like！"
-        },
-        {
-            "name": "Spectating Fan A",
-            "text": "Eh, eeeh…… b-but, \nI don't know the call though……"
+            "name": "Зритель А",
+            "text": "О, Фан-фест в этом году, как всегда,<n>просто супер!\nДаже те, кто болеет,<n>выглядят так, будто им тоже\nочень<n>весело."
         },
         {
             "name": "Сикинг зе Пёрл",
-            "text": "Don't worry about it！ I'll teach you the call, \nand it's fine if you just copy what we do. Let's \njust enjoy it and have fun♪ One, two！"
+            "text": "Мы приглашаем вас присоединиться! ♪\nЯ<n>чувствую, что в вас живёт дух<n>поддержки!\nНе стесняйтесь кричать в<n>любой момент!"
+        },
+        {
+            "name": "Зритель А",
+            "text": "Эм, эм... Н-но... Я не знаю кричалок<n>или чего-то\nв этом роде..."
+        },
+        {
+            "name": "Сикинг зе Пёрл",
+            "text": "Не беспокойтесь об этом! Я научу вас<n>кричалкам, а вы\nможете просто<n>подпевать! Давайте повеселимся!♪\n<n>Вперёд!"
         },
         {
             "name": "Pearl&Fan",
             "text": "Oooh, Tracen！ Tracen Fight Oー！！"
         },
         {
-            "name": "Spectating Fan B",
-            "text": "Fufuu, seems like the cheers are pretty intense～！ \nMaybe I'll join in too！"
+            "name": "Зритель Б",
+            "text": "Хе-хе, даже кричалки звучат<n>захватывающе! Может, и\nмне попробовать<n>что-нибудь крикнуть!"
         },
         {
             "name": "Кинг Хало",
-            "text": "……！ By all means！ If you need it, we have cards for the songs, so \nmake sure you enjoy it to the fullest！"
+            "text": "Хе-хе! Пожалуйста! Я дам вам несколько<n>карточек с\nтекстами, если хотите, так<n>что веселитесь, болея\nвместе с нами до<n>самого конца!"
         },
         {
-            "name": "Fan Holding a Fan B",
-            "text": "Sounds like this year's Festival, everyone \ncheering is really going all out～"
+            "name": "Фанатка Б",
+            "text": "Кажется, в этом году на Фан-фесте<n>громкие крики\nслышны повсюду, куда бы<n>ты ни пошёл."
         },
         {
-            "name": "Fan Holding A Fan C",
-            "text": "I know！ I even ended up joining in～！"
+            "name": "Фанатка В",
+            "text": "Вот именно, правда? Это заставляет и<n>меня\nприсоединиться!"
         },
         {
             "name": "Каваками Принцесс",
-            "text": "(……the visitors' eyes are all sparkling. Amazing…… so this is the \npower of King-san's cheering……！)"
+            "text": "(...У всех наблюдающих блестят глаза.<n>Вау... Кинг\nпроделала отличную работу с<n>группой поддержки!)"
         },
         {
             "name": "Каваками Принцесс",
@@ -95,19 +95,19 @@
         },
         {
             "name": "Каваками Принцесс",
-            "text": "And I'll run to ensure the fans are delighted！！"
+            "text": "Я подарю фанатам забег, от которого они<n>придут в дикий\nвосторг!"
         },
         {
-            "name": "Fan Festival Committee Member",
-            "text": "Excuse me！ Participants for the 『Scavenger Hunt, 4000m Obstacle \nCourse』 we have an announcement！"
-        },
-        {
-            "name": "Кинг Хало",
-            "text": "……now that the morning events have wrapped up, the number of \nevents has suddenly increased. A bicycle race by the front gate, \nand a Quiz show in the gym at the same time……"
+            "name": "Комитет Фан-феста",
+            "text": "Прошу внимания! Всем участницам забега с<n>препятствиями\nи поиском предметов на<n>4000 метров: у нас есть для\nвас важное<n>объявление!"
         },
         {
             "name": "Кинг Хало",
-            "text": "Looks like we have to split up. Can I leave the Bicycle race \ncheering to Nature-san and Pearl-senpai？"
+            "text": "Сегодня днём будет проходить много<n>мероприятий\nодновременно. У нас есть<n>велогонка у школьных\nворот, и викторина<n>в спортзале..."
+        },
+        {
+            "name": "Кинг Хало",
+            "text": "Думаю, у нас не будет иного выбора,<n>кроме как\nразделиться. Могу я доверить<n>велогонку вам с Пёрл?"
         },
         {
             "name": "Найс Нэйчер",
@@ -119,67 +119,67 @@
         },
         {
             "name": "Кинг Хало",
-            "text": "！ S-sorry about that！！ \nWe've just been hurrying around this whole time……"
+            "text": "Ах! П-прости! Мы весь день носились<n>туда-сюда..."
         },
         {
             "name": "Бамбу Мемори",
-            "text": "At times like that you just need to take a deep breath！ \nLast year, when I needed to calm down, I was told that a lot！！"
+            "text": "Похоже, тебе не помешало бы сделать<n>пару глубоких\nвдохов! Именно так я<n>поступила в прошлом году. Мне\nсказали<n>успокоиться и глубоко дышать!"
         },
         {
             "name": "Сикинг зе Пёрл",
-            "text": "Nature, it's about time we headed out, it's almost time."
+            "text": "Нэйчер, нам пора скоро выдвигаться."
         },
         {
             "name": "Найс Нэйчер",
-            "text": "Oh, sorry about that. \nWe'll be off then！"
+            "text": "О, извини. Что ж, тогда мы пойдём!"
         },
         {
             "name": "Кинг Хало",
-            "text": "Right, do your best！ Alright everyone, let's get moving！ Let's \nget to our places and make sure we keep working hard with the \nfans to cheer everyone on！"
+            "text": "Хорошо, удачи! Итак, ребята. Время<n>разделяться!\nДавайте разойдёмся по<n>своим мероприятиям и\nпоболеем вместе с<n>фанатами!"
         },
         {
-            "name": "Cheer Squad Members",
+            "name": "Группа поддержки",
             "text": "Osu！"
         },
         {
             "name": "Кинг Хало",
-            "text": "Senpai, thanks for your advice！ \nPlease keep watching over us as we continue to cheer！！"
+            "text": "Спасибо, что поделилась своей<n>мудростью! Надеюсь, ты\nбудешь<n>присматривать за нами, пока мы болеем!"
         },
         {
             "name": "Бамбу Мемори",
-            "text": "……got it！ \nHehe, aren't you quite the reliable one now？"
+            "text": "Ага! Хех, посмотри-ка на себя,<n>становишься более\nнадёжной!"
         },
         {
-            "name": "Disciplinary Committee Member",
-            "text": "Excuse me, chairman！！ \nI was just on patrol and it seems like this was left behind……"
-        },
-        {
-            "name": "Бамбу Мемори",
-            "text": "Oh. This is――"
+            "name": "Член дисциплинарного комитета",
+            "text": "Извините, капитан! Я нашла эту забытую<n>вещь, пока\nделала обход!"
         },
         {
             "name": "Бамбу Мемори",
-            "text": "……they must really be short-handed, huh？ \nHow about we take a little detour？ ……Hm？"
+            "text": "О, это же..."
+        },
+        {
+            "name": "Бамбу Мемори",
+            "text": "...Они и правда носились туда-сюда, да<n>уж. Думаю, мне\nпридётся немного<n>прогуляться. Хм?"
         },
         {
             "name": "Найс Нэйчер",
-            "text": "Hurray, hurray！ \nFight O, Tracen！ Hoooo～～！！"
+            "text": "Ура! Ура! Вперёд, Трейсен! Ву-у-у!"
         },
         {
             "name": "Найс Нэйчер",
-            "text": "(Nyaaa～！ So Em-bar-rass-ing but…… Since the captain asked me like \nthat, I have no choice but to keep cheering！)"
+            "text": "(Гах-х-х, это так неловко! Но наш капитан<n>доверила мне\nэто, так что я должна хотя<n>бы попытаться довести\nдело до конца как<n>следует!)"
         },
         {
             "name": "Найс Нэйчер",
-            "text": "Everyone― make sure to stay hydrated and get something to eat！ \nSo we can make it to the end without――"
+            "text": "Ребята, между забегами не забывайте<n>пополнять запас\nводы и сахара! Мы же не<n>хотим, чтобы кто-нибудь\nупал в обморок."
         },
         {
             "name": "Announcer",
-            "text": "『This is an announcement from the Fan Appreciation Festival \nExecutive Committee. In regards to the 『Scavenger Hunt, 4000m \nObstacle Course』 scheduleded for 1PM――』"
+            "text": "Это объявление от Комитета Фан-феста.<n>Относительно\nзабега с препятствиями и<n>поиском предметов на 4000\nметров,<n>запланированной на 13:30..."
         },
         {
             "name": "Найс Нэйчер",
-            "text": "――………………eh. \nIsn't that――……"
+            "text": "...А? Разве это не..."
         }
     ]
 }

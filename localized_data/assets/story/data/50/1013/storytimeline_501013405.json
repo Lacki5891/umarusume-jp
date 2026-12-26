@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day after the Tenno Sho, Mejiro\nMcQueen\ngets a call from her\ngrandmother, who entrusts\nMcQueen\nwith showing the Mejiro family a new\n\npath forward.",
+            "text": "Через день после Tenno Sho Мэджиро<n>МакКуин\nзвонит её бабушка и возлагает<n>на неё задачу —\nуказать семье Мэджиро<n>новый путь вперёд.",
             "name": "Монолог"
         },
         {
-            "text": "The suddenness of this request leaves\nMejiro\nMcQueen struggling to sort out\nher thoughts and\nfeelings.",
+            "text": "Из-за столь неожиданной просьбы<n>Мэджиро\nМакКуин не сразу удаётся<n>разобраться со своими\nмыслями и<n>чувствами.",
             "name": "Монолог"
         },
         {
@@ -14,8 +14,11 @@
             "name": "Монолог"
         },
         {
-            "text": "McQueen sees her sister's resolve and\naccepts the\nchallenge to compete in the\nTakarazuka Kinen,\nsaying her victory will\ndisplay her resolve to\nshoulder the\nresponsibility of the Mejiro name.",
-            "name": "Монолог"
+            "text": "МакКуин видит решимость сестры и<n>принимает\nвызов выступить на Takarazuka<n>Kinen, говоря, что\nеё победа докажет<n>готовность нести груз\nответственности<n>за имя Мэджиро.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Takarazuka Kinen"
+            ]
         }
     ]
 }

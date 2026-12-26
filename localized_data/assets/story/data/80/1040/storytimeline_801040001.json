@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One morning at the academy entrance...",
+            "text": "Однажды утром у входа в академию...",
             "name": "Монолог"
         },
         {
@@ -13,15 +13,15 @@
             ]
         },
         {
-            "text": "Huh? Oh. Morning.",
+            "text": "А? Ох. Утречка.",
             "name": "Голд Сити"
         },
         {
-            "text": "I was doing some modeling work until\nlate last\nnight, so naturally I was late\ngetting home too...\n<i>Yaaawn.</i>",
+            "text": "Я вчера допоздна работала на съемках, так<n>что\nсамо собой и домой вернулась поздно...<n><i>Зевок.</i>",
             "name": "Голд Сити"
         },
         {
-            "text": "Meh, it's not like I'm gonna be late, so I\nguess I'll\ntake my time.",
+            "text": "Пф-ф, вроде пока не опаздываю, так что<n>пойду не\nторопясь.",
             "name": "Голд Сити",
             "choice_data_list": [
                 "Isn't class starting soon?",
@@ -29,27 +29,27 @@
             ]
         },
         {
-            "text": "Huh? Nah, there's no way—gah, you're\nright!",
+            "text": "А? Да не, быть не может... ой, ты прав!",
             "name": "Голд Сити"
         },
         {
-            "text": "Uh-huh. It's important to always stay\ncool and\ncollect—",
+            "text": "Похоже, мой будильник сбился по<n>времени...\n<i>Вздох...</i> Придется прибавить<n>шагу. Но все равно\nспасибо.",
             "name": "Голд Сити"
         },
         {
-            "text": "<i>Bing-bong, bang-bong...</i>",
+            "text": "Ага. Важно всегда сохранять спокойствие и\n<n>невозмути—",
             "name": "Монолог"
         },
         {
-            "text": "That's the school bell! Crap, crap, crap. I\nguess\nthe time on my alarm clock was\noff.",
+            "text": "<i>Дилинь-дон, дилинь-дон...</i>",
             "name": "Голд Сити"
         },
         {
-            "text": "Wait, but I might still make it if I run.\nWell, catch\nya later. You'd better not be\nlate either!",
+            "text": "Это же звонок на урок! Черт, черт, черт.<n>\nВидимо, будильник реально сбился.",
             "name": "Голд Сити"
         },
         {
-            "text": "Looks like the time on my alarm clock\nwas off...\n<i>Sigh...</i> I guess I'd better get a\nmove on. Thanks,\nthough.",
+            "text": "Погоди, но если притопить, я еще могу<n>успеть.\nКороче, до скорого. Сам смотри не<n>опоздай!",
             "name": "Голд Сити"
         }
     ]

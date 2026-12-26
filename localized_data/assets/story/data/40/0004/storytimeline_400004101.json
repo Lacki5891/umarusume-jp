@@ -1,200 +1,200 @@
 {
-  "no_wrap": true,
-  "text_block_list": [
-    {
-      "name": "Монолог",
-      "text": "After a veritable maelstrom of fervor and \nexcitement, the curtain falls on the Twinkle Star\nClimax."
-    },
-    {
-      "name": "Монолог",
-      "text": "The entire crowd celebrates the moment that\n<chrname> is crowned the greatest\nUmamusume!"
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "What an electric atmosphere. Everyone's cheering\nfor you two!"
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "I have to hear your thoughts! How does it feel to\nsee your partner crowned as the greatest?!",
-      "choice_data_list": [
-        "Even if I was the only spectator here...",
-        "Even if I was the only spectator here..."
-      ]
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "Yes?",
-      "choice_data_list": [
-        "I would still confidently declare that my partner\nwas the greatest."
-      ]
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "Umm, but... The myriad spectators here in the\nstands are praising your achievement."
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "They're precisely why your partner is being\nrecognized and celebrated as the greatest\nUmamusume."
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "Even I think... that she's the fastest...",
-      "choice_data_list": [
-        "You don't truly mean that, do you?"
-      ]
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "Huh? O-of course I do. The Twinkle Star Climax\nwas a massive success and—",
-      "choice_data_list": [
-        "You believe in the Umamusume who's greatest\nin your heart."
-      ]
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "...!",
-      "choice_data_list": [
-        "I feel the same.",
-        "I feel the same."
-      ]
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "...The greatest in my heart?"
-    },
-    {
-      "name": "Young Umamusume",
-      "text": "You're too slow, Etsie! Hurry up or I'll leave you\nbehind!"
-    },
-    {
-      "name": "Human Girl",
-      "text": "W-wait up!"
-    },
-    {
-      "name": "Young Umamusume",
-      "text": "Woohoo! I win!"
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "The truth is, I..."
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "I couldn't help but think that if my childhood\nfriend had entered the Climax, she would have\nwon the most points."
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "Even though a different Umamusume was \ncrowned the greatest and is being lauded by this\nhuge crowd... deep down, I wanted my friend to\nwin."
-    },
-    {
-      "name": "Spectator A",
-      "text": "Boy, today's race was phenomenal!"
-    },
-    {
-      "name": "Spectator B",
-      "text": "I wonder what the next Climax will be like. I bet\nthere are gonna be loads of challengers eager to\ntake the crown."
-    },
-    {
-      "name": "Spectator A",
-      "text": "I'm already excited! I hope my fave runs in the\nnext Climax!"
-    },
-    {
-      "name": "Spectator A",
-      "text": "Watching her become crowned the greatest from\nthe stands would be like a dream come true!"
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "A dream..."
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "...Perhaps my dream has been alive all this time."
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "Ever since the day I lost that race, I feel like I've\nbeen chasing after my friend—chasing my dream.",
-      "choice_data_list": [
-        "Maybe there are as many \"greatest\"\nUmamusume as there are dreams."
-      ]
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "...You might be right. Everyone places their hopes\non the shoulders of the Umamusume they believe\nin."
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "However! For today at least, the title of \n\"greatest\" belongs to only one Umamusume!"
-    },
-    {
-      "name": "Reporter Otonashi",
-      "text": "Now, Trainer <username>!\nPlease say a few words for everyone!",
-      "choice_data_list": [
-        "<chrname> is the greatest!"
-      ]
-    },
-    {
-      "name": "Монолог",
-      "text": "And thus, in both name and reality, \n<chrname> becomes the greatest\nUmamusume."
-    },
-    {
-      "name": "Монолог",
-      "text": "The proof of her strength gleams brilliantly, now\nand always."
-    },
-    {
-      "name": "Монолог",
-      "text": "However, even if there was no trophy, nor any\nspectators in the stands..."
-    },
-    {
-      "name": "Монолог",
-      "text": "The proof of her strength gleams brilliantly, now\nand always."
-    },
-    {
-      "name": "Монолог",
-      "text": "However, even if there was no trophy, nor any\nspectators in the stands..."
-    },
-    {
-      "name": "Монолог",
-      "text": "The proof of her strength gleams brilliantly, now\nand always."
-    },
-    {
-      "name": "Монолог",
-      "text": "However, even if there was no trophy, nor any\nspectators in the stands..."
-    },
-    {
-      "name": "Монолог",
-      "text": "The proof of her strength gleams brilliantly, now\nand always."
-    },
-    {
-      "name": "Монолог",
-      "text": "However, even if there was no trophy, nor any\nspectators in the stands..."
-    },
-    {
-      "name": "Монолог",
-      "text": "The proof of her strength gleams brilliantly, now\nand always."
-    },
-    {
-      "name": "Монолог",
-      "text": "However, even if there was no trophy, nor any\nspectators in the stands..."
-    },
-    {
-      "name": "Монолог",
-      "text": "I would never stop believing in my dream—never\nstop believing that she's the greatest."
-    },
-    {
-      "name": "Монолог",
-      "text": "I would never stop believing in my dream—never\nstop believing that she's the greatest."
-    },
-    {
-      "name": "Монолог",
-      "text": "I would never stop believing in my dream—never\nstop believing that she's the greatest."
-    },
-    {
-      "name": "Монолог",
-      "text": "I would never stop believing in my dream—never\nstop believing that she's the greatest."
-    },
-    {
-      "name": "Монолог",
-      "text": "I would never stop believing in my dream—never\nstop believing that she's the greatest."
-    }
-  ]
+    "no_wrap": true,
+    "text_block_list": [
+        {
+            "name": "Монолог",
+            "text": "После поистине бурного вихря эмоций и<n>восторга\nзанавес опускается над Twinkle Star<n>Climax."
+        },
+        {
+            "name": "Монолог",
+            "text": "Вся публика празднует тот миг, когда <chrname><n>становится\nвеличайшей Умой!"
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Какая невероятная атмосфера! Все<n>аплодируют вам\nдвоим!"
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Мне обязательно нужно узнать ваши<n>чувства! Что\nвы ощущаете, когда ваша<n>подопечная стала\nвеличайшей?!",
+            "choice_data_list": [
+                "Even if I was the only spectator here...",
+                "Even if I was the only spectator here..."
+            ]
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Yes?",
+            "choice_data_list": [
+                "I would still confidently declare that my partner\nwas the greatest."
+            ]
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Эм... Но ведь на трибунах собрались<n>тысячи\nзрителей, которые восхищаются вашим<n>достижением."
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Именно поэтому вашу подопечную признали и\n<n>прославляют как величайшую<n>Уму."
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Даже я считаю... что она самая быстрая...",
+            "choice_data_list": [
+                "You don't truly mean that, do you?"
+            ]
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "А? Н-нет, конечно верю. Twinkle Star<n>Climax имел\nогромный успех, и—",
+            "choice_data_list": [
+                "You believe in the Umamusume who's greatest\nin your heart."
+            ]
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "...!",
+            "choice_data_list": [
+                "I feel the same.",
+                "I feel the same."
+            ]
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "...Величайшая для моего сердца?"
+        },
+        {
+            "name": "Маленькая Ума",
+            "text": "Ты слишком медленная, Этси! Догоняй, а то я<n>тебя\nоставлю!"
+        },
+        {
+            "name": "Human Girl",
+            "text": "W-wait up!"
+        },
+        {
+            "name": "Маленькая Ума",
+            "text": "Woohoo! I win!"
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "На самом деле я..."
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Я всё время думала, что если бы моя<n>подруга\nдетства участвовала в Climax, то<n>именно она\nнабрала бы больше всего очков."
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Хотя величайшей признали совсем другую<n>\nУму и именно её сейчас<n>чествует эта\nогромная толпа... в глубине<n>души я всё равно\nхотела победы своей<n>подруге."
+        },
+        {
+            "name": "Spectator A",
+            "text": "Ух, сегодняшний забега был просто<n>невероятным!"
+        },
+        {
+            "name": "Spectator B",
+            "text": "Интересно, каким будет следующий Climax.<n>Уверен,\nнайдётся множество желающих<n>побороться за титул."
+        },
+        {
+            "name": "Spectator A",
+            "text": "Я уже с нетерпением жду его! Надеюсь, моя\n<n>любимица тоже будет участвовать!"
+        },
+        {
+            "name": "Spectator A",
+            "text": "Увидеть, как именно она станет<n>величайшей, сидя\nна трибунах... это было бы<n>настоящей мечтой!"
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "A dream..."
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "...Похоже, моя мечта всё это время жила во<n>мне."
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "С того самого дня, когда я проиграла ту<n>гонку,\nмне кажется, что я всё время бежала<n>вслед за\nсвоей подругой — вслед за своей<n>мечтой.",
+            "choice_data_list": [
+                "Maybe there are as many \"greatest\"\nUmamusume as there are dreams."
+            ]
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "...Возможно, вы правы. Каждый возлагает<n>свои\nнадежды на ту Уму, в<n>которую верит."
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Но сегодня титул «величайшей» принадлежит<n>лишь\nодной Уме!"
+        },
+        {
+            "name": "Репортер Отонаши",
+            "text": "Итак, тренер <username>! Прошу, скажите<n>несколько слов\nдля всех!",
+            "choice_data_list": [
+                "<chrname> is the greatest!"
+            ]
+        },
+        {
+            "name": "Монолог",
+            "text": "Так <chrname> и по имени, и по праву становится<n>\nвеличайшей Умой."
+        },
+        {
+            "name": "Монолог",
+            "text": "Доказательство её силы сияет ярко —<n>сейчас и\nвсегда."
+        },
+        {
+            "name": "Монолог",
+            "text": "Но даже если бы не было ни кубка, ни<n>зрителей на\nтрибунах..."
+        },
+        {
+            "name": "Монолог",
+            "text": "Доказательство её силы сияет ярко —<n>сейчас и\nвсегда."
+        },
+        {
+            "name": "Монолог",
+            "text": "Но даже если бы не было ни кубка, ни<n>зрителей на\nтрибунах..."
+        },
+        {
+            "name": "Монолог",
+            "text": "Доказательство её силы сияет ярко —<n>сейчас и\nвсегда."
+        },
+        {
+            "name": "Монолог",
+            "text": "Но даже если бы не было ни кубка, ни<n>зрителей на\nтрибунах..."
+        },
+        {
+            "name": "Монолог",
+            "text": "Доказательство её силы сияет ярко —<n>сейчас и\nвсегда."
+        },
+        {
+            "name": "Монолог",
+            "text": "Но даже если бы не было ни кубка, ни<n>зрителей на\nтрибунах..."
+        },
+        {
+            "name": "Монолог",
+            "text": "Доказательство её силы сияет ярко —<n>сейчас и\nвсегда."
+        },
+        {
+            "name": "Монолог",
+            "text": "Но даже если бы не было ни кубка, ни<n>зрителей на\nтрибунах..."
+        },
+        {
+            "name": "Монолог",
+            "text": "Я всё равно никогда не перестал бы верить в<n>свою\nмечту — никогда не перестал бы<n>считать её\nвеличайшей."
+        },
+        {
+            "name": "Монолог",
+            "text": "Я всё равно никогда не перестал бы верить в<n>свою\nмечту — никогда не перестал бы<n>считать её\nвеличайшей."
+        },
+        {
+            "name": "Монолог",
+            "text": "Я всё равно никогда не перестал бы верить в<n>свою\nмечту — никогда не перестал бы<n>считать её\nвеличайшей."
+        },
+        {
+            "name": "Монолог",
+            "text": "Я всё равно никогда не перестал бы верить в<n>свою\nмечту — никогда не перестал бы<n>считать её\nвеличайшей."
+        },
+        {
+            "name": "Монолог",
+            "text": "Я всё равно никогда не перестал бы верить в<n>свою\nмечту — никогда не перестал бы<n>считать её\nвеличайшей."
+        }
+    ]
 }

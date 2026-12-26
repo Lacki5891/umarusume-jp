@@ -2,38 +2,38 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I head to the shopping district to pick\nup a few\nthings on my day off.\nCoincidentally...",
+            "text": "В свой выходной я отправляюсь в<n>торговый\nквартал, чтобы прикупить<n>кое-какие вещи. По\nсовпадению...",
             "name": "Монолог"
         },
         {
-            "text": "It's time, Spe! Let's stock up on good\nluck...",
+            "text": "Пора, Спе! Давай запасаться<n>удачей...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "For the Eat-Till-You-Drop Tour, right?!",
+            "text": "Для гастрономического тура «Ешь<n>пока не\nлопнешь», верно?!",
             "name": "Спешл Уик",
             "choice_data_list": [
                 "Uh..."
             ]
         },
         {
-            "text": "Oh, Trainer! Would you like to\naccompany us?\nWe're on our way to the\nEat-Till-You-Drop Seven\nGods of\nFortune Fine Food Tour! ♪",
+            "text": "О, тренер! Не хочешь составить нам<n>компанию?\nМы направляемся в<n>гастрономический тур «Семь\nбогов<n>счастья: ешь пока не лопнешь»! ♪",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "With the Seven Gods' blessings, our\nbellies will be\nfull not just with food, but\nwith <i>good luck</i> too!\nThis event was\ntailor-made for me!",
+            "text": "Благодаря благословению Семи богов<n> наши животы\nнаполнятся не только едой,<n> но и *удачей*! Это\nсобытие было создано<n> специально для меня!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "And there's more! I've prepared some\nspecial\ncharms, just for today!",
+            "text": "И это ещё не всё! Я приготовила<n>особые\nамулеты специально для<n>сегодняшнего дня!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "They're anti-bloat charms! You can have\nthese\ntwo I made as backup!",
+            "text": "Это амулеты от вздутия живота!<n>Можешь взять\nэти два, что я сделала про<n>запас!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Yippee! Looks like I'll be going for\nseconds on\nluck as well!",
+            "text": "Ура! Похоже, я пойду за добавкой<n>удачи!",
             "name": "Спешл Уик",
             "choice_data_list": [
                 "Seconds on the weight gain too...",
@@ -41,7 +41,7 @@
             ]
         },
         {
-            "text": "Yippee! Looks like I'll be going for\nseconds on\nluck as well!",
+            "text": "Ура! Похоже, я пойду за добавкой<n>удачи!",
             "name": "Спешл Уик",
             "choice_data_list": [
                 "Seconds on the weight gain too...",
@@ -53,11 +53,11 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh no! Fukukitaru, do you happen to\nhave any\ncharms that'll stop us from\ngaining weight?",
+            "text": "О нет! Фукукитару, а у тебя<n>случайно нет\nамулетов, которые не дадут<n>нам растолстеть?",
             "name": "Спешл Уик"
         },
         {
-            "text": "No, sorry... You see, I gave the one I had\nto\nMc—uh, the daughter of a certain\nrespectable\nfamily the other day...",
+            "text": "Нет, прости... Понимаете, тот, что<n> у меня был,\nя на днях отдала Мак— ой,<n> дочке одной весьма\nпочтенной семьи...",
             "name": "Матиканэфукукитару"
         },
         {
@@ -65,41 +65,47 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "All right! First up is Ebisu's Eb-citing\nShrimp\nTempura Bowl—ten bowls to be\nexact!",
+            "text": "Обсудив, какие амулеты понадобятся<n>им в\nследующий раз, парочка<n>направляется домой.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Ten?!"
             ]
         },
         {
-            "text": "Oh! And I'll have the Daikokuten's\nDai-licious\nDaikon Hot Pot for ten!",
+            "text": "Отлично! Первое блюдо —<n>креветочная темпура\nЭбису, ровно десять<n>порций!",
+            "name": "Спешл Уик",
+            "choice_data_list": [
+                "Десять?!"
+            ]
+        },
+        {
+            "text": "О! А я возьму восхитительный суп<n>из дайкона\nот Дайкокутэна, тоже десять!",
             "name": "Спешл Уик"
         },
         {
-            "text": "That was delicious! Thanks to the power\nof the\ncharm, I polished off ten servings\nlickety-split!",
-            "name": "Спешл Уик"
-        },
-        {
-            "text": "Urk... Yeah, y-you sure did.",
+            "text": "Это было объедение! Благодаря силе<n>амулета я\nумяла десять порций в<n>мгновение ока!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'll have the Benzaiten's\nUn-bean-lievable Red\nBean Soup next!\nI've got a whole nother stomach\nfor\nsweets, so twenty servings should be a\npiece\nof cake! ♪",
+            "text": "Умяла... Да уж, ты точно умяла.",
             "name": "Спешл Уик",
             "choice_data_list": [
                 "Twenty servings..."
             ]
         },
         {
-            "text": "The great Shiraoki is waiting for me...\nWaiting to\nferry me to the other side...",
-            "name": "Матиканэфукукитару"
+            "text": "Следующим я возьму невероятный<n>сладкий суп с\nкрасной фасолью от<n>Бэндзайтэн! Для сладкого у\nменя<n>отдельный желудок, так что двадцать<n>порций\nзайдут как миленькие! ♪",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "Двадцать порций..."
+            ]
         },
         {
-            "text": "The Eat-Till-You-Drop Tour really lives\nup to its\nname... They keep going until\nthey're on the\nfloor...",
+            "text": "Великая Шираоки ждёт меня... Ждёт,<n>чтобы\nпереправить на ту сторону...",
             "name": "Монолог"
         },
         {
-            "text": "After discussing which charms they'll\nneed the\nnext time around, the pair\nhead home.",
+            "text": "Этот тур «Ешь пока не лопнешь»<n> полностью\nоправдывает своё название...<n> Они продолжают\nесть, пока не рухнут на<n> пол...",
             "name": "Монолог"
         }
     ]

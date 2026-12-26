@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Today, the tryouts—a multitude of races\nhighlighting up-and-coming\nstudents—are\nbeing held. This is their chance to get\nscouted and\nmake it big.",
+            "text": "Сегодня проходят отборочные забеги -<n>серия\nсоревнований, призванная показать<n>перспективных\nучениц. Это их шанс найти<n>себе тренера и выйти в\nвысшую лигу.",
             "name": "Монолог"
         },
         {
-            "text": "It's still early in the morning, but as I look\nover at the track, I spy a\nstudent already\nrunning laps.",
+            "text": "На улице еще раннее утро, но посмотрев<n>на трек, я\nзамечаю ученицу которая уже<n>наматывает круги.",
             "name": "Монолог"
         },
         {
-            "text": "Whew! Okay, one more lap—no, ten more\nlaps!",
+            "text": "Фух! Ладно, еще один кру—нет, еще<n>десять кругов!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "Be careful not to overwork yourself right before\nthe tryouts."
             ]
         },
         {
-            "text": "No worries! So far, this has been nothing\nmore than a warm-up!",
+            "text": "Не беспокойся! Пока что это было не<n>более чем\nразминкой!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -25,7 +25,7 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Wait! We're totally talkin' like we know\neach other... Who are you?!",
+            "text": "Подожди! Мы тут болтаем так, будто<n>знаем друг\nдруга... Ты кто?!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "I'm just a trainer who's here to watch the\ntryouts."
@@ -36,53 +36,53 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "If that's the case, then could it be... that\nyou've come here to scout\nme?!",
+            "text": "Если это так, то неужели... ты пришел<n>сюда, чтобы\nстать моим тренером?!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "The tryouts haven't even started yet, and\nyou're telling me you've\nalready got your\neye on my ability, talent, and potential?!",
+            "text": "Отбор еще даже не начался, а ты уже<n>говоришь, что\nуспел заметить мои<n>способности, талант и\nпотенциал?!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "Um, well..."
             ]
         },
         {
-            "text": "Bueno! I'm glad you came to say hi! I\nrespect your passion and drive!",
+            "text": "Bueno! Рада, что ты заглянул ко мне! Я<n>уважаю твою\nстрасть и<n>целеустремленность!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "She's not hearing me out!",
+            "text": "Она меня даже не слушает!",
             "name": "Монолог"
         },
         {
-            "text": "Unfortunately, I have to decline your offer\nfor now.",
+            "text": "К сожалению, мне придется отказаться от<n>твоего\nпредложения пока что.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "...Why, you ask? Even though you want to\nscout me right now, why do\nI not accept\nyour offer?",
+            "text": "...Почему же, спросишь ты? Если ты уже<n>сейчас хочешь\nвзять меня к себе, почему<n>же я не принимаю твое\nпредложение?",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "The answer is simple! Trainer, I want you to\nwatch me today! Watch\nme in today's\ntryouts, and <i>then</i> judge my abilities!",
+            "text": "Ответ прост! Тренер, я хочу чтобы ты<n>наблюдал сегодня\nза мной! Посмотри  за<n>мной на сегодняшних\nотборочных забегах,<n>и <i>тогда</i> оцени мои\nспособности!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "A passionate bond of trust with her trainer\nis necessary for the world's\nstrongest racer!",
+            "text": "Крепкая связь с тренером, основанная на<n>доверии - \nвот что необходимо для<n>сильнейшей Умы в мире!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "That's why I want you to judge me\nproperly, Trainer!",
+            "text": "Вот почему я хочу, чтобы ты оценил меня<n>как следует,\nТренер!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "...Oh, but you didn't call out to me before\nthe tryouts in vain! ♪ I'll\ngive you one El\npoint for your troubles!",
+            "text": "...Ох, а ведь ты не зря позвал меня<n>перед отборами! ♪\nЗа старания <n>получаешь один  Эль-поинт!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "Thanks, I guess?"
             ]
         },
         {
-            "text": "Whoa! It's almost time for my race. Catch\nya later—ciao! ♪",
+            "text": "Воу! Уже вот-вот начнется забег.<n>Увидимся!  Ciao! ♪",
             "name": "Эль Кондор Паса"
         },
         {
@@ -90,7 +90,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Finally, the tryouts begin in earnest.\nThere, the top-performing runner\nis...",
+            "text": "Наконец, отборы начались всерьёз. Итак,<n>самая лучшая\nучастница забега это...",
             "name": "Монолог"
         },
         {
@@ -98,99 +98,99 @@
             "name": "Комментатор"
         },
         {
-            "text": "What magnificent form! In first place, El\nCondor Pasa!",
+            "text": "Какой великолепный бег! И первое место -<n>Эль Кондор\nПаса!",
             "name": "Комментатор"
         },
         {
-            "text": "La victoria! I'm the best, the greatest, the\none to beat all the rest!",
+            "text": "La victoria! Я лучшая, величайшая,<n>победившая всех и\nкаждого!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "She left her competition in the dust in the\nfinal stretch! She's head\nand shoulders\nabove the competition!",
-            "name": "Veteran Trainer A"
+            "text": "Она оставила всех соперниц позади на<n>финальном рывке!\nОна на голову  выше<n>всех остальных!",
+            "name": "Тренер-ветеран А"
         },
         {
-            "text": "Why, we might just have a prodigy in the\nmaking on our hands!",
-            "name": "Veteran Trainer B"
+            "text": "Да у нас тут, похоже, растёт  настоящий<n>талант!",
+            "name": "Тренер-ветеран Б"
         },
         {
-            "text": "Heheheh... I can hear it—the crowd\ncheerin' for the world's strongest\nracer!",
+            "text": "Хе-хе-хе... Я уже слышу это — толпа<n>скандирует имя\nсильнейшей Умы в<n>мире!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "All right, it's scouting time! Which one of\nyou trainers wants to\nconquer the world\nwith me?",
+            "text": "Ладненько, время искать тренера! Кто из<n>вас хочет\nвместе со мной  завоевать мир?",
             "name": "Эль Кондор Паса"
         },
         {
             "text": "Эль Кондор Паса! Please let me scout you!",
-            "name": "Veteran Trainer A"
+            "name": "Тренер-ветеран А"
         },
         {
-            "text": "No wait, pick me! I'll give you the wings\nyou need to fly!",
-            "name": "Veteran Trainer B"
+            "text": "Нет, подожди, выбери меня! Я дам тебе<n>крылья, с\nкоторыми ты взлетишь!",
+            "name": "Тренер-ветеран Б"
         },
         {
-            "text": "Ooh, bueno! ♪ Now that's what I like to\nhear!",
+            "text": "Ох, bueno! ♪ Это именно то, что я<n>хотела слышать!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "But what <i>I'm</i> lookin' for is a partner I can\ntrust! Which means...",
+            "text": "Но <i>мне</i> нужен партнер, которому я<n>могу\nдоверять! А значит...",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "A duel! A contest! It's time for the\nScouting Championship!",
+            "text": "Будет дуэль! Соревнование! Да начнется<n>же Чемпионат\nпо выбору тренера!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "The Scouting Championship?",
+            "text": "Чемпионат по выбору тренера?",
             "name": "Trainers"
         },
         {
-            "text": "Sí! When it comes to trainers, it's their\ntraining programs that count!",
+            "text": "Sí! Когда речь заходит о тренерах,<n>важнее всего их\nпрограммы тренировок!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Therefore, I want each of you to come up\nwith a training program fit\nfor me—the\nworld's strongest racer!",
+            "text": "Поэтому я хочу, чтобы каждый из вас<n>разработал\nпрограмму тренировок <n>специально для меня — \nсильнейшей<n>Умы в мире!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "And if I vibe enough with one of your\nprograms, then I'll accept the\nscoutin'\noffer from the trainer who came up with it!",
+            "text": "А если какая-нибудь из ваших программ<n>мне по\nнастоящему зайдёт то, приму<n>предложение от тренера\nкоторый её<n>разработал!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I see... It's a training program showdown!",
-            "name": "Veteran Trainer B"
+            "text": "Ага, ясно... Значит, будем мериться<n>программами\nтренировок!",
+            "name": "Тренер-ветеран Б"
         },
         {
-            "text": "Challenge accepted! I'll come up with the\nperfect program for you!",
-            "name": "Veteran Trainer A"
+            "text": "Вызов принят! Я сделаю идеальную<n>программу\nспециально для тебя!",
+            "name": "Тренер-ветеран А"
         },
         {
             "text": "The trainers around Эль Кондор Паса soon\ndisperse, leaving only me\nstanding in front\nof her.",
             "name": "Монолог"
         },
         {
-            "text": "And lastly, we have... you! The trainer who\nwas overflowing with\npassion!",
+            "text": "И наконец... ты! Тренер, которого<n>переполняла страсть!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "How-ever! Unfortunately for you, I'm not\ngiving you special treatment.",
+            "text": "Од-на-ко! К сожалению для тебя, никаких<n>поблажек не\nбудет.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "That said... just between you and me, I'm\nreally lookin' forward to\nwhatever training\nprogram you come up with! ♪",
+            "text": "Но всё же... только между нами, мне<n>ужасно интересно\nкакую программу<n>тренировок ты для меня\nпридумаешь!♪",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "You <i>did</i> cut the line and try to scout me\nbefore I even raced, after all.",
+            "text": "В конце концов, <i>только ты</i> полез<n>без очереди и\nпопытался взять меня в<n>команду еще до моего\nотборочного забега.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I expect great things, Trainer!",
+            "text": "Я жду от тебя великих свершений, Тренер!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "And so, I get to work drafting up a training\nprogram for El Condor\nPasa.",
+            "text": "И я принялся составлять программу<n>тренировок для Эль\nКондор Пасы.",
             "name": "Монолог"
         }
     ]

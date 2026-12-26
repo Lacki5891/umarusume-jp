@@ -2,33 +2,33 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Hey, you wanna play RDLI again?",
+            "text": "Эй, ещё в RDLI сыграем?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Absolutely!"
             ]
         },
         {
-            "text": "After that one day we hung out, Narita\nTaishin\nand I have been battling each\nother on RDLI\nregularly.",
+            "text": "После того дня, когда мы вместе провели<n> время,\nмы с Наритой Тайшин<n> регулярно сражаемся в\nRDLI.",
             "name": "Монолог"
         },
         {
-            "text": "I'm getting bored beating you every\ntime. It's\ngotten to the point where I\nthink I'm kind of done\nwith this game\nentirely...",
+            "text": "Надоело каждый раз тебя<n> обыгрывать. Уже вообще<n>\nэту игру бросить<n> хочется...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Fine, this'll be our last match, but I'm not losing!"
             ]
         },
         {
-            "text": "You seem pretty sure of yourself.",
+            "text": "Какой уверенный.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Whatever. Let's finish this for good,\nthen.",
+            "text": "Ладно. Тогда закончим раз и<n> навсегда.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "There's a reason I'm so confident, and\nthat's\nbecause I met up with one of her\nclose friends for\nadvice on how to win.\nThat person was...",
+            "text": "У моей уверенности есть причина.<n> Я попросил\nодну из её близких<n> подруг посоветовать, как\nпобедить.<n> Это была...",
             "name": "Монолог",
             "choice_data_list": [
                 "Уиннинг Тикит.",
@@ -37,60 +37,60 @@
             ]
         },
         {
-            "text": "The way to beat Taishin is...",
+            "text": "Чтобы победить Тайшин, нужно...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Just trying really, <i>really</i> hard!",
+            "text": "Просто очень-<i>очень</i> стараться!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "That's it?!"
             ]
         },
         {
-            "text": "Yep! The key to anything is having the\nright\nmindset!",
+            "text": "Ага! Во всём главное — правильный<n> настрой!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Taishin's not the most open person in\nthe world,\nwhich can be tough...",
+            "text": "Тайшин не самая открытая на свете.<n> С ней\nбывает непросто...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But she's not a bad person either! So all\nyou gotta\ndo is be persistent!",
+            "text": "Но она не плохой человек! Нужно<n> только быть\nнастойчивее!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Oookay..."
             ]
         },
         {
-            "text": "But wow, I'm so glad Taishin has you as\nher\ntrainer! You really care about her so\nmuch!",
+            "text": "Но как же я рада, что у Тайшин<n> такой тренер!\nТы о ней так<n> заботишься!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ooooh! I'm sooo <i>happy!</i>",
+            "text": "О-о-о! Я так <i>счастлива!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I know this might be a tall ask, but\nplease take\ngood care of her!",
+            "text": "Знаю, это, может, непросто, но,<n> пожалуйста,\nзаботься о ней!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Please, oh please, <i>oh pleeeaaase!</i>",
+            "text": "Прошу, очень прошу, <i>очень-преочень прошу!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Now that I think about it, we really\ndidn't talk\nmuch about the game itself.\nWhat's important is...",
+            "text": "Если подумать, о самой<n> игре мы почти не\nговорили.<n> Главное...",
             "name": "Монолог",
             "choice_data_list": [
                 "(I have to try!)"
             ]
         },
         {
-            "text": "Uh, you ready? Let's start.",
+            "text": "Эм, готов? Начинаем.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "And the final result of our fierce match\nis...",
+            "text": "И вот результат нашей жаркой<n> схватки...",
             "name": "Монолог"
         },
         {
@@ -98,7 +98,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Wow, you still suck.",
+            "text": "Ого, ты всё ещё безнадёжен.",
             "name": "Нарита Таисин"
         },
         {
@@ -106,7 +106,7 @@
             "name": "Монолог"
         },
         {
-            "text": "It looked like you had some kind of\nstrategy, but\nyou still lost... What were\nyou doing anyway?",
+            "text": "Будто у тебя какой-то план был,<n> но всё равно\nпроиграл... Ты вообще<n> что делал?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "I was trying really hard!"
@@ -124,7 +124,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Pfft. The heck are you on about? You\nsound just\nlike Ticket—",
+            "text": "Пф-ф. Ты о чём вообще?<n> Прямо как Тикет...",
             "name": "Нарита Таисин"
         },
         {
@@ -135,53 +135,56 @@
             ]
         },
         {
-            "text": "N-no! You heard wrong!",
+            "text": "Н-нет! Послышалось!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ugh! I'm leaving.",
+            "text": "Ух! Я ухожу.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I expect her to storm off after her mood\nworsens,\nbut instead, she stands there\nand stares at me.",
+            "text": "Я жду, что она раздражённо уйдёт.<n> Но вместо\nэтого Тайшин стоит и<n> смотрит на меня.",
             "name": "Монолог"
         },
         {
-            "text": "What are you just standing there for?",
+            "text": "Ты чего встал?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Oh, you play games with Taishin—it all\nmakes\nsense now. I've been wondering\nwhy she's been in\nsuch a good...",
+            "text": "До меня доходит: она ждёт, чтобы уйти<n> вместе.\nНикогда ещё я не чувствовал<n> такой близости с\nНаритой<n> Тайшин.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Oops, don't mind me. Sorry, I'd love to\ngive you\nadvice on how to beat her, but\ngaming is\nunfortunately outside my area\nof expertise.",
+            "text": "О, вы с Тайшин играете. Теперь<n> понятно. Я всё\nдумала, почему<n> она в таком хорошем...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Oh..."
             ]
         },
         {
-            "text": "However, I can give you information on\nTaishin\nherself.",
+            "text": "Ой, не обращайте внимания. Простите,<n> рада бы\nподсказать, как победить,<n> но в играх я, к\nсожалению, не<n> разбираюсь.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "You can?"
             ]
         },
         {
-            "text": "Hehe. There's nothing stopping you from\n\nemploying some tricks outside the game\nin order\nto win.",
+            "text": "Зато могу рассказать кое-что о<n> самой Тайшин.",
+            "name": "Бива Хаяхидэ",
+            "choice_data_list": [
+                "Правда?"
+            ]
+        },
+        {
+            "text": "Хе-хе. Ничто не мешает использовать<n> ради\nпобеды и уловки за<n> пределами игры.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Still, it won't be as easy as I make it out\nto be.\nThis is between you and me, but\nTaishin...",
-            "name": "Бива Хаяхидэ"
-        },
-        {
-            "text": "After stubbornly refusing to lose\nmultiple battles,\nwe're thrown into\nsudden death. I can finally put\nBiwa\nHayahide's tip to use.",
+            "text": "Хотя это не так просто, как<n> звучит. Между\nнами:<n> Тайшин...",
             "name": "Монолог"
         },
         {
-            "text": "Grr, you just won't die, will you? Give up\nalready.",
+            "text": "Мы упорно не уступаем друг<n> другу. Дело доходит\nдо решающего<n> раунда. Наконец можно применить<n>\nсовет Бивы Хаяхиде.",
             "name": "Нарита Таисин"
         },
         {
@@ -193,10 +196,13 @@
         },
         {
             "text": "Бива Хаяхидэ told me that Narita\nTaishin clicks\nher tongue when she's\nimpatient, and that's when\nI should\nstrike if I want to win!",
-            "name": "Монолог"
+            "name": "Монолог",
+            "choice_data_list": [
+                "(Сейчас!)"
+            ]
         },
         {
-            "text": "What? Hey! What are you—",
+            "text": "Хаяхиде сказала: когда Тайшин<n> теряет терпение,\nона цокает<n> языком. Хочешь выиграть —<n> атакуй\nименно тогда!",
             "name": "Нарита Таисин"
         },
         {
@@ -208,21 +214,24 @@
         },
         {
             "text": "...No way.",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Я тебя победил!"
+            ]
+        },
+        {
+            "text": "...Не может быть.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You won? Against <i>me?!</i> Did I seriously\njust lose to\na low-rank noob like you?",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "She mumbles to herself in disbelief,\napparently\nvery shocked by her loss.",
+            "text": "Ты выиграл? У <i>меня?!</i> Я серьёзно<n> проиграла\nтакому низкоранговому нубу?",
             "name": "Монолог",
             "choice_data_list": [
                 "Thanks for playing with me one last time."
             ]
         },
         {
-            "text": "What do you mean? Oh, right. I did say\nthat...",
+            "text": "Она неверяще бормочет себе под<n> нос. Поражение\nявно её потрясло.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Well, see you."
@@ -230,89 +239,103 @@
         },
         {
             "text": "...Wait.",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Ну, пока."
+            ]
+        },
+        {
+            "text": "...Погоди.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "That was a fluke. You only won because\nI messed\nup, and I'm not gonna let\nthings end like this.",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "I challenge you to a rematch!",
+            "text": "Случайность. Ты выиграл только из-за<n> моей\nошибки. На этом я заканчивать<n> не собираюсь.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "But you said that was the last time..."
             ]
         },
         {
-            "text": "You want to entertain me, right? Then\nkeep\ngaming with me.",
+            "text": "Требую реванш!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "So you <i>are</i> having fun!"
             ]
         },
         {
-            "text": "Ngh! That's not what I said! Come on,\nlet's play\nalready!",
-            "name": "Нарита Таисин"
+            "text": "Хочешь меня развлечь, верно?<n> Тогда играй\nдальше.",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Значит, тебе <i>всё-таки</i> весело!"
+            ]
         },
         {
             "text": "This isn't exactly how I thought things\nwould go,\nbut I feel a little closer to\nНарита Таисин.",
             "name": "Монолог"
         },
         {
-            "text": "I'm not gonna let the score end this way!\nNo more\nholding back—you're dead!",
+            "text": "Вышло не совсем так, как я ожидал.<n> Но,\nкажется, с Наритой Тайшин мы немного<n>\nсблизились.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Oh, wow! So you're trying to entertain\nher with\nsome fun playtime?",
+            "text": "Не оставлю счёт таким! Хватит<n> поддаваться — ты\nтруп!",
             "name": "Супер Крик"
         },
         {
-            "text": "What a nice trainer you are! Oh,\nyes-you-are!",
+            "text": "По крайней мере, надеюсь, что сблизились...",
             "name": "Супер Крик",
             "choice_data_list": [
                 "Um, I..."
             ]
         },
         {
-            "text": "Oh, that Taishin can be just a little—and\nI do\nmean just a <i>tiny bit</i>—difficult to\nhandle, but that's\nwhat makes her so\ncharming!",
+            "text": "О, надо же! Значит, хотите развлечь<n> её весёлой\nигрой?",
             "name": "Супер Крик",
             "choice_data_list": [
                 "You're right, but that's not what I wanted to\ntalk abo—"
             ]
         },
         {
-            "text": "Ah! Where are my manners? You wait\nright here,\nand I'll go make us some tea.",
-            "name": "Супер Крик"
+            "text": "Какой вы хороший тренер! Да-да,<n> очень хороший!",
+            "name": "Супер Крик",
+            "choice_data_list": [
+                "Эм, я...",
+                "Эм, я..."
+            ]
         },
         {
-            "text": "I hardly ever get the chance to talk to\nsomeone\nelse about little Taishin after\nall.",
+            "text": "С Тайшин бывает немножко — и я правда<n> имею в\nвиду <i>самую малость</i> — непросто.<n> Но в этом её<n>\nочарование!",
             "name": "Супер Крик",
             "choice_data_list": [
                 "You really don't have to—"
             ]
         },
         {
-            "text": "No need to be polite! You just sit back\nand relax.",
+            "text": "Ах! Где мои манеры?<n> Подождите здесь, я заварю\nнам чай.",
             "name": "Супер Крик"
         },
         {
-            "text": "There, there! You're such a nice\ntrainer! ♪",
-            "name": "Супер Крик"
+            "text": "Ведь так редко удаётся поговорить<n> с кем-нибудь\nо малышке<n> Тайшин.",
+            "name": "Супер Крик",
+            "choice_data_list": [
+                "Правда не стоит...",
+                "Правда не стоит..."
+            ]
         },
         {
             "text": "Now that I think about it, I didn't learn\nanything\nat all from Супер Крик!",
             "name": "Монолог"
         },
         {
-            "text": "Why are you sweating bullets out of\nnowhere?",
+            "text": "Ну-ну! Какой же вы хороший<n> тренер! ♪",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Whatever. Let's just start.",
+            "text": "Если подумать, от Супер Крик я<n> вообще ничего\nне узнал!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "<i>Swish! Slash, slash! Pow!</i>",
+            "text": "Чего это ты вдруг потом<n> покрылся?",
             "name": "Монолог"
         },
         {
@@ -328,37 +351,37 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Just when I think I'm doomed to lose,\nthe screen\ndisplays a message.",
+            "text": "Нарита Тайшин в ударе. Я не могу придумать,<n>\nчто ей противопоставить. Отчаянно<n> сражаюсь за\nжизнь!",
             "name": "Монолог"
         },
         {
-            "text": "Dang it. Time's up.",
+            "text": "...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Time runs out, and we end in a draw.",
+            "text": "Мне уже кажется, что проиграл. Но тут<n> на\nэкране появляется сообщение.",
             "name": "Монолог",
             "choice_data_list": [
                 "Why didn't you finish me?"
             ]
         },
         {
-            "text": "Usually, she's all about going on the\noffensive,\nbut this time, she mostly\nobserved and hardly\nattacked.",
+            "text": "Чёрт. Время вышло.",
             "name": "Монолог"
         },
         {
-            "text": "I just wanted to see what you were up\nto.",
+            "text": "Время заканчивается. Ничья.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "What do you mean?"
             ]
         },
         {
-            "text": "You seemed so sure of yourself, so I\nwanted to\nsee what kind of strategy you\nhad up your\nsleeves.",
+            "text": "Обычно она всё время атакует.<n> Но сейчас больше\nнаблюдала<n> и почти не нападала.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "The fact that she purposefully held back\nto give\nme a chance to win really\ntouches me. Without\nrealizing, I\nsuddenly blurt out...",
+            "text": "Просто хотела посмотреть, что ты<n> задумал.",
             "name": "Монолог",
             "choice_data_list": [
                 "You're such a nice kid."
@@ -369,41 +392,44 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Nice? <i>Kid?</i> Are you joking?",
+            "text": "Она специально сдерживалась и<n> дала мне шанс\nвыиграть. Это<n> так трогает, что слова<n>\nвырываются сами...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "(Oh no, Супер Крик's way of talking rubbed off\non me!)"
             ]
         },
         {
-            "text": "I brace myself for the barrage of angry\ninsults\nheaded my way... but they never\ncome.",
+            "text": "Что, прости?!",
             "name": "Монолог"
         },
         {
-            "text": "Don't treat me like a child. Sheesh.",
+            "text": "Хорошая? <i>Девочка?</i> Ты издеваешься?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "(Huh?)"
             ]
         },
         {
-            "text": "Her words are harsh, but she doesn't\nseem angry.\nNormally, she hates being\ntreated like a kid...",
+            "text": "Я готовлюсь к шквалу сердитых<n> оскорблений...\nНо их<n> нет.",
             "name": "Монолог"
         },
         {
-            "text": "Look, if you didn't get to do your\nstrategy, we\ncan play again.",
-            "name": "Нарита Таисин"
+            "text": "Не обращайся со мной как с ребёнком. Ну и ну.",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "(А?)"
+            ]
         },
         {
-            "text": "For some reason, she's a lot nicer than\nnormal.",
+            "text": "Слова резкие, но сердитой она не<n> выглядит.\nОбычно терпеть не может, когда её<n> считают\nмаленькой...",
             "name": "Монолог"
         },
         {
-            "text": "It hits me that she's waiting for me so we\ncan\nleave together. I've never felt closer\nto Narita\nTaishin than I do in that\nmoment.",
+            "text": "Слушай, если не успел свою стратегию<n>\nопробовать, сыграем ещё.",
             "name": "Монолог"
         },
         {
-            "text": "At least, I think we're closer?",
+            "text": "Почему-то сегодня она гораздо мягче<n> обычного.",
             "name": "Монолог"
         }
     ]

@@ -2,34 +2,34 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Man, remember the Derby? That\nshowdown\nbetween BNW was amazing!",
+            "text": "Помнишь Дерби? Вот<n>это был поединок BNW!",
             "name": "Fan A"
         },
         {
-            "text": "I bet all three of them have gotten even\nstronger\nfor the Kikuka Sho! It's gonna\nbe so incredible!",
+            "text": "К Кикка Сё они наверняка все трое<n> стали ещё\nсильнее! Это будет<n> невероятно!",
             "name": "Fan B"
         },
         {
-            "text": "Wow, I can sense everyone's excitement\neven\nfrom the waiting room!",
+            "text": "Ух ты, даже здесь, в комнате подготовки,<n>\nчувствуется, как все ждут старта!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Taishin and Hayahide will be here too,\nso it's\ngonna be just as great as the\nDerby!",
+            "text": "Тайшин и Хаяхиде тоже бегут. Значит,<n> будет так\nже здорово, как на<n> Дерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I have to run a race that fires everyone\nup!",
+            "text": "Надо показать такой забег, чтобы у всех сердца<n>\nзагорелись!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Go all out!"
             ]
         },
         {
-            "text": "Yeah, just leave it to me!",
+            "text": "Ага! Можешь на меня положиться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Will this race set the fans' hearts alight\nlike the\nDerby before it? We'll know\nsoon enough,\nbecause the Kikuka Sho is\nabout to begin!",
+            "text": "Зажжёт ли этот забег сердца<n> болельщиков так\nже, как Дерби?<n> Скоро узнаем: Кикка Сё вот-вот<n>\nначнётся!",
             "name": "Монолог"
         }
     ]

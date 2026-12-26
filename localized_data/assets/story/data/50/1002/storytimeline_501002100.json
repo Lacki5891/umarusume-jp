@@ -2,8 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The Twinkle Series has begun. Today,\nthere is a\nscrimmage at the academy.",
-            "name": "Монолог"
+            "text": "Twinkle Series началась. Сегодня в<n>академии\nпроходит тренировочный забег.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Twinkle Series"
+            ]
         },
         {
             "text": "<i>Huff... Puff...</i>",
@@ -14,51 +17,63 @@
             "name": "Монолог"
         },
         {
-            "text": "The spectators stir with excitement as\nthey watch\nthe runaway sensation.",
+            "text": "Зрители с волнением и восторгом<n>наблюдают за\nэтой сенсацией побега.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "побега"
+            ]
+        },
+        {
+            "text": "В толпе разносятся шёпотки о<n>рождении новой\nзвезды.",
             "name": "Монолог"
         },
         {
-            "text": "Whispers spread throughout the crowd\nabout the\nbirth of a new star.",
-            "name": "Монолог"
-        },
-        {
-            "text": "<i>Huff, huff...</i> Whew!",
+            "text": "<i>Хаа, хаа...</i> Уф!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "(The wind feels great.)",
+            "text": "(Ветер такой приятный.)",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Whoa! Suzuka! Nice runnin'!",
-            "name": "Тайки Шаттл"
+            "text": "Ого! Сузука! Отличный забег!",
+            "name": "Тайки Шаттл",
+            "color_text_info_list": [
+                "Сузука"
+            ]
         },
         {
             "text": "Oh, Taiki!",
-            "name": "Сайленс Судзука"
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "Тайки"
+            ]
         },
         {
             "text": "Hailing from the USA, Тайки Шаттл is a\n\npowerhouse of a racer with a shining\npersonality\nto match.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Тайки Шаттл"
+            ]
         },
         {
-            "text": "Now, ain't you a tough one? Just look at\nyour\nface, all fired up and ready to go!",
+            "text": "Ну разве ты не крутышка? Только<n>поглядите на\nтвоё лицо — вся горит и<n>готова к бою!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "What do you mean?",
+            "text": "О чём ты?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm talkin' 'bout your debut race comin'\nup! I\nheard all 'bout it!",
+            "text": "Я про твой предстоящий дебютный<n>забег! Я уже\nвсё о нём прознала!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "You're takin' part in the Twinkle Series,\nright?\nYou've got a trainer and\neverythin'.",
+            "text": "Ты ведь участвуешь в Twinkle<n>Series, да? У\nтебя есть тренер и всё<n>такое.",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "I'm as happy for you as I would be for\nme! I'm\nrootin' for ya all the way!",
+            "text": "Я рада за тебя так же, как была бы<n>рада за\nсебя! Болею за тебя от всей<n>души!",
             "name": "Тайки Шаттл"
         },
         {
@@ -70,19 +85,19 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You're always cool as a cucumber, ain't\nya!",
+            "text": "Ты всегда спокойна как удав, а!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Um... I-I'm not sure how to respond.",
+            "text": "Эм... Я-я даже не знаю, что<n>ответить.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Ooh, I know! Why don't ya tell me your\ndream!",
+            "text": "О, знаю! Почему бы тебе не<n>рассказать мне о\nсвоей мечте!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "The Triple Crown? Or maybe you wanna\nshow the\nwhole world your grit?!",
+            "text": "Тройная корона? Или, может, ты<n>хочешь\nпоказать всему миру свой<n>неукротимый дух?!",
             "name": "Тайки Шаттл"
         },
         {
@@ -90,54 +105,57 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I don't really have a dream...",
+            "text": "У меня нет какой-то особенной<n>мечты...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Not even the Twinkle Series?!",
+            "text": "Даже в Twinkle Series?!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "All I want is to see the scenery from the\nlead in all\nmy races...",
+            "text": "Всё, чего я хочу — это видеть<n>простор с\nпозиции лидера во всех своих<n>забегах...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Other than that, not really...",
+            "text": "А кроме этого — ничего<n>особенного...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Wow... So you just blaze your own path!",
+            "text": "Ого... Так ты просто прокладываешь<n>свой\nсобственный путь!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "A few others seem to have overheard the\n\nconversation.",
+            "text": "Кажется, ещё несколько человек<n>случайно\nуслышали этот разговор.",
             "name": "Монолог"
         },
         {
             "text": "You know, Сайленс Судзука is definitely a\ntalented\nrunner, but...",
-            "name": "Умамусумэ А"
+            "name": "Умамусумэ А",
+            "color_text_info_list": [
+                "Сайленс Сузука"
+            ]
         },
         {
-            "text": "She's a little odd, isn't she?",
+            "text": "Она немного странная, правда?",
             "name": "Умамусумэ Б"
         },
         {
-            "text": "Today's scrimmage has people talking...\nin more\nways than one.",
+            "text": "Сегодняшний тренировочный забег<n>заставил\nлюдей говорить... и в самых<n>разных смыслах.",
             "name": "Монолог"
         },
         {
-            "text": "Trainer, there you are.",
+            "text": "Тренер, вот ты где.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Another victory for the runaway superstar."
             ]
         },
         {
-            "text": "Yes. It's been a while since I felt I could\nrun so\nfreely.",
+            "text": "Да. Давно я не чувствовала, что<n>могу бежать\nнастолько свободно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "In fact, I feel like I could still run some\nmore.",
+            "text": "На самом деле, мне кажется, я<n>могла бы\nпробежать ещё немного.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I'm glad you enjoyed yourself."
@@ -158,41 +176,41 @@
             ]
         },
         {
-            "text": "...You really believe in me, don't you?",
+            "text": "...Ты действительно веришь в меня,<n>да?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Why wouldn't I?"
             ]
         },
         {
-            "text": "I mean... I could sense it during our\ntraining.",
+            "text": "Я имею в виду... Я чувствовала это<n>во время\nнаших тренировок.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The runaway style is so risky. Normally,\nnobody\neven attempts it.",
+            "text": "Тактика побега со старта так<n>рискованна.\nОбычно никто даже не<n>пытается так бегать.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But you let me really go for it.",
+            "text": "Но ты позволил мне выложиться на<n>полную\nименно так.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "That's why... I want to thank you.",
+            "text": "Вот почему... я хочу поблагодарить<n>тебя.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "The next race is your big debut."
             ]
         },
         {
-            "text": "My debut... If I can get past that, then...",
+            "text": "Мой дебют... Если я смогу пройти<n>через него,\nтогда...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Yes. I'm looking forward to it.",
+            "text": "Да. Я жду его с нетерпением.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "No one loves running more than Silence\nSuzuka.\nTogether, we're aiming for the\ntop. This is just the\nbeginning.",
+            "text": "Никто не любит бег так сильно, как<n>Сайленс\nСузука. Вместе мы стремимся к<n>вершине. И это\nтолько начало.",
             "name": "Монолог"
         }
     ]

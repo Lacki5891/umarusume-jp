@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "To prepare for the Tenno Sho, Mejiro\nMcQueen's\ntraining regimen has been\nanchored around the\nbasics.",
+            "text": "Для подготовки к Tenno Sho план<n>тренировок\nМэджиро МакКуин строился<n>вокруг базовых упражнений.",
             "name": "Монолог"
         },
         {
-            "text": "Onlookers and other trainers cast a\ncritical eye\nover us. To them, the\nregimen doesn't seem\npractical for\ngarnering success.",
+            "text": "Зрители и другие тренеры смотрят<n>на нас с\nсомнением. По их мнению,<n>подобная программа едва\nли приведёт к<n>успеху.",
             "name": "Монолог"
         },
         {
@@ -15,10 +15,13 @@
         },
         {
             "text": "This troubles her. However, she soon\nrealizes she\ncan trust me after speaking\nwith Мэдзиро Райан.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Мэджиро Райан"
+            ]
         },
         {
-            "text": "We renew our faith in each other and\nthe promise\nwe share, returning to the\npath we set for the\nTenno Sho.",
+            "text": "Мы вновь обретаем веру друг в<n>друга и данное\nобещание, возвращаясь на<n>путь к Tenno Sho.",
             "name": "Монолог"
         }
     ]

@@ -1,135 +1,135 @@
 {
-  "no_wrap": true,
-  "text_block_list": [
-    {
-      "name": "Monologue",
-      "text": "While passing behind the school building, I spot\nAir Groove and Seiun Sky watering the flower\ngarden together."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Oh? Well, this sure is some nice timing."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Hmm, you look rather tired. All that trainer work\nmust be real tough. Sooo..."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Why not water the flowers with us? It's <i>very</i>\nrelaxing. ♪",
-      "choice_data_list": [
-        "Really?"
-      ]
-    },
-    {
-      "name": "Air Groove",
-      "text": "Come on, Sky. You're trying to push your work\noff onto someone else again."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Ahaha, caught me red-handed. <i>Sigh...</i> All this\nwatering is backbreaking..."
-    },
-    {
-      "name": "Air Groove",
-      "text": "Well, it's necessary to go and fetch water\nfrequently, and the academy's flower garden is\nquite large, so yes, it does take a lot of effort."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Isn't there some way to make this easier?"
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Like, we could make a drone fly over the flowers\nand water them all in one go!"
-    },
-    {
-      "name": "Air Groove",
-      "text": "Stop your scheming! My word, you'll go to any\nlengths to shirk your duties."
-    },
-    {
-      "name": "Air Groove",
-      "text": "Besides, some plants will wither if their flowers or\nleaves are watered."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Yikes... That sounds like a real pain."
-    },
-    {
-      "name": "Air Groove",
-      "text": "Yes, precisely. Come along now, less chatter and\nmore watering."
-    },
-    {
-      "name": "Air Groove",
-      "text": "You're here to fill in for another student, aren't\nyou? She's responsible for the planters over there.\nMake sure you water those flowers properly, at\nthe very least."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Okaaay..."
-    },
-    {
-      "name": "Monologue",
-      "text": "After being reminded that she's filling in, Seiun\nSky gets back to work without any fuss. Seeing\nthis, I can't help but blurt out...",
-      "choice_data_list": [
-        "Why are you watering flowers in the first place?",
-        "Why are you watering flowers in the first place?",
-        "This looks tough. I'll help you out.",
-        "This looks tough. I'll help you out."
-      ]
-    },
-    {
-      "name": "Monologue",
-      "text": "After being reminded that she's filling in, Seiun\nSky gets back to work without any fuss. Seeing\nthis, I can't help but blurt out...",
-      "choice_data_list": [
-        "Why are you watering flowers in the first place?",
-        "Why are you watering flowers in the first place?",
-        "This looks tough. I'll help you out.",
-        "This looks tough. I'll help you out."
-      ]
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Well... I guess it's because I'm such a kindhearted\nUmamusume that I couldn't bring myself to\nabandon a groundskeeping committee member in \nneed.",
-      "choice_data_list": [
-        "(A groundskeeping committee member? That\nmust be...)"
-      ]
-    },
-    {
-      "name": "Air Groove",
-      "text": "This is all for the better. I do hope that you'll\nassist with watering on a regular basis, Sky."
-    },
-    {
-      "name": "Air Groove",
-      "text": "I recommend it in daisy season. It's especially\npleasant."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "It really is! I can't take it much longer! And I\nhappily accept your help!"
-    },
-    {
-      "name": "Air Groove",
-      "text": "Hey! Goodness, will you <i>never</i> learn?"
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Look, it's really not healthy for me to overexert\nmyself this much."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Isn't there something we can streamline? Based on\nwhat I've seen so far..."
-    },
-    {
-      "name": "Air Groove",
-      "text": "You're certainly putting an awful lot of thought\ninto this."
-    },
-    {
-      "name": "Air Groove",
-      "text": "Are you... trying to lessen the groundskeeping\ncommittee's workload?"
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Oh, don't be silly. I just really love thinking up\nnew ways to take it easy."
-    },
-    {
-      "name": "Сейюн Скай",
-      "text": "Hmm... Maybe if I feel like it?"
-    }
-  ]
+    "no_wrap": true,
+    "text_block_list": [
+        {
+            "name": "Monologue",
+            "text": "Проходя за зданием академии, я замечаю Эйр<n>Грув\nи Сейюн Скай, которые вместе поливают<n>цветник."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "О? Как удачно ты появился."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Хм, выглядишь уставшим. Наверное, работа<n>тренера\nи правда тяжёлая. Так что..."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Почему бы тебе не полить цветы вместе с<n>нами?\nЭто о-о-очень расслабляет. ♪",
+            "choice_data_list": [
+                "Really?"
+            ]
+        },
+        {
+            "name": "Air Groove",
+            "text": "Ну-ну, Скай. Опять пытаешься переложить<n>свою\nработу на кого-то другого."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Ахаха, поймали с поличным. Эх... Поливать<n>цветы\n— та ещё каторга..."
+        },
+        {
+            "name": "Air Groove",
+            "text": "Что ж, воду действительно приходится<n>носить\nснова и снова, а цветник академии<n>довольно\nбольшой. Так что работы здесь<n>хватает."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Неужели нельзя как-нибудь облегчить себе<n>жизнь?"
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Например, запустить дрон, чтобы он<n>пролетел над\nклумбами и полил всё сразу!"
+        },
+        {
+            "name": "Air Groove",
+            "text": "Даже не думай! Поразительно, на что ты<n>готова\nпойти, лишь бы увильнуть от работы."
+        },
+        {
+            "name": "Air Groove",
+            "text": "К тому же некоторые растения погибнут, если\n<n>поливать их листья или цветы."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Уф... Как всё сложно."
+        },
+        {
+            "name": "Air Groove",
+            "text": "Именно. Поэтому хватит болтать —<n>возвращайся к\nработе."
+        },
+        {
+            "name": "Air Groove",
+            "text": "Ты ведь сегодня подменяешь другую<n>ученицу. За\nтобой закреплены вон те<n>клумбы. Постарайся хотя\nбы их полить как<n>следует."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Okaaay..."
+        },
+        {
+            "name": "Monologue",
+            "text": "После напоминания о том, что сегодня она<n>\nработает за другого человека, Сейюн Скай<n>без\nлишних возражений возвращается к делу.<n>Глядя на\nэто, я невольно спрашиваю...",
+            "choice_data_list": [
+                "Why are you watering flowers in the first place?",
+                "Why are you watering flowers in the first place?",
+                "This looks tough. I'll help you out.",
+                "This looks tough. I'll help you out."
+            ]
+        },
+        {
+            "name": "Monologue",
+            "text": "После напоминания о том, что сегодня она<n>\nработает за другого человека, Сейюн Скай<n>без\nлишних возражений возвращается к делу.<n>Глядя на\nэто, я невольно спрашиваю...",
+            "choice_data_list": [
+                "Why are you watering flowers in the first place?",
+                "Why are you watering flowers in the first place?",
+                "This looks tough. I'll help you out.",
+                "This looks tough. I'll help you out."
+            ]
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Ну... Наверное, потому что я настолько<n>добрая\nУмамусумэ, что не смогла бросить в<n>беде члена\nкомитета по благоустройству.",
+            "choice_data_list": [
+                "(A groundskeeping committee member? That\nmust be...)"
+            ]
+        },
+        {
+            "name": "Air Groove",
+            "text": "Это только к лучшему. Надеюсь, Скай, ты и<n>дальше\nбудешь регулярно помогать с<n>поливом."
+        },
+        {
+            "name": "Air Groove",
+            "text": "Особенно рекомендую делать это в сезон<n>ромашек.\nВ это время здесь особенно<n>приятно."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Вот именно! Я больше так не могу! И с<n>радостью\nпринимаю твою помощь!"
+        },
+        {
+            "name": "Air Groove",
+            "text": "Эй! Неужели ты никогда не научишься?"
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Послушай, мне правда вредно так сильно<n>\nперенапрягаться."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Разве нельзя как-нибудь оптимизировать всю<n>эту\nработу? Судя по тому, что я уже успела\n<n>увидеть..."
+        },
+        {
+            "name": "Air Groove",
+            "text": "Ты, похоже, действительно серьёзно над этим\n<n>размышляешь."
+        },
+        {
+            "name": "Air Groove",
+            "text": "Ты... пытаешься облегчить работу комитета<n>по\nблагоустройству?"
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Да брось. Мне просто очень нравится<n>придумывать\nновые способы ничего не<n>делать."
+        },
+        {
+            "name": "Сейюн Скай",
+            "text": "Хм... Хотя... может быть, если у меня<n>будет\nнастроение?"
+        }
+    ]
 }

@@ -6,75 +6,84 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm back, baby! The Takarazuka Kinen\nhas just\nwitnessed a miracle!\nMatikanefukukitaru for the\nwiiiin!",
+            "text": "Я вернулась, детка! Takarazuka<n>Kinen только\nчто засвидетельствовал<n>чудо! Матиканэфукукитару\nодерживает<n>побе-е-е-еду!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Your fans are having a blast."
             ]
         },
         {
-            "text": "Right? I was practically walking on air\nwhen I\nheard the cheers from the stands!",
+            "text": "Правда же? Я практически летала от<n>счастья,\nкогда услышала крики поддержки<n>с трибун!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We'll just have to keep up this\nmomentum and\npush through the rest of\nsummer. Speaking of\nwhich, it's been a\nwhile since we did <i>that,</i> hasn't\nit?",
+            "text": "Нам просто нужно сохранить этот<n>импульс и\nпрорваться через остаток<n>лета. Кстати говоря,\nдавненько мы не<n>делали <i>этого</i>, не так ли?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's fortune slip time! Let's see where\nwe're racing\nnext!",
+            "text": "Время тянуть предсказание! Давай<n>посмотрим,\nгде мы побежим в следующий<n>раз!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Again?!"
             ]
         },
         {
-            "text": "I'm not falling back on old habits, don't\nworry.\nBack then, I was letting luck take\nthe wheel, but\ntoday's different.",
+            "text": "Я не возвращаюсь к старым<n>привычкам, не\nволнуйся. Тогда я<n>позволяла удаче рулить, но\nсегодня всё<n>иначе.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So, please draw a slip, Trainer. Aaaand,\n<i>go!</i>",
+            "text": "Так что, пожалуйста, вытяни<n>бумажку, тренер.\nИ-и-и...<n><i>погнали!</i>",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "This one!"
             ]
         },
         {
-            "text": "Ooh! Look what it says!",
+            "text": "О-о-о! Смотри, что там написано!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It looks like our next goal is the\nHakodate Kinen.",
+            "text": "Похоже, наша следующая цель —<n>Hakodate Kinen.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Hakodate Kinen"
+            ]
+        },
+        {
+            "text": "Hakodate Kinen! Отлично! Этот<n>ночной пейзаж\nна миллион долларов ждёт<n>нас!",
             "name": "Монолог"
         },
         {
-            "text": "It looks like our next goal is the Kokura\nKinen.",
-            "name": "Монолог"
+            "text": "Похоже, наша следующая цель —<n>Kokura Kinen.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Kokura Kinen"
+            ]
         },
         {
-            "text": "It looks like our next goal is the Sapporo\nKinen.",
-            "name": "Монолог"
-        },
-        {
-            "text": "The Hakodate Kinen! Nice! That\nmillion-dollar\nnightscape is waiting for\nus!",
+            "text": "Kokura Kinen! Обитель богов огня!<n>Лето на\nКюсю определённо обещает быть<n>жарким!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The Kokura Kinen! The dwelling place of\nthe gods\nof fire! A summer down in\nKyushu is sure to bring\nthe heat!",
+            "text": "Похоже, наша следующая цель —<n>Sapporo Kinen.",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Sapporo Kinen"
+            ]
+        },
+        {
+            "text": "Sapporo Kinen! Полагаю, снежного<n>фестиваля\nлетом не будет, но я уверена,<n>что мы сможем\nпридумать что-то не менее<n>праздничное, если\nпобедим!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The Sapporo Kinen! I guess the snow\nfestival\nwon't be happening in summer,\nbut I'm sure we\ncan think up something\njust as festive if we win!",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "So that decides our summer plans. But\nknow that I\ndidn't just leave it up to\nluck, okay?",
+            "text": "Вот наши планы на лето и<n> определились. Но\nзнай, что я не просто<n> положилась на удачу,\nокей?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Then why did you choose this way?"
             ]
         },
         {
-            "text": "Well, this shows we can take on anything\nthat\nfate has in store for us! So let's work\ntogether to\nhave a blissful summer!",
+            "text": "Ну, это показывает, что мы можем<n> справиться со\nвсем, что приготовила для<n> нас судьба! Так что\nдавай работать<n> вместе, чтобы провести\nблагословенное<n> лето!",
             "name": "Матиканэфукукитару"
         }
     ]

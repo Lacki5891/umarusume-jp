@@ -6,15 +6,15 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Inhale... Exhale...</i>",
+            "text": "<i>Вдох... Выдох...</i>",
             "name": "Грасс Вандер"
         },
         {
-            "text": "She takes deep and slow breaths,\noutwardly\nseeming like her usual self.",
+            "text": "Она делает глубокие и медленные<n>вдохи, внешне\nвыглядя как обычно.",
             "name": "Монолог"
         },
         {
-            "text": "But I can't help but wonder if she'll be\nable to\nhold it all together. Is she\nwarmed up enough?\nShould I tighten her\nshoelaces?",
+            "text": "Но я не могу не задаваться<n>вопросом, сможет\nли она держать себя в<n>руках. Достаточно ли она\nразмялась? Не<n>стоит ли мне затянуть ей шнурки?",
             "name": "Монолог"
         },
         {
@@ -25,7 +25,7 @@
             ]
         },
         {
-            "text": "Hehe. You're nervous enough for the\ntwo of us.\nI'm doing just fine.",
+            "text": "Хе-хе. Ты нервничаешь за нас<n>двоих. Со мной\nвсё просто отлично.",
             "name": "Грасс Вандер"
         },
         {
@@ -33,14 +33,14 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "We've waited a long time for this\ndebut... I'll show\nyou a performance that\nwill be sure to clear away\nthose nerves.",
+            "text": "Мы долго ждали этого дебюта... Я<n> покажу тебе\nвыступление, которое<n> наверняка развеет эти\nнервы.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "I can't wait!"
             ]
         },
         {
-            "text": "Well, I should be on my way.",
+            "text": "Что ж, мне пора идти.",
             "name": "Грасс Вандер"
         }
     ]

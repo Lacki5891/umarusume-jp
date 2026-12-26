@@ -2,41 +2,41 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Happy New Year, Trainer! ♪",
+            "text": "С Новым годом, тренер! ♪",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Did you celebrate with any traditional\ncuisine? I\ntried making a full box of\nosechi dishes.",
+            "text": "Ты отмечал с какими-нибудь<n> традиционными\nблюдами? Я попробовала<n> приготовить целую\nкоробку с осэти.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I have plenty to share, if you'd like me\nto bring\nyou any.",
+            "text": "У меня осталось много порций, так<n>что я могу\nпринести тебе, если хочешь.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "It must've taken a lot of work to make\neverything yourself."
             ]
         },
         {
-            "text": "It was a challenge, yes. But I wanted to\nimmerse\nmyself entirely in the local New\nYear's customs.",
+            "text": "Да, это было непросто. Но я хотела<n>полностью\nпогрузиться в местные<n>новогодние обычаи.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Besides, this will be a year of challenges.\nAn early\nstart will only help me in the\nlong run.",
+            "text": "Кроме того, этот год будет полон<n>испытаний.\nРанний старт только поможет<n>мне в долгосрочной\nперспективе.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I will be facing my venerated seniors.\nEvery type\nof preparation is invaluable.",
+            "text": "Мне предстоит столкнуться с моими<n>уважаемыми\nстаршими. Любая подготовка<n>бесценна.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Good point!"
             ]
         },
         {
-            "text": "So yes—on that note...",
+            "text": "Так что да — к слову об этом...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "The year's tone is set on day one, as\nthey say.\nWhy don't we talk about our\naspirations for the\nupcoming year?",
+            "text": "Как говорится, тон на весь год<n> задаётся в\nпервый день. Почему бы нам<n> не поговорить о\nнаших стремлениях на<n> предстоящий год?",
             "name": "Грасс Вандер"
         },
         {
@@ -49,31 +49,31 @@
             ]
         },
         {
-            "text": "Racing knowledge... I see.",
+            "text": "Знания о забегах... Понимаю.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Races like the Classics demand more\nthan just\nbrute strength alone.",
+            "text": "Такие забеги, как Classics,<n>требуют большего,\nчем просто грубая<n>сила.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Please enlighten me with your tactical\ninsight.",
+            "text": "Пожалуйста, просвети меня своими<n>тактическими\nидеями.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Would you be willing to start right\naway?",
+            "text": "Ты бы согласился начать прямо<n>сейчас?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "A wise choice—I wouldn't want to miss\nany races\ndue to poor conditioning.",
+            "text": "Грасс Вандер выглядит настолько<n>мотивированной\n, что в итоге я провожу<n>весь первый день Нового\nгода,<n>просматривая вместе с ней\nвидеозаписи<n>забегов — и заодно мы перекусываем\nеё<n>блюдами домашнего приготовления.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Of course, I will do my best to attend to\nmy own\nhealth as well... but Trainer, how\nabout yours?",
+            "text": "Мудрый выбор — я бы не хотела<n>пропустить ни\nодного забега из-за<n>плохого самочувствия.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I hope you aren't using New Year's as an\nexcuse\nto stay up late and overeat, are\nyou?",
+            "text": "Конечно, я изо всех сил постараюсь<n> следить и\nза своим здоровьем... но<n> тренер, как насчёт\nтвоего?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "<i>Gulp.</i>"
@@ -81,30 +81,33 @@
         },
         {
             "text": "...Hehe. ♪",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "<i>Сглотнул.</i>"
+            ]
+        },
+        {
+            "text": "...Хе-хе. ♪",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hmm... My skills, you say?",
+            "text": "Остаток дня мы проводим в глубоких<n>дискуссиях\nо практике здорового образа<n>жизни.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Now that you mention it, I've been\nwanting to\nwork on shortening my stride.",
-            "name": "Грасс Вандер"
-        },
-        {
-            "text": "With a little more practice, Grass\nWonder's stride\ncould become the best\nweapon in her arsenal.",
+            "text": "Хм... Мои навыки, говоришь?",
             "name": "Монолог"
         },
         {
-            "text": "While small fast steps aren't sustainable\nin longer\nraces, they would give quick\nacceleration for a\nlast spurt.",
+            "text": "Раз уж ты упомянул, я давно хотела<n>поработать\nнад укорачиванием своего<n>шага.",
             "name": "Монолог"
         },
         {
-            "text": "\"Master oneself.\" I will fight back my\ninstincts and\ndevelop a controlled path\nto victory.",
+            "text": "Приложив ещё немного усилий на<n> тренировках,\nшаг Грасс Вандер мог бы<n> стать её лучшим\nоружием в арсенале.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "We spend the rest of the day in a deep\ndiscussion\nover healthy lifestyle\npractices.",
+            "text": "Хотя мелкие и быстрые шаги<n>неэффективны на\nдлинных дистанциях, они<n>бы обеспечили быстрое\nускорение для<n>финального рывка.",
             "name": "Монолог"
         },
         {

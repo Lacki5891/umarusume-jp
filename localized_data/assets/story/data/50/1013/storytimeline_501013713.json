@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm still an amateur, aren't I? I can't\nbelieve I got\nhurt. <i>Sigh...</i>",
+            "text": "Я всё ещё неопытна, правда?<n>Поверить не могу,\nчто получила травму.<n><i>Вздох...</i>",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I've inconvenienced you as well, Trainer.\nFor that,\nI'm very sorry.",
+            "text": "Я доставила тебе столько хлопот,<n>Тренер.\nПрости меня, пожалуйста.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I think it would be best to rest today.",
@@ -14,7 +14,7 @@
             ]
         },
         {
-            "text": "I've inconvenienced you as well, Trainer.\nFor that,\nI'm very sorry.",
+            "text": "Я доставила тебе столько хлопот,<n>Тренер.\nПрости меня, пожалуйста.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I think it would be best to rest today.",
@@ -22,54 +22,54 @@
             ]
         },
         {
-            "text": "What?! Th-that's taking it too far! Just a\nlittle\nmedical attention would be\nenough!",
+            "text": "Что?! Э-это уж слишком! Достаточно<n>лишь\nнемного обработать рану!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Good grief. Aren't cuts and bruises a\nregular\noccurrence in training? If\nsomething this small\nworries you, you'll\nnever get the chance to relax,\nyou\nknow?",
+            "text": "Боже правый. Разве ссадины и<n>синяки не\nобычное дело на тренировках?<n>Если переживать из-за\nкаждой мелочи, ты<n>никогда не сможешь расслабиться,\nзнаешь<n>ли.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I don't need to relax."
             ]
         },
         {
-            "text": "Then... I don't know what to say.",
+            "text": "Тогда... я даже не знаю, что<n>сказать.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Sigh...</i> Your concern has been\nthoroughly\nconveyed.",
+            "text": "<i>Вздох...</i> Твоя забота мне<n>предельно\nясна.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "If you insist, then I shall devote myself\nfully to\nrest and recovery for the day.",
+            "text": "Если ты настаиваешь, то на сегодня<n>я\nполностью посвящу себя отдыху и<n>восстановлению.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "You're right... I mustn't be so focused\nthat I\nignore my surroundings.",
+            "text": "Обработав травму Мэджиро МакКуин,<n>я провожаю\nеё до общежития.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "However, the thought that I made such\nan\nelementary blunder is...",
+            "text": "Ты прав... Нельзя быть настолько<n>сосредоточенн\nой, чтобы не замечать<n>ничего вокруг.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Sigh...</i> I feel guilty all over again...",
+            "text": "Однако мысль о том, что я<n>совершила столь\nэлементарную ошибку...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "You're right... I mustn't be so focused\nthat I\nignore my surroundings. Having\nsaid that...",
+            "text": "<i>Вздох...</i> Я снова чувствую<n>себя\nвиноватой...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "One might say that my focus proves I\nwas training\nefficiently.",
+            "text": "Обработав травму Мэджиро МакКуин,<n>я отпускаю\nеё отдыхать до конца дня.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "It would surely come in handy sometime\nif I\nmanage to better hone this ability to\nconcentrate.",
+            "text": "Ты прав... Нельзя быть настолько<n>сосредоточенн\nой, чтобы не замечать<n>ничего вокруг. И всё же...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Now, shall we return to our training\nbefore my\nfocus is broken?",
+            "text": "С другой стороны, можно сказать,<n>что такая\nсосредоточенность доказывает<n>эффективность моих\nтренировок.",
             "name": "Мэдзиро МакКуин"
         },
         {

@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, while preparing to head home\nafter\ntraining...",
+            "text": "Как-то раз, когда я уже собирался<n>домой после\nтренировки...",
             "name": "Монолог"
         },
         {
@@ -13,11 +13,11 @@
             ]
         },
         {
-            "text": "Look. The stars are so pretty.",
+            "text": "Посмотри. Звёзды такие красивые.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The breeze is so refreshing, and there's\nno one\nelse on the track.",
+            "text": "Ветерок такой освежающий, и на<n>треке больше\nникого нет.",
             "name": "Сайленс Судзука"
         },
         {
@@ -25,7 +25,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Would it be all right if I continued\nrunning a\nlittle?",
+            "text": "Ничего, если я ещё немного побегаю?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Go take in the night scenery.",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "text": "Would it be all right if I continued\nrunning a\nlittle?",
+            "text": "Ничего, если я ещё немного побегаю?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Go take in the night scenery.",
@@ -45,15 +45,15 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Such a wonderful view... How could I\nnot?",
+            "text": "Такой чудесный вид... Как я могу<n>удержаться?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Huh? I-is it that time already?",
+            "text": "Оставшееся время Сайленс Сузука<n>проводит,\nнарезая круги по треку под<n>звёздным небом.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'll have to run home—Oh, well, I\nsuppose I get to\nrun either way...",
+            "text": "А? У-уже столько времени?",
             "name": "Сайленс Судзука"
         },
         {

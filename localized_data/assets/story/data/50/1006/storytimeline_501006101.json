@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "Happy New Year! Here's to another great year \ntogether!",
+            "text": "С Новым годом! Пусть этот год<n>станет для нас\nещё успешнее!",
             "choice_data_list": [
                 "Same to you!",
                 "Same to you!"
@@ -11,30 +11,30 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Heh, as energetic as always. It sure is reassuring \nhaving you by my side.",
+            "text": "Хе-хе, ты бодр как всегда. Когда<n>ты рядом, на\nдуше становится так<n>спокойно.",
             "choice_data_list": [
                 "Do you have any New Year's resolutions?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Of course... To win the Arima Kinen!"
+            "text": "Разумеется... Победить на Arima<n>Kinen!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I wanna keep making strides toward that goal. \nSo... what's our first race gonna be?"
+            "text": "Я хочу уверенно двигаться к этой<n>цели.\nИтак... с какого забега мы начнём?"
         },
         {
             "name": "Monologue",
-            "text": "I resist the urge to comment on her impatience, \nsince I myself spent the New Year break \ncontemplating our future plans."
+            "text": "Я сдерживаю желание упрекнуть её\nв<n>нетерпеливости, ведь я и сам все<n>новогодние\nпраздники размышлял о наших<n>планах на будущее."
         },
         {
             "name": "Monologue",
-            "text": "The Arima Kinen is a race that a only a select few \nhave the honor to join. In order to participate, an \nUmamusume must be chosen by her fans."
+            "text": "Arima Kinen — забег, участвовать в<n> котором\nудостаиваются чести лишь<n> избранные. Чтобы\nпопасть туда, фанаты<n> должны сами проголосовать\nза Уму."
         },
         {
             "name": "Monologue",
-            "text": "As such, it's vital that Oguri Cap attract more \nfans and steadily build up her track record in G1 \nraces.",
+            "text": "Поэтому для Огури Кап жизненно<n> важно\nпривлекать больше поклонников и<n> стабильно\nкопить победы в забегах G1.",
             "color_text_info_list": [
                 "G1"
             ]
@@ -49,15 +49,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "My strongest distance, huh? Well, if I had to \nchoose, I guess it'd be sprints. I ran those pretty \noften back home."
+            "text": "С коронной дистанции? Ну, если<n>выбирать, то\nспринт. У себя на родине я<n>частенько бегала\nспринты."
         },
         {
             "name": "Oguri Cap",
-            "text": "Either that, or miles. Actually, yeah. I'm probably \nbetter at running miles."
+            "text": "Либо милю. Пожалуй, да. На миле я<n>чувствую\nсебя увереннее."
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm sure I'll be able to impress everyone in a mile \nrace!",
+            "text": "Уверена, в мильном забеге мне<n>удастся\nпоразить всех зрителей!",
             "choice_data_list": [
                 "Let's show everyone just how great you are."
             ]
@@ -68,18 +68,18 @@
         },
         {
             "name": "Monologue",
-            "text": "We decide that Oguri Cap should start by running \nthe distances she's best at, then build from there."
+            "text": "Мы решаем, что Огури Кап стоит<n> начать с\nдистанций, которые даются ей<n> лучше всего, а\nзатем двигаться дальше."
         },
         {
             "name": "Monologue",
-            "text": "So our next goal is... the NHK Mile Cup!",
+            "text": "Значит, наша следующая цель — NHK<n>Mile Cup!",
             "color_text_info_list": [
                 "NHK Mile Cup"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Anyway, what should we do for our first training \nsession of the year?",
+            "text": "Кстати, чем мы займёмся на нашей<n>первой\nтренировке в этом году?",
             "choice_data_list": [
                 "Let's hit the gym!",
                 "Let's eat a big meal to start the year on a \nhealthy note!",
@@ -88,7 +88,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Hrm... Going to the gym right after New Year's \nbreak?",
+            "text": "Хм-м... В спортзал прямо сразу<n>после\nновогодних праздников?",
             "choice_data_list": [
                 "Let's get this year off to a strong start!",
                 "Let's get this year off to a strong start!"
@@ -96,23 +96,23 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Hmph... I'm detecting a hint of wishful thinking \nthere. But fine, let's go train."
+            "text": "Хм... Чую здесь долю выдачи<n>желаемого за\nдействительное. Но ладно,<n>пойдём потренируемся."
         },
         {
             "name": "Oguri Cap",
-            "text": "I have one condition though—that I get to eat \nonce we're done. Food's a necessity when it \ncomes to building strength."
+            "text": "Только с одним условием: после<n>тренировки мы\nидём есть. Еда совершенно<n>необходима для набора\nсил."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap and I head to the gym for an intensive \nworkout, then go out to eat. Her post-workout \nmeal more than makes up for the energy burned."
+            "text": "Мы с Огури Кап отправляемся в зал<n>на\nинтенсивную тренировку, а затем идём<n>в\nресторанчик. Её послетренировочная<n>трапеза с\nлихвой окупает все<n>потраченные калории."
         },
         {
             "name": "Oguri Cap",
-            "text": "What?! Are you being serious?"
+            "text": "Что?! Ты это серьёзно?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Is it really okay for me to eat?",
+            "text": "Мне правда можно есть всё, что<n>захочу?",
             "choice_data_list": [
                 "Y-yeah...",
                 "Y-yeah..."
@@ -120,38 +120,38 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks so much! To be honest, I was kinda \nworried about what you were gonna say."
+            "text": "Огромное спасибо! Честно говоря, я<n>немного\nпобаивалась того, что ты<n>скажешь."
         },
         {
             "name": "Oguri Cap",
-            "text": "There are so many delicious things to eat for New \nYear's... It'd be horrible if I didn't get to have any \nof it."
+            "text": "На Новый год готовят столько<n>потрясающих\nвкусностей... Было бы<n>ужасно остаться без\nпраздничных<n>угощений."
         },
         {
             "name": "Oguri Cap",
-            "text": "But I feel much better now. Come on. Let's make \nthe most of all the yummy stuff New Year's has to \noffer and eat our fill!"
+            "text": "Но теперь мне гораздо лучше.<n> Пойдём же!\nВозьмём от новогоднего стола<n> всё самое вкусное\nи наедимся до отвала!"
         },
         {
             "name": "Monologue",
-            "text": "Some things are better left unsaid, and the \namount Oguri Cap eats is one of them—but at \nleast it will help her start the year on a healthy \nnote."
+            "text": "О некоторых вещах лучше скромно<n>умалчивать, и\nаппетит Огури Кап — одна<n>из них. Зато это точно\nпоможет ей войти<n>в новый год пышущей здоровьем."
         },
         {
             "name": "Oguri Cap",
-            "text": "Some new skills?"
+            "text": "Новые навыки?"
         },
         {
             "name": "Oguri Cap",
-            "text": "But I'm always so clumsy. Do you really think I can \nlearn something new?",
+            "text": "Но я же такая неуклюжая. Ты правда<n>думаешь,\nчто я смогу освоить что-то<n>новенькое?",
             "choice_data_list": [
                 "You've got plenty of time to practice."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "...You're right. The year's only just started after \nall."
+            "text": "...Ты прав. В конце концов, год<n>ведь только\nначался."
         },
         {
             "name": "Monologue",
-            "text": "Clumsy though she may be, Oguri Cap makes it \nclear that she's still determined to take on new \nchallenges. I'm certain that she'll be able to polish \nher techniques."
+            "text": "Пусть Огури Кап и неуклюжа, но её<n>готовность\nбраться за новые вызовы<n>непоколебима. Я уверен,\nчто она сможет<n>отточить свою технику."
         }
     ],
     "title": "New Year's Resolutions"

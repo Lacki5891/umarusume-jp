@@ -3,15 +3,15 @@
     "text_block_list": [
         {
             "name": "Спешл Уик",
-            "text": "“Mom, how are you doing?”"
+            "text": "«Дорогая мама, как у тебя дела?»"
         },
         {
             "name": "Спешл Уик",
-            "text": "“I'm doing well! There are so many things \nevery day, it makes me almost dizzy.”"
+            "text": "«Я отлично провожу время! Каждый день<n>наполнен\nтаким количеством эмоций, что<n>за всем почти трудно\nуследить.»"
         },
         {
             "name": "Спешл Уик",
-            "text": "“The other day, there was a Triathlon tournament at the school \nevent. Guess what! I played as a player too!”"
+            "text": "«Недавно в академии проходил триатлон,<n>и\nпредставляешь? Я приняла участие в<n>соревновании!»"
         },
         {
             "name": "Спешл Уик",
@@ -23,84 +23,87 @@
         },
         {
             "name": "Китасан Блэк",
-            "text": "So, I want to continue to run with everyone!!"
+            "text": "А ещё я хочу продолжать бегать со<n>всеми!"
         },
-        {},
+        {
+            "name": "Китасан Блэк",
+            "text": "«Только что объявлено — Командный<n>Триатлон\nАкадемии Трейсен»... У нас<n>будет триатлон?!"
+        },
         {
             "name": "Китасан Блэк",
             "text": "“It is time!! Академия Тайсен Team Triathlon \nTournament” …Triathlon tournament!?"
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "We're going to have a Triathlon Tournament at the \nschool! It seems to be part of the Anniversary \nevent of the sporting goods manufacturer."
+            "text": "Я и не знала, что школа устраивает для<n>нас\nтриатлоны! Похоже, этот<n>спонсируется\nпроизводителем<n>спорттоваров в честь их годовщины."
         },
         {
             "name": "Китасан Блэк",
-            "text": "They're recruiting teams! 4 players per team… \nDia-chan! We can appear together!"
+            "text": "Тут сказано, что они уже принимают<n>заявки! В\nкоманде по четыре человека,<n>так что... Диа, это\nзначит, что мы<n>можем участвовать вместе!"
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "Ehehe! I was going to say the same thing now!"
+            "text": "Хе-хе! Я как раз собиралась это<n>сказать!"
         },
         {
             "name": "Китасан Блэк",
-            "text": "The school event I always wanted to experience before…! Moreover, \nthe Anniversary is like a festival and looks fun!"
+            "text": "Я всегда хотела поучаствовать в одном<n>из\nмероприятий академии! А так как это<n>годовщина,\nздесь царит веселая<n>атмосфера фестиваля!"
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "The blood of Kita-chan, who loves festivals, is making a fuss?"
+            "text": "Звучит так, будто любительница<n>фестивалей внутри\nтебя уже в восторге!"
         },
         {
             "name": "Китасан Блэк",
-            "text": "Basically! However, even though Dia-chan can't get enough of it～!"
+            "text": "Наверное! Но ты и сама полна<n>энтузиазма!"
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "Ehehe, then, let's search after teammates!"
+            "text": "Хе-хе! Пойдём, нам нужно найти<n>товарищей \nпо команде!"
         },
         {
             "name": "Китасан Блэк",
-            "text": "Yeah!! Let's talk to our classmates!"
+            "text": "Ага! Давай начнём с того, что<n>поспрашиваем\nв классе!"
         },
         {
             "name": "Мэдзиро Райан",
-            "text": "Triathlon includes the 3 events of swimming, cycling, and \nrunning… There are 2 runs, and it's a relay format with 4 players \nper team. Looks interesting!"
+            "text": "«В триатлоне есть три дисциплины —<n>плавание,\nезда на велосипеде и бег. В<n>триатлоне Трейсен бег\nразделён на два<n>сегмента, составляя эстафету\nдля<n>четырех человек.» Звучит весело!"
         },
         {
-            "name": "Mejiro Bright",
-            "text": "Ehehe, it's a perfect event for Ryan Onee-sama, who is versatile \nin sports. Are you going to participate～?"
-        },
-        {
-            "name": "Мэдзиро Райан",
-            "text": "Yeah!! My muscles are already tingling with excitement!"
-        },
-        {
-            "name": "Mejiro Bright",
-            "text": "Oh my～, then you have to meet your muscles expectations～. \nSo, may I join Onee-sama's team?"
+            "name": "Мэджиро Брайт",
+            "text": "Хе-хе, звучит как идеальное<n>соревнование\nдля такой разносторонней<n>спортсменки, как ты. Будешь\nучаствовать?"
         },
         {
             "name": "Мэдзиро Райан",
-            "text": "You will participate with me!? You are welcome!!"
+            "text": "Определённо! Я уже чувствую, как мои<n>мышцы\nзагораются нетерпением!"
         },
         {
-            "name": "Mejiro Bright",
-            "text": "Of course～. I will do my utmost best so that \nthis Mejiro Bright can help Onee-sama!"
-        },
-        {
-            "name": "Mejiro Bright",
-            "text": "Let's win for sure, Onee-sama!"
+            "name": "Мэджиро Брайт",
+            "text": "Боже мой, тогда мы не должны позволить<n>этому\nазарту пропасть даром! Позволишь<n>ли ты мне\nприсоединиться к твоей<n>команде?"
         },
         {
             "name": "Мэдзиро Райан",
-            "text": "Ahaha! Aren't you more fired up than me? \nThen looking forward to it, Bright!"
+            "text": "Ты хочешь присоединиться ко мне?! Да,<n>пожалуйста!"
+        },
+        {
+            "name": "Мэджиро Брайт",
+            "text": "Конечно. Я, Мэджиро Брайт, приложу все<n>усилия,\nчтобы стать полезным членом<n>твоей команды!"
+        },
+        {
+            "name": "Мэджиро Брайт",
+            "text": "Давай убедимся, что мы выиграем это,<n>дорогая\nсестрёнка!"
+        },
+        {
+            "name": "Мэдзиро Райан",
+            "text": "Ха-ха, ты звучишь даже более<n>воодушевлённо,\nчем я! Хорошо, давай<n>сделаем это, Брайт!"
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "Triathlon team recruitment requirements… Huh, there's \na special rule. You can use the surfboard OK, and \nthe second section is a run with a mission."
+            "text": "Посмотрим... «Требования к участникам<n>триатлона»...\nО, у них есть особые<n>правила. «Использование\nдоски для<n>плавания разрешено.» «Первый\nбеговой<n>сегмент включает в себя миссию.»"
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "The contents of the mission will be announced on the day～. It \nlooks interesting, let's scout for a bit♪"
+            "text": "«Детали миссии будут объявлены\nв день<n>мероприятия»? Это звучит весело! Думаю,<n>\nя разузнаю побольше информации. ♪"
         },
         {
             "name": "Спешл Уик",
@@ -108,31 +111,31 @@
         },
         {
             "name": "Спешл Уик",
-            "text": "Buffet is… all you can eat!? …Drool."
+            "text": "Шведский стол значит... ешь, сколько<n>сможешь,\nверно?! <i>Уже слюнки текут.</i>"
         },
         {
-            "name": "Narita Top Road",
+            "name": "Нарита Топ Роуд",
             "text": "It seems that the Triathlon tournament will \nalso be televised! Ayabe-san youー"
         },
         {
             "name": "Адмайр Вега",
-            "text": "Not interested."
+            "text": "Вообще нет."
         },
         {
-            "name": "Narita Top Road",
-            "text": "An immediate answer… not that I expected otherwise!"
+            "name": "Нарита Топ Роуд",
+            "text": "Довольно прямолинейно... Впрочем, от<n>тебя\nя и не ожидала ничего другого!"
         },
         {
-            "name": "Narita Top Road",
-            "text": "But, it looks interesting to compete with a team! I can run with \ngirls with different abilities that you rarely encounter!"
+            "name": "Нарита Топ Роуд",
+            "text": "Но разве ты не думаешь, что это может<n>быть\nинтересно? Мы могли бы<n>объединиться с Умамусумэ\nс других<n>дистанций, с которыми у нас обычно\nне<n>было бы шанса побегать!"
         },
         {
             "name": "Адмайр Вега",
-            "text": "Is Top Road-san participating?"
+            "text": "Ты собираешься участвовать?"
         },
         {
-            "name": "Narita Top Road",
-            "text": "Hmm, I'm interested at most… Oh, I'd like \nto think about it before deciding!"
+            "name": "Нарита Топ Роуд",
+            "text": "Хм... Ну, мне это интересно... но я бы<n>хотела\nподумать, прежде чем принять<n>решение!"
         },
         {
             "name": "Т.М. Опера О",
@@ -140,15 +143,15 @@
         },
         {
             "name": "Т.М. Опера О",
-            "text": "Also for the purveyors who pay for the things that decorate my \nbody every day! The overlord will produce the best opening!!"
+            "text": "Не говоря уже о производителях<n>различных нарядов,\nкоторые ежедневно<n>украшают мое тело! Пусть\nВладыка<n>устроит величайшее шоу из всех!"
         },
         {
             "name": "Мэйсё Дото",
-            "text": "Even about the school and the manufacturer… \nWell, as expected of Opera O-san～!"
+            "text": "Ты думаешь даже об академии и<n>спортивной\nкомпании. Вау, ты<n>потрясающая, Опера О!"
         },
         {
             "name": "Т.М. Опера О",
-            "text": "Hahaha! It's a matter of course as the overlord! \nWell, let's make a casting blanc!"
+            "text": "Ха-ха-ха! Для Владыки это<n>естественно!\nА теперь давай<n>немедленно<n>соберём наш актерский состав!"
         },
         {
             "name": "Сакура Бакушин-О",
@@ -156,7 +159,7 @@
         },
         {
             "name": "Сакура Бакушин-О",
-            "text": "Oh! This is where the class president comes in!! I have to take \nthe initiative and make the tournament exciting!"
+            "text": "О! Как староста класса, я должна взять<n>это на себя!\nЯ проявлю инициативу и<n>приму участие,\nчтобы мероприятие стало<n>популярным!"
         },
         {
             "name": "Голд Шип",
@@ -164,7 +167,7 @@
         },
         {
             "name": "Голд Шип",
-            "text": "No, I should just jump into the sea and become a maelstroms! \nWhere's the most interesting team～! Show yourself!!"
+            "text": "Нет, я должна просто прыгнуть в море и<n>превратиться\nв водоворот! Где тут самая<n>шумная\nкоманда? Выходите!"
         }
     ]
 }

@@ -2,23 +2,23 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Today's the day for tryouts. The academy's\nup-and-coming runners\nparticipate in\norder to prove their skills to the\nprospective trainers\nwho've come to watch.",
+            "text": "Сегодня день отборочных испытаний.<n> Подающие\nнадежды Умы академии<n> участвуют в них, чтобы\nдоказать своё<n> мастерство потенциальным\nтренерам,<n> которые пришли посмотреть на них.",
             "name": "Монолог"
         },
         {
-            "text": "Wondering what this fresh batch of\nnewcomers has to show, I also\nmake my\nway to the racetrack.",
+            "text": "Интересуясь, что покажет эта новая партия\n<n>новичков, я тоже направляюсь к ипподрому.",
             "name": "Монолог"
         },
         {
-            "text": "C'mooon! I wanna run too! Let me gooo\niiin!",
+            "text": "Ну жеее! Я тоже хочу бежать! Пустите<n>меееняяя!",
             "name": "Маяно Топ Ган"
         },
         {
             "text": "Маяно Топ Ган, please behave yourself.\nYou can't just run onto the\ntrack without\npermission! Goodness, you're too fast for\nyour own\ngood...",
-            "name": "Tryouts Staff A"
+            "name": "Сотрудница ипподрома"
         },
         {
-            "text": "I don't caaare! I wanna race toooo!",
+            "text": "Мне всё равнооо! Я тоже хочу участвовать в\n<n>забегеее!",
             "name": "Маяно Топ Ган"
         },
         {
@@ -26,7 +26,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Thbbft! Catch me if you can! ...Bwah?!",
+            "text": "Бе-бе-бе! Попробуй поймай! ...Ой?!",
             "name": "Маяно Топ Ган"
         },
         {
@@ -34,14 +34,14 @@
             "name": "Монолог"
         },
         {
-            "text": "Uhhhh, sorry! Are you okay?",
+            "text": "Ух, прости! Ты в порядке?",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "I'm fine. How about you?"
             ]
         },
         {
-            "text": "I-I'm okay... since you caught me and\neverything.",
+            "text": "Я-я в порядке... спасибо, что поймал<n>меня.",
             "name": "Маяно Топ Ган"
         },
         {
@@ -49,30 +49,30 @@
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Ah, perfect timing. Would you mind\nwatching her and making sure she\ndoesn't\nrun off onto the racetrack? I'd really\nappreciate it.",
-            "name": "Tryouts Staff A",
+            "text": "А, как удачно. Не присмотрите за ней,<n>чтобы она\nне выбежала на трек? Буду очень<n>признательна.",
+            "name": "Серьезная Умамусумэ",
             "choice_data_list": [
                 "Sure thing."
             ]
         },
         {
-            "text": "Wait, whaaat? What'd you say yes for?!",
+            "text": "Подожди, что-о-о? Зачем ты согласился?!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "I thought you were a <i>nice</i> trainer!",
+            "text": "Я думала, ты <i>хороший</i> тренер!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "What's with the commotion?",
+            "text": "Что за шум?",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Runners, it's time. Please prepare\nyourselves for the race!",
-            "name": "Tryouts Staff A"
+            "text": "Умы, время пришло. Пожалуйста,<n>приготовьтесь\nк забегу!",
+            "name": "Сотрудница ипподрома"
         },
         {
-            "text": "Hm... it's time.",
+            "text": "Хм... время пришло.",
             "name": "Нарита Брайан"
         },
         {
@@ -92,11 +92,11 @@
             "name": "Комментатор"
         },
         {
-            "text": "Awww, must be nice to be able to race... I\nwanted to run toooo! This\nis so boooring!",
+            "text": "Оу, должно быть, здорово иметь<n>возможность\nбежать... Я тоже хотела<n>бежать! Это так\nскууучно!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Hey, could we at least chat about\nsomething? Do you have any funny\n\nstories?",
+            "text": "Эй, может, поболтаем о чём-нибудь? У тебя<n>есть\nсмешные истории?",
             "name": "Маяно Топ Ган"
         },
         {
@@ -104,7 +104,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh man, that scary-looking girl looks like\nshe's about to go <i>whoosh.</i>",
+            "text": "О боже, та пугающая девчонка, кажется,<n>сейчас\nсделает <i>вжух</i>.",
             "name": "Маяно Топ Ган"
         },
         {
@@ -116,11 +116,11 @@
             "name": "Монолог"
         },
         {
-            "text": "It's like she knew what was going to\nhappen next.",
+            "text": "Как будто она знала, что произойдёт<n>дальше.",
             "name": "Монолог"
         },
         {
-            "text": "Was it coincidence? Or is it something else\nentirely?",
+            "text": "Это совпадение? Или что-то совсем иное?",
             "name": "Монолог"
         },
         {
@@ -128,11 +128,11 @@
             "name": "Комментатор"
         },
         {
-            "text": "Wow, she's good!",
+            "text": "Вау, она хороша!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Wait, that racer in second place...",
+            "text": "Подожди, та Ума на втором месте...",
             "name": "Маяно Топ Ган"
         },
         {
@@ -140,54 +140,54 @@
             "name": "Монолог"
         },
         {
-            "text": "From her current position, as long as she\ntimes it right, she could\nprevent Narita\nBrian from overtaking.",
+            "text": "С её текущей позиции, если она рассчитает<n>время\nверно, она могла бы помешать Нарите<n>Браян\nобогнать её.",
             "name": "Монолог"
         },
         {
-            "text": "If executed successfully, she will even gain\nan open path into the\nhomestretch.",
+            "text": "Если всё сделать успешно, она даже<n>получит\nсвободный путь к финишной прямой.",
             "name": "Монолог"
         },
         {
-            "text": "If she goes for it like <i>bam</i> at the right time,\nthen all she has to do is\ngo <i>zoom</i> until she\nreaches the finish line!",
+            "text": "Если она сделает это вот так — <i>бах</i> — в<n>нужный\nмомент, ей останется только жать<n><i>вжух</i>, пока не\nдоберётся до финиша!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "The right time is... ah, now!",
+            "text": "Нужный момент... а, сейчас!",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Outta my way!",
+            "text": "С дороги!",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Wah! No waaay!",
-            "name": "Second-place Umamusume"
+            "text": "Ва! Ни за что!",
+            "name": "Серьезная Умамусумэ"
         },
         {
-            "text": "Aw, maaan. She totally blew it.",
+            "text": "Оу, блин. Она всё испортила.",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Although the other Umamusume has lost\nher chance to maintain her\nlead, Mayano\nTop Gun's read of the situation was\nimpeccable.",
+            "text": "Хотя другая Умамусумэ упустила шанс<n>удержать\nлидерство, анализ ситуации Маяно<n>Топ Ган был\nбезупречен.",
             "name": "Монолог"
         },
         {
-            "text": "If she had been the one out there running,\nthen perhaps the outcome\nwould've been\ndifferent...",
+            "text": "Если бы бежала она, возможно, результат был<n>бы\nдругим...",
             "name": "Монолог"
         },
         {
-            "text": "C'mon, why couldn't <i>I</i> run in today's race?!\nThis sucks!",
+            "text": "Ну же, почему <i>я</i> не могла сегодня бежать?!<n>Это\nотстой!",
             "name": "Маяно Топ Ган",
             "choice_data_list": [
                 "Just who exactly are you?"
             ]
         },
         {
-            "text": "Huh? What's up with you? Why are you\nstaring at me like that?",
+            "text": "А? Ты чего? Чего ты так на меня смотришь?",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Don't tell me... Have you fallen head over\nheels for me?! Oh my gosh,\nI really <i>am</i> that\ncute! ♪",
+            "text": "Не говори мне... Ты что, влюбился в меня по\n<n>уши?! О боже, я правда <i>такая</i> милашка! ♪",
             "name": "Маяно Топ Ган"
         },
         {
@@ -195,19 +195,19 @@
             "name": "Монолог"
         },
         {
-            "text": "All the trainers are clamoring around her in\nhopes of scouting such a\npromising talent.",
+            "text": "Все тренеры толпятся вокруг неё, надеясь<n>\nзаполучить такой многообещающий талант.",
             "name": "Монолог"
         },
         {
-            "text": "I, on the other hand, have something else\non my mind...",
+            "text": "Я же, с другой стороны, думаю совсем о<n>\nдругом...",
             "name": "Монолог"
         },
         {
-            "text": "Oh man, that scary-looking girl looks like\nshe's about to go <i>whoosh.</i>",
+            "text": "О боже, та пугающая девчонка, кажется,<n>сейчас\nсделает <i>вжух</i>.",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "If she goes for it like <i>bam</i> at the right time,\nthen all she has to do is\ngo <i>zoom</i> until she\nreaches the finish line!",
+            "text": "Если она сделает это вот так — <i>бах</i> — в<n>нужный\nмомент, ей останется только жать<n><i>вжух</i>, пока не\nдоберётся до финиша!",
             "name": "Маяно Топ Ган"
         },
         {
@@ -215,7 +215,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I can't help but feel like I have only caught\na glimpse of the raw\npotential she\npossesses...",
+            "text": "Не могу отделаться от ощущения, что я лишь\n<n>мельком увидел скрытый в ней огромный<n>\nпотенциал...",
             "name": "Монолог"
         }
     ]

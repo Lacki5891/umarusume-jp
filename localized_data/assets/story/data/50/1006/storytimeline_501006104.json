@@ -3,11 +3,11 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "As I walk through the camp dorm after a day of \ntraining with Oguri Cap, Tamamo Cross stops me \nin my tracks."
+            "text": "Когда я иду по коридору общежития<n>лагеря\nпосле дня тренировок с Огури<n>Кап, дорогу мне\nпреграждает Тамамо<n>Кросс."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Phew, I finally caught ya! There's somethin' I \nwanna chat witcha about.",
+            "text": "Фух, наконец-то поймала! Мне надо<n>с тобой\nпотолковать.",
             "choice_data_list": [
                 "Tamamo Cross? What's up?",
                 "Tamamo Cross? What's up?"
@@ -15,93 +15,93 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "<i>You're</i> the one makin' Oguri run outside all day, \naren'tcha?",
+            "text": "Это <i>ты</i> заставляешь Огури<n>наматывать\nкруги на улице весь день<n>напролёт?",
             "choice_data_list": [
                 "What?!"
             ]
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap has already finished her training for \nthe day. I told her to get some rest before we \nparted, but..."
+            "text": "Огури Кап уже давно закончила<n>сегодняшнюю\nтренировку. Перед тем как<n>разойтись, я велел ей\nотдохнуть, но..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Judgin' by that reaction, I guess not. Geez, what's \nshe thinkin'?"
+            "text": "Судя по твоей роже, явно не ты.<n>Вот же\nчудила, о чём она вообще думает?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ever since she ran with Creek, she's been actin' \nwacky.",
+            "text": "С тех самых пор, как она<n>пробежалась с Крик,\nу неё крыша<n>набекрень съехала.",
             "color_text_info_list": [
                 "Creek"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ya best go check on her. She's at the beach!",
+            "text": "Шёл бы ты за ней приглядеть. Она<n>на пляже!",
             "choice_data_list": [
                 "Thank you!"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "...Geez, Creek 'n Oguri both. I told 'em to have \nfun and enjoy their youth for a change, but they \nwon't listen.",
+            "text": "...Ох, хороши обе, и Крик, и<n>Огури. Я им\nтолкую: оторвитесь,<n>насладитесь молодостью\nдля<n>разнообразия, так нет же, в одно ухо<n>влетело\n— в другое вылетело.",
             "choice_data_list": [
                 "...?"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Naw, forget ya heard anythin'! Just go and get \nOguri!"
+            "text": "Ай, забудь, что я тут наболтала!<n>Просто иди и\nзабери Огури!"
         },
         {
             "name": "Monologue",
-            "text": "I thank Tamamo Cross for the tip-off, then hurry \ndown to the beach."
+            "text": "Поблагодарив Тамамо Кросс за<n>подсказку, я со\nвсех ног спешу на<n>побережье."
         },
         {
             "name": "Oguri Cap",
-            "text": "<i>Huff... puff...</i> One more!",
+            "text": "<i>Ха-а... фух...</i> Ещё разок!",
             "choice_data_list": [
                 "Oguri!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Eek! What are you doing here?!"
+            "text": "Ой! Ты как здесь оказался?!"
         },
         {
             "name": "Monologue",
-            "text": "I ask Oguri Cap why she's continuing to train on \nher own accord, and she hesitantly mutters a \nresponse."
+            "text": "Я спрашиваю Огури Кап, почему она<n>продолжает\nтренироваться втайне от<n>меня, и она смущённо\nбормочет в ответ."
         },
         {
             "name": "Oguri Cap",
-            "text": "You know how I ran with Creek on the beach? I... \nwas confident I'd be able to beat her."
+            "text": "Помнишь наш забег с Крик по пляжу?<n>Я... была\nуверена, что смогу её одолеть."
         },
         {
             "name": "Oguri Cap",
-            "text": "I've been in good shape lately, so I didn't think \n2,000 meters would be a problem for me."
+            "text": "Я сейчас в отличной форме, поэтому<n> думала, что\nдве тысячи метров не станут<n> для меня\nпреградой."
         },
         {
             "name": "Oguri Cap",
-            "text": "There was no reason I should have lost to Creek. \nBut, well... you saw what happened...",
+            "text": "Не было ни единой причины, по<n> которой я должна\nбыла уступить Крик.<n> Но... ну, ты сам видел,\nчто произошло...",
             "choice_data_list": [
                 "It was a tie..."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "It may have technically been a tie, but it didn't \nfeel that way to me. I... lost."
+            "text": "Формально это была ничья, но для<n>меня это не\nтак. Я... проиграла."
         },
         {
             "name": "Oguri Cap",
-            "text": "If the race were 500 meters longer... she \n<i>definitely</i> would have beaten me."
+            "text": "Будь дистанция длиннее всего на<n>пятьсот\nметров... она <i>точно</i><n>обошла бы меня."
         },
         {
             "name": "Oguri Cap",
-            "text": "The Arima Kinen is a 2,500-meter race. If that \nhad been the real thing, I wouldn't have stood a \nchance."
+            "text": "Дистанция Arima Kinen — 2500<n>метров. Будь это\nнастоящий забег, у<n>меня не было бы ни единого\nшанса."
         },
         {
             "name": "Oguri Cap",
-            "text": "Unless I build up my endurance, I'll never beat \nCreek. I couldn't bear the thought of losing, and \nbefore I knew it, I found myself back here again...",
+            "text": "Пока я не подтяну выносливость,<n> мне никогда не\nпобедить Крик. Мысль о<n> поражении не давала мне\nпокоя, и я сама<n> не заметила, как снова\nоказалась<n> здесь...",
             "choice_data_list": [
                 "So that's what's going on.",
                 "So that's what's going on."
@@ -109,15 +109,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...Sorry. I should've talked to you first."
+            "text": "...Прости. Мне следовало сначала<n>поговорить с\nтобой."
         },
         {
             "name": "Oguri Cap",
-            "text": "But for some reason, I couldn't just allow myself \nto sit around and do nothing. The urge to keep \nrunning was too strong."
+            "text": "Но почему-то я просто не могла<n> позволить себе\nсидеть сложа руки. Тяга<n> бежать была слишком\nсильна."
         },
         {
             "name": "Oguri Cap",
-            "text": "All I could think about was not losing to Creek.",
+            "text": "Все мои мысли были заняты лишь<n>тем, чтобы не\nпроиграть Крик.",
             "choice_data_list": [
                 "Well, she <i>is</i> your rival.",
                 "Well, she <i>is</i> your rival."
@@ -129,15 +129,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "That's right. I don't want to lose to my rival!"
+            "text": "Всё верно. Я ни за что не хочу<n>уступать своей\nсопернице!"
         },
         {
             "name": "Monologue",
-            "text": "I'm glad Oguri Cap got the chance to race against \nSuper Creek during our training camp. It sure has \nignited her competitive spirit."
+            "text": "Я рад, что во время лагеря Огури<n>Кап выпал\nшанс сразиться с Супер Крик.<n>Это по-настоящему\nразожгло в ней дух<n>соперничества."
         },
         {
             "name": "Monologue",
-            "text": "And that's not all. I also got to see the result of \nall the hard work she's been putting in.",
+            "text": "И это ещё не всё. Я своими глазами<n>увидел\nплоды её упорного труда.",
             "choice_data_list": [
                 "You've made plenty of progress already.",
                 "You've made plenty of progress already."
@@ -152,15 +152,15 @@
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap may still be lacking in terms of \nstamina, but that didn't stop her from putting up \na good fight."
+            "text": "Пусть запаса выносливости Огури<n> Кап всё ещё не\nхватает, это не помешало<n> ей показать яростную\nборьбу."
         },
         {
             "name": "Oguri Cap",
-            "text": "I... could hear you all calling out to me."
+            "text": "Я... слышала, как вы все кричали<n>мне."
         },
         {
             "name": "Oguri Cap",
-            "text": "Tama, Inari, and... you as well. That's when I told \nmyself I <i>had</i> to win.",
+            "text": "Тама, Инари и... ты тоже. Именно<n>тогда я\nсказала себе, что<n><i>обязана</i> вырвать победу.",
             "color_text_info_list": [
                 "Tama",
                 "Inari"
@@ -168,33 +168,33 @@
         },
         {
             "name": "Monologue",
-            "text": "The more support she receives, the better she \ngets. That's another one of Oguri Cap's strengths."
+            "text": "Чем сильнее поддержка, тем ярче<n> она\nраскрывается. В этом ещё одна<n> великая сила\nОгури Кап."
         },
         {
             "name": "Monologue",
-            "text": "With her current track record, she'll have more \nfans than ever cheering her name at the Arima \nKinen.",
+            "text": "С её текущими успехами на Arima<n> Kinen за неё\nбудет болеть ещё больше<n> фанатов, чем\nкогда-либо.",
             "choice_data_list": [
                 "You can do it!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "You think so? You really... believe in me?"
+            "text": "Ты правда так думаешь? Ты<n>правда... веришь в\nменя?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks. Coming from you, those words really put \nme at ease.",
+            "text": "Спасибо. Когда я слышу это от<n>тебя, у меня\nсловно гора падает с плеч.",
             "choice_data_list": [
                 "Let's take things slow and steady."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "You're right. No more acting on whims."
+            "text": "Ты прав. Никаких больше спонтанных<n>срывов."
         },
         {
             "name": "Oguri Cap",
-            "text": "So tell me... What do you think I should do now?",
+            "text": "Так скажи мне... Что, по-твоему,<n>мне нужно\nделать дальше?",
             "choice_data_list": [
                 "You need to build more power!",
                 "You need to foster a more positive mindset!"
@@ -206,79 +206,79 @@
         },
         {
             "name": "Monologue",
-            "text": "I explain that with strong muscles, she'll be able \nto take that extra step—even when she's out of \nstamina."
+            "text": "Я объясняю, что с мощной<n>мускулатурой она\nсможет сделать тот<n>самый решающий рывок — даже\nкогда<n>дыхание на исходе."
         },
         {
             "name": "Oguri Cap",
-            "text": "Got it. Let's focus on strength training."
+            "text": "Поняла. Сосредоточимся на силовых<n>тренировках."
         },
         {
             "name": "Oguri Cap",
-            "text": "A positive mindset, huh?"
+            "text": "Боевой дух, значит?"
         },
         {
             "name": "Monologue",
-            "text": "I explain that having the guts to push on when \nthings are rough will serve her well in her races."
+            "text": "Я объясняю, что железная воля и<n>стойкость в\nтрудные моменты сослужат ей<n>великую службу на\nдистанции."
         },
         {
             "name": "Oguri Cap",
-            "text": "All right. Let's build my mental resilience then."
+            "text": "Хорошо. Будем закалять мой<n>моральный дух."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Found ya! Geez, whaddaya think you're doin'?"
+            "text": "Нашла! Тю, вы чего тут устроили<n>посреди ночи?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh, Tama, it's you... What happened?"
+            "text": "О, Тама, это ты... Что-то<n>случилось?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Forget about me, yous guys're the ones that are \nstill out this late!"
+            "text": "Да при чём тут я! Это вы вдвоём до<n>сих пор\nторчите на улице!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "I was sure your trainer would take ya back soon, \nso I was standin' around waitin' at the entrance \nlike a friggin' idiot!"
+            "text": "Я была уверена, что тренер тебя<n> мигом назад\nуволочёт, вот и торчала у<n> входа как последняя\nдура!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh, so you're the one who told my trainer where I \nwas. Thank you."
+            "text": "А, так это ты подсказала тренеру,<n>где меня\nискать. Спасибо тебе."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eh, we just happened to run into each other. \nAnyways, didja manage to work through whatever \nwas troublin' ya?"
+            "text": "Да ладно, случайно пересеклись. Ну<n>так чё,\nразобралась со своими<n>тараканами?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah, I'm fine now. I'm gonna do my best."
+            "text": "Да, теперь всё в порядке. Я буду<n>стараться\nизо всех сил."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Good to hear. You sure are a nightmare to look \nafter, ya know that?"
+            "text": "Рада слышать. Ну и морока с тобой,<n>чтоб тебя."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Still... I can't deny how zippy ya are. Ya amaze me \nin more ways than one."
+            "text": "Хотя... прыти тебе не занимать.<n>Умеешь ты\nудивлять, чего уж там."
         },
         {
             "name": "Oguri Cap",
-            "text": "What do you mean?"
+            "text": "О чём ты?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Nothin', nothin'! Listen, you're not gonna skip \ndinner, are ya? Let's get goin'!"
+            "text": "Да так, проехали! Слушай, ты ведь<n>не\nсобираешься пропустить ужин? Погнали<n>скорее!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Dinner! I almost forgot!"
+            "text": "Ужин! Я чуть не забыла!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Whoa, don't go leavin' me behind! Wait up!"
+            "text": "Эй, не смей убегать вперёд!<n>Подожди меня!"
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap ends up making great strides during \nher time at summer camp."
+            "text": "В летнем лагере Огури Кап удаётся<n>совершить\nколоссальный рывок вперёд."
         }
     ],
     "title": "At Summer Camp (Year 2)"

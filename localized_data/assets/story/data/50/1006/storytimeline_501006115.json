@@ -3,38 +3,38 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "...All right, things are looking good."
+            "text": "...Отлично, всё идёт как надо."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap and I are training for the NHK Mile \nCup."
+            "text": "Мы с Огури Кап тренируемся перед<n>NHK Mile Cup."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Whoa! Keep up the good work, Oguri!"
+            "text": "Ого! Так держать, Огури!"
         },
         {
             "name": "Inari One",
-            "text": "Looks like you're in pretty good shape!"
+            "text": "Гляжу, форма у тебя отличная!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Tama! Inari! Are you guys training too?",
+            "text": "Тама! Инари! Вы тоже тренируетесь?",
             "color_text_info_list": [
                 "Inari"
             ]
         },
         {
             "name": "Inari One",
-            "text": "Well, duh! Runnin' is kinda our thing!"
+            "text": "Ну ясное дело! Бег — наше всё!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "We happened to spot ya runnin' while we were \ntrainin', so we thought we'd come say hi. And spy \non ya a bit while we're at it."
+            "text": "Мы тебя на пробежке заметили, вот<n> и решили\nподойти поздороваться. Заодно<n> и шпионажем\nзаняться."
         },
         {
             "name": "Tamamo Cross",
-            "text": "You're doing pretty amazin', as always. I bet \nyou'll be a real threat when we go head-to-head."
+            "text": "Бежишь просто потрясно, как и<n> всегда. Чует моё\nсердце, ты будешь<n> грозной соперницей, когда мы\nсойдёмся<n> лицом к лицу."
         },
         {
             "name": "Oguri Cap",
@@ -42,57 +42,57 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "A <i>threat!</i> Geez! Ya never think of nothin' but \nfood, do ya?"
+            "text": "<i>Грозной!</i> Тьфу ты! У тебя<n>кроме еды\nвообще что-нибудь в голове<n>есть?!"
         },
         {
             "name": "Monologue",
-            "text": "Tamamo Cross, Oguri Cap's roommate, and Inari \nOne, who's in the same grade as them, are both \nregarded as this year's rising stars.",
+            "text": "Тамамо Кросс, соседка Огури Кап по<n> комнате, и\nИнари Ван, которая учится с<n> ними на одном\nпотоке, считаются<n> восходящими звёздами этого\nгода.",
             "color_text_info_list": [
                 "Inari One"
             ]
         },
         {
             "name": "Monologue",
-            "text": "Though the two are small in stature, they've \nmanaged to come out on top in all kinds of \ndifferent races. Even so..."
+            "text": "Пусть ростом обе не вышли, но они<n> умудряются\nпобеждать в самых разных<n> престижных забегах. И\nвсё же..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hey, whatcha gawkin' at? Bet ya were thinkin' \nhow tiny we both are!",
+            "text": "Эй, ты чего уставился? Небось<n>думаешь, какие\nмы обе малявки!",
             "choice_data_list": [
                 "Who, me?!"
             ]
         },
         {
             "name": "Inari One",
-            "text": "Whazzat?! You better keep the t-word outta your \nmouth! We're not even that small!"
+            "text": "Чего-о?! А ну прикуси язык!<n>Никакие мы не\nкрошечные!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "To be fair, though, ya are pretty tiny. Tinier than \nme, at least!"
+            "text": "Ну справедливости ради, ты вообще<n>кнопка. Уж\nточно ниже меня!"
         },
         {
             "name": "Inari One",
-            "text": "Say what?! There's barely an inch between us! If \nyou're trying to pick a fight, I'm game!"
+            "text": "Чего вякнула?! Да между нами от<n>силы\nсантиметр разницы! Если на драку<n>нарываешься, я\nзавсегда готова!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Why are you even fighting? You're both short. \nThat's a matter of fact."
+            "text": "Вы чего ссоритесь? Вы обе<n>низенькие. Это\nпросто факт."
         },
         {
-            "name": "Tamamo Cross and Inari One",
+            "name": "Тамамо Кросс и Инари Ван",
             "text": "Aargh! Ooof!"
         },
         {
             "name": "Monologue",
-            "text": "What a heartwarming sight. These are three of \nthe year's hottest contestants, but the \natmosphere between them isn't tense in the \nslightest."
+            "text": "Какая умилительная картина. Эти<n>трое — самые\nяркие звезды сезона, но<n>между ними нет ни капли\nвраждебного<n>напряжения."
         },
         {
             "name": "Monologue",
-            "text": "I watch them laugh and joke with each other, \nuntil..."
+            "text": "Я с улыбкой смотрю, как они<n>подшучивают друг\nнад другом, как<n>вдруг..."
         },
         {
             "name": "Super Creek",
-            "text": "Looks like you're all having fun. Mind if I join?"
+            "text": "Гляжу, вам тут весело. Не<n>возражаете, если я\nприсоединюсь?"
         },
         {
             "name": "Tamamo Cross",
@@ -104,78 +104,78 @@
         },
         {
             "name": "Super Creek",
-            "text": "Huh? What's the matter?"
+            "text": "Ой? Что случилось?"
         },
         {
             "name": "Monologue",
-            "text": "Super Creek is another up-and-coming \nUmamusume from the same year as the others."
+            "text": "Супер Крик — ещё одна<n>многообещающая Ума с\nтого же потока,<n>что и остальные."
         },
         {
             "name": "Monologue",
-            "text": "Possessing formidable physical prowess, she's had \nconsiderable success in long-distance races. This \nhas put her name on every trainer's lips."
+            "text": "Обладая феноменальными физическими<n> данными,\nона уже добилась громких побед<n> на длинных\nдистанциях. Её имя не сходит<n> с уст каждого\nтренера."
         },
         {
             "name": "Oguri Cap",
-            "text": "Tama, Inari... even you, Trainer? How come you \nguys are so quiet all of a sudden?"
+            "text": "Тама, Инари... и даже ты, Тренер?<n>Почему вы\nвсе вдруг так замолчали?"
         },
         {
             "name": "Super Creek",
-            "text": "Do you all have a stomachache or something? Are \nyou okay? I can rub your bellies if you want."
+            "text": "У вас животики прихватило? Всё<n>хорошо?\nХотите, я вам животики поглажу?"
         },
         {
             "name": "Inari One",
-            "text": "That's not it! It's just... you two have both been \nmakin' a splash recently, you know?"
+            "text": "Да не в этом дело! Просто... вы<n> двое обе\nнаделали столько шума в<n> последнее время,\nпонимаешь?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "From an outsider's perspective, the two of ya are \nenemies! 'Course we're gonna tense up when the \ntwo of yous meet!"
+            "text": "Со стороны вы двое — заклятые<n>соперницы!\nЯсное дело, мы напряглись,<n>когда вы нос к носу\nстолкнулись!"
         },
         {
             "name": "Monologue",
-            "text": "That's right. Super Creek is a major contender in \nthe classic year.",
+            "text": "И то правда. Супер Крик — главная<n>претендентка\nна победу в классическом<n>году.",
             "color_text_info_list": [
                 "classic year"
             ]
         },
         {
             "name": "Monologue",
-            "text": "Depending on how well she performs in the \nfuture, she could present a major obstacle for \nOguri Cap."
+            "text": "В зависимости от её будущих<n>выступлений она\nможет стать<n>серьёзнейшим препятствием на пути\nОгури<n>Кап."
         },
         {
             "name": "Super Creek",
-            "text": "Oh my, Oguri seems like a worthy opponent \nindeed. It looks like I have my work cut out for \nme if I'm racing against her."
+            "text": "Ох, Огури кажется очень грозной<n> соперницей.\nПохоже, мне придётся<n> выложиться по полной,\nесли мы сойдёмся<n> на дорожке."
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh? What makes you say that?"
+            "text": "О? Почему ты так считаешь?"
         },
         {
             "name": "Super Creek",
-            "text": "I mean, weren't you undefeated back in \nKasamatsu? That's what I heard at least. Very \nimpressive. ♪"
+            "text": "Ну, разве ты не была непобедимой в<n>Касамацу?\nЯ так слышала. Очень<n>впечатляет. ♪"
         },
         {
             "name": "Oguri Cap",
-            "text": "O-oh, you know about that? Hehe..."
+            "text": "О-о, ты знаешь об этом? Хи-хи..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "What're ya actin' all flattered for? She's clearly \ntryin' to rile ya up, suggestin' you're just a nobody \nhere in the city!"
+            "text": "Ты чего тут расплылась от<n>комплиментов? Она\nже явно тебя<n>подначивает, намекая, что здесь\nв<n>столице ты пустое место!"
         },
         {
-            "name": "Oguri Cap and Super Creek",
-            "text": "...Was she? ...Was I?"
+            "name": "Огури Кап и Супер Крик",
+            "text": "...Разве? ...Я правда так сказала?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Are yous guys for real? I've never seen two rivals \nlook <I>less</I> competitive!"
+            "text": "Вы издеваетесь, что ли?! Я в жизни<n>не видела\nсоперниц, у которых было бы<n><I>меньше</I> боевого\nнастроя!"
         },
         {
             "name": "Inari One",
-            "text": "I guess I was a little hasty in hopin' they'd break \nout into a spectacular brawl..."
+            "text": "Похоже, я поторопилась надеяться<n>на смачную\nдраку..."
         },
         {
             "name": "Monologue",
-            "text": "How will these two perform against one another \nin a race? In order to find out, Oguri Cap will \nneed to keep improving her track record in mile \nraces!"
+            "text": "Как они покажут себя друг против<n>друга на\nнастоящей дорожке? Чтобы<n>узнать это, Огури Кап\nдолжна продолжать<n>укреплять свои позиции в\nмильных<n>забегах!"
         }
     ],
     "title": "A Gathering of Greats"

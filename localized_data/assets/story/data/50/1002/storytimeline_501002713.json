@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm sorry, Trainer. I'll be able to run\nagain before\nyou know it.",
+            "text": "Прости, Тренер. Я снова смогу<n>бегать быстрее,\nчем ты думаешь.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "It's fine. You should rest for today."
@@ -13,7 +13,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Um, after I've rested a little, do you\nthink I can\nrun again for a bit?",
+            "text": "Эм, после того как я немного<n>отдохну, как\nдумаешь, смогу я снова<n>чуть-чуть побегать?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You'll only make your condition worse if you\npush it.",
@@ -21,7 +21,7 @@
             ]
         },
         {
-            "text": "Um, after I've rested a little, do you\nthink I can\nrun again for a bit?",
+            "text": "Эм, после того как я немного<n>отдохну, как\nдумаешь, смогу я снова<n>чуть-чуть побегать?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You'll only make your condition worse if you\npush it.",
@@ -29,15 +29,15 @@
             ]
         },
         {
-            "text": "I know that... but...",
+            "text": "Я знаю это... но...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Um... Do you think you could keep an\neye on me\nso I don't go off running?",
+            "text": "Эм... Ты не мог бы присмотреть за<n>мной, чтобы\nя тайком не убежала бегать?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm not sure I have... the discipline.",
+            "text": "Я не уверена, что мне хватит...<n>самообладания.",
             "name": "Сайленс Судзука"
         },
         {
@@ -45,7 +45,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I won't be able to run today, right?\nWhat a\nshame. It's still so bright out...",
+            "text": "...Хорошо.",
             "name": "Сайленс Судзука"
         },
         {
@@ -53,15 +53,15 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "As much as I want...",
+            "text": "<i>Вздыхает...</i>",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Okay. I'll get better as soon as possible,\nfor the\nsake of running.",
+            "text": "Из-за травмы не имея возможности<n>бегать,\nСайленс Сузука впадает в уныние.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Trainer, I want you to search for lots of\nbeautiful\nplaces to go running.",
+            "text": "Сколько бы мне ни хотелось...",
             "name": "Сайленс Судзука"
         },
         {
@@ -69,11 +69,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Unable to run due to her injury, Silence\nSuzuka\nfalls into a mental slump.",
+            "text": "Тренер, я хочу, чтобы ты нашёл<n>множество\nкрасивых мест для пробежек.",
             "name": "Монолог"
         },
         {
-            "text": "I respect Suzuka's request and stay by\nher side in\nthe infirmary until nightfall.",
+            "text": "Похоже, Сайленс Сузука пылает<n> решимостью,\nнесмотря на травму. Мне<n> стоит немедленно\nзаняться поиском новых<n> трасс для пробежек.",
             "name": "Монолог"
         }
     ]

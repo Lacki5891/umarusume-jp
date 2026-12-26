@@ -3,143 +3,143 @@
     "text_block_list": [
         {
             "name": "Эйр Грув",
-            "text": "Are you saying you're going to light \nup instead? …Just so you know, it's \nmuch harder than I thought."
+            "text": "То есть вы вдвоём возьмёте иллюминацию на<n>себя?\nНадеюсь, вы понимаете, что на деле<n>это куда\nсложнее, чем на словах."
         },
         {
             "name": "Эйр Грув",
-            "text": "I run up the outside stairs and react \nto the lights on. Now I can see the \nlights climbing to the top."
+            "text": "Да, если вы пробежите всю лестницу снизу<n>\nдоверху, датчики движения будут<n>реагировать на\nкаждый ваш шаг. Так что в<n>теории пустить два\nогня наперегонки по<n>башне возможно."
         },
         {
             "name": "Эйр Грув",
-            "text": "However, since the stairs are split into two, we can't see each \nother…… In other words, we can't run up the stairs at the right \ntime with our eyes."
+            "text": "Однако лестницы обвивают башню по<n>\nпротивоположным сторонам, и вы не сможете<n>видеть\nдруг друга. А значит, подстроиться<n>под темп на\nглаз попросту невозможно."
         },
         {
             "name": "Эйр Грув",
-            "text": "In other words, you have to move at a steady \nspeed, in perfect synchrony."
+            "text": "Вам придётся двигаться настолько<n>синхронно,\nчтобы сымитировать расчёты<n>компьютерной\nпрограммы, а ваша скорость<n>должна оставаться\nбезупречно ровной."
         },
         {
             "name": "Эйр Грув",
-            "text": "…Can you say for sure?"
+            "text": "...Вы <i>уверены</i>, что справитесь с этим?"
         },
         {
             "name": "Both",
-            "text": "I can do it!"
+            "text": "Уверены!"
         },
         {
             "name": "Эйр Грув",
-            "text": "…Is it possible for the two of you to trust us \nand leave it to us?"
+            "text": "...Услышав их предложение, готовы ли вы<n>\nдовериться нам и дать им шанс?"
         },
         {
-            "name": "Event Manager",
-            "text": "O-Of course! If you two say so…! I'm sorry to \nburden you, but I'm counting on you!"
-        },
-        {
-            "name": "Эйр Грув",
-            "text": "Thank you very much. …Didn't you hear? \nThere's no time until the light-up \nceremony. You guys warm up."
+            "name": "Организатор мероприятия",
+            "text": "Вам... даже спрашивать не нужно! Раз вы<n>\nговорите, что справитесь, я верю вам! Это\n<n>огромный риск и тяжёлый труд, но прошу<n>вас,\nпопытайтесь!"
         },
         {
             "name": "Эйр Грув",
-            "text": "And so, the two of them won't be able to attend \nthe ceremony. Instead, we need to make room for \nthem right now."
+            "text": "Благодарю. Вы слышали. Нельзя терять ни<n>секунды.\nСтупайте и начинайте разминаться<n>для новой роли."
         },
         {
             "name": "Эйр Грув",
-            "text": "What I'm thinking is that Brian and I are going \nto present the GIRLS LEGEND U――"
-        },
-        {
-            "name": "Sakura Laurel",
-            "text": "Wait! Can I do that? I'll perform \non stage! No, let me!"
+            "text": "Итак — это значит, что наши послы не<n>смогут\nвыступить на самой церемонии.<n>Придётся нам\nразвлечь публику вместо них."
         },
         {
             "name": "Эйр Грув",
-            "text": "That's not a problem… Is it okay to be alone?"
+            "text": "Поскольку всё уже было готово к номеру<n>«Girls'\nLegend U», полагаю, мы с Браян<n>могли бы—"
         },
         {
-            "name": "Sakura Laurel",
-            "text": "Both Airgrove and Brian should be on standby in \ncase something happens, right?"
-        },
-        {
-            "name": "Sakura Laurel",
-            "text": "Don't worry. I think I'll be able to put on an \namazing performance today. I'll sing with my \nprecious feelings. …What do you think?"
+            "name": "Сакура Лорель",
+            "text": "Постойте! Можно... можно мне взять это на<n>себя?\nЯ выступлю на сцене вместо них! Нет,<n>я <i>обязана</i>\nэто сделать!"
         },
         {
             "name": "Эйр Грув",
-            "text": "…If you want to satisfy the audience, I don't \nmind. Brian, what about you?"
+            "text": "Я не против, но... ты точно справишься в<n>\nодиночку?"
+        },
+        {
+            "name": "Сакура Лорель",
+            "text": "Вам с Браян лучше оставаться наготове на<n>случай\nдругих непредвиденных накладок,<n>верно?"
+        },
+        {
+            "name": "Сакура Лорель",
+            "text": "Так что не беспокойтесь. Что бы ни<n>случилось, я\nзнаю, что выдам потрясающее<n>шоу сегодня вечером.\nЯ вложу в него всю<n>душу... Ну так что, по рукам?"
+        },
+        {
+            "name": "Эйр Грув",
+            "text": "Если ты уверена, что сможешь подарить<n>зрителям\nнезабываемые впечатления... у<n>меня нет\nвозражений. А ты что думаешь,<n>Браян?"
         },
         {
             "name": "Нарита Брайан",
-            "text": "Do as you please."
+            "text": "Делай что хочешь."
         },
         {
-            "name": "Sakura Laurel",
-            "text": "Yeah, I'll do what I want. So…"
+            "name": "Сакура Лорель",
+            "text": "Да... Я хочу этого. Так что..."
         },
         {
-            "name": "Sakura Laurel",
-            "text": "Brian… Just watch. Just watch me."
+            "name": "Сакура Лорель",
+            "text": "Браян... Смотри на меня. Я хочу... чтобы<n>ты\nвидела меня."
         },
         {
             "name": "Нарита Брайан",
             "text": "!"
         },
         {
-            "name": "Sakura Laurel",
+            "name": "Сакура Лорель",
             "text": "I'm off, then!"
         },
         {
-            "name": "Event Moderator",
-            "text": "――Finally, the lighting ceremony begins after \nthis! Before that……this time, we're going to \nperform one song as a surprise!"
+            "name": "Ведущий мероприятия",
+            "text": "Церемония зажжения огней начнётся с<n>минуты на\nминуту! Но перед этим... вас<n>ждёт сюрприз —\nпраздничный сольный номер!"
         },
         {
             "name": "Нарита Брайан",
-            "text": "…What is she thinking?"
+            "text": "Что за чертовщина у неё в голове?"
         },
         {
             "name": "Эйр Грув",
-            "text": "You want to catch your breath, don't you? You \nseem to have lost your fangs recently, even from \nmy perspective. …I can tell you're hurt."
-        },
-        {
-            "name": "Нарита Брайан",
-            "text": "…!"
-        },
-        {
-            "name": "Эйр Грув",
-            "text": "Even so, Laurel will tell you… \nNo, she'll know soon enough."
-        },
-        {
-            "name": "Эйр Грув",
-            "text": "Don't take your eyes off me. It's the \nresponsibility of those who become the symbol of \ntheir goal to face the resolve to face them."
-        },
-        {
-            "name": "Sakura Laurel",
-            "text": "(―I'm going to show everyone my feelings. And \nI'm going to show you…!)"
-        },
-        {
-            "name": "Sakura Laurel",
-            "text": "(There were so many things I had to \ngive up on. My hopes for everyone, \nwho withered without budding.)"
-        },
-        {
-            "name": "Sakura Laurel",
-            "text": "(Still, I can't give up. I can't give up. I have \nto have you stay here. An absolute light――)"
-        },
-        {
-            "name": "Sakura Laurel",
-            "text": "『――I want to win with you!』"
+            "text": "Она хочет «оставить тебя безмолвной от<n>\nизумления». Даже мне заметно, что в<n>последнее\nвремя в тебе пропала былая<n>хватка... Я понимаю,\nтравма не прошла<n>бесследно, и всё же."
         },
         {
             "name": "Нарита Брайан",
             "text": "…!"
         },
         {
-            "name": "Sakura Laurel",
-            "text": "(Look at me, Brian. The last \nthing you see is my light.)"
-        },
-        {
-            "name": "Event Moderator",
-            "text": "Sakura Laurel, thank you very much! Your voice \nwas full of spirit and spirit!"
+            "name": "Эйр Грув",
+            "text": "Несмотря на это, Лорель видит в тебе...<n>Впрочем,\nневажно. Скоро сама всё поймёшь."
         },
         {
             "name": "Эйр Грув",
-            "text": "…Hmm? Looks like Laurel's \nfeelings have reached you."
+            "text": "Смотри внимательно. Быть «маяком» —<n>значит нести\nбремя чужих надежд и идеалов."
+        },
+        {
+            "name": "Сакура Лорель",
+            "text": "(Этим выступлением я обнажу перед всеми<n>своё\nсердце и душу. Но главное — перед<n>одной\nединственной Умой здесь... Перед<n>тобой!)"
+        },
+        {
+            "name": "Сакура Лорель",
+            "text": "(Мне от столь многого пришлось<n>отказаться.\nСтолько надежд увяло, так и не<n>успев расцвести —\nи моих, и чужих.)"
+        },
+        {
+            "name": "Сакура Лорель",
+            "text": "(Но... есть то, от чего я не откажусь<n>никогда в\nжизни. Ты нужна мне здесь, со<n>мной. Ты мой\nнегасимый свет, и...)"
+        },
+        {
+            "name": "Сакура Лорель",
+            "text": "Я хочу побеждать вместе с тобой!"
+        },
+        {
+            "name": "Нарита Брайан",
+            "text": "…!"
+        },
+        {
+            "name": "Сакура Лорель",
+            "text": "(Смотри на меня, Браян. Даже если<n>наступит конец\nсвета... пусть мой свет<n>станет последним, что ты\nувидишь!)"
+        },
+        {
+            "name": "Ведущий мероприятия",
+            "text": "Сакура Лорель — искупаем её в овациях! До<n>чего же\nстрастный, проникновенный голос!"
+        },
+        {
+            "name": "Эйр Грув",
+            "text": "...Хм? Похоже, её посыл дошёл до<n>адресата."
         },
         {
             "name": "Нарита Брайан",
@@ -151,55 +151,55 @@
         },
         {
             "name": "Дайва Скарлет",
-            "text": "…I'll run at my own pace. Okay?"
+            "text": "...Я побегу в своём темпе. Ты ведь<n>удержишься за\nмной, правда?"
         },
         {
             "name": "Водка",
-            "text": "Hah, do that! I'll run like myself. That's how \nI've always been."
+            "text": "Ха! Меня устраивает! Я тоже побегу так,<n>как\nсчитаю нужным. Потому что именно этот<n>бег и\nпривёл меня сюда."
         },
         {
-            "name": "Event Manager",
+            "name": "Организатор мероприятия",
             "text": "Водка, Scarlet! Please stand by!"
         },
         {
             "name": "Водка",
-            "text": "…Okay, I'll go with tappen."
+            "text": "...Увидимся на вершине."
         },
         {
             "name": "Эйр Грув",
-            "text": "Laurel, good work. That was a good performance."
+            "text": "Лорель, отличная работа. Замечательное<n>\nвыступление."
         },
         {
-            "name": "Sakura Laurel",
+            "name": "Сакура Лорель",
             "text": "Thanks! So, what about Водка and the others?"
         },
         {
             "name": "Эйр Грув",
-            "text": "It's about to start. I run up the stairs leading \nfrom the ground to the observation deck, and \nreproduce the lights―"
+            "text": "Сейчас начнётся. Они создадут световое<n>шоу\nсвоими силами, пробежав от самого<n>подножия до\nсмотровой площадки."
         },
         {
             "name": "Эйр Грув",
-            "text": "Brian, can you do it?"
+            "text": "Браян, а <i>ты</i> смогла бы так?"
         },
         {
             "name": "Нарита Брайан",
-            "text": "I don't train to match someone else's speed, and \nI can't see them."
+            "text": "...Подстраивать темп под напарницу. Да<n>ещё и не\nвидя её в упор... К такому<n>невозможно\nподготовиться на тренировках."
         },
         {
             "name": "Нарита Брайан",
-            "text": "But you think those two can do it, right?"
+            "text": "Но вы обе уверены: если кому это и под<n>силу, то\nтолько им двоим, не так ли?"
         },
         {
-            "name": "Sakura Laurel",
+            "name": "Сакура Лорель",
             "text": "Yeah! It's Водка and Scarlet!"
         },
         {
-            "name": "Event Moderator",
-            "text": "――And so, about this lighting……what a surprise! \nThe two Ambassadors will actually be lighting it!"
+            "name": "Ведущий мероприятия",
+            "text": "И вот кульминация: нынешнее световое<n>шоу... для\nвас воплотят лично наши дорогие<n>послы!"
         },
         {
-            "name": "Event Moderator",
-            "text": "Everyone, please pay attention to Hallon Tower!"
+            "name": "Ведущий мероприятия",
+            "text": "Без лишних слов — устремите свои взоры на<n>Башню\nФёрлонг!"
         }
     ]
 }

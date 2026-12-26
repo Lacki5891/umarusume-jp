@@ -2,18 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Trainer! I did it, I did it! I won against\nTaishin!",
+            "text": "Тренер! Получилось, получилось! Я обогнала<n>\nТайшин!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Yeah, you did great!"
             ]
         },
         {
-            "text": "Wow, that was a thrill! Racing her is\ntough, so it\ngets me nervous.",
+            "text": "Ух, какой накал! С ней тяжело<n> соревноваться,\nвот я и волнуюсь.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ahhh... I'm so happy... <i>Sniffle...</i>",
+            "text": "А-а-ах... Я так счастлива... <i>Шмыг...</i>",
             "name": "Уиннинг Тикит"
         },
         {
@@ -21,31 +21,31 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Huh? Whoaaaa! Taishin!",
+            "text": "А? Ой-ой-ой! Тайшин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Um, today's race was... well, really great!",
+            "text": "Эм, сегодняшний забег... ну, был очень\nклассным!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Great? As in, \"Well done, you tried\"? Is\nthat what\nyou mean?",
+            "text": "Классным? В смысле «молодец, старалась»? Ты<n>\nэто хочешь сказать?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ugh, don't give me that!",
+            "text": "Ух, не надо мне этого!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "No, no, no!",
+            "text": "Нет-нет-нет!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Even before we left the gates, I could\nfeel this\nforce coming from you—it was\nyour drive to win!",
+            "text": "Ещё до старта я почувствовала, какая<n> от тебя\nисходит сила — как сильно ты<n> хочешь победить!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Actually, I was kinda scared. You looked\nreally\nbig in the moment—like, HUGE!",
+            "text": "Мне даже страшновато стало. Ты в тот момент<n>\nказалась такой большой — просто ОГРОМНОЙ!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -53,11 +53,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "But... that's why I knew I reaaaally didn't\nwant to\nlose, either!",
+            "text": "Но... именно поэтому я поняла, что тоже ни за<n>\nчто не хочу проигрывать!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I got super fired up during this race.\nThat's why it\nwas really, <i>really</i> great!",
+            "text": "В этом забеге я вся горела!<n> Поэтому он и был\nочень, <i>очень</i> классным!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -69,11 +69,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Well, I won't let you win next time. The\nSatsuki\nSho's mine!",
+            "text": "В следующий раз я тебе не уступлю. Сацуки<n> Сё\nбудет моим!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Yeah... Same here!",
+            "text": "Ага... Я тоже не уступлю!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -89,7 +89,7 @@
             "name": "Монолог"
         },
         {
-            "text": "The next race will be the Satsuki\nSho—it's time for\nBNW to start\npreparing!",
+            "text": "Следующий забег — Сацуки<n> Сё. Пора BNW начинать<n>\nподготовку!",
             "name": "Монолог"
         }
     ]

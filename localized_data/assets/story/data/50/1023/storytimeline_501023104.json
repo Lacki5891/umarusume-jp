@@ -2,30 +2,30 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "We're training during summer camp, and\nBiwa\nHayahide is running under the\nblistering sun.",
+            "text": "Тренировки в летнем лагере продолжаются.<n> Бива\nХаяхиде бежит под<n> палящим солнцем.",
             "name": "Монолог"
         },
         {
-            "text": "<i>Pant... Pant...</i> There... I've finished ten\nbeach\ndashes. What's next on the list?",
+            "text": "<i>Ха... Ха...</i> Всё... Десять рывков по<n> пляжу\nзакончены. Что дальше по списку?",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Don't you need a break?"
             ]
         },
         {
-            "text": "No. I made sure to drink plenty of water\nbefore\nwe started.",
+            "text": "Нет. Перед началом я как следует<n> попила воды.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Let's increase the intensity of my\nexercises a little.\nCan you make sure to\nrecord my numbers\naccurately?",
+            "text": "Давайте немного повысим<n> нагрузку. Сможете\nточно записать<n> все показатели?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I want to determine the extent of my\nendurance\nand how much more I can\nimprove.",
+            "text": "Хочу определить предел своей выносливости<n> и\nпонять, насколько ещё могу её<n> развить.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "She seems really serious. What should\nwe move\non to next?",
+            "text": "Настрой у неё серьёзный. Чем<n> займёмся дальше?",
             "name": "Монолог",
             "choice_data_list": [
                 "All right, time to enter aerobic hell!",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "text": "She seems really serious. What should\nwe move\non to next?",
+            "text": "Настрой у неё серьёзный. Чем<n> займёмся дальше?",
             "name": "Монолог",
             "choice_data_list": [
                 "All right, time to enter aerobic hell!",
@@ -41,15 +41,15 @@
             ]
         },
         {
-            "text": "Uh, aerobic hell?",
+            "text": "Эм, аэробный ад?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I connect speakers to my phone and\nstart playing\nsome music.",
+            "text": "Подключаю к телефону колонки<n> и включаю музыку.",
             "name": "Монолог"
         },
         {
-            "text": "Hi, everyone! ♪ I'm Buff Chick, and\nwelcome to a\nHappy Hell of an Aerobics\nworkout! Now, lift that\nleg up—",
+            "text": "Всем привет! ♪ С вами Крепышка,<n> добро\nпожаловать в счастливый ад<n> аэробики! Поднимаем\nножку...",
             "name": "Speakers",
             "choice_data_list": [
                 "You've got this, Hayahide!"
@@ -60,34 +60,37 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Okay, warm-up's over! ♪ How ya feelin'?\nNow it's\ntime to get that upper body\nburning! ♪",
+            "text": "Так, разминка окончена! ♪ Как самочувствие?<n> А\nтеперь пусть загорят мышцы верхней<n> части тела!\n♪",
             "name": "Speakers"
         },
         {
-            "text": "B-but I've been doing this for an hour\nalready...\nAgh... That was... just the\nwarm-up?!",
+            "text": "Н-но я занимаюсь уже час...<n> Ах... Это была...\nтолько<n> разминка?!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hey, hey! Don't forget to SMILE! Now\nlet's work\nthose glutes! Let me see you\nflex! And flex! One\nmore time now! ♪",
+            "text": "Эй-эй! Не забываем УЛЫБАТЬСЯ!<n> Теперь\nпоработаем ягодицами!<n> Напрягаем! И ещё! Ещё\nразочек! ♪",
             "name": "Speakers"
         },
         {
-            "text": "A marathon... That would certainly help\ntrain all\nmy muscle groups, and not just\nthe ones I need\nfor sprinting...",
+            "text": "Ур-р-р! Кто придумал эту<n> пытку?!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But forty kilometers is practically a full\nmarathon.\nIf I start running now... Hmm...",
+            "text": "Марафон... Он и правда поможет<n> проработать все\nгруппы мышц, а не<n> только нужные для рывка...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Changing your mind?"
             ]
         },
         {
-            "text": "No, I'll do it. I'm the one who asked for\nharder\ntraining. If I can't handle this,\nthen I should just\ngive up on my dreams\nright now.",
-            "name": "Бива Хаяхидэ"
+            "text": "Но сорок километров — почти полная марафонская<n>\nдистанция. Если начать сейчас... Хм...",
+            "name": "Бива Хаяхидэ",
+            "choice_data_list": [
+                "Передумала?"
+            ]
         },
         {
-            "text": "I'll show you that I can push through my\nlimits.",
+            "text": "Нет, я побегу. Сама попросила повысить<n>\nнагрузку. Если с этим не справлюсь,<n> можно\nпрямо сейчас отказаться<n> от мечты.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -95,11 +98,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Urrgghhh! Who came up with this\ntorture?!",
+            "text": "Бива Хаяхиде отправляется на<n>\nсорокакилометровую дистанцию. Хорошая проверка<n>\nобщей подготовки.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Quite some time later...",
+            "text": "Довольно долгое время спустя...",
             "name": "Монолог"
         },
         {
@@ -110,48 +113,48 @@
             ]
         },
         {
-            "text": "I can't believe it myself! My baseline\nendurance\nhas really improved!",
+            "text": "Сама не верю! Общая выносливость<n> и правда\nсильно выросла!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "All that training since the Derby has\nreally paid\noff!",
+            "text": "Тренировки после дерби принесли<n> плоды!",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "It sure has! You've been working so hard."
             ]
         },
         {
-            "text": "Hehe, no need to lay it on so thick. The\nonly\nreason I performed poorly before\nwas because I\nlacked the conviction to\npush myself.",
+            "text": "Хе-хе, не стоит так расхваливать. Раньше<n> я\nвыступала хуже лишь потому, что мне<n> не хватало\nрешимости заставить себя<n> пойти дальше.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Maybe all of this time, I've just been\nignoring the\nfact that I could choose to\nstep beyond my\nself-imposed limits.",
+            "text": "Может, всё это время я просто не желала<n>\nпризнавать, что сама могу переступить<n>\nустановленные собой границы.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "The day I was overtaken and pushed\nmyself too\nhard to catch up, leading to\nmy injury... Ever since\nthen, I've been\nplaying it safe.",
+            "text": "В тот день меня обогнали. Я<n> бросилась догонять\nи получила<n> травму... С тех пор всё время<n>\nперестраховывалась.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Hayahide..."
             ]
         },
         {
-            "text": "But I've moved on to the next stage! I\nhave\ninfinite possibilities before me, and\nthe world is\nmine!",
+            "text": "Но теперь я вышла на новый уровень!<n> Передо\nмной безграничные возможности.<n> Весь мир мой!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I hope I didn't sound too conceited just\nnow.",
+            "text": "Надеюсь, это прозвучало не слишком<n>\nсамонадеянно.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Not at all."
             ]
         },
         {
-            "text": "Hehe... That's good to hear.",
+            "text": "Хе-хе... Рада это слышать.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Now all I have to do is put in a good\nshowing at\nthe Kikuka Sho.",
+            "text": "Осталось лишь достойно<n> выступить на Кикка Сё.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -159,15 +162,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Training starts at 8 a.m. tomorrow.",
+            "text": "Завтра тренировка в восемь утра.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "(I'm improving faster than I previously\ncalculated.\nNow all I have to do is wait\nto test myself in a\nrace!)",
+            "text": "(Я прогрессирую быстрее, чем<n> рассчитывала.\nОсталось дождаться забега<n> и проверить себя!)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "(Still, I can't help thinking...)",
+            "text": "(И всё же никак не могу отделаться от\nмысли...)",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -179,15 +182,15 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "(I guess they're still obsessed with the\nSatsuki Sho\nand the Japanese Derby...)",
+            "text": "(Похоже, они до сих пор живут<n> Сацуки Сё и\nЯпонским дерби...)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Well, I think I'll have some warm milk,\nand—",
+            "text": "Пожалуй, выпью тёплого молока<n> и...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Tomorrow. 10 o'clock. Race me.",
+            "text": "Завтра. В десять. Бежим наперегонки.",
             "name": "Нарита Таисин"
         },
         {
@@ -195,11 +198,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Yeah, you'd better bring it 'cause I'm\ngonna do\nthe same, and I'm gonna beat\nyou!",
+            "text": "Ага! Только не вздумай сдерживаться!<n> Я тоже\nвыложусь полностью и тебя<n> обойду!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hmph. We'll see about that.",
+            "text": "Хм. Посмотрим.",
             "name": "Нарита Таисин"
         },
         {
@@ -211,7 +214,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Right now, you're my biggest threat.",
+            "text": "Сейчас ты для меня самая опасная соперница.",
             "name": "Нарита Таисин"
         },
         {
@@ -219,7 +222,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm going to beat both of you at the\nKikuka Sho...\nand claim first place on the\npodium.",
+            "text": "На Кикка Сё я обгоню вас обеих...<n> и займу\nверхнюю ступень<n> пьедестала.",
             "name": "Нарита Таисин"
         },
         {
@@ -227,11 +230,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hehe, how odd. There's nothing strange\nwith what\nTaishin is saying...",
+            "text": "Хе-хе, странно. В словах Тайшин<n> нет ничего\nудивительного...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But my heart is beating so fast. I wonder\nwhy I\nfeel like this?",
+            "text": "А сердце так колотится. Почему<n> я это чувствую?",
             "name": "Бива Хаяхидэ"
         }
     ]

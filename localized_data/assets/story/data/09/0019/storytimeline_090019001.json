@@ -3,24 +3,27 @@
     "text_block_list": [
         {
             "name": "???",
-            "text": "—— Here, we exist. Here, our presence is radiant. Fates myriad \nentwine, here, 'cross aeons, on the far side of providence."
+            "text": "Здесь я стою. Здесь мы сияем. Сквозь<n>вечность,\nна краю судьбы, мириады нитей<n>сплелись воедино."
         },
         {
             "name": "???",
-            "text": "Hear now, hear now. O flames, \nye gathered here, O pillars trine."
+            "text": "Внемлите, внемлите! Пламя, гости, Богини!"
         },
         {
             "name": "???",
-            "text": "Lend thine ears and eyes to this night."
+            "text": "Внемлите сей ночью и станьте свидетелями."
         },
         {
             "name": "???",
-            "text": "From ages past to end of days, \nour Sacred Equine Relay runs ——"
+            "text": "Тому, как мы принимаем Пламя Сердец<n>отныне и\nнесём его в грядущее."
         },
-        {},
+        {
+            "name": "Ума А",
+            "text": "Боже мой, вы слышали? На фестивале<n>Fleetfoot\nFestival в этом году впервые за<n>долгое время\nпроведут Церемонию Пламени<n>Сердец!"
+        },
         {
             "name": "Умамусумэ A",
-            "text": "—— Yo, did you hear? The <i>Sacred Equine Relay</i> is making \na return at this year's <i>Festival of Illustrious Equines</i>!"
+            "text": "Боже мой, вы слышали? На фестивале<n>Fleetfoot\nFestival в этом году впервые за<n>долгое время\nпроведут Церемонию Пламени<n>Сердец!"
         },
         {
             "name": "Умамусумэ B",
@@ -28,127 +31,127 @@
         },
         {
             "name": "Умамусумэ C",
-            "text": "—— Oh, I heard a rumour about that～ They say this year \nthe <i>Sacred Equines</i> for it are gonna be Tracen students～"
+            "text": "Ну, если верить слухам, Хранительницами<n>Пламени\nдля проведения церемонии выберут<n>кого-то из\nучениц Трейсена."
         },
         {
             "name": "Умамусумэ D",
-            "text": "For real? Isn't being chosen as Sacred Equine a good omen? \nLucky～ I have a race coming up so I wanna join too!"
+            "text": "Серьёзно? Разве стать Хранительницей не<n>сулит\nневероятную удачу? Я бы <i>душу отдала</i><n>за такое.\nПеред следующим забегом мне<n>удача ой как\nпригодится!"
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "—— Gratitude! To all of you for joining me \nfrom your busy schedules!"
+            "name": "Директор Акикава",
+            "text": "Благодарность! Сердечно признательна всем<n>вам за\nто, что собрались здесь, невзирая<n>на плотное\nрасписание!"
         },
         {
             "name": "Тамамо Кросс",
-            "text": "Unusual outta-the-blue gathering this is, huh? \nWith all these familiar folks around no less ——"
+            "text": "Не каждый день тебя вызывает лично<n>директор. Да\nи вокруг почему-то сплошь<n>знакомые лица..."
         },
         {
             "name": "Inari One",
-            "text": "Eh well, don't that make things quicker? \n—— So, what do ya need us for?"
+            "text": "Ну так тем лучше, не придётся тратить<n>время на\nзнакомство! Так в чём дело? Чем<n>можем подсобить?"
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "Disclosure! As you may have already heard, for the first \ntime in several years the Sacred Equine Relay will feature \nat this Festival of Illustrious Equines!"
+            "name": "Директор Акикава",
+            "text": "Внимание! Как вы уже наверняка знаете, на\n<n>Fleetfoot Festival в этом году после<n>долгого\nперерыва возвращается Церемония<n>Пламени Сердец!"
         },
         {
             "name": "Mejiro Ardan",
             "text": "—— If I remember well, the Relay is a ceremony of Умамусумэs, \nfor Умамусумэs, by Умамусумэs, to honor and appease the wishes \nof earlier generations under watch of the Three Goddesses."
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "Affirmative! It is a mystical and time-honored ceremony \ncomposed of two rituals; the Threading of Memories, \nand the Dash of Remembrance!"
+            "name": "Директор Акикава",
+            "text": "Именно! Сплетение и Шествие — эти два<n>священных\nобряда сливаются в самое<n>грандиозное,\nмистическое и овеянное веками<n>действо!"
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "On this occasion, the five chosen to take on \nthe responsibility of Sacred Equines are ——"
+            "name": "Директор Акикава",
+            "text": "И на сей раз почётными Хранительницами<n>Пламени\nстанут не кто иные, как..."
         },
         {
-            "name": "Chairwoman Akikawa",
+            "name": "Директор Акикава",
             "text": "—— Тамамо Кросс! Огури Кэп!"
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "Inari One! Mejiro Ardan! Yaeno Muteki! \nCongratulations are in order!"
+            "name": "Директор Акикава",
+            "text": "Инари Ван! Мэджиро Ардан! Яэно Мутеки! Вы<n>пятеро\nудостоены этой чести! Поздравляю от<n>всей души!"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "What……!? This ancient and noble duty \nhas been entrusted to the five of us……!?"
+            "text": "Поверить не могу! Вы готовы доверить нам<n>столь\nколоссальную ответственность?"
         },
         {
             "name": "Mejiro Ardan",
             "text": "I am beyond honored. It would seem that rumors \nregarding the Sacred Equines being selected from \namong Академия Тайсен students did hold weight."
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "The five of you will soon depart for lodgings \nat a special camp to prepare yourselves for \nthe Sacred Equine Relay!"
+            "name": "Директор Акикава",
+            "text": "Кроме того, вам пятерым предстоит<n>отправиться в\nтренировочный лагерь<n>интенсивной подготовки к\nцеремонии!"
         },
         {
-            "name": "Chairwoman Akikawa",
+            "name": "Директор Акикава",
             "text": "Blessings upon you! I hope you will wholeheartedly fulfill \nthis duty, as representatives of not only Академия Тайсен, \nbut all Умамусумэs of your generation!"
         },
         {
             "name": "Тамамо Кросс",
-            "text": "—— Hmm. If I got stuff right, that Sacred Equine \nRelay's goin' down on a mountain so we best pack \nsome bug spray, nah……?"
+            "text": "Хм-м, сдаётся мне, Церемония Пламени<n>Сердец\nпроходит на вершине горы. Может,<n>стоит прикупить\nспрей от мошек или что-то<n>в этом духе?"
         },
         {
             "name": "Inari One",
-            "text": "Then let's grab the stuff we use at summer camp. \n… Huh, what's on with ya, Oguri? Why you starin' \nat them sweets like that?"
+            "text": "Тогда прихватим то же добро, что берём в<n>летний\nлагерь. ...Эй, Огури, ты чего там<n>зависла? В\nгляделки со сладостями играешь?"
         },
         {
             "name": "Огури Кэп",
-            "text": "Nothing, I'm just wondering how many snacks I should bring."
+            "text": "Ну, я просто прикидывала, сколько еды нам\n<n>потребуется взять с собой."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "You think we goin' on a field trip?! Man ——"
+            "text": "Мы по-твоему на пикник собрались?! Ну ты<n>\nдаёшь..."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "Anyhow, ain't it crazy to find ourselves together like this? \nThought it usually gets decided by fortune telling or some such. \nHow's those odds, huh?"
+            "text": "А если серьёзно, я прямо поражена, что<n>выбрали\nвсю нашу компанию. Разве их<n>определяют не\nкаким-то тайным гаданием? Мы<n>что, в лотерею\nвыиграли?"
         },
         {
             "name": "Огури Кэп",
-            "text": "I'm glad we're all together. I don't really understand \nall that Sacred Equine business, but I want to live up \nto the expectations of being chosen."
+            "text": "Я рада, что мы все вместе. Не совсем<n>понимаю,\nчто конкретно делает<n>Хранительница Пламени, но\nраз уж меня<n>выбрали, я сделаю всё, что в моих<n>\nсилах."
         },
         {
             "name": "Огури Кэп",
-            "text": "I feel like I'll do fine when I'm with Tama and everyone else. \nSo I'm happy, it's reassuring to be chosen together."
+            "text": "Пока я рядом с вами, чует моё сердце — мы<n>со\nвсем справимся. Так что от мысли, что<n>нас\nвыбрали вместе, мне очень спокойно и<n>радостно."
         },
         {
             "name": "Inari One",
-            "text": "<i>Da-ha-ha-ha</i>! Straightforward as ever, Oguri! \nAin't no noble duties changing the look on <i>'er</i> face!"
+            "text": "Аха-ха! Узнаю нашу простодушную Огури!<n>Назначили\nна такую важную роль, а на лице<n>всё то же\nуморительное выражение!"
         },
         {
             "name": "Тамамо Кросс",
-            "text": "Ha, you're always rolling like this, ain'tchu… \nWell any case, I'll back you up on the reassuring bit."
+            "text": "Никогда не изменишься, да?.. Ну, в одном<n>ты\nправа, вместе и правда как-то<n>спокойнее."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "That Sacred Equine omen stuff actually caught my attention. \nNow we in this, we're gonna make sure nobody's done better!"
+            "text": "Говорят, это к большой удаче, так что в<n>глубине\nдуши я втайне надеялась стать<n>Хранительницей. И\nраз уж дело за нами, мы<n>обязаны провести всё\nлучше всех в истории!"
         },
         {
             "name": "Огури Кэп",
-            "text": "But we're going to special lodgings, huh. \n…… I hope they have good food there."
+            "text": "Вот только эти сборы... Хоть бы там<n>кормили\nповкуснее."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "We ain't going on vacation!"
+            "text": "Ты что, на курорт намылилась?!"
         },
         {
             "name": "Mejiro Ardan",
-            "text": "…… How did your grandmother respond?"
+            "text": "Что сказала твоя бабушка?"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "\"Do your duty well\", is what she has conveyed to me. \n…… My resolve is strengthened once more."
+            "text": "«Исполни свой долг с честью» — вот,<n>пожалуй,\nсуть её напутствия. Её слова лишь<n>укрепили мою\nрешимость."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "…… Hehe. More than your resolve, it would seem \nto me that your spirits have lifted considerably. \n… You have had your tail raised rather high up."
+            "text": "Хи-хи, возможно, но мне кажется, они ещё<n>и\nздорово подняли тебе настроение. Во<n>всяком\nслучае, твой весело подрагивающий<n>хвост говорит\nименно об этом."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "That's… umm… Embarrassing as it is, while receiving this \nnoble duty is a great honor, I also feel strongly about the \nonce-in-a-lifetime opportunity given to me."
+            "text": "Это... Ну, признаться неловко, но сколь<n>бы\nвелика ни была честь получить эту роль<n>и\nпредвкушение столь редкого шанса..."
         },
         {
             "name": "Yaeno Muteki",
@@ -156,19 +159,19 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "…… Speaking of which, I have noticed that \nI am not the only one in lifted spirits."
+            "text": "...Впрочем, я могла бы сказать ровно то<n>же самое\nи о тебе. Похоже, ты сама вне<n>себя от восторга."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "<i>Mmph</i>. Indeed, I feel much the same honor and excitement. \nTo be able to spend my time with you all at these lodgings."
+            "text": "Хех. Твоя правда — во мне поровну<n>благоговения и\nтрепета. Особенно перед<n>нашей совместной\nпоездкой в лагерь."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Let us endeavor to make this trip worthwhile and deliver \na Sacred Equine Relay for the history books."
+            "text": "Это будет чудесное время, за которым<n>последует\nнезабываемая Церемония Пламени<n>Сердец — и наши\nстарания воплотят её в<n>жизнь."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Yes, certainly."
+            "text": "Да, несомненно."
         }
     ]
 }

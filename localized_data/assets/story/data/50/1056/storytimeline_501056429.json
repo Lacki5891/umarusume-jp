@@ -2,19 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Relying on her own strength,\nMatikanefukukitaru\nmakes her mark on\nthe Hakodate Kinen.",
+            "text": "Полагаясь на собственные силы,<n>Матиканэфукукит\nару оставляет свой след<n>на Hakodate Kinen.",
             "name": "Монолог"
         },
         {
-            "text": "After commemorating her victory at\nGoryokaku\nFort, she reveals that there's\na certain race she\nhopes to run in.",
+            "text": "Отпраздновав свою победу у<n> крепости Горёкаку,\nона признаётся, что<n> есть один забег, в котором\nона надеется<n> принять участие.",
             "name": "Монолог"
         },
         {
-            "text": "Instead of letting her fortune slips do\nthe honors,\nMatikanefukukitaru chooses\nto aim for the Arima\nKinen.",
-            "name": "Монолог"
+            "text": "Вместо того чтобы доверить выбор<n>предсказаниям\n, Матиканэфукукитару<n>решает нацелиться на Arima\nKinen.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Arima Kinen"
+            ]
         },
         {
-            "text": "She stokes her passion, determined to\nearn her\nspot on her own merits, unlike\nwhat happened\nwith the Takarazuka\nKinen.",
+            "text": "Она разжигает свою страсть, полная<n>решимости\nзаслужить это место<n>собственными заслугами, в\nотличие от<n>того, как это произошло на\nTakarazuka<n>Kinen.",
             "name": "Монолог"
         }
     ]

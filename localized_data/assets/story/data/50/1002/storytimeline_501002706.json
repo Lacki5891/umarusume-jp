@@ -2,70 +2,70 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "We drop by a mall on our way back from\nan\nouting.",
+            "text": "Возвращаясь с прогулки, мы<n>заглядываем в\nторговый центр.",
             "name": "Монолог"
         },
         {
-            "text": "Huh? Is that...",
+            "text": "А? Это случайно не...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Gyaaah! Th-th-this is quite the\npredicament!",
+            "text": "Гья-а-а! Э-э-это же<n>катастрофическое\nположение!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What's the matter, Fukukitaru? You\nseem a little\ndistraught.",
+            "text": "Что случилось, Фукукитару? Ты<n>выглядишь\nвстревоженной.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oooh! Fortune smiles upon me! A savior!\nRescue\nme, Suzuka!",
+            "text": "О-о-о! Удача мне улыбнулась!<n>Спасительница!\nВыручай меня, Сузука!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Anyhoo! Please, direct your gaze over\nhere!",
+            "text": "В общем! Пожалуйста, обратите свой<n>взор сюда!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "This is a... umm...",
+            "text": "Это же... эм-м...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "<i>Stupendo Compatibility Diviner Game?</i>"
             ]
         },
         {
-            "text": "Exaaactamundo! All you have to do is\nput in your\nnames and some money, and\nit will divine your\ncompatibility!",
+            "text": "В то-о-очечку! Всё, что нужно —<n> ввести имена,\nопустить монетку, и она<n> предскажет\nсовместимость!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "According to the word of the great\nShiraoki,\nseeing a 100% match in this is\ngood luck...",
+            "text": "Согласно словам великой Сираоки,<n>увидеть\nздесь 100% совпадение — к<n>огромной удаче...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But! Here I am, having forgotten entirely\nwho I\nwas going to ask about!",
+            "text": "Но! Вот незадача — я напрочь<n>забыла, на кого\nименно собиралась<n>гадать!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Wh-what a... disaster?",
+            "text": "К-какая... беда?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Which is why I need your help, Suzuka!\nBelieve\nyou me, this game is well-known\nto be super\naccurate!",
+            "text": "Вот почему мне нужна твоя помощь,<n>Сузука! Уж\nповерь мне, этот автомат<n>славится своей\nневероятной точностью!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I don't mind, but... is it really okay for\nme to do it\nfor you?",
+            "text": "Я не против, но... точно ли будет<n>нормально,\nесли я сделаю это за тебя?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oh, totally. As long as the divination\ncomes out\nto 100% compatibility and I\nsee it, it's all good.",
+            "text": "Ой, абсолютно. Главное, чтобы<n> гадание показало\n100% совместимость и я<n> это увидела, тогда всё\nотлично.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So, if you've got someone in mind, just\nlet me\nknow!",
+            "text": "Так что, если у тебя есть кто-то<n>на примете,\nпросто скажи мне!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The great Shiraoki is pretty easygoing,\nhuh? I\nwonder who I should choose,\nthen...",
+            "text": "Великая Сираоки довольно<n>неприхотлива, да?\nКого же мне тогда<n>выбрать...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Want to try it with me?",
@@ -73,7 +73,7 @@
             ]
         },
         {
-            "text": "The great Shiraoki is pretty easygoing,\nhuh? I\nwonder who I should choose,\nthen...",
+            "text": "Великая Сираоки довольно<n>неприхотлива, да?\nКого же мне тогда<n>выбрать...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Want to try it with me?",
@@ -85,11 +85,11 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oh! Good idea! I'm sure you two have\nperfect\ncompatibility! I'll watch from\nhere!",
+            "text": "О! Отличная мысль! Уверена, у вас<n>двоих\nидеальная совместимость! Я<n>посмотрю отсюда!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "A-are you sure? It has to be 100%,\ndoesn't it?",
+            "text": "Т-ты уверена? Там ведь обязательно<n>должно\nбыть 100%, разве нет?",
             "name": "Сайленс Судзука"
         },
         {
@@ -97,7 +97,7 @@
             "name": "Монолог"
         },
         {
-            "text": "\"Please enter two names!\"",
+            "text": "«Пожалуйста, введите два имени!»",
             "name": "Game"
         },
         {
@@ -108,15 +108,15 @@
             ]
         },
         {
-            "text": "Ooh! Something about your names just\nscreams\ncompatibility! This must be fate!",
+            "text": "О-о! Что-то в ваших именах просто<n>кричит о\nсовместимости! Это точно<n>судьба!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Um, you seem very excited, but don't be\ntoo\ndisappointed if it's not 100%, okay?",
+            "text": "Эм, ты выглядишь очень<n> взволнованной, но не\nсильно<n> расстраивайся, если будет не 100%,<n>\nхорошо?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Impossible! Not even if this were the\nunluckiest of\nunlucky days!",
+            "text": "Невозможно! Даже если бы сегодня<n>был самый\nнесчастливый из всех<n>несчастливых дней!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -127,23 +127,23 @@
             ]
         },
         {
-            "text": "Not you too...",
+            "text": "И ты туда же...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Okay, I guess. Here we go...",
+            "text": "Ладно, пожалуй. Поехали...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "\"Your compatibility is...\"",
+            "text": "«Ваша совместимость...»",
             "name": "Game"
         },
         {
-            "text": "\"100%! You're fated to be together!\nMake sure to\nexpress your gratitude for\none another regularly\nand you will have\ngood fortune!\"",
+            "text": "«100%! Вам суждено быть вместе!<n> Регулярно\nвыражайте благодарность друг<n> другу, и удача\nбудет сопутствовать вам!»",
             "name": "Game"
         },
         {
-            "text": "There! There! My eyes do not deceive!\nPraise be!",
+            "text": "Вот! Вот оно! Глаза меня не<n>обманывают! Слава\nнебесам!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -151,38 +151,38 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You heard what the divination said, so\nshow your\ngratitude!",
+            "text": "Ты слышала предсказание, так что<n>вырази свою\nблагодарность!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Huh?! You mean right this second?",
+            "text": "А?! Прямо сию секунду?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Thank you for always trying your best."
             ]
         },
         {
-            "text": "Um, wait a moment! Um... Um...",
+            "text": "Эм, погоди минутку! Эм... Эм...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Thank you for all of your... training...",
+            "text": "Спасибо за все твои...<n>тренировки...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Aha ha ha! Very good! Very good,\nSuzuka!",
+            "text": "А-ха-ха-ха! Замечательно! Очень<n>хорошо,\nСузука!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "D-don't tease me!",
+            "text": "Н-не дразни меня!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "As you wish! When it comes to\nfortune-telling, I\nalways give my all!",
+            "text": "Похоже, это гадание на<n>совместимость ещё\nбольше укрепило<n>доверие Сайленс Сузуки ко мне.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "All we do is enter our names, though...\nYou can't\nreally give that your all, can\nyou?",
+            "text": "Как пожелаешь! Когда дело касается<n>предсказани\nй, я всегда выкладываюсь на<n>все сто!",
             "name": "Сайленс Судзука"
         },
         {
@@ -190,7 +190,7 @@
             "name": "Монолог"
         },
         {
-            "text": "\"Please enter two names!\"",
+            "text": "<i>Дзынь!</i>",
             "name": "Game"
         },
         {
@@ -202,46 +202,49 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Aha ha! I can see it!",
+            "text": "«Матиканэфукукитару!»",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I see it clearly! Our compatibility is\nperfect. Like a\npair of lion-dog statues\nbefore a torii gate.",
+            "text": "А-ха-ха! Я уже вижу!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Do your best!"
             ]
         },
         {
-            "text": "Thank you! We will!",
-            "name": "Матиканэфукукитару"
+            "text": "Я ясно вижу! Наша совместимость<n> идеальна. Как\nпара львиных статуй<n> комаину перед вратами\nтории.",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "Постарайтесь!"
+            ]
         },
         {
-            "text": "But I don't think there's anything left to\ndo...",
+            "text": "Спасибо! Мы постараемся!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "\"Your compatibility is...\"",
+            "text": "Но я не думаю, что тут ещё<n>осталось что-то\nсделать...",
             "name": "Game"
         },
         {
-            "text": "\"95%! So close! Try to challenge each\nother every\nnow and again!\"",
+            "text": "«Ваша совместимость...»",
             "name": "Game"
         },
         {
-            "text": "Waaaaahhh! It's not 100%?!",
+            "text": "«95%! Так близко! Старайтесь время<n>от времени\nбросать вызов друг другу!»",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Well... It said we should try to challenge\neach\nother.",
+            "text": "Уа-а-а-а-а! Не 100%?!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "That must be the key to getting the last\nfive\npercent! Suzuka! There's no time to\nlose...",
+            "text": "Ну... Сказано, что нам стоит<n>бросать вызов\nдруг другу.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Right. Let's race back to the academy.",
+            "text": "В этом наверняка и кроется ключ к<n> недостающим\nпяти процентам! Сузука!<n> Нельзя терять ни\nсекунды...",
             "name": "Сайленс Судзука"
         },
         {
@@ -249,15 +252,15 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Huh? W-wait a second!",
+            "text": "На старт... Внимание... Марш!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Apparently, they're able to get a 100%\n\ncompatibility reading a few days later.",
+            "text": "А? П-погоди секундочку!",
             "name": "Монолог"
         },
         {
-            "text": "It seems that this compatibility\ndivination has\ndeepened Silence\nSuzuka's trust in me.",
+            "text": "Говорят, через несколько дней им<n>всё же\nудалось увидеть результат в 100%<n>совместимости.",
             "name": "Монолог"
         }
     ]

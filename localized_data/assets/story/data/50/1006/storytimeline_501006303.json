@@ -3,26 +3,26 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "It's... finally over.",
+            "text": "Вот... наконец-то всё позади.",
             "choice_data_list": [
                 "How was it?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Good question... I think I managed to show them \nall what I was capable of."
+            "text": "Хороший вопрос... Думаю, мне<n>удалось показать\nвсем, на что я<n>способна."
         },
         {
             "name": "Oguri Cap",
-            "text": "If I keep winning at the central level, it's only a \nmatter of time before people back home start \nhearing about me—"
+            "text": "Если я продолжу побеждать на<n>центральном\nуровне, то земляки дома<n>рано или поздно услышат\nобо мне..."
         },
         {
             "name": "Spectator A",
-            "text": "Hey, about Oguri Cap... Y'know, the one who just \nran? What's she like?"
+            "text": "Слушай, насчёт Огури Кап... ну,<n>той, что\nтолько что бежала. Какая она<n>вообще?"
         },
         {
             "name": "Spectator B",
-            "text": "Umm... I heard she was really famous around her \nhometown. Personally, I don't know much about \nher though."
+            "text": "Эм-м... Слышал, на малой родине<n>она была\nжутко знаменита. Лично я о ней<n>толком ничего не\nзнаю."
         },
         {
             "name": "Oguri Cap",
@@ -30,30 +30,30 @@
         },
         {
             "name": "",
-            "text": "On the way back to the academy from Oguri \nCap's race..."
+            "text": "По дороге с забега Огури Кап назад<n>в\nакадемию..."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Hey. What do you think we should do next?"
+            "text": "...Слушай. Как думаешь, что нам<n>делать дальше?"
         },
         {
             "name": "Oguri Cap",
-            "text": "I know I need to keep racing, but is that really \nenough?"
+            "text": "Я знаю, что нужно продолжать<n>выступать, но\nнеужели этого правда<n>достаточно?"
         },
         {
             "name": "",
-            "text": "She seems lost in thought. I figure she's troubled \nby the comments she overheard from those \nspectators after the race."
+            "text": "Она глубоко погружена в свои<n>мысли. Полагаю,\nеё задели слова<n>зрителей, которые она случайно\nуслышала<n>после забега."
         },
         {
             "name": "",
-            "text": "She's right. She may be the talk of the academy, \nbut she's not exactly a household name yet. \nThere's only one way to change that.",
+            "text": "И она права. Пусть в академии о<n> ней и говорят\nвсе подряд, широкой<n> публике её имя пока мало о\nчём говорит.<n> Есть лишь один способ это\nизменить.",
             "choice_data_list": [
                 "Just enter as many races as you can."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "As many as I can, huh? So I just have to run a lot?",
+            "text": "В как можно большем, говоришь?<n>Значит, надо\nпросто очень много бегать?",
             "choice_data_list": [
                 "Exactly!",
                 "Exactly!"
@@ -61,7 +61,7 @@
         },
         {
             "name": "",
-            "text": "Oguri Cap is still relatively unknown, but that just \nmeans we have to show them how powerful and \ncharming she really is.",
+            "text": "Огури Кап пока мало кто знает, но<n>это лишь\nзначит, что мы должны показать<n>всем её истинную\nмощь и обаяние.",
             "choice_data_list": [
                 "Let's prove to everyone that you're central \nrace-level material!"
             ]
@@ -76,18 +76,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I gotta run until the folks back home hear my \nname!"
+            "text": "Я буду бежать до тех пор, пока моё<n>имя не\nдолетит до каждого дома в родных<n>краях!"
         },
         {
             "name": "",
-            "text": "Oguri Cap's eyes are sparkling with ambition. \nThere's no doubt in my mind that she'll do \namazingly in her upcoming races.",
+            "text": "Глаза Огури Кап загораются<n>целеустремлённостью\n. У меня нет ни<n>малейших сомнений в том, что в\nгрядущих<n>забегах она покажет себя с\nнаилучшей<n>стороны.",
             "choice_data_list": [
                 "Time to get racing!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "You got it!"
+            "text": "Будет сделано!"
         }
     ],
     "title": "After the Debut: Toward the Skies of\\nKasamatsu"

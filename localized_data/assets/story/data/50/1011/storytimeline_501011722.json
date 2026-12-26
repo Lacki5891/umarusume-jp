@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "As I'm walking down the hall, I hear\nGrass\nWonder's voice coming from the\ninfirmary.",
+            "text": "Идя по коридору, я слышу голос<n>Грасс Вандер,\nдоносящийся из<n>медкабинета.",
             "name": "Монолог"
         },
         {
-            "text": "Thank you for the medicine. I will take\nmy leave\nnow.",
+            "text": "Спасибо за лекарство. Я, пожалуй,<n>пойду.",
             "name": "Грасс Вандер"
         },
         {
@@ -17,7 +17,7 @@
             ]
         },
         {
-            "text": "No, I'm fine. Just a little headache, it's\nno big—",
+            "text": "Нет, я в порядке. Просто небольшая<n>головная\nболь, ничего страш—",
             "name": "Грасс Вандер"
         },
         {
@@ -25,7 +25,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hehe. Dear me. It seems this medicine\nmight take\na while to kick in.",
+            "text": "Хе-хе. Боже мой. Кажется,<n>подействует это\nлекарство не сразу.",
             "name": "Грасс Вандер"
         },
         {

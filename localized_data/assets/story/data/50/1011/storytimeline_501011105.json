@@ -2,35 +2,35 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "We've arrived at long last.",
+            "text": "Мы наконец-то прибыли.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Give me a minute to put my luggage in\nmy room,\nthen we can begin discussing—",
+            "text": "Дай мне минутку отнести багаж в<n>комнату, и мы\nсможем начать обсуждать—",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Yo! Found you, Grass! ♪",
+            "text": "Йоу! Нашла тебя, Грасс! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "Ah, Maruzen! Is your injury all better?",
+            "text": "А, Марузен! Твоя травма зажила?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Yep! ♪ Back to being the bomb!",
+            "text": "Ага! ♪ Снова бомба!",
             "name": "Марузенски"
         },
         {
-            "text": "Hehe... You're not doing half bad these\ndays\nyourself, Grass.",
+            "text": "Хе-хе... Ты тоже неплохо<n>справляешься в\nпоследнее время, Грасс.",
             "name": "Марузенски"
         },
         {
-            "text": "Why, thank you for the compliment.",
+            "text": "Ох, спасибо за комплимент.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I have my sights set on a goal, so I must\nkeep\nworking hard until I reach it.",
+            "text": "Я положила глаз на одну цель, так<n>что я\nдолжна продолжать усердно<n>трудиться, пока не\nдостигну её.",
             "name": "Грасс Вандер"
         },
         {
@@ -38,19 +38,19 @@
             "name": "Марузенски"
         },
         {
-            "text": "Well, gotta bounce. ♪",
+            "text": "Что ж, мне пора бежать. ♪",
             "name": "Марузенски"
         },
         {
-            "text": "See you on the flip side!",
+            "text": "Ещё увидимся!",
             "name": "Марузенски"
         },
         {
-            "text": "...And off she goes.",
+            "text": "...И вот она ушла.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Maruzen... She looms as large as ever.",
+            "text": "Марузен... Она величественна, как<n>и всегда.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "But you won't be overshadowed anymore!"
@@ -61,7 +61,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "With that, Grass kicks off the summer\ncamp\nstronger than she was last year!",
+            "text": "С этими словами Грасс начинает<n>летний лагерь,\nстав ещё сильнее, чем в<n>прошлом году!",
             "name": "Монолог"
         }
     ]

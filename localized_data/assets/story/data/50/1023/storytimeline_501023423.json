@@ -14,8 +14,11 @@
             "name": "Монолог"
         },
         {
-            "text": "She realizes she lacks the iron will to\nimprove and\nasks me to increase her\ntraining intensity to avoid\ndefeat at the\nKikuka Sho.",
-            "name": "Монолог"
+            "text": "Ей недостаёт железной воли становиться<n> лучше.\nОна просит меня повысить<n> нагрузку, чтобы не\nпроиграть на<n> Кикка Сё.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Кикка Сё"
+            ]
         }
     ]
 }

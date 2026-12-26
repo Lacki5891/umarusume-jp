@@ -2,69 +2,69 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "After the Takarazuka Kinen, Winning\nTicket and I\nspend some time thinking\nabout what Biwa\nHayahide said.",
+            "text": "После Такарадзука Кинэн мы<n> с Уиннинг Тикет\nразмышляем над<n> словами Бивы Хаяхиде.",
             "name": "Монолог"
         },
         {
-            "text": "What is it about me now that's so\ndifferent\ncompared to when I ran the\nDerby?",
+            "text": "Что же во мне так изменилось<n> с тех пор, как я\nбежала<n> Дерби?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Before the Derby, you had those scary dreams..."
             ]
         },
         {
-            "text": "Oh yeah, I remember that! It got me all\nscared!",
+            "text": "А, точно, помню! Как же мне тогда было<n>страшно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But that makes sense, right? It was my\nbig dream,\nto go to the Derby. I <i>really</i>\ncouldn't stand the\nthought of losing.",
+            "text": "Но это же понятно, правда? Попасть на<n> Дерби\nбыло моей большой мечтой. Я <i>совсем</i><n> не могла\nсмириться с мыслью о поражении.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "She couldn't stand... losing?",
+            "text": "Не могла смириться... с поражением?",
             "name": "Монолог"
         },
         {
-            "text": "It seems like losing to me in that final\nstruggle has\ngot her rather worked up.",
+            "text": "Кажется, поражение в нашей борьбе<n> на финише\nсильно её задело.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Huh... Wouldn't scrimmages be more\nuseful than\ntraining on her own though?",
+            "text": "Странно... Разве пробные забеги<n> не полезнее\nодиночных тренировок?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I mean, the one we had just now was\nreally great!",
+            "text": "Мы же сейчас так здорово<n>пробежали!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oh? Was it?",
+            "text": "Вот как? Разве?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Yeah. The last sprint between you and\nTaishin\nwas such a tough fight!",
+            "text": "Ну да. Вы с Тайшин так отчаянно<n> боролись на\nфинише!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Everyone said it was a really intense\nrace!",
+            "text": "Все говорили, что от забега глаз не<n>оторвать!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "...Did you think so too?",
+            "text": "...И ты тоже так считаешь?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Even though you lost?",
+            "text": "Хотя проиграла?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Maybe I didn't notice since Ticket is\nalways so\nearnest, but it's true that\nsomething important\nhas changed.",
+            "text": "Возможно, неизменное рвение Тикет<n> мешало мне\nэто заметить. Но что-то<n> важное действительно\nизменилось.",
             "name": "Монолог",
             "choice_data_list": [
                 "It's that feeling!"
             ]
         },
         {
-            "text": "Huh, what's going on? What feeling?",
+            "text": "А? О чём ты? Какое чувство?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "The feeling you had when you couldn't bear the\nthought of losing!"
@@ -75,74 +75,74 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's right... I couldn't stand the\nthought of it...",
+            "text": "Точно... Я ведь и подумать об этом<n>не могла...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah... Maybe I'm seeing things wrong.",
+            "text": "Да... Может, я совсем не о том думала.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I thought all I wanted was more amazing\nraces\nlike the Derby—running against my\nrivals, the\naudience getting super into\nit...",
+            "text": "Мне казалось, я просто хочу ещё таких же<n>\nклассных забегов, как Дерби: чтобы рядом<n>\nсоперницы, чтобы зрители болели изо всех<n>\nсил...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I figured that would be enough to satisfy\nme.",
+            "text": "И мне бы этого<n>хватило.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So maybe I lost sight of the feeling I had\nback\nthen—that I absolutely didn't\nwanna lose, that I\n<i>had</i> to win.",
+            "text": "Вот я и забыла о тогдашнем чувстве:<n> что ни за\nчто не хочу<n> проигрывать, что я <i>обязана</i>\nпобедить.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "But that feeling itself is what's really important."
             ]
         },
         {
-            "text": "Huh... Yeah, you're right.",
+            "text": "А... Да, точно.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "If \"having an awesome race\" is all that I\ntry for,\nit's never really gonna <i>be</i> an\nawesome race.",
+            "text": "Если я просто стараюсь устроить<n> классный\nзабег, он никогда <i>не станет</i><n> по-настоящему\nклассным.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I've gotta go for broke! Aim to win no\nmatter\nwhat! 'Cause when everyone\ncompetes with\neverything they've got,\n<i>that's</i> when you get a race\nas fiery as the\nDerby!",
+            "text": "Нужно идти ва-банк! Стремиться к победе<n> любой\nценой! Потому что,<n> когда каждый выкладывается\nдо конца,<n> <i>тогда-то</i> и получается такой огненный\nзабег, как<n> Дерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Taishin and Hayahide put all their heart\ninto\nwinning, and that's why they keep\nimproving.",
+            "text": "Тайшин и Хаяхиде всем сердцем хотят<n> победить —\nвот и становятся всё<n> сильнее.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But I wasn't serious about getting first\nplace... so I\nwasn't a real rival to them at\nall!",
+            "text": "А я не стремилась к первому месту\nпо-настоящему...<n> И никакой настоящей\nсоперницей им не<n> была!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Trainer, I wanna win! I gotta beat Taishin\nand\nHayahide!",
+            "text": "Тренер, я хочу выиграть! Хочу обогнать Тайшин<n>\nи Хаяхиде!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "No... not just them. I wanna beat\neveryone! I can't\nlose to anyone!",
+            "text": "Нет... Не только их. Я хочу обогнать<n> всех!\nНикому нельзя проигрывать!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll win every time and show the audience\nwhat a\nreal awesome race looks like!",
+            "text": "Буду побеждать раз за разом и покажу зрителям,<n>\nчто такое по-настоящему потрясающий забег!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "'Cause I realize now...",
+            "text": "Потому что теперь я поняла...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>That's</i> the dream I've been chasing all\nalong!",
+            "text": "Именно <i>к такой</i> мечте я всё это время и<n>\nстремилась!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Her resolute declaration moves my\nheart.",
+            "text": "В её решительных словах столько чувства, что\nони трогают меня до<n> глубины души.",
             "name": "Монолог"
         },
         {
-            "text": "Much like the very first time she told me\nabout\nthe Derby and her dream.",
+            "text": "Совсем как тогда, когда она впервые рассказала<n>\nмне о Дерби и своей мечте.",
             "name": "Монолог",
             "choice_data_list": [
                 "Then we might as well aim for the biggest race!"
@@ -156,15 +156,15 @@
             ]
         },
         {
-            "text": "Whoooa, the Arima Kinen! So many\nfamous\nshowdowns happened there!",
+            "text": "О-о-о, Арима Кинэн! Сколько же<n> там было\nлегендарных поединков!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right! I'll become a legend once I win\nit! So it's\ntime to train!",
+            "text": "Ладно! Выиграю — и сама стану легендой!<n>\nЗначит, пора тренироваться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But before that, I need to do one last\nimportant\nthing. Hold on a sec!",
+            "text": "Но сначала осталось ещё одно важное<n> дело.\nПодожди секундочку!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -172,7 +172,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Taishin! Hayahide! Race against me!",
+            "text": "Тайшин! Хаяхиде! Давайте наперегонки!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -180,7 +180,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "No passing! The loser buys everyone\njuice!",
+            "text": "Никаких «без меня»! Проигравшая покупает всем<n>\nсок!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -188,11 +188,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ticket... If you simply want to have fun\nat\npractice, now is not—",
+            "text": "Тикет... Если тебе просто хочется повеселиться\nна<n> тренировке, то сейчас не...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "No holding back! This is gonna be a\nserious\nshowdown between the three of\nus!",
+            "text": "Не поддавайтесь! Устроим<n> настоящий поединок на<n>\nтроих!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -200,11 +200,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Pleeease! I'm begging you—I really gotta\ntell you\nboth something!",
+            "text": "Ну пожа-а-алуйста! Очень вас прошу! Мне\nобязательно<n> нужно кое-что вам сказать!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What do you think?",
+            "text": "Что думаешь?",
             "name": "Нарита Таисин"
         },
         {
@@ -212,7 +212,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "History shows that she will not be\ndenied. You\nknow that as well as I do.",
+            "text": "Опыт подсказывает, что от неё не<n> отделаться.\nТы это знаешь не хуже меня.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -220,31 +220,31 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Then it's on! Okay, get readyyy, GO!",
+            "text": "Значит, договорились! Та-а-ак,\nприготовились... МАРШ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Though they run in cheerful weather,\nunder a\npleasant, blue sky...",
+            "text": "День ясный, над головами<n>мирное голубое небо...",
             "name": "Монолог"
         },
         {
-            "text": "The final hundred meters of the sudden\nrace\nspark a serious battle.",
+            "text": "Но на последних ста метрах этого внезапного\nзабега<n> разгорается нешуточная борьба.",
             "name": "Монолог"
         },
         {
-            "text": "(Both of them are really in the zone!\nThey're so\nfast!)",
+            "text": "(Они обе всерьёз взялись за дело!<n> Какие же\nбыстрые!)",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But don't count me out! I'm not gonna\nlose this\ntiiime!",
+            "text": "Но меня со счетов не сбрасывайте! В этот раз<n> я\nне проигра-а-а-аю!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ticket! <i>Huff...</i> Failure is not an option for\nme!",
+            "text": "Тикет! <i>Ха...</i> Я не намерена<n>уступать!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "No, I'm gonna leave both of you behind!",
+            "text": "Нет уж, это я вас обеих позади оставлю!",
             "name": "Нарита Таисин"
         },
         {
@@ -260,27 +260,27 @@
             "name": "BNW"
         },
         {
-            "text": "Each unleashing every last ounce of their\nstamina,\nthe three racers bound across\nthe finish line!",
+            "text": "Выплеснув последние остатки сил,<n> все три\nбегуньи пересекают<n> финишную черту!",
             "name": "Монолог"
         },
         {
-            "text": "<i>Huff, huff, huff...</i>",
+            "text": "<i>Ха, ха, ха...</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It's... my... WIN!",
+            "text": "Это... моя... ПОБЕДА!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The racers drop down on their knees,\ntoo\nexhausted to say anything for a\nmoment.",
+            "text": "Девушки опускаются на колени. От усталости<n> они\nкакое-то время не могут вымолвить ни<n> слова.",
             "name": "Монолог"
         },
         {
-            "text": "Hey, you guys... I know I haven't been\ngood\nenough to be your rival.",
+            "text": "Знаете, девочки... Я понимаю, что из меня<n> была\nникудышная соперница.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Especially lately, but that's 'cause I\nforgot about\nthe most important thing.",
+            "text": "Особенно в последнее время. Но это<n> потому, что\nя забыла самое важное.",
             "name": "Уиннинг Тикит"
         },
         {
@@ -288,19 +288,19 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "That's why today I've gotta tell you\nexactly how I\nreally feel!",
+            "text": "Поэтому сегодня я обязательно должна сказать<n>\nвам, что на самом деле чувствую!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Okay, let's hear it.",
+            "text": "Хорошо, мы слушаем.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hayahide! You always know how to\nanalyze the\nwhole race ahead! You're\ncalm, but also\npassionate, and I love\nthat about you!",
+            "text": "Хаяхиде! Ты всегда умеешь просчитать<n> весь\nзабег наперёд! Ты спокойная,<n> но в тебе столько\nогня! Вот за это<n> я тебя и люблю!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's why I don't wanna lose against\nyou!",
+            "text": "И поэтому не хочу тебе<n>проигрывать!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -308,11 +308,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "And Taishin! Your final sprints are so\ngreat it's\ncrazy! You're awesome, and a\nlittle scary, and I\nlove that about you!",
+            "text": "А ты, Тайшин! Твои финишные рывки — просто<n>\nчто-то невероятное! Ты потрясающая и<n> немножко\nстрашная! И за это я тебя люблю!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So that's why I don't wanna lose against\nyou\neither!",
+            "text": "Вот почему и тебе я тоже не хочу<n>проигрывать!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -320,15 +320,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Both of you are my all-time\nfavorites—my most\nrespected rivals! And\nI <i>really</i> wanna beat you\nmore than\nanyone else!",
+            "text": "Вы обе — самые дорогие<n> мне соперницы! Я вами\nвосхищаюсь!<n> И <i>больше всего</i> хочу обогнать\nименно<n> вас!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm entering the Arima Kinen, so will you\nplease\nrace me there?",
+            "text": "Я буду участвовать в Арима Кинэн. Пожалуйста,<n>\nвыйдите на старт со мной!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I want to have a real battle against you\ntwo, as\nrivals!",
+            "text": "Я хочу сразиться с вами всерьёз — как с\nнастоящими<n> соперницами!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -336,23 +336,23 @@
             "name": "Монолог"
         },
         {
-            "text": "Rivals, hm? I know that look in your eyes\nwell\nenough.",
+            "text": "Соперницы, значит? Этот взгляд я хорошо<n>помню.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "All right. I'll enter the Arima Kinen. It's a\npromise.",
+            "text": "Ладно. Я выступлю в Арима Кинэн.<n>Обещаю.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Aww, H-Hayahideee!",
+            "text": "А-а-а, Х-Хаяхиде-е-е!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I... have things I need to do.",
+            "text": "У меня... свои дела есть.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "So I don't have time to be playing\naround with\nyou guys.",
+            "text": "Так что некогда мне с вами<n>развлекаться.",
             "name": "Нарита Таисин"
         },
         {
@@ -360,19 +360,19 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But a race against the two of you...",
+            "text": "Но забег против вас двоих...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Well, I suppose it's worth making time\nfor.",
+            "text": "Пожалуй, ради этого время найти<n>стоит.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Th-then does that mean...",
+            "text": "Т-так это значит...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But if you put on a weak-sauce\nperformance at\nthe Arima Kinen, I'll\nliterally kick your butt.",
+            "text": "Только попробуй выступить<n> на Арима Кинэн\nвполсилы —<n> лично тебе пинка дам.",
             "name": "Нарита Таисин"
         },
         {
@@ -384,11 +384,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Ugh! I-idiot, you're crushing me!",
+            "text": "Ух! Д-дурёха, раздавишь же!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "WAAAAH! Let's do everything we can to\nmake\nthe Arima Kinen the greatest ever!",
+            "text": "УА-А-А! Давайте выложимся до конца и<n> сделаем\nэтот Арима Кинэн самым лучшим!",
             "name": "Уиннинг Тикит"
         },
         {

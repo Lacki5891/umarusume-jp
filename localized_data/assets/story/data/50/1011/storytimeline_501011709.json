@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm glad I was able to place reasonably\nhigh, but\nI'll admit I'm not quite\nsatisfied...",
+            "text": "Я рада, что смогла занять<n>достаточно высокое\nместо, но,<n>признаюсь, я не совсем довольна...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I must accept my limits as of now and\nuse this\nresult as motivation moving\nforward.",
+            "text": "Я должна принять свои нынешние<n>пределы и\nиспользовать этот результат<n>как мотивацию для\nдвижения вперёд.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You did great.",
@@ -14,7 +14,7 @@
             ]
         },
         {
-            "text": "I must accept my limits as of now and\nuse this\nresult as motivation moving\nforward.",
+            "text": "Я должна принять свои нынешние<n>пределы и\nиспользовать этот результат<n>как мотивацию для\nдвижения вперёд.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You did great.",
@@ -22,31 +22,31 @@
             ]
         },
         {
-            "text": "Thank you for the compliment.",
+            "text": "Спасибо за комплимент.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I set out to give it my all, and I believe I\nmanaged\nto do just that.",
+            "text": "Я собиралась выложиться по полной,<n>и верю,\nчто мне удалось сделать именно<n>это.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "To fail despite those efforts is an\nindication that I\nam lacking something.",
+            "text": "Потерпеть неудачу, несмотря на эти<n>усилия, —\nпоказатель того, что мне чего-<n>то не хватает.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ah! ...Yes, of course.",
+            "text": "Но я не буду зацикливаться на этом<n>больше,\nчем необходимо. Вместо этого я<n>должна двигаться\nвперёд, не сводя глаз<n>со следующей цели.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "My goal is the peak that lies at this\npath's end.\nThese results merely show\nthat I have yet to arrive\nthere.",
+            "text": "Ах! ...Да, конечно.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Steadily and calmly, we must build on\nwhat we\nhave achieved. Let us better\nourselves race by\nrace, Trainer.",
+            "text": "Моя цель — вершина, которая<n>находится в конце\nэтого пути. Эти<n>результаты лишь показывают, что\nмне ещё<n>только предстоит до неё добраться.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But I will not dwell on this more than\nnecessary.\nInstead, I must press forward\nwith my eyes on the\nnext target.",
+            "text": "Спокойно и уверенно мы должны<n> развивать то,\nчего достигли. Давай<n> совершенствоваться от\nзабега к забегу,<n> тренер.",
             "name": "Грасс Вандер"
         }
     ]

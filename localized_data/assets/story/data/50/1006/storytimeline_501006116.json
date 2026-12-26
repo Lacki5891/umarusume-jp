@@ -3,46 +3,46 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "There's a scrimmage on the beach, and Oguri Cap \nhas registered for the 2,000-meter race."
+            "text": "На пляже проходит тренировочный<n>спарринг, и\nОгури Кап заявилась на<n>дистанцию в две тысячи\nметров."
         },
         {
             "name": "Umamusume A",
-            "text": "I never expected to see those two to have a \nshowdown so soon!"
+            "text": "Не ожидала, что эти двое сойдутся<n>в схватке\nтак скоро!"
         },
         {
             "name": "Umamusume B",
-            "text": "Who do you think'll win? Creek or Oguri? I can't \nwait to find out!",
+            "text": "Как думаешь, кто победит? Крик или<n>Огури?\nПрямо не терпится узнать!",
             "color_text_info_list": [
                 "Creek"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Hm? That's a lot of spectators..."
+            "text": "Хм? Сколько же тут зрителей..."
         },
         {
             "name": "Super Creek",
-            "text": "You're right. Maybe they're all taking a break?"
+            "text": "И правда. Может, у них перерыв?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hey, I can't see anythin'! Sorry, but ya gotta let \nme through! I'm goin' up front!"
+            "text": "Эй, мне же ничего не видно!<n>Извиняйте, дайте\nпройти! Я в первый ряд!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hey, it's Oguri's trainer! Mind if I grab this seat \nnext to ya?"
+            "text": "О, тренер Огури! Не против, если я<n>плюхнусь\nрядом?"
         },
         {
             "name": "Inari One",
-            "text": "I can't believe a simple race like this could draw \nsuch a big crowd! Oguri and Creek are seriously \nsomethin' else!"
+            "text": "Поверить не могу, что обычный<n>тренировочный\nзабег собрал такую<n>толпищу! Огури и Крик правда\nдают жару!"
         },
         {
             "name": "Monologue",
-            "text": "It's no wonder. Oguri Cap has grown in both skill \nand popularity recently, and now she's facing off \nagainst Super Creek."
+            "text": "И неудивительно. За последнее<n> время Огури Кап\nзаметно прибавила и в<n> мастерстве, и в\nпопулярности, а теперь<n> бросает вызов самой\nСупер Крик."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Oh well, never mind that. Let's get started!"
+            "text": "...Ладно, неважно. Давайте<n>начинать!"
         },
         {
             "name": "Super Creek",
@@ -50,11 +50,11 @@
         },
         {
             "name": "Monologue",
-            "text": "They kick into the scorching sandy beach and \nlaunch off at the exact same time."
+            "text": "Они вгрызаются шипами в<n>раскалённый песок и\nсрываются с места в<n>одно и то же мгновение."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap starts off in the lead."
+            "text": "Огури Кап сразу же захватывает<n>лидерство."
         },
         {
             "name": "Oguri Cap",
@@ -66,23 +66,23 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "<i>Cough.</i> This sand is really somethin'! But I got \nhigh hopes for Oguri. She's used to dirt courses!"
+            "text": "<i>Кхе.</i> Ну и песочек летит! Но<n>я верю в\nОгури. Она привыкла к<n>грунтовым дорожкам!"
         },
         {
             "name": "Inari One",
-            "text": "Creek's laggin' behind! Has Oguri's sprint start \nclinched this for her?!"
+            "text": "Крик отстаёт! Неужели мощный<n>спринтерский\nстарт Огури решил исход<n>дела?!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Don't be such a dummy, Inari! Ya know Creek's \nonly just gettin' started!"
+            "text": "Не будь дурой, Инари! Ты же<n>знаешь, Крик\nтолько-только разгоняется!"
         },
         {
             "name": "Super Creek",
-            "text": "Phew... Oguri's fast—but I can't let her beat me!"
+            "text": "Фух... Огури быстра — но я не могу<n>позволить\nей победить!"
         },
         {
             "name": "Monologue",
-            "text": "Just as Tamamo Cross predicted, Super Creek \ngradually begins to close the gap around the \nhalfway mark."
+            "text": "В точности как и предсказывала<n> Тамамо Кросс, к\nсередине дистанции<n> Супер Крик начинает\nнеумолимо сокращать<n> отрыв."
         },
         {
             "name": "Oguri Cap",
@@ -94,34 +94,34 @@
         },
         {
             "name": "Inari One",
-            "text": "They're neck and neck! Oguri and Creek are neck \nand neck!"
+            "text": "Нос к носу! Огури и Крик идут<n>ноздря в ноздрю!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Whew, now it's gettin' excitin'! Who's gonna take \nthe lead in the final stretch?!"
+            "text": "Ух, вот теперь пошла жара! Кто же<n>вырвется\nвперёд на финишной прямой?!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Oguri! Creek! Give it your all!",
+            "text": "Огури! Крик! Жмите изо всех сил!",
             "choice_data_list": [
                 "You've got this, Oguri!"
             ]
         },
         {
             "name": "Monologue",
-            "text": "And in the end..."
+            "text": "И в итоге..."
         },
         {
             "name": "Oguri Cap",
-            "text": "<i>Huff... puff...</i> We... tied..."
+            "text": "<i>Ха-а... фух...</i> Мы...<n>вничью..."
         },
         {
             "name": "Monologue",
-            "text": "They both slide across the finish line at the exact \nsame time. In the end, neither of them were able \nto take the win. However..."
+            "text": "Они пересекают финишную черту в<n>одну и ту же\nдолю секунды. Ни одна из<n>них не смогла вырвать\nчистую победу. И<n>всё же..."
         },
         {
             "name": "Super Creek",
-            "text": "Mmm... I thought I'd be able to overtake you at \nthe end, but I guess I underestimated you."
+            "text": "М-м... Я думала, что смогу обойти<n>тебя на\nпоследних метрах, но, похоже,<n>недооценила твоё\nупорство."
         },
         {
             "name": "Oguri Cap",
@@ -129,11 +129,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "You're a real star, Oguri. I learned a lot from you \ntoday! ♪"
+            "text": "Ты настоящая звезда, Огури.<n>Сегодня я многому\nу тебя научилась! ♪"
         },
         {
             "name": "Super Creek",
-            "text": "I hope we get to race each other again. ♪"
+            "text": "Надеюсь, мы ещё посоревнуемся друг<n>с другом. ♪"
         },
         {
             "name": "Oguri Cap",
@@ -141,18 +141,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "If the race were just 500 meters longer...",
+            "text": "Будь дистанция длиннее всего на<n>500 метров...",
             "choice_data_list": [
                 "What's that?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh, it's nothing."
+            "text": "А, ничего особенного."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap silently watches Super Creek walk \naway."
+            "text": "Огури Кап молча провожает взглядом<n>уходящую\nСупер Крик."
         }
     ],
     "title": "Like a River"

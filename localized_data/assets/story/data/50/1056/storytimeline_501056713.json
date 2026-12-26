@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "To think I'd injure myself... This doesn't\nbode well\nat all, Trainer...",
+            "text": "Подумать только, получить<n>травму... Это\nсовсем не к добру,<n>тренер...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Is it that bad?"
             ]
         },
         {
-            "text": "Well... no, the injury itself is nothing\nserious. The\nreal problem is... it's a bad\nsign for the future.",
+            "text": "Ну... нет, сама травма<n> несерьёзная. Настоящая\nпроблема в<n> том... что это плохой знак на\nбудущее.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "An injury is a sign of grueling ordeals to\ncome!\nThis must be what the great\nShiraoki is trying to\nwarn me about!",
+            "text": "Травма — знак грядущих<n>изнурительных\nиспытаний! Должно быть,<n>именно об этом великая\nШираоки пытается<n>меня предупредить!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "<i>Sigh...</i> Just imagining what kind of\ndisasters will\nbefall me gives me the\nshivers...",
+            "text": "<i>Вздыхает...</i> От одного\nлишь<n>представления о том, какие бедствия на<n>меня\nобрушатся, меня бросает в дрожь...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Well, let's take it easy for now.",
@@ -25,7 +25,7 @@
             ]
         },
         {
-            "text": "<i>Sigh...</i> Just imagining what kind of\ndisasters will\nbefall me gives me the\nshivers...",
+            "text": "<i>Вздыхает...</i> От одного\nлишь<n>представления о том, какие бедствия на<n>меня\nобрушатся, меня бросает в дрожь...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Well, let's take it easy for now.",
@@ -33,22 +33,22 @@
             ]
         },
         {
-            "text": "You're right. The best thing to do at\ntimes like\nthis is shut yourself awa—I\nmean, stock up on\ngood luck.",
+            "text": "Ты прав. Лучшее, что можно сделать<n>в такие\nмоменты — это запереться до— то<n>есть, запастись\nудачей.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "In which case, let's sprinkle purifying salt\nand sake\nall the way home for good\nmeasure!",
+            "text": "В таком случае, давай посыпать<n>дорогу\nочищающей солью и поливать саке<n>на всём пути до\nдома, ради пущей<n>безопасности!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Hold on a minute!"
             ]
         },
         {
-            "text": "Eek! Y-you're right!",
+            "text": "Я говорю ей не переусердствовать,<n>и она берёт\nнекоторое время на<n>восстановление.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I definitely cannot show weakness! I'm\nstrong and\nI'll be just fine... probably!",
+            "text": "Ой-ёй! Т-ты прав!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -56,38 +56,41 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Waaah! I don't have it in me! I'm not\nstrong\nenough to do this!",
+            "text": "...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I must be dripping with bad energy by\nnow!",
+            "text": "Уа-а-а-а! Я не справлюсь! Я<n>недостаточно\nсильна для этого!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "<i>Sigh...</i> Though only barely, it's seems I've\nbested\nmy own weakness.",
+            "text": "К этому моменту я уже, должно<n>быть, так и\nбрызжу негативной энергией!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'll get to resting up and healing my\ninjuries! That\nshould ward off any bad\nluck!",
+            "text": "Вся эта суматоха лишь плохо<n>сказывается на её\nтравме, и в<n>результате ей приходится\nвзять<n>несколько дней отдыха.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "That's the spirit!"
             ]
         },
         {
-            "text": "Now all I need is a lucky charm to help\nspeed up\nmy recovery!",
+            "text": "<i>Вздыхает...</i> Хоть и с<n>трудом, но,\nпохоже, я одолела<n>собственную слабость.",
             "name": "Матиканэфукукитару"
         },
         {
             "text": "Матиканэфукукитару is burning with\ndetermination\nfor our next training\nsession and concentrates all\nher energy\ntoward recovery!",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Вот это настрой!"
+            ]
+        },
+        {
+            "text": "Теперь всё, что мне нужно — это<n>амулет удачи,\nкоторый поможет ускорить<n>моё выздоровление!",
             "name": "Монолог"
         },
         {
-            "text": "I tell her not to overdo it, and she takes\nsome\ntime to recuperate.",
-            "name": "Монолог"
-        },
-        {
-            "text": "All this commotion only negatively\nimpacts her\ninjury, and as a result, she\nhas to take a few days\noff.",
+            "text": "Матиканэфукукитару горит<n> решимостью перед\nнашей следующей<n> тренировкой и направляет все\nсилы на<n> восстановление!",
             "name": "Монолог"
         }
     ]

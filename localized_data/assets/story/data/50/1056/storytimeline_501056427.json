@@ -6,12 +6,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Overcome with shock and tears, she\nfears that\nboth good fortune and the\ngods have abandoned\nher. She begs me\nto free her from this nightmare.",
+            "text": "Подавленная шоком и слезами, она<n>боится, что\nи удача, и боги покинули<n>её. Она умоляет меня\nизбавить её от<n>этого кошмара.",
             "name": "Монолог"
         },
         {
-            "text": "Her tears don't stop—not even when I\ntell her our\nnext goal is the Takarazuka\nKinen.",
-            "name": "Монолог"
+            "text": "Её слёзы не прекращаются — даже<n>когда я\nговорю ей, что наша следующая<n>цель — Takarazuka\nKinen.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Takarazuka Kinen"
+            ]
         }
     ]
 }

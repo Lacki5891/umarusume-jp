@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's the day of the Osaka Hai.",
+            "text": "Настал день Осака Хай.",
             "name": "Монолог"
         },
         {
@@ -10,7 +10,7 @@
             "name": "Fan A"
         },
         {
-            "text": "Yeah, I saw BNW at the Kikuka Sho, and\nit's\nalways amazing when they face off!",
+            "text": "Ага, я видел BNW на Кикка Сё. Когда они<n>\nсходятся, всегда получается потрясающе!",
             "name": "Fan B"
         },
         {
@@ -18,22 +18,22 @@
             "name": "Монолог"
         },
         {
-            "text": "So many fans called out to me on the\nway here, it\nwas crazy.",
+            "text": "Пока сюда шла, столько болельщиков меня<n>\nокликали! Просто невероятно.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That means they have high hopes, right?\nI'll do\nmy best and give them a race to\nremember!",
+            "text": "Значит, они многого ждут, да? Я<n> постараюсь\nпоказать забег, который им<n> запомнится!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Sigh...</i> I hope I can meet their\nexpectations. I'm so\nnervous, it's making\nme feel all itchy!",
+            "text": "<i>Эх...</i> Надеюсь, не<n> разочарую. Я так волнуюсь,\nчто уже<n> вся чешусь!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "You've just got to go out there and achieve\nsomething great!"
             ]
         },
         {
-            "text": "Yeah! Okay, gotta do my best!",
+            "text": "Ага! Ладно, буду стараться!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -41,7 +41,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right, here I go! See you, Trainer!",
+            "text": "Та-а-ак, я пошла! До встречи, тренер!",
             "name": "Уиннинг Тикит"
         }
     ]

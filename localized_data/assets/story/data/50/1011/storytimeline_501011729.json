@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "That was unfortunate... But please don't\nworry.",
+            "text": "Как жаль... Но, пожалуйста, не<n>расстраивайся.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "I'm going to try again!"
             ]
         },
         {
-            "text": "While I'd love to encourage you, I'm\nafraid it's\nabout time we got going.",
+            "text": "Хотя мне бы хотелось подбодрить<n>тебя, боюсь,\nнам пора идти.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Remember this agony and use it to fuel\nyour next\nattempt later on.",
+            "text": "Запомни эту горечь и используй её,<n>чтобы\nподпитать свою следующую попытку<n>позже.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Well, that was disappointing...",
+            "text": "Что ж, это было обидно...",
             "name": "Монолог"
         }
     ]

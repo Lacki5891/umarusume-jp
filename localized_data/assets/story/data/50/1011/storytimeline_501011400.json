@@ -3,11 +3,17 @@
     "text_block_list": [
         {
             "text": "Грасс Вандер—a gentle Umamusume\nwhose calm\ndemeanor conceals an\nunshakable will.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Грасс Вандер"
+            ]
         },
         {
-            "text": "With the word \"determination\" etched\ninto her\nheart, her journey to the top\nbegins in the\nTwinkle Series.",
-            "name": "Монолог"
+            "text": "С выгравированным в сердце словом<n>«решимость»\nначинается её путь к<n>вершине Twinkle Series.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Twinkle Series"
+            ]
         }
     ]
 }

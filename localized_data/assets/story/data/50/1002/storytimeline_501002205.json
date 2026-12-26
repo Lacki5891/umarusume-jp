@@ -2,54 +2,58 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "At last, it's the day of the Mainichi\nOkan!",
+            "text": "Наконец настал день Mainichi Okan!",
             "name": "Монолог"
         },
         {
             "text": "It's a showdown between three top\ntalents.\nСайленс Судзука, the\nOtherworldly Front-Runner,\nEl Condor\nPasa, the Phantom Bird, and Grass\n\nWonder, the Beast's Successor.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Преемница Зверя",
+                "Призрачная Птица"
+            ]
+        },
+        {
+            "text": "Трибуны переполнены восторженными<n>зрителями,\nготовыми увидеть поистине<n>невероятный забег.",
             "name": "Монолог"
         },
         {
-            "text": "The venue is filled with excited\nspectators ready\nto watch what is bound\nto be a truly incredible\nrace.",
-            "name": "Монолог"
-        },
-        {
-            "text": "The crowd is electric today.",
+            "text": "Толпа сегодня заряжена.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You don't seem too nervous."
             ]
         },
         {
-            "text": "Hehe. I'm just going to take the lead, as\nalways.",
+            "text": "Хе-хе. Я просто захвачу лидерство,<n>как и\nвсегда.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "What's there to be nervous about?",
+            "text": "О чём тут нервничать?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Mind if I butt in, Suzuka?",
+            "text": "Не помешаю, Сузука?",
             "name": "Спешл Уик"
         },
         {
-            "text": "Both El and Grass asked me to give you\na\nmessage.",
+            "text": "И Эль, и Грасс попросили меня кое-<n>что\nпередать тебе.",
             "name": "Спешл Уик"
         },
         {
-            "text": "What kind of message?",
+            "text": "Что передать?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Um... El said, let's see... Ahem.",
+            "text": "Эм... Эль сказала, так, сейчас...<n>Кхм.",
             "name": "Спешл Уик"
         },
         {
-            "text": "\"You're goin' down today so I can\ncontinue my\njourney to become the\nworld's strongest racer!\"",
+            "text": "«Сегодня ты падёшь, и я продолжу<n>свой путь к\nзванию сильнейшей бегущей в<n>мире!»",
             "name": "Спешл Уик"
         },
         {
-            "text": "\"Get ready to eat my dust!\"",
+            "text": "«Готовься глотать мою пыль!»",
             "name": "Спешл Уик"
         },
         {
@@ -57,19 +61,19 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "(She sounded exactly like El!)",
+            "text": "(Она звучала в точности как Эль!)",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "As for Grass...",
+            "text": "А что касается Грасс...",
             "name": "Спешл Уик"
         },
         {
-            "text": "\"Let's have a good race.\"",
+            "text": "«Пусть это будет хороший забег».",
             "name": "Спешл Уик"
         },
         {
-            "text": "And that's it!",
+            "text": "И всё!",
             "name": "Спешл Уик"
         },
         {
@@ -77,22 +81,22 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Yep! I know it doesn't seem like much,\nbut I'm\npretty sure Grass is just as fired\nup as El!",
+            "text": "Ага! Знаю, звучит скромно, но я<n>уверена,\nГрасс заряжена ничуть не<n>меньше Эль!",
             "name": "Спешл Уик"
         },
         {
-            "text": "They told me to give you the message to\nlet you\nknow they're excited to race\nagainst you.",
+            "text": "Они попросили передать это, чтобы<n>ты знала:\nони в восторге от возможности<n>соревноваться с\nтобой.",
             "name": "Спешл Уик",
             "choice_data_list": [
                 "Well, that's gotta make you nervous."
             ]
         },
         {
-            "text": "Hehe, nope. In fact, I feel even more\neager to get\nout there.",
+            "text": "Хе-хе, вовсе нет. На самом деле<n>мне ещё\nсильнее хочется выйти на трек.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The stronger the runners that I leave\nbehind me\nare, the prettier the scenery\ngets.",
+            "text": "Чем сильнее Умы, которых я<n>оставляю позади,\nтем прекраснее<n>открывается пейзаж.",
             "name": "Сайленс Судзука"
         },
         {
@@ -100,46 +104,46 @@
             "name": "Монолог"
         },
         {
-            "text": "Hey, can I return the message?",
+            "text": "Слушай, а можно я передам им ответ?",
             "name": "Спешл Уик"
         },
         {
-            "text": "I want 'em to know how fired up you are\ntoo! I\nknow they'll appreciate it!",
+            "text": "Я хочу, чтобы они знали, как<n>сильно ты тоже\nзаряжена! Уверена, они<n>это оценят!",
             "name": "Спешл Уик"
         },
         {
-            "text": "I don't mind. You're quite fired up\nyourself, Spe.",
+            "text": "Я не против. Ты и сама полна<n>энтузиазма, Спе.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe! It's 'cause all my friends are\nracing! The\nenergy's contagious!",
+            "text": "Хе-хе! Это потому, что все мои<n>подруги\nучаствуют! Энергия так и<n>заражает!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Sorry, I'm totally in the way, aren't I?",
+            "text": "Ой, прости, я же только мешаю, да?",
             "name": "Спешл Уик"
         },
         {
-            "text": "Just know I'm rooting for you, Suzuka!",
+            "text": "Просто знай, что я болею за тебя,<n>Сузука!",
             "name": "Спешл Уик"
         },
         {
-            "text": "See you later!",
+            "text": "Увидимся позже!",
             "name": "Спешл Уик",
             "choice_data_list": [
                 "Sounds like everyone's feeling confident."
             ]
         },
         {
-            "text": "Yes, it seems that way.",
+            "text": "Да, похоже на то.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "However, no matter what those two are\nstriving\nfor, I won't give up the lead to\neither of them!",
+            "text": "Однако к чему бы ни стремились эти<n>двое,\nлидерство я не отдам ни одной из<n>них!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And so, the stage is set for a thrilling\nMainichi\nOkan!",
+            "text": "Так всё готово к захватывающему<n>Mainichi Okan!",
             "name": "Монолог"
         }
     ]

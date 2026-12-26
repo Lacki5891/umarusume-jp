@@ -6,11 +6,14 @@
             "name": "Монолог"
         },
         {
-            "text": "Once again, our next goal race is left to\nfate! And\nthe gods decree that our next\nrace is... the\nformidable Japanese Derby!",
-            "name": "Монолог"
+            "text": "И вновь наша следующая цель<n>предоставлена\nсудьбе! И боги<n>повелевают, что наш следующий\nзабег...<n>колоссальное Японское Дерби!",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Японское Дерби"
+            ]
         },
         {
-            "text": "Although she has some gripes with the\noutcome,\nMatikanefukukitaru accepts\nher destiny. In order\nto claim victory in\nthe Japanese Derby, she... runs\noff to\nimprove her luck at a shrine.",
+            "text": "Несмотря на некоторые претензии к<n>результату,\nМатиканэфукукитару<n>принимает свою судьбу. Чтобы\nодержать<n>победу в Японском Дерби, она... бежит\nв<n>храм улучшать свою удачу.",
             "name": "Монолог"
         }
     ]

@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "What an incredible performance from\nSilence\nSuzuka!",
+            "text": "Какое невероятное выступление от<n>Сайленс\nСузуки!",
             "name": "Комментатор"
         },
         {
@@ -14,11 +14,11 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "(The air feels... amazing!)",
+            "text": "(Воздух... просто потрясающий!)",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Arrgh! I was <i>this</i> close to passing her!",
+            "text": "Чёрт! Я была <i>настолько</i><n>близка к тому,\nчтобы обойти её!",
             "name": "Умамусумэ А"
         },
         {
@@ -37,7 +37,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm sorry. I'm having a little trouble\nconcentrating.",
+            "text": "Прости. Мне немного трудно<n>сосредоточиться.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I'm here if you need to talk."
@@ -48,30 +48,30 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "...No, it's nothing. I'm okay.",
+            "text": "...Нет, ничего. Всё в порядке.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I appreciate the concern. I'll be okay on\nmy own,\nthough.",
+            "text": "Спасибо за заботу. Но я справлюсь<n>сама.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Okay. I understand."
             ]
         },
         {
-            "text": "Also... About the Satsuki Sho...",
+            "text": "И ещё... Насчёт Satsuki Sho...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "If I run in it now, I feel like I might not\nbe able to\ngive it my all.",
+            "text": "Если я побегу в нём сейчас, боюсь,<n>я не смогу\nвыложиться на полную.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's difficult to explain.",
+            "text": "Это трудно объяснить.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "So... Can I take some time to consider\nwhether I\nwant to enter or not?",
+            "text": "Поэтому... можно мне взять немного<n>времени,\nчтобы подумать, хочу ли я<n>участвовать?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Take all the time you need."
@@ -82,25 +82,29 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "However, it's no good not to have a\ngoal.",
+            "text": "Однако оставаться совсем без цели<n>тоже нельзя.",
             "name": "Монолог"
         },
         {
-            "text": "As far as Classic races go, she may still\nbe able to\nrun in the Kikuka Sho in the\nautumn if we set our\nsights on\nSeptember's Kobe Shimbun Hai in\n\npreparation.",
+            "text": "Что касается Классических забегов,<n> осенью она\nещё сможет выступить на<n> Kikuka Sho, если в\nкачестве подготовки<n> мы нацелимся на\nсентябрьский Kobe<n> Shimbun Hai.",
             "name": "Монолог",
             "choice_data_list": [
                 "How about running in the Kobe Shimbun Hai?"
+            ],
+            "color_text_info_list": [
+                "Kikuka Sho",
+                "Kobe Shimbun Hai"
             ]
         },
         {
-            "text": "I don't know if I'll be able to perform so\nwell...",
+            "text": "Не знаю, получится ли у меня<n>выступить\nдостаточно хорошо...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "It's better than not racing at all."
             ]
         },
         {
-            "text": "Yes, you're right...",
+            "text": "Да, ты прав...",
             "name": "Сайленс Судзука"
         },
         {
@@ -108,7 +112,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I spend the next few days wondering\nwhat I can\ndo for her.",
+            "text": "Следующие несколько дней я провожу<n>в\nраздумьях о том, чем могу ей помочь.",
             "name": "Монолог"
         }
     ]

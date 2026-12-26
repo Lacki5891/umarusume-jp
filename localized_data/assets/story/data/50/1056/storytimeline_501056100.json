@@ -2,73 +2,85 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "(Today, the stars have aligned. It's my\nsuper lucky\nday. At least...)",
+            "text": "(Сегодня звёзды сошлись. Мой<n>суперудачный\nдень. По крайней мере...)",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "(That's what the gods are telling me,\nanyway!)",
+            "text": "(Так мне говорят боги, во всяком<n>случае!)",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ahhh! Come take a look at this, Trainer!",
+            "text": "А-а-а! Подойди и взгляни на это,<n>тренер!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "My goodness! That tea stalk is standing\nstraight\nup! It was bold enough to break\nout of the teabag\nand stick right out!",
+            "text": "Боже мой! Эта чаинка стоит прямо!<n>Ей хватило\nсмелости прорваться сквозь<n>чайный пакетик и\nторчать прямо вверх!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Well would you look at that..."
             ]
         },
         {
-            "text": "Pretty auspicious, don't you think?! This\nfeels like\na premonition. Perhaps my day\nof destiny has\nfinally arrived.",
+            "text": "Довольно благоприятный знак, как<n> считаешь?!\nТакое чувство, что это<n> предзнаменование.\nВозможно, мой день<n> судьбы наконец-то настал.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We can't sit around doing nothing. We\nmust leave\nright away to seek divine\nguidance at\nyou-know-where!",
+            "text": "Мы не можем сидеть сложа руки. Нам<n>нужно\nнемедленно отправиться за<n>божественным\nруководством в сам-знаешь-<n>какое-место!",
             "name": "Матиканэфукукитару"
         },
         {
             "text": "Матиканэфукукитару, fortune aficionado,\nstarts\nrunning toward \"you-know-where\"\nas fast as she\ncan.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Матиканэфукукитару"
+            ]
         },
         {
-            "text": "O gods, please tell me. Is today the\nfated day?",
+            "text": "О боги, прошу, скажите мне.<n>Сегодня тот самый\nдень?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Give me a sign! Jagalo, fragalo... Hoooh!",
+            "text": "Дайте мне знак! Джагало,<n>фрагало... Ху-у-ух!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I-I got it! Great fortune! That means... my\ntime has\nfinally come, Trainer!",
+            "text": "Я... я получила его! Большая<n>удача! Это\nзначит... моё время наконец-<n>то пришло, тренер!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The gods have imparted to me this\nmessage.\n\"Today is the day to set our\nsights on the Twinkle\nSeries!\"",
-            "name": "Матиканэфукукитару"
+            "text": "Боги передали мне это послание.<n> «Сегодня тот\nсамый день, чтобы<n> нацелиться на Twinkle\nSeries!»",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Twinkle Series"
+            ]
         },
         {
-            "text": "Finally, it's time to get to work! With the\nmoon\npositioned in the east and the sun\npositioned in\nthe west, I'm positioned to\nmake my debut!",
-            "name": "Матиканэфукукитару"
+            "text": "Наконец-то пора приниматься за<n> работу! Луна на\nвостоке, а солнце на<n> западе, так что я готова\nсовершить свой<n> дебют!",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "дебют"
+            ]
         },
         {
-            "text": "This is my chance to repay Shiraoki for\nall my\nblessings!",
+            "text": "Это мой шанс отблагодарить Шираоки<n>за все мои\nблагословения!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "...And Shiraoki is?"
             ]
         },
         {
-            "text": "The great Shiraoki is the god who always\nappears\nin my dreams! One that I'm ever\nso thankful for!",
+            "text": "Великая Шираоки — это богиня,<n>которая всегда\nпоявляется в моих снах!<n>Та, которой я безмерно\nблагодарна!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Take that unforgettable night a few\nyears ago. I\ncouldn't decide whether or\nnot to enroll at Tracen\nAcademy. Why,\nyou ask?",
-            "name": "Матиканэфукукитару"
+            "text": "Взять хотя бы ту незабываемую ночь<n>несколько\nлет назад. Я не могла решить,<n>поступать ли в\nTracen Academy.<n>Спросишь, почему?",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Tracen Academy"
+            ]
         },
         {
-            "text": "Because I felt utterly useless compared\nto my\nperfect big sister. But then, that\nfateful night...",
+            "text": "Потому что я чувствовала себя<n> совершенно\nбесполезной по сравнению с<n> моей идеальной\nстаршей сестрой. Но<n> затем, в ту судьбоносную\nночь...",
             "name": "Матиканэфукукитару"
         },
         {
@@ -76,60 +88,60 @@
             "name": "Shiraoki"
         },
         {
-            "text": "That revelation is what ultimately\nbrought me to\nTracen Academy.",
+            "text": "Именно это откровение в конечном<n>итоге\nпривело меня в Tracen Academy.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I couldn't bring myself to run at all until\nthe great\nShiraoki gave me the courage\nto.",
+            "text": "Я вообще не могла заставить себя<n>бежать, пока\nвеликая Шираоки не придала<n>мне смелости.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "So that's what happened."
             ]
         },
         {
-            "text": "Mm-hmm! I know I'm not as talented as\nmy\nsister...",
+            "text": "Угу! Я знаю, что не так<n>талантлива, как моя\nсестра...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But nobody is as dedicated to the whims\nof good\nluck as I am! In fact, good luck's\nall I have! Luck\nand nothing but luck will\nget me to sweet, sweet\nvictory!",
+            "text": "Но никто не предан капризам удачи<n> так, как я!\nНа самом деле, хорошая<n> удача — это всё, что у\nменя есть! Удача<n> и только удача приведут меня\nк сладкой,<n> сладкой победе!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Everyone wishes they could win at some\npoint,\nright? So I might as well try\nconquering the\nTwinkle Series on pure\nluck, right?",
+            "text": "Все мечтают хоть раз победить,<n>верно? Так что\nя с таким же успехом<n>могу попытаться покорить\nTwinkle Series<n>на чистом везении, так ведь?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "S-sure..."
             ]
         },
         {
-            "text": "Yay! I knew you'd get me, Trainer! Your\nskills as\nan empath make you a true\nunderstander!",
+            "text": "Ура! Я знала, что ты меня поймёшь,<n> тренер!\nТвои навыки эмпата делают тебя<n> настоящим\nэкспертом в понимании!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Well then, let's not waste such a\nbeautiful day.\nShall we ring the bell and\noffer up our prayers\nonce more?",
+            "text": "Что ж, давай не будем терять зря<n> такой\nпрекрасный день. Может, позвоним<n> в колокольчик\nи вознесём наши молитвы<n> ещё раз?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "I pray that Матиканэфукукитару achieves great\nsuccess."
             ]
         },
         {
-            "text": "Thank you very much! My turn. Please,\noh please!\nGods, Buddha, and the great\nShiraoki!",
+            "text": "Огромное тебе спасибо! Моя<n> очередь.\nПожалуйста, о, пожалуйста!<n> Боги, Будда и\nвеликая Шираоки!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Please bring me happiness! I'll wait here\npatiently\nfor it, so whenever you're\nready!",
+            "text": "Пожалуйста, принесите мне счастье!<n>Я буду\nтерпеливо его здесь ждать, так<n>что когда будете\nготовы!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "She seems adamant about leaving\neverything to\nthe supernatural...\nNonetheless,\nMatikanefukukitaru's\nTwinkle Series challenge\nbegins now!",
+            "text": "Похоже, она твёрдо намерена<n>доверить всё\nсверхъестественному... Тем<n>не менее, испытание\nМатиканэфукукитару<n>в Twinkle Series начинается\nпрямо<n>сейчас!",
             "name": "Монолог"
         },
         {
-            "text": "First off is my debut. Pick a great race\nfor me,\nplease!",
+            "text": "Для начала у меня дебют. Выбери<n>для меня\nотличный забег, пожалуйста!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh, I nearly forgot. Try and make sure\nit's on the\nmost auspicious day of the\nyear, or the prime day\nfor harvest. Only\na super lucky day will do!",
+            "text": "Ой, чуть не забыла. Постарайся<n>убедиться, что\nэто будет в самый<n>благоприятный день в году или\nв<n>идеальный день для сбора урожая.<n>Подойдёт\nтолько суперудачный день!",
             "name": "Матиканэфукукитару"
         }
     ]

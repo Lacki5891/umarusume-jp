@@ -10,8 +10,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Then, the Book of Secrets appears\nbefore Gold\nShip, enlightening her of\nthe path to Eden. The\nknowledge\nmotivates her to gear up for the\nClassics\nin earnest.",
-            "name": "Монолог"
+            "text": "Но затем перед Голд Шип предстаёт<n>Книга тайн,\nозаряющая её путь к Эдему.<n>Эти знания побуждают её\nсо всей<n>серьёзностью подготовиться к Classics.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Classics"
+            ]
         }
     ]
 }

@@ -2,110 +2,110 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, while walking around the\ncampus, I\nnotice an unnatural pile of\nleaves in my path.",
+            "text": "Однажды, прогуливаясь по кампусу, я<n>замечаю\nнеестественную кучу листьев на<n>своем пути.",
             "name": "Монолог",
             "choice_data_list": [
                 "(This looks pretty suspicious. I'd better go\naround it.)"
             ]
         },
         {
-            "text": "Whaaat?! Why'd ya dodge my pitfall?!",
+            "text": "Чтооо?! Почему ты обошел мою яму?!",
             "name": "???",
             "choice_data_list": [
                 "Pitfall?!"
             ]
         },
         {
-            "text": "Uh-huh! My prized pitfall! It got clowned\non\nbefore... but still!",
-            "name": "Шинко Винди"
+            "text": "Угу! Моя драгоценная яма! Над ней уже<n>смеялись\nраньше... но всё же!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Hmph! Scold me all ya want, but I'm not\ngonna\nstop! Imma keep makin' pitfalls!",
-            "name": "Шинко Винди"
+            "text": "Хмф! Ругай меня сколько влезет, но я<n>не\nсобираюсь останавливаться! Я буду и<n>дальше рыть\nямы!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "...Is that right? You really gotta reflect\non your\nactions. But... I guess you're not\nall that bad\ncompared to Golshi!",
+            "text": "...Вот как? Тебе и правда стоит<n>хорошенько\nподумать над своими<n>поступками. Но... полагаю,\nты не так уж<n>и плоха по сравнению с Голши!",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "She made the perfect pitfall in a carrot\npatch and\ncaused all kinds of trouble for\nstudents comin' to\nsneak a snack.",
+            "text": "Она вырыла идеальную яму на грядке с<n> морковью\nи доставила кучу проблем<n> студентам, которые\nпришли перекусить<n> втайне.",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "Even <i>I</i> can find the pitfalls you make, so\nI guess\nthat makes ya some kinda small\nfry compared to\nher!",
+            "text": "Даже <i>я</i> могу заметить твои ямы, так<n> что,\nполагаю, это делает тебя просто<n> мелкой сошкой\nпо сравнению с ней!",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "Grahhh! Imma totally make a pitfall\nthat's way\nbetter than Golshi's! And it's\ngonna catch all of\nyou, you'll see!",
-            "name": "Шинко Винди"
+            "text": "Гррр! Я совершенно точно вырою яму,<n> которая\nбудет куда лучше, чем у<n> Голши! И она поймает\nвас всех, вот<n> увидите!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "It looks like she actually made this\npitfall to keep\nstudents from eating the\ncarrots, not just to cause\nmischief... She\njust doesn't realize that herself.",
+            "text": "Похоже, на самом деле она вырыла эту<n>яму, чтобы\nотвадить студенток от<n>поедания моркови, а не\nпросто из-за<n>хулиганства... Просто она сама\nэтого не<n>осознает.",
             "name": "Монолог"
         },
         {
-            "text": "Dang it! How can people tell?! I hid it\nperfectly\nthis time! With leaves!",
-            "name": "Шинко Винди",
+            "text": "Черт возьми! Как люди догадываются?! В<n>этот раз\nя спрятала ее идеально!<n>Листьями!",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "That's what made it so obvious."
             ]
         },
         {
-            "text": "O-oh! I mean, of course I knew that!",
-            "name": "Шинко Винди"
+            "text": "О-оу! В смысле, конечно, я это<n>знала!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "You got a pretty keen eye on ya. Imma\nmake ya\nmy minion, so help me out!",
-            "name": "Шинко Винди"
+            "text": "А у тебя довольно острый глаз. Я<n>сделаю тебя\nсвоим приспешником, так что<n>помогай мне!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Since I don't have anything pressing to\ndo, I\ndecide to give her a hand. But\nthen...",
+            "text": "Поскольку у меня нет никаких срочных<n>дел, я\nрешаю ей помочь. Но затем...",
             "name": "Монолог"
         },
         {
-            "text": "How's that?! I put leaves all over this\ntime, not\njust around the hole, so it\nlooks <i>real</i> natural-like!",
-            "name": "Шинко Винди"
+            "text": "Как тебе?! В этот раз я накидала<n> листья\nповсюду, а не только вокруг ямы,<n> так что всё\nвыглядит <i>очень</i><n> естественно!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Gyuh?! The wind blew 'em all away?!",
-            "name": "Шинко Винди"
+            "text": "Гя?! Ветер всё сдул?!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "I used rocks to weigh everythin' down\nthis time,\nso it's not gonna blow away\nagain! Now I just\ngotta pour some water\nin there to cushion the—",
-            "name": "Шинко Винди",
+            "text": "В этот раз я использовала камни,<n>чтобы всё\nпридавить, так что их<n>больше не сдует! Теперь\nмне просто<n>нужно налить туда немного воды,<n>чтобы\nсмягчить паде—",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "The water will just soak into the ground, you\nknow?"
             ]
         },
         {
-            "text": "Huh?! Why?! Won't it stay in there like a\npool?!",
-            "name": "Шинко Винди"
+            "text": "А?! Почему?! Разве она не останется<n>там, как в\nбассейне?!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "<i>Wheeze...</i> I spread a tarp... inside the\nhole... and\nfilled the... hole with...\nwater... Now if someone\nsteps onto it,\nlike so—",
-            "name": "Шинко Винди"
+            "text": "<i>Пыхтит...</i> Я расстелила брезент...<n>внутри ямы...\nи наполнила... яму...<n>водой... Теперь, если\nкто-то наступит<n>на нее, вот так—",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "H-HUH?! Now you can't even fall in?!",
-            "name": "Шинко Винди"
+            "text": "А-А?! Теперь туда даже нельзя<n>провалиться?!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "WAHHHHH! I have to remake it <i>again?!</i>\nI'm\npooped! Exhausted! TIRED!",
-            "name": "Шинко Винди",
+            "text": "УААААА! Мне придется переделывать ее<n><i>снова?!</i> Я\nвыдохлась! Измотана!<n>УСТАЛА!",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "Why don't you take a break and try again\ntomorrow?"
             ]
         },
         {
-            "text": "NUH-UH! No matter how tough my prey,\nthese\nfangs o'mine ain't gonna crack!",
-            "name": "Шинко Винди"
+            "text": "НЕТУШКИ! Неважно, насколько крепкая у<n>меня\nдобыча, эти мои клыки не<n>сломаются!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "That's my rule... as a hunter!",
-            "name": "Шинко Винди"
+            "text": "Это мое правило... как охотника!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Her unwavering drive is magnificent, but\nI'm\nworried about her level of fatigue.\nWhat should I\nsay to her?",
+            "text": "Ее непоколебимый энтузиазм<n> великолепен, но я\nобеспокоен тем,<n> насколько она устала. Что мне\nей<n> сказать?",
             "name": "Монолог",
             "choice_data_list": [
                 "Leave the rest to your trusty minion.",
@@ -113,108 +113,111 @@
             ]
         },
         {
-            "text": "No! Nuh-uh! Shut it! You're my minion,\nso you\ngotta listen to what <i>I</i> say!",
-            "name": "Шинко Винди",
+            "text": "Нет! Нетушки! Заткнись! Ты мой<n>приспешник,\nпоэтому должен слушать, что<n>говорю <i>я</i>!",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "It's a leader's duty to delegate work to their\nminions."
             ]
         },
         {
-            "text": "Hm?! ...Actually, a hero show I watched\nthe other\nday had the leader sitting in\ntheir chair the whole\ntime...",
-            "name": "Шинко Винди"
+            "text": "Хм?! ...Вообще-то, в одном шоу про<n>героев,\nкоторое я смотрела на днях,<n>лидер всё время\nсидел на своем<n>стуле...",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "'Kay, sure! Put your back into it! Your\nalmighty\nleader'll be watchin' ya from\nright over here!",
-            "name": "Шинко Винди"
+            "text": "Ладненько, договорились! Поднажми!<n>Твой\nвсемогущий лидер будет наблюдать<n>за тобой прямо\nотсюда!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "With Шинко Винди resting, I get the job\ndone\nsmoothly and efficiently.",
+            "text": "With Шинко Уинди resting, I get the job\ndone\nsmoothly and efficiently.",
             "name": "Монолог"
         },
         {
-            "text": "Ooh, you're done, eh?! Lookin' good!\nBut the\nmost important thing is that it\nactually works...",
-            "name": "Шинко Винди"
+            "text": "Ооо, ты закончил, а?! Выглядит<n> неплохо! Но\nсамое главное — чтобы она<n> реально работала...",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "I hear footsteps... Someone's definitely\ncomin' for\na snack! Let's see if yer pitfall\ndoes the job!",
-            "name": "Шинко Винди"
+            "text": "Слышу шаги... Кто-то определенно идет<n>сюда\nперекусить! Посмотрим, справится<n>ли твоя яма со\nсвоей задачей!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Hm? She's not here either...\nWait—GAHHH?!",
+            "text": "Хм? Ее здесь тоже нет...<n>Погодите—ГЯААА?!",
             "name": "???"
         },
         {
-            "text": "Yes! Nice! We caught someone! You\ndeserve\nsome praise, minion!",
-            "name": "Шинко Винди",
+            "text": "Да! Отлично! Мы кого-то поймали! Ты<n>\nзаслуживаешь похвалы, приспешник!",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "Maybe later. We have to check up on them first!"
             ]
         },
         {
-            "text": "Oh, yeah! Time to confirm the catch and\nrevel in\nour success!",
-            "name": "Шинко Винди"
+            "text": "О, точно! Время подтвердить улов и<n>насладиться\nнашим успехом!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Ha. Ha... I was worried I'd pushed ya too\nfar, but\nlooks like you made a real nice\npitfall here.",
+            "text": "Ха. Ха... Я уж переживала, что<n>перегнула с вами\nпалку, но, похоже, вы<n>вырыли здесь очень даже\nхорошую яму.",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "Now I'm gonna have to \"reward\" ya\nhandsomely\nfor this one.",
+            "text": "Теперь мне придется щедро<n>\"наградить\" вас за\nэто.",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "I should respect her wishes here. But if\nshe looks\nlike she's pushing herself too\nhard, I'll step in to\nhelp. She won't get\nhurt that way.",
+            "text": "Хотя эффективная яма Шинко Винди<n>приносит ей\nпохвалу, в нее также<n>попадает невинная Хиши\nАмазон... что<n>приводит к очередной трепке.",
             "name": "Монолог"
         },
         {
-            "text": "Niiice! And that's what makes ya my\ntrusty minion!",
-            "name": "Шинко Винди"
+            "text": "Я должен уважать ее желания. Но если<n> она будет\nвыглядеть так, будто<n> перенапрягается, я\nвмешаюсь и помогу.<n> Так она не пострадает.",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "I keep working, following her\ninstructions and\noffering occasional\nadvice on crafting pitfalls,\nuntil...",
+            "text": "Круто! И именно это делает тебя моим<n>верным\nприспешником!",
             "name": "Монолог"
         },
         {
-            "text": "IT'S FINISHED! Yes, yes, yes! We did it!",
-            "name": "Шинко Винди"
+            "text": "Я продолжаю работать, следуя ее<n>указаниям и\nвремя от времени давая<n>советы по созданию ям,\nпока...",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Hahaha! Well? Bet you get a totally\ndifferent\nsense of achievement\ncompared to pranking,\nright?",
+            "text": "ОНА ГОТОВА! Да, да, да! Мы сделали<n>это!",
             "name": "???"
         },
         {
-            "text": "Hishiama! Uh-huh, totally different! I\nworked so\nhard, thinkin' 'bout how to\ncatch lotsa prey, and I\ntweaked it a\nbunch...",
-            "name": "Шинко Винди"
+            "text": "Ха-ха-ха! Ну как? Держу пари, ты<n>испытываешь\nсовершенно иное чувство<n>выполненного долга по\nсравнению с<n>шалостями, верно?",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "And now, the prank potential's\nskyrocketed!",
-            "name": "Шинко Винди"
+            "text": "Хишиама! Ага, совершенно иное! Я так<n> усердно\nработала, думала о том, как<n> поймать кучу\nдобычи, и всё в ней<n> настраивала...",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Uh-huh... the prank potential's sk—",
+            "text": "И теперь потенциал для шалостей<n>взлетел до\nнебес!",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "Wait, no! Sure, it's a pitfall, but you're\nusing it to\nstop students from stealing\ncarrots from the field!",
+            "text": "Ага... потенциал для шалостей взл—",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "That's the idea, right? Using a prank to\nhelp\nothers... Somethin' like that?!",
+            "text": "Подожди-ка, нет! Конечно, это яма, но<n>ты же\nиспользуешь ее, чтобы отвадить<n>студенток от\nкражи моркови с грядки!",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "What the heck're ya talkin' 'bout?\nPranks don't\nhave nothin' to do with\nhelpin' people!",
-            "name": "Шинко Винди",
+            "text": "В этом ведь задумка, да?<n>Использовать шалость,\nчтобы помочь<n>остальным... Типа того?!",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "I-I see..."
             ]
         },
         {
-            "text": "Although Шинко Винди's effective\npitfall earns\nher praise, it also catches\nthe innocent Hishi\nAmazon... and results\nin another scolding.",
-            "name": "Монолог"
+            "text": "Although Шинко Уинди's effective\npitfall earns\nher praise, it also catches\nthe innocent Hishi\nAmazon... and results\nin another scolding.",
+            "name": "Монолог",
+            "choice_data_list": [
+                "П-понятно..."
+            ]
         },
         {
-            "text": "And so Шинко Винди remains a\nprankster,\nthrough and through.",
+            "text": "And so Шинко Уинди remains a\nprankster,\nthrough and through.",
             "name": "Монолог"
         }
     ]

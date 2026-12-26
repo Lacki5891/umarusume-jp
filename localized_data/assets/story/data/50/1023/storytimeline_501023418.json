@@ -10,12 +10,16 @@
             "name": "Монолог"
         },
         {
-            "text": "Watching them run their hearts out\nmakes Biwa\nHayahide realize it's only a\nmatter of time before\nshe must face\nthem at the starting line.",
+            "text": "Глядя, как подруги выкладываются<n> без остатка,\nХаяхиде понимает:<n> скоро придётся встретиться<n> с\nними на старте.",
             "name": "Монолог"
         },
         {
-            "text": "More importantly though, she must set\nherself\napart to compete against her\nsister. And to\nachieve that, we make our\nnext goal the first race\nin the Classic\nTriple Crown tour, the Satsuki Sho.",
-            "name": "Монолог"
+            "text": "Для поединка с сестрой ей<n> нужно выделиться\nсреди<n> других. Следующая цель —<n> первый забег\nклассической<n> Тройной короны, Сацуки Сё.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "классической",
+                "Сацуки Сё"
+            ]
         }
     ]
 }

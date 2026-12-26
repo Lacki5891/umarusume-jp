@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I've spent three years with\nMatikanefukukitaru. It\nwas long in\nessence, and yet, the time went by in\na\nflash. Today, everything comes to a\nclose.",
+            "text": "Я провёл три года с<n>Матиканэфукукитару. По\nсути, это долгий<n>срок, но время пролетело в\nмгновение<n>ока. Сегодня всё подходит к концу.",
             "name": "Монолог"
         },
         {
@@ -10,22 +10,22 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "This is just the perfect time to wrap\nthings up!\nGetting to finish with a New\nYear's shrine visit is\njust perfect!",
+            "text": "Это просто идеальное время, чтобы<n>закруглиться\n! Завершить всё новогодним<n>визитом в храм — это\nпросто идеально!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You're right about that."
             ]
         },
         {
-            "text": "Right! We're always on the same page,\nalways in\nsync—like dancers or\nsynchronized swimmers.",
+            "text": "Точно! Мы всегда на одной волне,<n>всегда\nсинхронизированы — как танцоры<n>или пловчихи-\nсинхронистки.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Anyway, let's get praying. Now, let me\nfind some\nmoney for the offering box...",
+            "text": "В любом случае, давай помолимся. А<n>теперь дай-\nка мне найти немного денег<n>для ящика\nпожертвований...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Wait, arghhhhh! I don't have any change\non me!\nTrainer, please lend me a few\ncoins!",
+            "text": "Погодите-ка, а-а-а-а-а! У меня с<n> собой нет\nмелочи! Тренер, пожалуйста,<n> одолжи мне пару\nмонет!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -33,26 +33,26 @@
             "name": "Монолог"
         },
         {
-            "text": "I place my hands together and wish for\nher\ncontinued success.",
+            "text": "Я складываю ладони вместе и молюсь<n>за её\nдальнейшие успехи.",
             "name": "Монолог"
         },
         {
-            "text": "What did you pray for? You can tell me.\nJust\nwhisper it.",
+            "text": "О чём ты молился? Ты можешь<n>сказать мне.\nПросто прошепчи.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "It's a secret."
             ]
         },
         {
-            "text": "Hey, no fair! Why can't you tell me?\nHmph!",
+            "text": "Эй, так нечестно! Почему ты не<n>можешь мне\nрассказать? Хмф!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Well, I choose to be an open book!\nThere's only\none thing I want, after all.",
+            "text": "Что ж, а я выбираю быть открытой<n>книгой! В\nконце концов, я хочу только<n>одного.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "My wish is for you to receive lots of\ngood luck!",
+            "text": "Моё желание в том, чтобы ты<n>получал много\nхорошей удачи!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -60,11 +60,11 @@
             "name": "Монолог"
         },
         {
-            "text": "I also wish for you to tell me what you\nwished for!",
+            "text": "Я также желаю, чтобы ты рассказал<n>мне, о чём\nты молился!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "...I guess she has two wishes.",
+            "text": "...Полагаю, у неё два желания.",
             "name": "Монолог"
         }
     ]

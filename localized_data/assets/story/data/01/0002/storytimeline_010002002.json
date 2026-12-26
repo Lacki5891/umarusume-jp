@@ -2,23 +2,30 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "First, let's go meet some of the\n\nUmamusume you'll be working with!",
+            "text": "Сначала давайте познакомимся с<n>некоторыми\nУмамусумэ, с которыми вы<n>будете работать!",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Umamusume you're able to train in a\n\nCareer playthrough are known as\nTrainee\nUmamusume.",
+            "text": "Умамусумэ, которых вы можете<n>тренировать во время\nпрохождения<n>карьеры, известны как\nПодопечные<n>Умамусумэ.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "Подопечные Умамусумэ"
+            ]
+        },
+        {
+            "text": "Пожалуйста, учтите: если вы не<n>добавили Умамусумэ\nв свой список<n>Подопечных Умамусумэ, вы не\nсможете<n>тренировать её во время\nпрохождения<n>карьеры.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "если вы не добавили Умамусумэ в свой список Подопечных Умамусумэ",
+                "вы не сможете тренировать её во время прохождения карьеры"
+            ]
+        },
+        {
+            "text": "Вы можете встретить новых<n>потенциальных\nподопечных,<n>воспользовавшись гачей!",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Please be aware that if you haven't\nadded\nan Umamusume to your Trainee\n\nUmamusume roster, you won't be able to\n\ntrain her in a Career playthrough.",
-            "name": "Тазуна Хаякава"
-        },
-        {
-            "text": "You can meet new potential trainees by\n\nscouting them!",
-            "name": "Тазуна Хаякава"
-        },
-        {
-            "text": "Well then, let's try our luck in the Pretty\n\nDerby Scout!",
+            "text": "Что ж, тогда давайте испытаем удачу в<n>гаче!",
             "name": "Тазуна Хаякава"
         }
     ]

@@ -6,12 +6,18 @@
             "name": "Монолог"
         },
         {
-            "text": "The two of them watch a G1 race\ntogether. They\nobserve the strong will of\nthe racers on the track\nand reflect on\nthemselves.",
-            "name": "Монолог"
+            "text": "Вдвоём они смотрят забег G1.<n>Наблюдая за\nнесгибаемой волей Ум на<n>треке, они задумываются о\nсебе.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "G1"
+            ]
         },
         {
-            "text": "They're reminded of the strength they\nwill need to\ntruly take on the Classics.",
-            "name": "Монолог"
+            "text": "Они вспоминают о том, какая сила<n>потребуется,\nчтобы бросить настоящий<n>вызов в забегах Classic.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Classic"
+            ]
         }
     ]
 }

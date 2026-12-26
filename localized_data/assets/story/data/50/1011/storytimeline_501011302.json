@@ -2,23 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One evening, while I'm walking through\nthe\nshopping district with Grass\nWonder...",
+            "text": "Однажды вечером, когда мы с Грасс<n>Вандер\nпрогуливались по торговому<n>кварталу...",
             "name": "Монолог"
         },
         {
-            "text": "Look at that lively crowd. Is there an\nevent taking\nplace?",
+            "text": "Взгляни на эту оживлённую толпу.<n>Там проходит\nкакое-то мероприятие?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Step right up and try your luck with our\nNew\nYear's raffle! This year's grand-prize\nis a hot\nspring vacation for two!",
+            "text": "Подходите и испытайте свою удачу в<n>нашей\nновогодней лотерее! Главный приз<n>в этом году —\nпоездка на горячие<n>источники на двоих!",
+            "name": "Raffle Clerk",
+            "color_text_info_list": [
+                "поездка на горячие источники"
+            ]
+        },
+        {
+            "text": "<size=34>Победители, занявшие первое место,<n> получат\nроскошный морковный гамбургер!<n> Занявшие второе\nместо получат корзину<n> моркови! А занявшие третье\nместо смогут<n> забрать домой одну морковку!</size>",
             "name": "Raffle Clerk"
         },
         {
-            "text": "First-prize winners get a deluxe carrot\nhamburger\nsteak! Second-prize winners\nget a bushel of\ncarrots! And third-prize\nwinners can take home a\nsingle carrot!",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "I see... It's a raffle.",
+            "text": "Понятно... Это лотерея.",
             "name": "Грасс Вандер"
         },
         {
@@ -26,30 +29,30 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "It's said that raffles were originally\nconceived by\nthe nobility long ago as a\nway to entertain\nthemselves.",
+            "text": "Говорят, что изначально лотереи<n>были\nпридуманы дворянами давным-давно,<n>как способ\nразвлечься.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "They would have people draw strips of\npaper with\nletters on them and give out\nprizes like cloth and\nstring.",
+            "text": "Они заставляли людей тянуть<n> полоски бумаги с\nнаписанными на них<n> буквами и раздавали призы\nвроде ткани и<n> ниток.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Aren't you well-informed! How about\ngiving it a\ngo?",
+            "text": "А вы неплохо осведомлены! Как<n>насчёт того,\nчтобы попробовать?",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Well, why not? I just happen to have a\nraffle\nticket right here. ♪",
+            "text": "Что ж, почему бы и нет? У меня как<n>раз есть\nлотерейный билет. ♪",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Trainer, you wouldn't mind if I try just\nonce,\nwould you?",
+            "text": "Тренер, ты ведь не будешь<n>возражать, если я\nпопробую всего один<n>разок?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Go get the grand-prize!"
             ]
         },
         {
-            "text": "Hehe. I'll do my best to not let you\ndown.",
+            "text": "Хе-хе. Я сделаю всё возможное,<n>чтобы не\nподвести тебя.",
             "name": "Грасс Вандер"
         },
         {
@@ -57,45 +60,48 @@
             "name": "Монолог"
         },
         {
-            "text": "A small plastic ball drops from the\ntumbler's\nopening...",
+            "text": "Маленький пластиковый шарик<n>выпадает из\nотверстия барабана...",
             "name": "Монолог"
         },
         {
-            "text": "Holy mackerel! We've got ourselves a\ngrand-prize\nwinner! Come and get the\ncoupon for your hot\nspring vacation!\nCongratulations!",
+            "text": "Ну и ну! У нас есть обладательница<n> главного\nприза! Подходите и забирайте<n> купон на поездку\nна горячие источники!<n> Поздравляем!",
             "name": "Raffle Clerk"
         },
         {
             "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
             "text": "What? R-really?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'm overjoyed, truly, but I'm afraid I\ndon't have\nthe time for a vacation at the\nmoment.",
+            "text": "Я очень рада, правда, но боюсь,<n>что сейчас у\nменя совершенно нет<n>времени на отпуск.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Are you sure you couldn't find the time\nsomehow?"
             ]
         },
         {
-            "text": "Not right now, I'm afraid.",
+            "text": "Боюсь, что не сейчас.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But I suppose once things settle down, I\ncould use\nthis as an opportunity to\nreflect on the path I'll\nhave traveled thus\nfar.",
+            "text": "Но я полагаю, как только всё<n>уляжется, я\nмогла бы использовать это<n>как возможность\nпоразмыслить о<n>пройденном мной пути.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "So in other words, after the Twinkle Series?"
             ]
         },
         {
-            "text": "Yes. That way, I'll be able to ascertain\nmy level of\nsatisfaction with the path I've\ntaken.",
+            "text": "Да. Таким образом я смогу<n>определить,\nнасколько я удовлетворена<n>выбранным мной путём.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "It would be the perfect time to take a\nstep back\nand reflect on my progress.",
+            "text": "Это было бы идеальным временем для<n>того,\nчтобы сделать шаг назад и<n>поразмыслить о своём\nпрогрессе.",
             "name": "Грасс Вандер"
         },
         {
@@ -110,22 +116,22 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "You're the one who has been with me\nevery step\nof the way.",
+            "text": "Именно ты был со мной на каждом<n>шагу.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Make it a promise, Trainer. It would\nstrengthen\nmy motivation.",
+            "text": "Пообещай мне это, тренер. Это<n>укрепит мою\nмотивацию.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Okay. I'm looking forward to it."
             ]
         },
         {
-            "text": "Thank you. I'll commit myself to training\nin\npreparation for that day.",
+            "text": "Спасибо. Я посвящу себя<n>тренировкам, чтобы\nподготовиться к<n>этому дню.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Looks like we have another first-prize\nwinner!\nCongratulations! You get one\ndeluxe carrot\nhamburger steak!",
+            "text": "Я забираю у неё билет на горячие<n>источники с\nутвердительным кивком.",
             "name": "Raffle Clerk"
         },
         {
@@ -133,48 +139,63 @@
             "name": "Монолог"
         },
         {
-            "text": "My, that looks delicious. ♪",
-            "name": "Грасс Вандер"
+            "text": "Вы получили:<n><itemname>",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "Add some grated Japanese radish sauce\nand I'm\nsure it'll taste absolutely\nspectacular.",
+            "text": "Боже, выглядит вкусно. ♪",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Should we buy the sauce on the way home?"
             ]
         },
         {
-            "text": "Hmm... I think I would rather buy the\nradishes and\nmake the sauce myself.",
-            "name": "Грасс Вандер"
+            "text": "Если добавить немного соуса из<n> тёртой японской\nредьки, я уверена, вкус<n> будет абсолютно\nвосхитительным.",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Купим соус по пути домой?",
+                "Купим соус по пути домой?"
+            ]
         },
         {
-            "text": "So, could we visit the greengrocer\ninstead?",
+            "text": "Хмм... Думаю, я бы предпочла<n>купить редьку и\nсделать соус самой.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Sure."
             ]
         },
         {
-            "text": "The idea of making homemade sauce\nsounds so\ngood that my stomach starts\ngrumbling.",
-            "name": "Монолог"
+            "text": "Сможем вместо этого зайти в<n>овощную лавку?",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Конечно.",
+                "Конечно."
+            ]
         },
         {
-            "text": "Hehe. It's almost dinnertime, after all.",
+            "text": "Идея домашнего соуса звучит так<n>хорошо, что у\nменя начинает урчать в<n>животе.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Trainer, would you like to share it with\nme?",
+            "text": "Хе-хе. В конце концов, уже почти<n>время ужина.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Is that okay with you?"
             ]
         },
         {
-            "text": "Yes. ♪ Food is always more enjoyable\nwith\ncompany.",
-            "name": "Грасс Вандер"
+            "text": "Тренер, не хочешь разделить его со<n>мной?",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Ты не против?",
+                "Ты не против?"
+            ]
         },
         {
-            "text": "We got a second-prize winner! It's your\nlucky day!\nYou're going home with a\nbushel of carrots!",
+            "text": "Да. ♪ Еда всегда вкуснее в хорошей<n>компании.",
             "name": "Raffle Clerk"
         },
         {
@@ -182,48 +203,55 @@
             "name": "Монолог"
         },
         {
-            "text": "Lucky indeed... This certainly is a lot of\ncarrots.",
+            "text": "У нас есть обладательница второго<n>приза! Это\nваш счастливый день! Вы<n>отправляетесь домой с\nкорзиной моркови!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Trainer, would you like a few of them? ♪",
+            "text": "Вы получили:<n><itemname>",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Are you sure?"
+            ],
+            "color_text_info_list": [
+                "<itemname>"
             ]
         },
         {
-            "text": "Of course. I'll also give some to Spe and\nEl.",
+            "text": "И впрямь повезло... Здесь<n>действительно много\nморкови.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And, since she does so much for me,\nperhaps\nTazuna, too.",
+            "text": "Тренер, не хочешь взять себе<n>немного? ♪",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You'll be giving away a lot."
             ]
         },
         {
-            "text": "Well, yes. But hoarding them all to\nmyself would\npresent a risk of\novereating.",
+            "text": "Конечно. Я также дам немного Спе и<n>Эль.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Sharing them is my best method of\nself-control. ♪",
+            "text": "И, поскольку она так много для<n>меня делает,\nвозможно, Тазуне тоже.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Brilliant, as always."
             ]
         },
         {
-            "text": "Competition will be fierce for the\nforeseeable\nfuture, so maintaining a\nperfect condition is key.",
+            "text": "Ну да. Но если я приберегу всё для<n>себя,\nвозникнет риск переедания.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh, but don't worry. I won't neglect to\nkeep a\nportion for myself, either! ♪",
-            "name": "Грасс Вандер"
+            "text": "Поделиться — мой лучший способ<n>самоконтроля. ♪",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Гениально, как всегда.",
+                "Гениально, как всегда."
+            ]
         },
         {
-            "text": "Would you lookie here! You've won the\n\nthird-prize! Here's your carrot!",
+            "text": "В обозримом будущем конкуренция<n> будет жёсткой,\nпоэтому поддержание<n> идеальной формы — это ключ\nк успеху.",
             "name": "Raffle Clerk"
         },
         {
@@ -231,73 +259,86 @@
             "name": "Монолог"
         },
         {
-            "text": "Hmm... I set my hopes too high, it seems.",
+            "text": "Впечатлённый её самодисциплиной,\nя<n>возвращаюсь в академию вместе с Грасс<n>Вандер.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Then again, this might be just what I\nneeded.",
+            "text": "Вы только посмотрите на это! Вы<n>выиграли\nтретий приз! Вот ваша морковка!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I forgot to purchase carrots for tonight's\nsalad at\nthe supermarket earlier today,\nso the timing\ncouldn't be better.",
-            "name": "Грасс Вандер"
+            "text": "Вы получили:<n><itemname>",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "True, true. You might've been wishing\nfor a carrot\nthe whole time, and you just\ndidn't know it!",
+            "text": "Хмм... Кажется, я возлагала<n>слишком большие\nнадежды.",
             "name": "Raffle Clerk"
         },
         {
-            "text": "So, you mean... fate may have had a\nhand in this,\ntoo?",
+            "text": "С другой стороны, это может быть<n>как раз то,\nчто мне было нужно.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "In that case, this could very well be <i>my</i>\n\ngrand-prize.",
+            "text": "Ранее сегодня я забыла купить<n> морковь для\nвечернего салата в<n> супермаркете, так что время\nне могло<n> быть более удачным.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "That worked out nicely, Grass."
             ]
         },
         {
-            "text": "It really did. ♪ Tonight's salad is going\nto taste\nthat much better.",
+            "text": "Верно, верно. Возможно, вы всё это<n>время\nжелали морковку и просто не знали<n>об этом!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ohhh, tough luck! Looks like you pulled\na blank\none! Take this pack of tissues as\na consolation\nprize.",
+            "text": "Так вы хотите сказать... судьба<n>могла\nприложить к этому руку?",
             "name": "Raffle Clerk"
         },
         {
             "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "choice_data_list": [
+                "Всё очень удачно сложилось, Грасс.",
+                "Всё очень удачно сложилось, Грасс."
+            ]
         },
         {
-            "text": "Well, this is disappointing. I had hoped\nfor an\nactual prize of some sort.",
+            "text": "И правда. ♪ Сегодняшний салат<n>будет ещё\nвкуснее.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Winning raffles must be quite the rare\noccurrence.",
+            "text": "Походка Грасс Вандер становится<n>более\nпружинистой, когда мы<n>возвращаемся в академию.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Have you not played much before?"
             ]
         },
         {
-            "text": "I haven't. I never had the opportunity\nbefore\ncoming to Japan, you see.",
+            "text": "Ох-х-х, не повезло! Похоже, вы<n>вытянули\nпустой билет! Возьмите эту<n>пачку салфеток в\nкачестве утешительного<n>приза.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Before I tried, I thought it would be\nenough fun\njust to spin the tumbler,\nbut...",
+            "text": "Вы получили:<n><itemname>",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Что ж, это разочаровывает. Я<n>надеялась на\nкакой-нибудь настоящий<n>приз.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Losing stings a lot more than I\nexpected...",
-            "name": "Грасс Вандер"
+            "text": "Победа в лотерее, должно быть,<n>довольно\nредкое явление.",
+            "name": "Raffle Clerk",
+            "choice_data_list": [
+                "Ты раньше не так часто играла?"
+            ]
         },
         {
-            "text": "Hey, don't get so down on yourself.\nBetter luck\nnext time.",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "If you say so...",
+            "text": "Не играла. Видишь ли, до приезда в<n>Японию у\nменя никогда не было такой<n>возможности.",
             "name": "Грасс Вандер"
         },
         {
@@ -305,7 +346,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I take the hot spring ticket from her with\nan\naffirmative nod.",
+            "text": "Проигрыш жалит гораздо сильнее,<n>чем я\nожидала...",
             "name": "Монолог"
         },
         {

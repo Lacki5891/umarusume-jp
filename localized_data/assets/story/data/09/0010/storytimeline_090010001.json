@@ -3,103 +3,107 @@
     "text_block_list": [
         {
             "name": "Эйсин Флэш",
-            "text": "(The sweetness of the chocolate and the softness of the sponge \nlook correct. I may have needed 9 minutes, but I think I've \nadapted well and regained my footing.)"
+            "text": "(Шоколад сладкий, бисквит нежный —<n>именно так,\nкак нужно. Взбивался<n>девять минут, как того\nтребуют эти<n>ингредиенты. Кажется, ко мне\nвернулось<n>чутьё.)"
         },
         {
             "name": "Эйсин Флэш",
-            "text": "Sachertorte — finished. Adjustments complete. \nI should have no problem competing."
-        },
-        {},
-        {
-            "text": "—a few hours ago."
+            "text": "Торт «Захер» готов, вместе со всеми<n>финальными\nштрихами. Приготовлен<n>достойно."
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "We're looking for lots, lots, lots of contestants for the \n\"Yuushun Chocolate Contest\" again this year!"
+            "name": "Монолог",
+            "text": "Несколькими часами ранее..."
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "This is one of the events that will be held at the \n\"Chocolate Festival\" sponsored by Yuushun Confectionery, \nknown for their slogan \"The Apex of Sweets\"!"
+            "text": "Несколькими часами ранее...",
+            "name": "Монолог"
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "A chocolate expo, a huge sweets buffet, and a sweets performance \nby pastry chefs from around the world await!"
+            "name": "Директор Акикава",
+            "text": "Начался приём заявок на престижный<n>весенний\nконкурс шоколатье «Выбор<n>производителя»!"
         },
         {
-            "name": "Chairwoman Akikawa",
-            "text": "It's a confectionary contest that attracts students \nfrom schools all over Japan! First come, first served! As a \nrepresentative of the academy, I hope you'll consider it!"
+            "name": "Директор Акикава",
+            "text": "Это событие является частью Фестиваля<n>шоколада,\nспонсируемого Spring<n>Confectioners, которые\nстремятся<n>достичь «вершины кондитерского<n>искусства»!"
         },
         {
-            "name": "Hayakawa Tazuna",
-            "text": "—Yes, that takes care of your registration! \nThe teams consist of pairs, so you'll have to wait until \nanother person joins before you can actually enter."
+            "name": "Директор Акикава",
+            "text": "Кондитеры со всего мира собираются,<n>чтобы принять\nучастие в этой популярной<n>шоколадной выставке!\nОжидайте<n>гигантский десертный шведский стол\nи<n>живые выступления кондитеров!"
         },
         {
-            "name": "Hayakawa Tazuna",
-            "text": "… By the way, Flash, I heard you're going to take \nover your parents' cake shop after graduating. \nAre you looking to test your skills?"
+            "name": "Директор Акикава",
+            "text": "Среди претендентов из учебных заведений<n>со всей страны,\nэтот конкурс призван найти<n>лучших студентов-кондитеров!\nЗаявки<n>принимаются в порядке живой очереди!<n>Как\nпредставитель нашей академии, я<n>настоятельно\nпризываю вас подумать об<n>участии!"
         },
         {
-            "name": "Эйсин Флэш",
-            "text": "Uh, rather, I… decided to participate because Yuushun \nConfectionery is actually my family's business partner, and I \nwas hoping to repay their kindness."
+            "name": "Тазуна Хаякава",
+            "text": "Хорошо, заявка на участие получена.<n>Конкурсанты\nдолжны выступать в парах,<n>поэтому, как только у\nвас появится партнёр,<n>мы сможем завершить\nоформление."
         },
         {
-            "name": "Эйсин Флэш",
-            "text": "That's why I can't participate half-heartedly. I'm determined to \nmake the contest exciting and turn it into a bridge to the next…"
-        },
-        {
-            "name": "Hayakawa Tazuna",
-            "text": "Oh, I see. Hehe, I love seeing your enthusiasm."
+            "name": "Тазуна Хаякава",
+            "text": "Кстати, я слышала, что вы собираетесь<n>возглавить\nсемейную пекарню после<n>выпуска. Это и побудило\nвас подать<n>заявку?"
         },
         {
             "name": "Эйсин Флэш",
-            "text": "Thank you very much. Now, if you could contact \nme when the other person joins…"
+            "text": "Ну, не совсем... Spring Confectioners —<n>наши\nклиенты, поэтому я хотела<n>поучаствовать, чтобы\nвыразить свою<n>благодарность."
+        },
+        {
+            "name": "Эйсин Флэш",
+            "text": "Поэтому я отношусь к своему участию со всей<n>серьёзностью.\nЯ намерена привлечь внимание<n>к конкурсу этого года так,\n<n>чтобы это запомнилось на долгие годы.<n>Вот насколько\nя решительна."
+        },
+        {
+            "name": "Тазуна Хаякава",
+            "text": "Понятно! Хе-хе, звучит как отличная<n>мотивация."
+        },
+        {
+            "name": "Эйсин Флэш",
+            "text": "Спасибо. Что ж, пожалуйста, дайте мне<n>знать,\nесли появится ещё одна участница..."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Excuse me. Is this where I can register \nfor the Yuushun Chocolate Contest?"
+            "text": "Прошу прощения. Здесь я могу подать<n>заявку\nна участие в Весеннем конкурсе<n>шоколатье?"
         },
         {
             "name": "Эйсин Флэш",
-            "text": "We will now begin the first Yuushun Chocolate Contest Strategy \nMeeting. Please refer to the documents for the agenda."
+            "text": "Итак, я хотела бы начать наше первое<n>стратегическое\nсобрание по поводу<n>Весеннего конкурса шоколатье.\nНачнём."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "—First, let's check the rules. For the Yuushun Chocolate Contest, \neach team will prepare a recipe based on the theme in advance."
+            "text": "Сначала пройдёмся по правилам. В этом<n>конкурсе\nкаждая команда заранее готовит<n>тематический рецепт."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "Then, on the day of the event, the work will be done at the \nvenue. The time limit is 5 hours. There will be 2 contestants. \nYou can bring up to 3 people to help with preparations."
+            "text": "Затем, в день конкурса, каждая команда<n>выпекает\nдесерт по своему рецепту.<n>Лимит времени — пять часов.\nУчастие<n>осуществляется парами. Во время подготовки\n<n>каждой команде разрешено привлечь<n>до трёх помощников."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Next, I will expand on the procedure for ordering the uniforms. \nUniforms will be provided to the two contestants by the school."
+            "text": "Далее я объясню процедуру заказа<n>униформы.\nАкадемия предоставит униформу<n>для обеих участниц."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Each participant should select a base design from the catalog, \nfill in the size, and submit the form to Tazuna within 7 days."
+            "text": "Участницы должны выбрать дизайн из<n>каталога,\nввести размер и передать<n>данные Тазуне в течение\nсеми дней."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "Thank you very much. I appreciate the provision of uniforms. I \ncan move more efficiently when I'm wearing optimized clothing."
+            "text": "Спасибо. Униформа будет полезным<n>дополнением.\nОна невероятно подходит<n>для эффективных движений\nво время<n>приготовления."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "Next, I would like to reaffirm the theme and the future flow. \nThis year's theme is \"Schoolhouse-inspired Chocolate Sweets\"."
+            "text": "Далее обсудим тему и то, как мы будем<n>действовать.\nВ этом году цель — создать<n>шоколадный десерт\nна школьную тематику."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "This is an abstract topic, and there are many ways to express it. \nIn other words, the more ideas you have, the more options you \nhave and the better off you are."
+            "text": "Это абстрактная идея, а значит,<n>существует\nмножество способов её<n>интерпретации. Другими\nсловами,<n>чем больше идей мы сгенерируем,\n<n>тем выше наши шансы на успех."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "We'll start by gathering helpers and drawing as many designs as \npossible. I think the most efficient method would be to pile up \nprototypes. What do you think?"
+            "text": "Я полагаю, что эффективнее всего будет<n>начать\nс поиска помощников, сбора идей<n>и их проверки\nв процессе работы над<n>дизайном. Что скажешь?"
         },
         {
             "name": "Михоно Бурбон",
-            "text": "\"Calculating\" — Proposal judged most efficient. No objections."
+            "text": "Выполняю расчёт... Предложенный метод<n>является\nнаиболее эффективным.<n>Возражений нет."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "Right then, after a 3-minute break, check your training schedule \nand calculate your free time. Let's create a concrete schedule."
+            "text": "Очень хорошо. После трёхминутного<n>перерыва\nпроверим наши расписания<n>тренировок на наличие\nокон и<n>запланируем будущие встречи."
         },
         {
             "name": "Михоно Бурбон",
@@ -107,39 +111,39 @@
         },
         {
             "name": "Эйсин Флэш",
-            "text": "… Going off topic a bit, but Bourbon, \nare you interested in baking?"
+            "text": "Это не относится к собранию, но...<n>\nкондитерство — это твоё хобби?"
         },
         {
             "name": "Михоно Бурбон",
-            "text": "It's a little different from \"Interested\"."
+            "text": "Это немного отличается от хобби."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Prototype 5, sponge elasticity is 13% below \nideal. Status \"Failure\" confirmed. …Conclude that \nmore advanced skills are needed."
+            "text": "После пяти попыток мой бисквит всё ещё<n>на 13%\nменее упругий, чем ожидалось.<n>Статус — провал.\nНеобходимо улучшение<n>навыков."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "\"Valentine only comes once a year, don't forget those \nfriend-chocolates!\" \"Express the gratitude you can't normally \nwith splendid chocolates!\""
+            "text": "«Сделайте шоколад для друзей на День<n>святого\nВалентина!», «Выразите свою<n>благодарность\nс помощью невероятного<n>шоколада!»"
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Ms. Rice, Ms. Bakushin O, and Ms. Flower…… \nMany people I \"wish\" to hand a gift."
+            "text": "Райс, Бакусин О, Флауэр... Есть<n>несколько\nлюдей, которым я хотела бы<n>его подарить."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "…\"Searching\" for efficient training \nmethods immediately— …\"Yuushun Chocolate Contest\"."
+            "text": "Поиск быстрого и эффективного метода<n>обучения...\nВесенний конкурс шоколатье."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "In other words, I joined because I \"wanted to improve my skills\". \nTarget level is… enough to win the contest."
+            "text": "В итоге я записалась, чтобы повысить<n>свои\nнавыки. Желаемый результат:<n>уровень, достаточно\nвысокий для победы<n>в соревновании."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Therefore, the target is the grand prize of \nthe Yuushun Chocolate Contest."
+            "text": "Следовательно, моя цель — получить<n>высшую награду\nза мастерство на<n>Весеннем конкурсе шоколатье."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "I see… I'm relieved."
+            "text": "Ясно... Какое облегчение."
         },
         {
             "name": "Михоно Бурбон",
@@ -147,11 +151,11 @@
         },
         {
             "name": "Эйсин Флэш",
-            "text": "The reason for my participation is to repay Yuushun \nConfectionery. My goal is to win the Grand Prize, \nand nothing else is on my mind."
+            "text": "Причина, по которой я подала заявку, —<n>вернуть\nдолг Spring Confectioners.<n>Я нацелена на первый\nприз, и меньшее меня<n>не устроит."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "…A shared goal is essential in team games. I'd like to \nthank you again. —Let's aim for \"The Apex of Sweets\" together."
+            "text": "В командных соревнованиях успех<n>зависит\nот наличия общей цели. Так что<n>я с нетерпением\nжду работы с тобой.<n>Давай вместе достигнем\n«вершины<n>кондитерского искусства»."
         },
         {
             "name": "Михоно Бурбон",
@@ -159,79 +163,79 @@
         },
         {
             "name": "Нишино Флауэр",
-            "text": "(Purple violas and pink pansies… I hope \nthe older girls will be happy with these flowers.)"
+            "text": "(Фиолетовые виолы и розовые анютины<n>глазки... хе-хе.\nНадеюсь, девочкам<n>понравится, как я их посадила вместе!)"
         },
         {
             "name": "Нишино Флауэр",
             "text": "—Kyaaa!!"
         },
         {
-            "name": "Flower's Classmate A",
-            "text": "Are you okay, Flower!?"
+            "name": "Одноклассница Флауэр А",
+            "text": "Ты в порядке, Флауэр?!"
         },
         {
             "name": "Нишино Флауэр",
-            "text": "No, it's fine! It's just that the planter was a little too big \nand I couldn't see my feet…"
+            "text": "Я-я в порядке! Горшок просто немного<n>великоват,\nпоэтому я не видела, куда иду."
         },
         {
-            "name": "Flower's Classmate B",
-            "text": "I see～. Then we'll take it! Can I carry it over there?"
-        },
-        {
-            "name": "Нишино Флауэр",
-            "text": "What? Oh, but…!"
-        },
-        {
-            "name": "Flower's Classmate A",
-            "text": "It's okay, it's okay. I don't want you to get hurt again! You're \nstill small and some things are just tougher, don't sweat it!"
+            "name": "Одноклассница Флауэр Б",
+            "text": "Ох... Давай мы понесём его за тебя!<n>Тебе нужно\nвон туда, верно?"
         },
         {
             "name": "Нишино Флауэр",
-            "text": "Sorry, I'm sorry… —Haa…"
+            "text": "О, нет, всё хорошо..."
+        },
+        {
+            "name": "Одноклассница Флауэр А",
+            "text": "Без проблем. Лучше мы сделаем это сами,<n>чем позволим\nтебе снова упасть! Ты всё же<n>маленькая, так что\nне переживай об<n>этом, ладно?"
         },
         {
             "name": "Нишино Флауэр",
-            "text": "(I'm trying to be reliable… but I've \nbeen taken care of again…)"
+            "text": "С-спасибо... <i>Вздох...</i>"
+        },
+        {
+            "name": "Нишино Флауэр",
+            "text": "(Я пыталась сделать это сама, но мне<n>снова кто-то\nпомог...)"
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Visual on Ms. Flower. Greetings. I know \nthis is sudden, but I have a favor to ask."
+            "text": "Флауэр — личность подтверждена.<n>Привет.\nУ меня есть просьба."
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Can you please help me with the \"Yuushun Chocolate Contest\"?"
+            "text": "Не согласилась бы ты помочь мне в<n>Весеннем\nконкурсе шоколатье?"
         },
         {
             "name": "Нишино Флауэр",
-            "text": "A helper, huh? And, uhm… you want me?"
+            "text": "Тебе нужна помощь? Эм... но ты<n>уверена,\n    что хочешь её именно от меня?"
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Of course. Please lend us your cooking skills."
+            "text": "Конечно. Пожалуйста, одолжи мне свои<n>кулинарные\nнавыки."
         },
         {
             "name": "Нишино Флауэр",
-            "text": "—So, I'm here to help! I'll do my best, thank you very much!"
+            "text": "Что ж, тогда с удовольствием помогу<n>тебе!\nЯ выложусь на полную. Рада<n>присоединиться\nк вашей команде!"
         },
         {
             "name": "Сакура Бакушин-О",
-            "text": "Hahahaha! Same here, I'd love to help as much \nas I can! I'll take care of everything!"
+            "text": "Ха-ха-ха! И меня запишите!<n>Просто предоставьте\nвсё мне!"
         },
         {
             "name": "Михоно Бурбон",
-            "text": "Both of them agreed to do so, as they had \nplenty of free time on their hands."
+            "text": "Обе согласились помочь и подтвердили<n>наличие свободного\nвремени."
         },
         {
             "name": "Эйсин Флэш",
-            "text": "That's reassuring. I look forward to working with \nboth of you… Actually, I have invited one more \nperson who can bring ideas that I don't have."
+            "text": "Приятно это слышать. Спасибо вам<n>обеим, что\nприсоединились к нам. Я<n>также пригласила ещё одну\nучастницу,<n>чтобы у нас было разнообразие идей."
         },
         {
             "name": "Тосэн Джордан",
-            "text": "Heya, I heard there's tons of free sweets if I help? Is that on?"
+            "text": "Ха-а-ай. Если я помогу, то смогу<n>заточить кучу\nсладостей, да?"
         },
         {
             "name": "Эйсин Флэш",
-            "text": "Well then, it won't be that long, but \nI look forward to working with you!"
+            "text": "Что ж, мы с нетерпением ждём работы со<n>всеми\nвами, пусть даже и ненадолго."
         }
     ]
 }

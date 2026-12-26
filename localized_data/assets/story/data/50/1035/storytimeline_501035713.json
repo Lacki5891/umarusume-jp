@@ -6,15 +6,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Aw, man... Looks like I went a teensy bit\n\noverboard...",
+            "text": "Эх... Кажется, я чуточку<n>перестаралась...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But it's no problem! This is barely even a\nscratch!\nAnd I had it treated properly!",
+            "text": "Но ничего страшного! Это же почти<n> царапина! И\nеё как следует обработали!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll focus <i>super</i> hard on healing, so it'll\nbe gone in\nno time! Let's get back to\npractice, Trainer!",
+            "text": "Я <i>очень-очень</i> постараюсь поправиться,<n> и всё\nбыстро пройдёт! Пойдём<n> тренироваться, тренер!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Actually, let's take the rest of the day off to be\nsure.",
@@ -22,7 +22,7 @@
             ]
         },
         {
-            "text": "I'll focus <i>super</i> hard on healing, so it'll\nbe gone in\nno time! Let's get back to\npractice, Trainer!",
+            "text": "Я <i>очень-очень</i> постараюсь поправиться,<n> и всё\nбыстро пройдёт! Пойдём<n> тренироваться, тренер!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Actually, let's take the rest of the day off to be\nsure.",
@@ -30,34 +30,34 @@
             ]
         },
         {
-            "text": "No, I swear, I'm totally fine! I get little\ninjuries all\nthe time from working out!",
+            "text": "Нет, честно, я совсем в порядке! На\nтренировках<n> у меня постоянно такие мелкие\nтравмы!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "I'm still worried though."
             ]
         },
         {
-            "text": "Wow! Y-you're really that worried about\nme?",
+            "text": "Ого! Т-ты так за меня<n>переживаешь?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That makes me s-so happyyy!",
+            "text": "Мне так п-приятно-о-о!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Thank you, Trainer! Okay, I'll do as you\nsay.",
+            "text": "Спасибо, тренер! Ладно, сделаю, как<n>скажешь.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll get some rest and totally heal up!\nThen I can\ngo full power at training\ntomorrow!",
+            "text": "Отдохну и полностью поправлюсь! Чтобы<n> завтра\nснова тренироваться на<n> полную!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Woo, that's what I'm talking about!\nYou're the\nbest!",
+            "text": "Уиннинг Тикет уступает и соглашается сначала<n>\nвосстановиться, а уже потом возвращаться<n> к\nтренировкам.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right! I'll dash at full speed back to\nthe\ntraining track right now!",
+            "text": "Ура, вот это по-нашему! Ты<n>лучше всех!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -72,27 +72,35 @@
             ]
         },
         {
-            "text": "Y-yeah, of course! I'm totally... totally...",
+            "text": "А-а-ай!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Ты в порядке?!",
+                "Ты в порядке?!"
+            ]
+        },
+        {
+            "text": "Д-да, конечно! Я совсем... совсем...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "...not fine at aaaall! This kinda... really...\nHURTS!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "All right! I'll dash at full speed back to\nthe\ntraining track right now!",
+            "text": "...не в поря-а-адке! Как-то... очень...<n>БОЛЬНО!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Don't overdo it!"
             ]
         },
         {
-            "text": "Gotcha! Thanks for worrying about me! If\nit hurts\nagain, I'll tell you right away!",
+            "text": "В итоге тренировку приходится сократить:<n> я\nслежу, чтобы Уиннинг Тикет как<n> следует\nотдохнула.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But my full power won't lose to any\ninjury!",
-            "name": "Уиннинг Тикит"
+            "text": "Ладно! Сейчас на полной скорости<n> помчусь\nобратно на дорожку!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Не перенапрягайся!",
+                "Не перенапрягайся!"
+            ]
         },
         {
             "text": "I'll show you в тренировке! Just watch\nme!",

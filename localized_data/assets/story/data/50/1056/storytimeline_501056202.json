@@ -2,41 +2,44 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The time has come, at long last! My\nspringtime\nhurdle leading to the\nClassics—my Dragon Gate!",
-            "name": "Матиканэфукукитару"
+            "text": "Время наконец-то пришло! Моё<n>весеннее\nпрепятствие, ведущее к<n>Классике — мои Врата\nДракона!",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Классике"
+            ]
         },
         {
-            "text": "...You look confused, Trainer. Do you\nknow the\nstory of the Dragon Gate?",
+            "text": "...Ты выглядишь сбитым с толку,<n>тренер. Ты\nзнаешь историю о Вратах<n>Дракона?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Could you tell me?"
             ]
         },
         {
-            "text": "Of course! Long, long ago, in ancient\nChina, it\nwas said that if a carp could\nleap to the top of\nthis great waterfall, it\nwould transform into a\ndragon.",
+            "text": "Конечно! Давным-давно, в древнем<n> Китае,\nговорили, что если карп сможет<n> запрыгнуть на\nвершину этого огромного<n> водопада, то\nпревратится в дракона.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Which means if I can clear this hurdle, I'll\nturn into\na dragon too!",
+            "text": "А это значит, что если я смогу<n>преодолеть это\nпрепятствие, то тоже<n>превращусь в дракона!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So just for today, the name's\nMatikarp-streamer!",
+            "text": "Так что только на сегодня, моё имя<n>— Матикарп-\nстример!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Carp streamer, high above the\nrooftops! ♪ A\ngiant carp swimming in a\ncool summer stream! ♪",
+            "text": "Карп-стример, высоко над крышами!<n>♪\nГигантский карп, плывущий в<n>прохладном летнем\nручье! ♪",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Isn't that a Children's Day song? It's only\nMarch..."
             ]
         },
         {
-            "text": "Oh, you're right. Still...",
+            "text": "Ох, а ты прав. И всё же...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Singing that tune got me pumped up!\nWatch me\nblast my way up that waterfall\nand to the finish\nline!",
+            "text": "Пение этой мелодии меня взбодрило!<n> Смотри, как\nя прорвусь вверх по<n> водопаду прямиком к\nфинишу!",
             "name": "Матиканэфукукитару"
         }
     ]

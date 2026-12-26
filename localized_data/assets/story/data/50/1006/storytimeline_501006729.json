@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "Ahhh... It's harder than it looks, isn't it?",
+            "text": "А-ах... Это оказалось сложнее, чем<n>выглядит\nсо стороны, правда?",
             "choice_data_list": [
                 "Sorry...",
                 "Sorry..."
@@ -11,19 +11,19 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Don't worry. I'm sure I wouldn't have done any \nbetter."
+            "text": "Не переживай. Уверена, у меня<n>получилось бы\nничуть не лучше."
         },
         {
             "name": "Oguri Cap",
-            "text": "I could tell by the look on your face that you were \ntrying your best."
+            "text": "Я же видела по твоему лицу, как<n>сильно ты\nстарался."
         },
         {
             "name": "Oguri Cap",
-            "text": "That's more than enough for me—plushie or no \nplushie."
+            "text": "Для меня этого более чем<n>достаточно — с\nигрушкой или без."
         },
         {
             "name": "Monologue",
-            "text": "Well, that was disappointing."
+            "text": "Что ж, вышло досадно."
         }
     ],
     "title": "Claw Machine: Failure..."

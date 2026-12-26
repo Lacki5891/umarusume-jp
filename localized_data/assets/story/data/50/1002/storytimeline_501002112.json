@@ -2,23 +2,23 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day at the dorm, there's a travel\nprogram on\nTV.",
+            "text": "Однажды в общежитии по телевизору<n>идёт\nпередача о путешествиях.",
             "name": "Монолог"
         },
         {
-            "text": "Wowie! That sure is pretty!",
+            "text": "Ух ты! Как же там красиво!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Hidden hot springs, huh? Sure sounds\nlike a trip\nworth making.",
+            "text": "Тайные горячие источники, да?<n>Звучит как\nпоездка, ради которой стоит<n>выбраться.",
             "name": "Сэйун Скай"
         },
         {
-            "text": "(Hehe. Spe's in such a good mood\ntoday.)",
+            "text": "(Хе-хе. У Спе сегодня такое<n>прекрасное\nнастроение.)",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "(Hm... Speaking of hot springs...)",
+            "text": "(Хм... Кстати о горячих<n>источниках...)",
             "name": "Сайленс Судзука"
         },
         {
@@ -26,50 +26,50 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Do you remember how I won that hot\nspring\nvacation coupon in the raffle at\nthe shopping\ndistrict?",
+            "text": "Ты помнишь, как я выиграла купон<n> на поездку на\nгорячие источники в<n> лотерее в торговом\nквартале?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Come to think of it, I do remember...",
+            "text": "Если подумать, я отлично это<n>помню...",
             "name": "Монолог"
         },
         {
-            "text": "Who should I invite? Vacations are such\nspecial\noccasions, after all...",
+            "text": "Кого же мне позвать? Отпуск — это<n>ведь такое\nособенное событие...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Do you think you could hold on to this\ncoupon\nfor me, please?",
+            "text": "Не мог бы ты подержать этот купон<n>у себя,\nпожалуйста?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Thinking back on it, I've been keeping\nthat\ncoupon safe since then.",
+            "text": "Вспоминая об этом, я понимаю, что<n>бережно\nхранил тот самый купон всё это<n>время.",
             "name": "Монолог"
         },
         {
-            "text": "I couldn't decide what I wanted to do\nwith it back\nthen, but...",
+            "text": "Тогда я не могла решить, что хочу<n>с ним\nсделать, но...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I think I know now. Would you like to go\nwith me?",
+            "text": "Кажется, теперь я знаю. Не хочешь<n>поехать со\nмной?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You're inviting me?"
             ]
         },
         {
-            "text": "Yes. I'd love for you to come.",
+            "text": "Да. Я буду очень рада, если ты<n>поедешь.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Soaking in the hot spring...",
+            "text": "Купание в горячих источниках...",
             "name": "Монолог"
         },
         {
-            "text": "That was wonderful. It was so quiet, and\nthe water\nwas nice and hot.",
+            "text": "Это было чудесно. Вокруг так тихо,<n>а вода\nтакая приятная и горячая.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The hot spring was as soothing as she\nsays. I\nnearly lost track of time while\nrelaxing in there.",
+            "text": "Горячий источник оказался<n> настолько\nрасслабляющим, как она и<n> говорила. Я почти\nпотерял счёт времени,<n> отдыхая там.",
             "name": "Монолог",
             "choice_data_list": [
                 "I might've soaked a little too long. I feel a little\nlightheaded."
@@ -80,18 +80,18 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe... I know what we can do to help\ncool you\ndown.",
+            "text": "Хе-хе... Я знаю, как помочь тебе<n>освежиться.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You do?"
             ]
         },
         {
-            "text": "Yes, I was just thinking about how I'd\nlike to go\nfor a walk outside.",
+            "text": "Да, я как раз думала о том, что<n>хотела бы\nпрогуляться на свежем воздухе.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Would you like to join me?",
+            "text": "Пойдём со мной?",
             "name": "Сайленс Судзука"
         },
         {
@@ -99,99 +99,99 @@
             "name": "Монолог"
         },
         {
-            "text": "Doesn't the breeze feel so good?",
+            "text": "Правда ведь, ветерок такой<n>приятный?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She looks so happy, I can't help but\nwonder if the\nreason she wanted to go\non this vacation was to\nenjoy the lush\nnature around the inn.",
+            "text": "Она выглядит такой счастливой, что<n> я невольно\nзадаюсь вопросом: не хотела<n> ли она отправиться\nв эту поездку ради<n> живописной природы вокруг\nгостиницы?",
             "name": "Монолог",
             "choice_data_list": [
                 "It's so open around here."
             ]
         },
         {
-            "text": "Right? It seems like this road might go\non forever.",
+            "text": "Правда? Кажется, будто эта дорога<n>может\nдлиться бесконечно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I bet if I started running, I'd be able to\nsee all\nsorts of new scenery...",
+            "text": "Держу пари, если бы я побежала, то<n>смогла бы\nувидеть самые разные новые<n>пейзажи...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You're not about to sprint off on me, are you?"
             ]
         },
         {
-            "text": "Oh... No. I was just imagining it.",
+            "text": "О... Нет. Я просто представила.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I do feel like going for a run...",
+            "text": "Мне правда хочется побегать...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But right now, this is exactly where I\nwant to be.",
+            "text": "Но прямо сейчас я нахожусь именно<n>там, где\nхочу быть.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I want to stay by your side, walking\ntogether at\nthe same pace.",
+            "text": "Я хочу оставаться рядом с тобой,<n>шагая вместе\nв одном темпе.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm taken aback for a moment by her\nunexpected\nannouncement.",
+            "text": "Я на мгновение теряю дар речи от<n>её\nнеожиданного признания.",
             "name": "Монолог"
         },
         {
-            "text": "Do you remember when we first met?\nThe scenery\nback then was just like this.",
+            "text": "Ты помнишь, когда мы впервые<n>встретились?\nПейзаж вокруг был в<n>точности таким же.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Since then, I've run so much, and seen so\nmany\ndifferent sights.",
+            "text": "С тех пор я столько пробежала и<n>увидела\nстолько разных видов.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Sometimes I ran so quickly I couldn't\neven see\nwhat was around me.",
+            "text": "Иногда я мчалась так быстро, что<n>даже не\nуспевала разглядеть то, что<n>вокруг меня.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "...Yeah."
             ]
         },
         {
-            "text": "The road we've traveled to make it this\nfar is just\nlike this one we're walking\nalong right\nnow—bumpy, rough, and\nanything but easy to\ntraverse.",
+            "text": "Дорога, которую мы прошли, чтобы<n> добраться\nсюда, в точности как та, по<n> которой мы идём\nсейчас — неровная,<n> ухабистая и отнюдь не\nпростая.",
             "name": "Монолог"
         },
         {
-            "text": "And for three years, we've done nothing\nbut run\ndown it in earnest.",
+            "text": "И на протяжении трёх лет мы только<n>и делали,\nчто со всей искренностью<n>бежали по ней вперёд.",
             "name": "Монолог"
         },
         {
-            "text": "Maybe that's why I feel this way.",
+            "text": "Может быть, именно поэтому я так<n>себя\nчувствую.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Like it's all right to take things slow\nevery once in\na while, and simply move\nforward one step at a\ntime...",
+            "text": "Словно совершенно нормально иногда<n>сбавить\nшаг и просто двигаться вперёд<n>по одному шагу за\nраз...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "All while taking in new scenery with you.",
+            "text": "И при этом открывать для себя<n>новые горизонты\nвместе с тобой.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Her eyes sparkle like shooting stars in\nthe night\nsky.",
+            "text": "Её глаза искрятся словно падающие<n>звёзды на\nночном небе.",
             "name": "Монолог",
             "choice_data_list": [
                 "You're right."
             ]
         },
         {
-            "text": "I hope I get to see more new scenery in\nthe future.",
+            "text": "Надеюсь, в будущем я смогу увидеть<n>ещё больше\nновых пейзажей.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And I hope you'll still be by my side\nwhen I do.",
+            "text": "И надеюсь, что ты по-прежнему<n>будешь рядом со\nмной, когда это<n>произойдёт.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "We spend the rest of the walk down that\nendless,\nbumpy country road exchanging\nonly a few words\nfrom time to time.",
+            "text": "Остаток прогулки по этой<n>бесконечной\nдеревенской дороге мы<n>проводим, лишь изредка\nперекидываясь<n>парой слов.",
             "name": "Монолог"
         },
         {

@@ -2,29 +2,33 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "We seem to be gaining quite positive\nresults\nlately.",
+            "text": "В последнее время мы добиваемся<n>весьма\nхороших результатов.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "You're getting used to the races too."
             ]
         },
         {
-            "text": "Yes. I owe that to the experience I\nacquire each\ntime I hit the course.",
+            "text": "Да. Всё благодаря опыту, который я<n>приобретаю\nкаждый раз, выходя на трек.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "And next year, I will be able to attempt\nthe\nClassics, so...",
+            "text": "А в следующем году я смогу<n>попробовать свои\nсилы в классической<n>серии, так что...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "As a stayer, I absolutely want to win the\nKikuka\nSho and its prelude, the Kobe\nShimbun Hai.",
+            "text": "Как стайер, я непременно хочу<n>выиграть Kikuka\nSho и предшествующий<n>ему Kobe Shimbun Hai.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "We'll need to keep focused then!"
+            ],
+            "color_text_info_list": [
+                "Kikuka Sho",
+                "Kobe Shimbun Hai"
             ]
         },
         {
-            "text": "Yes. I won't be lax in my training. I shall\nmaintain\na proper condition to achieve\nsuccess in the\nClassics!",
+            "text": "Да. Я не стану давать себе<n>поблажек в\nтренировках. Я поддержу<n>должную форму, чтобы\nдобиться успеха в<n>классических забегах!",
             "name": "Мэдзиро МакКуин"
         }
     ]

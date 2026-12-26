@@ -2,18 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's almost time for curfew, but the lights\nin the\ngym are still on, so I go to\ninvestigate what's\ngoing on.",
+            "text": "Скоро отбой, но свет в тренажерном зале все<n>еще\nгорит, поэтому я иду узнать, в чем<n>дело.",
             "name": "Монолог"
         },
         {
-            "text": "All right. Done with the barbell. Next up\nis fifty\nleg presses.",
+            "text": "Хорошо. Со штангой закончили. Дальше —<n>50\nжимов ногами.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Hey, curfew's coming up pretty soon."
             ]
         },
         {
-            "text": "So? I'm in the zone here, so don't bother\nme.",
+            "text": "И что? Я сейчас в ударе, так что не мешай<n>мне.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Okay, just don't be late...",
@@ -21,7 +21,7 @@
             ]
         },
         {
-            "text": "So? I'm in the zone here, so don't bother\nme.",
+            "text": "И что? Я сейчас в ударе, так что не мешай<n>мне.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Okay, just don't be late...",
@@ -29,43 +29,43 @@
             ]
         },
         {
-            "text": "Shut up. Like I need telling.",
+            "text": "Заткнись. Как будто мне нужно об этом<n>\nнапоминать.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Heeeey! Taishiiiin!",
+            "text": "Эээээй! Тайшиииин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ugh. Another member to add to the\nrabble. Just\nwhat I need.",
+            "text": "Уф. Ещё одна шумная особа на мою<n> голову.\nТолько её не хватало.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "We didn't get to play the funny-face\nversion of\nrock, paper, scissors at lunch,\nso let's hurry back\nand play it now!",
+            "text": "За обедом мы так и не сыграли в<n> «камень,\nножницы, бумага» с рожицами!<n> Давай скорее\nвернёмся и сыграем!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Will you stop with that?! I'm not gonna\nplay it, no\nmatter how much you run\nafter me and pester me\nabout it!",
+            "text": "Да хватит уже! Я не стану играть,<n> сколько бы\nты за мной ни<n> бегала и ни приставала!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ooh! If you want me to run after you,\nthat must\nmean you wanna play tag\ninstead! Okay, get\nready, 'cause I'm\ngonna catch ya!",
+            "text": "Ого! Если ты хочешь, чтобы я за тобой<n>бегала,\nзначит, ты хочешь поиграть в<n>салки! Ладно,\nготовься, потому что я тебя<n>поймаю!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What?! That's not what I even—",
+            "text": "Что?! Я вообще не об этом—",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ready, set, GOOOO!",
+            "text": "На старт, внимание, МАРШ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oh, come on!",
+            "text": "Да вы издеваетесь!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Who do you think I am? I know how to\nwatch my\nlimits just fine!",
+            "text": "Нарита Тайшин бросается прочь с пугающей<n>\nскоростью, оставляя Уиннинг Тикет глотать<n>пыль.",
             "name": "Нарита Таисин"
         },
         {
@@ -73,41 +73,48 @@
             "name": "Монолог"
         },
         {
-            "text": "Hey! Who told you you could look at my\n\nnotebook?",
+            "text": "Вдруг замечаю под снаряжением<n> Нариты Тайшин\nоткрытый<n> блокнот. В нём тщательно расписаны<n>\nупражнения.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "This is incredible!"
             ]
         },
         {
-            "text": "Hmph. It's just what I have to do to make\nsure I\nwin.",
+            "text": "Эй! Кто тебе разрешил смотреть в мой<n>блокнот?",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Это невероятно!",
+                "Это невероятно!"
+            ]
+        },
+        {
+            "text": "Хмф. Это просто то, что я должна делать,<n>чтобы\nгарантированно победить.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I have to work hard to make up for all\nthe talents\nand attributes I wasn't\nblessed with.",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "Waaaah! That's so moviiing!",
+            "text": "Мне приходится много трудиться,<n> чтобы\nвосполнить то, чего природа<n> мне не дала.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Whoa!"
             ]
         },
         {
-            "text": "Ugh, not you again, Ticket! Why are you\nalways\nbursting into tears?! It's so\nannoying!",
-            "name": "Нарита Таисин"
+            "text": "Уааааа! Это так трогааааательно!",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Ого!"
+            ]
         },
         {
-            "text": "I came—<i>hic!</i>—to get you, but after\nhearing your\nstory... Waaah! You're so\namazing, Taishiiiin!",
+            "text": "Угх, опять ты, Тикет! Почему ты постоянно\n<n>плачешь?! Это так бесит!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You're so cool, but I'm worried you're\npushing\nyourself too hard! Don't overdo\niiiit!",
+            "text": "Я пришла — <i>ик!</i> — за тобой, но после твоей\n<n>истории... Уаааа! Ты такая классная,<n>Тайшиииин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah, yeah, okay. I got it. There's no\nway I can\nfocus like this.",
+            "text": "Ты такая крутая, но я боюсь, что ты<n>слишком\nсильно себя загоняешь! Не<n>перенапрягайсяяяя!",
             "name": "Нарита Таисин"
         },
         {
@@ -115,7 +122,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Look, I'll go back now, so stop crying!",
+            "text": "Ладно, я уже иду. Только перестань реветь!",
             "name": "Нарита Таисин"
         }
     ]

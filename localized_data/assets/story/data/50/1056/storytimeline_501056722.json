@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "We're in the middle of planning out a\ntraining\nregimen, when...",
+            "text": "Мы как раз планируем режим<n>тренировок, как\nвдруг...",
             "name": "Монолог"
         },
         {
-            "text": "Ouch, my head... It feels like it's about\nto stretch\napart like New Year's mochi...",
+            "text": "Ой, моя голова... Такое ощущение,<n> будто она\nсейчас разорвётся на части,<n> как новогодний\nмоти...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Are you okay?"
             ]
         },
         {
-            "text": "Urk... I guess this means my protective\ncharms\naren't working anymore.",
+            "text": "Урк... Полагаю, это значит, что<n>мои защитные\nамулеты больше не работают.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I have a charm dedicated to soothing\nheadache\npain, and one that helps\nmedicine work a hundred\ntimes better...",
+            "text": "У меня ведь есть амулет для<n>облегчения\nголовной боли и тот, что<n>помогает лекарствам\nдействовать в сто<n>раз лучше...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh, that's why! I'm not wearing my\n\nheadache-removal cha—",
+            "text": "А, вот почему! На мне же нет моего<n>амулета от\nголовной бо—",
             "name": "Матиканэфукукитару"
         },
         {

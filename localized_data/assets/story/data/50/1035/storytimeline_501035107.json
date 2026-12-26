@@ -6,71 +6,71 @@
             "name": "Монолог"
         },
         {
-            "text": "I got towels, I got sports drinks... Warm\n\ncompresses, cold spray—all good!",
+            "text": "Полотенца есть, спортивные напитки есть...\nСогревающие<n> компрессы, охлаждающий спрей —\nвсё на месте!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I think I got all the stuff I need for\ntraining. I'm\ngonna keep running all I can\nthis month!",
+            "text": "Кажется, всё для тренировок купили.<n> В этом\nмесяце тоже буду бегать изо<n> всех сил!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Thank you for coming along."
             ]
         },
         {
-            "text": "No need to thank me! I'm the one using\nthis stuff,\nafter all.",
+            "text": "Да не за что! Мне же самой всем<n> этим\nпользоваться.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Besides, I was just thinking I gotta go\nshopping.",
+            "text": "К тому же я как раз собиралась за<n>покупками.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Oh, you need something?"
             ]
         },
         {
-            "text": "Heh-heh... Ingredients for homemade\nchocolates!",
+            "text": "Хе-хе... Ингредиенты для домашнего<n>шоколада!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It's almost Valentine's Day, right? I\npromised my\nfriends we'd give each\nother chocolates!",
+            "text": "Скоро ведь День святого Валентина?<n> Мы с\nподругами договорились обменяться<n> шоколадом!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "And of course I'm giving you some too!\nYou're\ngonna love it!",
+            "text": "И тебе, конечно, тоже подарю!<n>Тебе понравится!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "On Valentine's Day...",
+            "text": "В День святого Валентина...",
             "name": "Монолог"
         },
         {
-            "text": "It seems like most students are having a\ngreat\ntime today, but...",
+            "text": "Похоже, большинство учениц сегодня прекрасно<n>\nпроводят время. Но...",
             "name": "Монолог"
         },
         {
-            "text": "Hmmm... This is so weird...",
+            "text": "Хм-м... Вот странно...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Hey, is something up?"
             ]
         },
         {
-            "text": "Remember I told you how me and my\nfriends\npromised to give each other\nchocolates?",
+            "text": "Помнишь, я говорила, что мы с<n> подругами\nдоговорились подарить друг другу<n> шоколад?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But it's so weird. On my way to practice\njust now,\nthey gave me some outta\nnowhere...",
+            "text": "Так вот, чудно́ как-то. Иду сейчас на<n>\nтренировку, а они вдруг мне его<n> вручают...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Why now? Why today? Is Valentine's\nEve a thing?",
+            "text": "Почему сейчас? Почему сегодня? Бывает канун\nДня<n> святого Валентина?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "So you didn't give your friends anything?"
             ]
         },
         {
-            "text": "Well, no. I mean, Valentine's Day is\ntomorrow,\nright?",
+            "text": "Ну нет. День святого Валентина<n>же завтра?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Valentine's is today."
@@ -81,15 +81,15 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "NO WAAAY! I got the day wrong!",
+            "text": "НЕ МОЖЕТ БЫТЬ! Я перепутала день!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's why everyone gave me those\nweird looks\nwhen I didn't give them\nanything in return!",
+            "text": "Вот почему они так странно<n> смотрели, когда я\nничего не<n> дала в ответ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Couldn't they have at least <i>reminded</i> me\nthat\nValentine's Day is today? Waaaah!",
+            "text": "Ну могли же хоть <i>напомнить,</i> что<n> День святого\nВалентина сегодня! Уа-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -97,57 +97,65 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "No matter how long I wait, Winning\nTicket isn't\nshowing up for training.",
+            "text": "Так Уиннинг Тикет празднует День<n> святого\nВалентина с опозданием на<n> день.",
             "name": "Монолог"
         },
         {
-            "text": "When I ask her classmates, they say she\nhurried\nback to the dorm, so I go to take\na look.",
+            "text": "Сколько ни жду, Уиннинг Тикет<n> всё не приходит\nна тренировку.",
             "name": "Монолог"
         },
         {
-            "text": "I'm so sorry, Trainer! I forgot to tell you\nI'd be\nlate!",
+            "text": "Одноклассницы говорят, что она поспешила в<n>\nобщежитие. Я отправляюсь туда посмотреть, что<n>\nслучилось.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Did something happen?"
             ]
         },
         {
-            "text": "Actually, this morning, I got some\nchocolates\nfrom my fans.",
+            "text": "Прости, тренер! Я забыла предупредить,<n> что\nопоздаю!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Что-то случилось?",
+                "Что-то случилось?"
+            ]
+        },
+        {
+            "text": "Вообще-то утром болельщики<n> прислали мне\nшоколад.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So that's when I remembered Valentine's\nDay is\ntoday!",
+            "text": "И тут я вспомнила: День святого Валентина<n>\nсегодня!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "If it weren't for those fans, I probably\nwould've\nmade it all the way to practice\nwithout even\nnoticing!",
+            "text": "Если бы не они, я бы, наверное,<n> так и дошла до\nтренировки, даже<n> ничего не заметив!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Aww, thanks, fans! You're the b-best!\nWaaaaah!",
+            "text": "А-а-а, спасибо, болельщики! Вы л-лучшие!<n>\nУа-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "...Anyway, I figured if I hurry, I can still\nget some\nchocolates ready in time, so\nI'm making them\nright now.",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "But I don't think I can make them <i>and</i>\nget to\ntraining on time...",
+            "text": "...В общем, я подумала: если потороплюсь,<n> ещё\nуспею приготовить шоколад.<n> Вот сейчас и делаю.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "That's okay—you do what you gotta do!"
             ]
         },
         {
-            "text": "Aww, Trainer! Thank youuuu!",
+            "text": "Но, кажется, я не успею <i>и</i><n> закончить, и вовремя\nприйти на тренировку...",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Ничего страшного, доделай спокойно!",
+                "Ничего страшного, доделай спокойно!"
+            ]
+        },
+        {
+            "text": "А-а-а, тренер! Спаси-и-ибо!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right, I gotta roll up my sleeves and\nmake\nsome chocolates that'll put a smile\non everyone's\nface!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "I'll make some for you too, so get ready\nfor\nsomething good!",
+            "text": "Ладно, засучим рукава! Сделаю<n> шоколад, от\nкоторого все<n> заулыбаются!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -159,7 +167,7 @@
             "name": "Монолог"
         },
         {
-            "text": "She wrapped them before the chocolate\ncooled,\nso the shapes are a little\nstrange, but they're\nlovingly made and\ndelicious, all the same.",
+            "text": "Она упаковала его, не дождавшись,<n> пока он\nостынет. Поэтому форма<n> немного странная, но\nсделано всё с<n> любовью — и очень вкусно.",
             "name": "Монолог"
         }
     ]

@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "After coming back from a race...",
+            "text": "Вернувшись после забега...",
             "name": "Монолог"
         },
         {
@@ -13,26 +13,26 @@
             ]
         },
         {
-            "text": "Hm? Oh, yes... I'm fine...",
+            "text": "Хм? Ах, да... всё хорошо...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Um, why do you ask?",
+            "text": "Эм, а почему ты спрашиваешь?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You just sighed."
             ]
         },
         {
-            "text": "I did?! I don't even remember...",
+            "text": "Правда?! Я даже не заметила...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm sorry for worrying you. I'll be careful\nnot to do\nit again...",
+            "text": "Прости, что заставила тебя<n>волноваться. Я\nпостараюсь больше так не<n>делать...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I feel fine, really. At any given moment,\nI'm ready\nto give it my all.",
+            "text": "Я чувствую себя хорошо, честно. В<n>любой\nмомент я готова выложиться на<n>полную.",
             "name": "Сайленс Судзука"
         },
         {

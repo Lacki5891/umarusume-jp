@@ -10,8 +10,11 @@
             "name": "Монолог"
         },
         {
-            "text": "They each declare their intent to win the\nfinal\nrace in the Triple Crown tour—the\nKikuka\nSho—and depart from the room.",
-            "name": "Монолог"
+            "text": "Каждая обещает выиграть заключительный<n> забег\nТройной короны —<n> Кикка Сё. Затем подруги\nуходят.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Кикка Сё"
+            ]
         },
         {
             "text": "Уиннинг Тикит and Бива Хаяхидэ's\n\noverwhelming determination leaves\nНарита Таисин\nin awe.",

@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's finally Friday. I'm finishing up the last\nbit of work and getting\nready for\nafternoon training when...",
+            "text": "Наконец настала пятница. Я закончил с<n>последними<n>раб\nочими делами и\nначинал<n>готовиться к<n>дневной\nтренировке,<n>когда...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Thump, thump, thump!</i>",
+            "text": "<i>Бах, бах, бах!</i>",
             "name": "Монолог"
         },
         {
-            "text": "Buuuuuenos tardeeesss! How're you doin',\nTrainer!",
+            "text": "Buuuuuenos tardeeesss! Как<n>делишки,<n>Тренер?!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "I see you're as excited as ever, El."
             ]
         },
         {
-            "text": "Yup, I'm always full of energy! Whether I'm\non the turf or not, I'm\nalways going full\nthrottle!",
+            "text": "Ага, я всегда полна и энергии, и<n>энтузиазма! На\nдорожке я<n>или нет, я\n<n>всегда вылаживаюсь\nна<n>полную!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -28,57 +28,57 @@
             ]
         },
         {
-            "text": "Qué?! How come?! What happened?! The\nsun's out—it's way too early\nto be burning\nout!",
+            "text": "Qué?! В смысле?! Что случилось?!<n>Солнце<n>все еще\nсветит — слишком рано,<n>\nчтобы<n>выдохнуться!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "C'mon, aren't we aiming to be the world's\nstrongest?! If we aren't\npeppy, then what\nare we?!",
+            "text": "Да ладно, разве мы не стремились<n>стать<n>сильнейшими?!\nЕсли мы не полны<n>энергии,\nто какие мы<n>тогда?!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Now, suck in your gut! Then, breathe in!\nGet that fresh air into your\nlungs!",
+            "text": "А теперь втянул живот! И<n>вдох!<n>Набирай свежего\nвоздуха в\n<n>легкие!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Look alive, Trainer—we're goin' on a run!",
+            "text": "Живее, Тренер — мы идем на пробежку!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "A run?! Right now?!"
             ]
         },
         {
-            "text": "Sí! I always run when I'm energetic! Which\nmeans that running makes\nyou energetic!\nC'mon, let's gooooo!",
+            "text": "Sí! Когда я бегаю, то всегда полна<n>энергии! А это\nзначит,<n>что бег<n>заряжает тебя\nэнергией!<n>Ну\nдавай же,<n>пошлиии!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Uno, dos, tres! Raise those thighs! Match\nyour cadence to my rhythm!",
+            "text": "Uno, dos, tres! Выше бедра!<n>Подстрой<n>свой ритм под\nмой!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Right! Just like that! Next up, fly with me\nthrough the sky!",
+            "text": "Вот так! Уже лучше! А теперь - лети<n>вместе со\nмной<n>по небесам!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Shout! Leap! Let the fires of passion burn\nbright! Good, we've only\ngot ten laps to\ngo!",
+            "text": "Кричи! Прыгай! Позволь огню страсти<n>гореть<n>ярче!\nОтлично, осталось\nвсего<n>десять <n>кругов!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "And so, we finish our impromptu training\nsession with El as my trainer.",
+            "text": "И вот так наша импровизированная<n>тренировка<n>с Эль в\nроли моего тренера<n>подошла к концу.",
             "name": "Монолог"
         },
         {
-            "text": "Bueno! I'm glad I picked you as my trainer!\nWe make a good team!",
+            "text": "Bueno! Рада, что выбрала тебя своим<n>Тренером!<n>Из\nнас выходит прекрасная<n>команда!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I really felt your passion on that final lap.\nI'm proud of you. You get\nan A+!",
+            "text": "Я прям почувствовала твою страсть на<n>последнем\nкруге.<n>Горжусь тобой. Ты<n>получаешь\nкрепкие пять\nс плюсом!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "Th-thanks..."
             ]
         },
         {
-            "text": "Haaahahaha! You're very welcome! We\nworked up a good sweat,\ndidn't we?\nAnother productive day of training—",
+            "text": "Ха-ха-ха-ха! Всегда пожалуйста!<n>Мы<n>хорошенько\nпопотели,\nне так<n>ли?<n>Еще один продуктивный\nдень,<n>полный трениров—",
             "name": "Эль Кондор Паса"
         },
         {
@@ -86,35 +86,35 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Trainer! I haven't done any training yet\ntoday!",
+            "text": "Тренер! Я же не выполняла сегодня<n>никаких<n>тренировок\n!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Quickly, speedily—swiftly! Let us sound\nthe gong! Now's when the\nreal training\nbeg—",
+            "text": "Быстрее, живее-живее! Дайте же<n>нам<n>услышать гонг!\nВот сейчас<n>начнется\nнастоящая<n>трениров—",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "<i>Ding-dong, bing-bong...</i>",
+            "text": "<i>Динь-дон, бим-бом...</i>",
             "name": "Монолог"
         },
         {
-            "text": "Qué?! The bell! But that means—",
+            "text": "Qué?! Колокол! Но это значит—",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "<i>Sigh...</i> This week was a real doozy. Hey,\nwanna hit up the\nconvenience store?",
+            "text": "<i>Вздох...</i> Тяжелая выдалась<n>неделька. Эй,<n>не\nхочешь заглянуть\nв<n>магазинчик?",
             "name": "Умамусумэ А"
         },
         {
-            "text": "You know it. I just wanna grab something\nsweet and chill.",
+            "text": "Еще спрашиваешь? Просто хочется взять<n>чего-\nнибудь<n>сладенького и прохладного.",
             "name": "Умамусумэ Б"
         },
         {
-            "text": "Wh-wh-wha?! Everyone's leaving the\ntrack... Don't tell me... Is it\nalready time to\ngo home?",
+            "text": "Ч-ч-чего?! Все уходят с<n>трека...<n>Только не говорите\nмне... Что\nуже время<n>идти<n>домой?",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Trainer, does that mean we're finished\ntoo?",
+            "text": "Тренер, это значит, что мы закончили<n><n>на сегодня?",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "I can keep you company for a bit longer."
@@ -125,22 +125,22 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Gah, I'm so happy! I'm glad I picked you as\nmy trainer!",
+            "text": "Ах, я так рада! Как хорошо, что я<n>выбрала тебя<n>в\nтренеры!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "All right, time to get back into gear and\nstart training! Let's run\ntowards the setting\nsun until that riverbank—no, until the sea!",
+            "text": "Ладненько, пора входить в ритм и<n>и<n>начинать\nтренировку! Побежали навстречу\n<n>заходящему\nсолнцу<n>до самой реки-нет,<n>до самого моря!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "...Let's not get too crazy now."
             ]
         },
         {
-            "text": "I know, I know. Don't worry so much!",
+            "text": "Знаю, знаю. Не волнуйся ты так!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Training with El is a lot of fun, but I\nwonder if I'll be able to walk\ntomorrow...",
+            "text": "Тренироваться с Эль, конечно, весело,<n>но<n>интересно,\nсмогу ли я ходить\n<n>завтра...",
             "name": "Монолог"
         },
         {

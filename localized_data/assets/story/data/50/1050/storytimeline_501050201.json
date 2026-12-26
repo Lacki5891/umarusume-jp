@@ -2,19 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's finally time for the junior G1 Hopeful\nStakes!",
+            "text": "Наконец пришло время юниорского G1 — Хоупфул<n>\nСтейкс!",
+            "name": "Комментатор",
+            "color_text_info_list": [
+                "Хоупфул Стейкс"
+            ]
+        },
+        {
+            "text": "Год подходит к концу. Болельщики<n> собрались на\nипподроме<n> Накаяма, чтобы узнать имена<n> новых\nзвёзд!",
             "name": "Комментатор"
         },
         {
-            "text": "It's the end of the year, and all these\nfans are\ngathered here at Nakayama\nRacecourse to find\nout who the new star\nracers will be!",
-            "name": "Комментатор"
-        },
-        {
-            "text": "Ooh, I'm so excited! Whoever wins here\nis going\nto make her mark on history!",
+            "text": "Ох, не терпится! Победительница<n> здесь точно\nвойдёт в историю!",
             "name": "Fan A"
         },
         {
-            "text": "Yeah, but we all know who we should be\nkeeping\nan eye on in next year's\nClassics!",
+            "text": "Ага, но все же знают, за кем следить<n> в\nследующем классическом<n> сезоне!",
             "name": "Fan B"
         },
         {
@@ -26,25 +29,27 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "You hear them? Ticket and Hayahide are\nall\nanyone's talking about.",
+            "text": "Слышал? Только о Тикет и<n> Хаяхиде все и\nговорят.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Уиннинг Тикит and Бива Хаяхидэ have\ndone\nquite well in their races too."
+            "text": "Уиннинг Тикит and Бива Хаяхидэ have\ndone\nquite well in their races too.",
+            "name": "Монолог"
         },
         {
-            "text": "Even as junior-year racers, they run\nexceptionally\nwell. It's only natural that\nexpectations are high\nfor them."
+            "text": "Даже для юниорок они бегают<n> исключительно\nхорошо. Неудивительно, что на<n> них возлагают\nстолько надежд.",
+            "name": "Монолог"
         },
         {
-            "text": "And they'll be going head-to-head in\nthe first\nClassic Triple Crown race, the\nSatsuki Sho.",
+            "text": "И они сойдутся в первом забеге<n> классической\nТройной короны —<n> Сацуки Сё.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Everyone's going on about whether\nTicket or\nHayahide will get the first\ncrown.",
+            "text": "Все гадают, кому достанется<n> первая корона:\nТикет или<n> Хаяхиде.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "<i>Sigh.</i> Give me a break!",
+            "text": "<i>Эх.</i> Да отстаньте уже!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "You've gotta show them you're no pushover!"

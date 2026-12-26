@@ -14,8 +14,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Panic fills her at the thought, and she\nasks me to\nincrease her training intensity\nso she won't lose at\nthe Kikuka Sho.",
-            "name": "Монолог"
+            "text": "Эта мысль пугает её. Хаяхиде просит<n> меня\nповысить нагрузку на тренировках,<n> чтобы не\nпроиграть на Кикка Сё.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Кикка Сё"
+            ]
         }
     ]
 }

@@ -2,34 +2,34 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's about time for training, and I'm\nlooking for\nGrass Wonder.",
+            "text": "Пришло время тренировки, и я ищу<n>Грасс Вандер.",
             "name": "Монолог"
         },
         {
-            "text": "Oh dear, I just can't get one in. It must\nbe how I'm\nsnapping my wrist.",
+            "text": "О боже, я просто не могу попасть<n> ни разу.\nДолжно быть, всё дело в том,<n> как я сгибаю\nзапястье.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh... I'm sorry, Trainer. Is it time for our\ntraining\nsession?",
+            "text": "Ох... Прости, тренер. Настало<n>время нашей\nтренировки?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "What were you up to?"
             ]
         },
         {
-            "text": "Practicing free throws. I'll be taking part\nin a\nbasketball game with my classmates\nsoon.",
+            "text": "Практиковала штрафные броски.<n>Скоро я буду\nучаствовать в<n>баскетбольном матче со\nсвоими<n>одноклассницами.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And no matter the contest, losing is not\nan option\nfor me.",
+            "text": "И независимо от того, что это\nза<n>соревнование, проигрыш для меня — не<n>вариант.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "So I'm sorry, but I do have five minutes\nuntil\ntraining, correct?",
+            "text": "Так что прошу прощения, но у меня<n>есть пять\nминут до тренировки, верно?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "She's not wrong, so I wait as she spends\nthose last\nfive minutes practicing\nfuriously. By the end of\nour actual\ntraining, she's completely wiped.",
+            "text": "Она не ошибается, поэтому я жду,<n>пока она\nпроводит эти последние пять<n>минут, неистово\nтренируясь. К концу<n>нашей настоящей тренировки\nона<n>совершенно вымотана.",
             "name": "Монолог"
         }
     ]

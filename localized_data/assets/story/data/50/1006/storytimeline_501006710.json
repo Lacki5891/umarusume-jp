@@ -3,15 +3,15 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "Hey... Sorry for losing like that."
+            "text": "Эх... Прости, что я так проиграла."
         },
         {
             "name": "Oguri Cap",
-            "text": "But now isn't the time to mope."
+            "text": "Но сейчас не время раскисать."
         },
         {
             "name": "Oguri Cap",
-            "text": "After all, I can't enjoy my post-race meal if I'm \ndown in the dumps.",
+            "text": "В конце концов, с унылым видом я<n>даже не\nсмогу насладиться<n>послезабеговым обедом.",
             "choice_data_list": [
                 "I'm sure you'll do better next time!",
                 "I'm sure you'll do better next time!",
@@ -21,7 +21,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "After all, I can't enjoy my post-race meal if I'm \ndown in the dumps.",
+            "text": "В конце концов, с унылым видом я<n>даже не\nсмогу насладиться<n>послезабеговым обедом.",
             "choice_data_list": [
                 "I'm sure you'll do better next time!",
                 "I'm sure you'll do better next time!",
@@ -31,7 +31,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Thank you. I won't let you down again... Hm?",
+            "text": "Спасибо. Я больше тебя не<n>подведу... Хм?",
             "choice_data_list": [
                 "What is it?",
                 "What is it?"
@@ -39,23 +39,23 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I just got a message from the folks back home."
+            "text": "Мне только что пришло сообщение от<n>земляков."
         },
         {
             "name": "Oguri Cap",
-            "text": "\"What a great race. You'll get 'em next time!\""
+            "text": "«Отличный забег! В следующий раз<n>ты\nобязательно всем покажешь!»"
         },
         {
             "name": "Oguri Cap",
-            "text": "...Next time, I wanna get first place and do them \nall proud!"
+            "text": "...В следующий раз я займу первое<n>место и\nпорадую их всех!"
         },
         {
             "name": "",
-            "text": "The message from home seems to have given \nOguri Cap a renewed determination to win."
+            "text": "Весточка из дома словно вдохнула в<n>Огури Кап\nновую несокрушимую волю к<n>победе."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sounds good! Don't hold back on me!",
+            "text": "Отличная мысль! Не жалей меня на<n>тренировках!",
             "choice_data_list": [
                 "Leave it to me!",
                 "Leave it to me!"
@@ -63,7 +63,7 @@
         },
         {
             "name": "",
-            "text": "With Oguri Cap full of determination, we throw \nourselves into an impromptu training session."
+            "text": "Зарядившись непоколебимой<n>решимостью Огури\nКап, мы с головой<n>погружаемся в спонтанную\nтренировку."
         }
     ],
     "title": "Defeat"

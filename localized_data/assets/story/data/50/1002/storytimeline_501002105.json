@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Today is the first day of summer camp.",
+            "text": "Сегодня первый день летнего лагеря.",
             "name": "Монолог"
         },
         {
-            "text": "Phew. It's hot as ever...",
+            "text": "Фух. Жарко как никогда...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Not so good with the heat?"
             ]
         },
         {
-            "text": "No, I'm not. I suppose it serves as a\nchance to\nimprove my stamina, though.",
+            "text": "Да, не очень. Впрочем, полагаю,<n>это отличная\nвозможность укрепить<n>выносливость.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "With a little more, I could push myself\neven\nfurther...",
+            "text": "Будь у меня ещё чуточку больше<n>сил, я смогла\nбы выложиться ещё<n>сильнее...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "So don't hold back. Let's get to it!",
+            "text": "Так что не сдерживайся. Давай за<n>дело!",
             "name": "Сайленс Судзука"
         },
         {

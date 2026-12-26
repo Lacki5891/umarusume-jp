@@ -11,7 +11,10 @@
         },
         {
             "text": "Голд Шипп must now race against her\nlongtime\nrivals. The curtains rise on the\nultimate race of the\nTwinkle Series!",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Twinkle Series"
+            ]
         }
     ]
 }

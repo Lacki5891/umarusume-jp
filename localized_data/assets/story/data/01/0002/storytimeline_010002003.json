@@ -2,15 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Wow, you met some amazing\nUmamusume!\nBut before we go off to\nstart training...",
+            "text": "Ого, вы встретили потрясающих<n>Умамусумэ!\nНо прежде чем мы отправимся<n>начинать тренировки...",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Allow me to explain Support Card\n\nscouting.",
-            "name": "Тазуна Хаякава"
+            "text": "Позвольте мне объяснить, как работает\n<n>гача Карт поддержки.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "Карт поддержки"
+            ]
         },
         {
-            "text": "Let's switch over to the relevant Scout!",
+            "text": "Давайте переключимся на нужную гачу!",
             "name": "Тазуна Хаякава"
         }
     ]

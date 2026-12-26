@@ -9,7 +9,7 @@
             ]
         },
         {
-            "text": "But this year will be an important one,\nand I want\nto take the opportunity to\ncelebrate the occasion\nwith her.",
+            "text": "Этот год будет важным. Хочется<n> воспользоваться\nслучаем и отметить<n> его начало вместе с ней.",
             "name": "Монолог"
         },
         {
@@ -18,21 +18,24 @@
         },
         {
             "text": "Huh? Taishin?",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Тайшин"
+            ]
+        },
+        {
+            "text": "О! До обеда она куда-то<n> ушла!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oh! I saw her wandering off somewhere\nbefore\nlunch!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "But it doesn't look like she's back yet!",
+            "text": "Но вроде ещё не вернулась!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Really? Darn..."
             ]
         },
         {
-            "text": "<i>Gasp!</i> Noooo! Don't be sad! Oh, gosh!",
+            "text": "<i>Ах!</i> Не-е-ет! Не грусти! Ой-ой!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -40,52 +43,52 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ah, I know! She might be taking a nap\nover there!",
+            "text": "А, знаю! Может, она там<n> дремлет!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Yawn...</i> I slept like a lo—",
+            "text": "<i>А-а-ах...</i> Вот это поспа...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "What the?! How long have you been\nhere?",
+            "text": "Что за?! Ты давно<n> здесь?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "And how'd you know I was here to begin\nwith?!",
+            "text": "И откуда вообще узнал, что я<n> тут?!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Ticket told me..."
             ]
         },
         {
-            "text": "Ugh, that bonehead... She always\ninterrupts my\nnaps, and now she's\nsnitching about my hiding\nspots?",
+            "text": "Ух, дурёха... Вечно<n> мешает мне спать, а теперь<n>\nещё и тайники сдаёт?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "That's it. Next time, I'm gonna kick some\nsense\ninto her.",
+            "text": "Всё. В следующий раз пинком мозги<n> ей вправлю.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "(Forgive me, Ticket!)"
             ]
         },
         {
-            "text": "So? What do you want?",
+            "text": "Ну? Чего хотел?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "I was thinking we could make a New Year's\nresolution together."
             ]
         },
         {
-            "text": "Gross. Hard pass.",
+            "text": "Фу. Ни за что.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm starving, and she won't even throw\nme a bone!\nBut if I let this get to me, I\nwon't last as her\ntrainer.",
+            "text": "Как хочется общения, а она даже крошки<n> не\nдаст! Но если на этом падать духом, долго<n> её\nтренером не пробуду.",
             "name": "Монолог"
         },
         {
-            "text": "At the very least, it'd be nice to spend\nNew Year's\nwith her, so I try to suggest\nsomething that will\npique her interest.",
+            "text": "Хотя бы провести Новый год вместе<n> было бы\nприятно. Пробую предложить<n> то, что её\nзаинтересует.",
             "name": "Монолог",
             "choice_data_list": [
                 "Let's sit under a kotatsu table and play some\nracing games!",
@@ -94,11 +97,11 @@
             ]
         },
         {
-            "text": "Talk about coming out of left field...",
+            "text": "Вот это внезапно...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Eh, I guess it's still better than making a\n\nresolution or whatever.",
+            "text": "Ну, наверное, лучше каких-то<n> там обещаний.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "(Yes!)"
@@ -109,7 +112,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Our gaming session gets underway,\nwhen...",
+            "text": "Мы начинаем играть, и<n> вскоре...",
             "name": "Монолог",
             "choice_data_list": [
                 "(I can't believe I lost ten out of ten games...\nShe's crushing me!)"
@@ -120,45 +123,49 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Don't just use your items randomly. You\ngotta\nthink when the best timing is.",
+            "text": "Не используй предметы наугад.<n> Думай, когда они\nнужнее всего.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Your cornering's not bad, so why don't\nyou switch\nto a car with higher speed\nstats?",
+            "text": "Повороты проходишь неплохо. Может,<n> возьмёшь\nмашину, у которой скорость<n> выше?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Taishin! Thank you!"
             ]
         },
         {
-            "text": "Ew. What're you getting all emotional on\nme for?\nI'm only giving you advice\nbecause I'm getting\nbored!",
+            "text": "Фу. Чего так расчувствовался?<n> Просто мне уже\nскучно,<n> вот и подсказываю!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Absolutely not. I came here because I\nwanted to\nnap <i>alone.</i>",
+            "text": "Не без заминок и трудностей,<n> но Новый год мы\nпроводим<n> довольно весело.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Do you take afternoon naps here often?"
             ]
         },
         {
-            "text": "Why the heck are you asking? What, are\nyou\ntrying to police what I do on my own\ntime?",
+            "text": "Ни за что. Я сюда пришла, чтобы<n> поспать <i>одна.</i>",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Часто здесь днём спишь?",
+                "Часто здесь днём спишь?"
+            ]
+        },
+        {
+            "text": "Ты чего расспрашиваешь? Решил<n> контролировать,\nчем я занимаюсь в свободное<n> время?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But for your information, yeah, I do. I\nlike\nnapping. Sleeping lets me escape all\nthe annoying\nstuff in the world.",
+            "text": "Но вообще да. Люблю дремать.<n> Во сне можно\nсбежать от всего,<n> что в этом мире бесит.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "And it helps me grow tall—",
+            "text": "И ещё сон помогает вырас...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I mean... nothing.",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "A sudden gust of cold air rushes past us.",
+            "text": "То есть... ничего.",
             "name": "Монолог"
         },
         {
@@ -173,49 +180,59 @@
             ]
         },
         {
-            "text": "Fine. But only this once.",
+            "text": "Ух.",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Холодно. Может, продолжишь спать у меня в\nкабинете?",
+                "Холодно. Может, продолжишь спать у меня в\nкабинете?"
+            ]
+        },
+        {
+            "text": "Ладно. Но только в этот раз.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You wanna talk about training? Yeah, I\nguess\nthat's fine.",
+            "text": "Я присматриваю за Наритой Тайшин, пока<n> она,\nнатянув одеяло на голову,<n> сворачивается\nкотёнком на диване в моём<n> кабинете.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Well, let's hurry to your office, then.",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "Oh, geez. What's with all the\ndecorations?",
+            "text": "Хочешь поговорить о тренировках?<n> Ну, это\nможно.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "(I totally forgot about them!)"
             ]
         },
         {
-            "text": "Did you do all this to celebrate New\nYear's or\nsomething?",
+            "text": "Тогда пошли скорее в кабинет.",
             "name": "Нарита Таисин"
         },
         {
             "text": "<i>Ugh...</i>",
-            "name": "Нарита Таисин"
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "(Совсем о них забыл!)"
+            ]
         },
         {
-            "text": "Fine. Break out the holiday snacks.",
+            "text": "Ты всё это ради Нового<n> года устроил?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Wait, really?"
             ]
         },
         {
-            "text": "Get a move on before I change my mind.",
+            "text": "<i>Ух...</i>",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You expect anyone to hold a meeting\nhere with\nthe room like this?",
-            "name": "Нарита Таисин"
+            "text": "Ладно. Доставай праздничные угощения.",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Погоди, правда?"
+            ]
         },
         {
-            "text": "It's not without a few bumps and\nhurdles, but we\nend up having a pretty\nfun New Year's together.",
+            "text": "Шевелись, пока я не передумала.",
             "name": "Монолог"
         },
         {

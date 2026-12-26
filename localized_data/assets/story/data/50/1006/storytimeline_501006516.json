@@ -3,35 +3,35 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "Oguri Cap and Inari One are eating together \nduring lunch break."
+            "text": "Во время обеденного перерыва Огури<n>Кап и\nИнари Ван обедают вместе."
         },
         {
             "name": "Oguri Cap",
-            "text": "<i>Sigh...</i> That was delicious."
+            "text": "<i>Эх...</i> До чего же вкусно."
         },
         {
             "name": "Inari One",
-            "text": "You leveled that heaping plate in no time flat. \nSeems your appetite's as impressive as ever!"
+            "text": "Ты смела эту гору еды в мгновение<n>ока. Твой\nаппетит, как всегда, внушает<n>трепет!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Hey, enough with the flattery... I was just thinking \nabout having some curry as my next course."
+            "text": "Ну полно тебе льстить... Я как раз<n>думала\nвзять карри на второе."
         },
         {
             "name": "Inari One",
-            "text": "It wasn't a compliment, ya idiot... Wait, you're \ngonna eat even <i>more?!</i>"
+            "text": "Это был не комплимент, балда...<n>Погоди, ты\nсобираешься съесть ещё<n><i>больше?!</i>"
         },
         {
             "name": "Inari One",
-            "text": "Isn't your trainer gonna get mad at ya for eating \nall that? There's a race just around the corner—"
+            "text": "Разве твой тренер не рассердится<n>за такую\nобжираловку? Забег ведь уже на<n>носу..."
         },
         {
             "name": "Inari One",
-            "text": "...Speak of the devil."
+            "text": "...О, лёгок на помине."
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh, Trainer... You don't think I eat too much, do \nyou?",
+            "text": "О, Тренер... Ты ведь не думаешь,<n>что я\nслишком много ем?",
             "choice_data_list": [
                 "Everything in moderation.",
                 "You need food for energy!"
@@ -39,27 +39,27 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...Oh. Maybe I really do eat too much..."
+            "text": "...Ох. Может, я и правда ем<n>слишком много..."
         },
         {
             "name": "Inari One",
-            "text": "Yep, you gotta keep a nice balance!"
+            "text": "Вот именно, во всём нужен баланс!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I guess you're right. One last plate, then I'll call it \na day."
+            "text": "Пожалуй, ты права. Ещё одну<n>тарелочку, и на\nсегодня хватит."
         },
         {
             "name": "Inari One",
-            "text": "...Didja not hear what I just said?!"
+            "text": "...Ты вообще слушала, что я только<n>что\nсказала?!"
         },
         {
             "name": "Oguri Cap",
-            "text": "That's right! I'd never be able to run on an empty \nstomach!"
+            "text": "Вот именно! На голодный желудок я<n>никогда не\nсмогу нормально бежать!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I've gotta eat my fill so I can smash this next race!"
+            "text": "Я должна наесться досыта, чтобы<n>сокрушить\nвсех в следующем забеге!"
         },
         {
             "name": "Inari One",
@@ -67,7 +67,7 @@
         },
         {
             "name": "Inari One",
-            "text": "I think I get why Oguri chose you as her trainer \nnow..."
+            "text": "Кажется, теперь я понимаю, почему<n>Огури\nвыбрала в тренеры именно тебя..."
         }
     ],
     "title": "Bottomless Pit"

@@ -6,7 +6,7 @@
             "name": "Монолог"
         },
         {
-            "text": "My megaphone is ready to go! Now, to\nthe\nbaseball stadium!",
+            "text": "Мой мегафон наготове! А теперь —<n>на\nбейсбольный стадион!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Found you!"
@@ -17,7 +17,7 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ahem... Trainer, what a surprise. I was\njust on my\nway out.",
+            "text": "Кхм... Тренер, какая<n>неожиданность. Я как раз\nсобиралась<n>уходить.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Did you forget about your training?"
@@ -28,21 +28,21 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "O-o-oh nooo... I, of all people! I've been\nthinking\nso much about the consecutive\nhits record that I...",
+            "text": "О-о-о нет... Чтобы я — и такое<n>допустила! Я\nтак много думала о рекорде<n>по результативным\nударам, что я...",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Consecutive hits record?"
             ]
         },
         {
-            "text": "Oh... N-nothing! I'm terribly sorry...",
+            "text": "Ох... Н-ничего! Прости меня,<n>пожалуйста...",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Just be more careful next time."
             ]
         },
         {
-            "text": "Yes... I shall practice self-discipline and\nrecover\nfrom this blunder!",
+            "text": "Да... Я займусь самодисциплиной и<n>заглажу эту\nоплошность!",
             "name": "Мэдзиро МакКуин"
         }
     ]

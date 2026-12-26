@@ -2,89 +2,92 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "name": "Commercial Narrator",
-            "text": "In the heyday of steam engines, soot and smoke \nbillowed from steel-covered cities."
+            "name": "Диктор трейлера",
+            "text": "В золотой век парового двигателя вырос<n>город,\nокутанный смогом и сталью."
         },
         {
-            "name": "Commercial Narrator",
-            "text": "The people — enjoying technology's innovations — grew \ncomplacent, forgetting their grand dreams before long."
+            "name": "Диктор трейлера",
+            "text": "По мере того как его жители пресыщались<n>благами\nэтих инновационных технологий, они<n>постепенно\nтеряли желание стремиться к<n>грандиозным, но\nдалёким мечтам."
         },
         {
-            "name": "Commercial Narrator",
-            "text": "Greatly influence the story with your Job Skills. \nOr tackle the Hard Mode with no skills but your own!"
+            "name": "Диктор трейлера",
+            "text": "Профессии сыграют важную роль в том, как<n>\nразвернётся ваша история. Кроме того, для\n<n>игроков, жаждущих испытаний, доступен<n>«Сложный\nрежим» без навыков."
         },
         {
-            "name": "Commercial Narrator",
-            "text": "Weave your own dream story in \nthe VR RPG \"Wings of Iron: Hazy Tales\"."
+            "name": "Диктор трейлера",
+            "text": "В «Хрониках Стального Крыла» вас ждёт<n>незабываемое\nролевое приключение в<n>виртуальной реальности.\nВзлетите выше пара<n>и завоюйте свою мечту!"
         },
-        {},
+        {
+            "name": "Монолог",
+            "text": "Хроники Стального Крыла"
+        },
         {
             "name": "Уиннинг Тикит",
-            "text": "Uoooh! Our commercial's on the official site now! \nAmazing! It looks like a real commercial!"
+            "text": "Ура-а-а! Наш трейлер появился на<n>официальном\nсайте! Это. Просто. ТАК.<n>КРУТО! Совсем как\nнастоящий трейлер!"
         },
         {
             "name": "Нарита Таисин",
-            "text": "Hmmph……… It looks alright I guess."
+            "text": "Хм. Ну, довольно неплохо."
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "Heheh, looks like Taishin likes it too. \nLet's watch it again, Ticket."
+            "text": "Ха-ха, похоже, видео получено одобрение<n>от самой\nТайшин. Тикет, можешь включить с<n>самого начала\nещё разок?"
         },
         {
             "name": "Нарита Таисин",
-            "text": "Huh!? Hold…… We don't need to!"
+            "text": "Чего?! Эй, кто сказал, что я хочу<n>смотреть его\nснова?!"
         },
         {
             "name": "Твин Турбо",
-            "text": "Come ooon let's go play already! \nWe have early access or whatever, right?"
+            "text": "Эй, эй! Ну же, давайте уже играть! Вы же<n>\nговорили, что мы сможем опробовать игру<n>до её\nвыхода, да?!"
         },
         {
             "name": "Токай Тэйо",
-            "text": "Hey everyone! I have a suggestion!! \nWhy don't we play it on the Umalator?"
+            "text": "О! У меня идея! Почему бы нам не сыграть<n>в неё\nчерез VR Умалятор?"
         },
         {
             "name": "Токай Тэйо",
-            "text": "I know it's a race simulator, but it plays \nsome affiliated online games as well, right?"
+            "text": "Вообще это гоночный симулятор, но на нём<n>можно\nзапускать и онлайн-игры,<n>подключённые к сети —\nпо крайней мере, я<n>так слышала!"
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "Come to think of it, Board Chair Akikawa did say that. Nice. \nThe Umalator can replicate scents and wind and everything. \nSuch immersion should lead to a great experience."
+            "text": "Раз уж ты упомянула об этом, директор и<n>правда\nговорила нечто подобное. Хм.<n>Умалятор позволит\nигрокам полностью<n>погрузиться в игру всеми\nчувствами —<n>ощущать запахи, ветерок и всё в<n>\nтаком духе. Звучит заманчиво."
         },
         {
             "name": "Твин Турбо",
-            "text": "Wooaaaah! Sounds cool! I like that! \nLet's go already! Get in the Umalator, Taishin!"
+            "text": "Ух ты-ы-ы! Звучит так круто! Я хочу<n>попробовать!\nПогнали! Держись, Умалятор,<n>мы идём!"
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "First up, job selection! I'll of course be a Courier like \nin the commercial! Its job skill is \"Aircraft Piloting\"!"
+            "text": "Сначала выбираем профессию, да?! Я буду<n>\n«Курьером», прямо как в трейлере! Так я<n>получу\nнавык «Управление самолётом»!"
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "A tradesman who delivers thoughts and feelings, \nno matter how far and difficult the destination! \nOooh, the passiooooon!"
+            "text": "Ни дождь, ни слякоть, ни жуткое снежное<n>чудовище\nне помешают быстрой доставке!<n>Уа-а-ах, эта\nработа просто <i>переполнена</i><n>страстью!"
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "Ah, Taishin, you're gonna be a \"Mechanical Engineer\"? \nYou looked good as one in the commercial!"
+            "text": "О, а ты что выберешь, Тайшин? Возьмёшь<n>\n«Механика»? Ты так круто смотрелась в<n>этой роли\nв трейлере!"
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "During the shoot they praised you for the scene where you're \ntinkering with machines too! It looked like you were really \nused to tightening bolts and stuff, it was so cool!"
+            "text": "Когда мы снимались, съёмочная группа<n>говорила,\nчто ты выглядела как настоящий<n>инженер — так\nумело закручивала болты и<n>ковырялась в этих\nштуковинах!"
         },
         {
             "name": "Нарита Таисин",
-            "text": "That's not why I……! I just chose it because of this setting, \nand machine skills sound useful in the game!"
+            "text": "Вовсе нет. Я просто пыталась вжиться в<n>мир игры,\nда и умение разбираться в<n>механизмах кажется\nдовольно полезным! Вот<n>и всё!"
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "Chef, Mechanical Designer, Booster… Hmmmm…… \nThere are so many jobs to choose from I'm getting lost……"
+            "text": "Кулинар, Конструктор механизмов, Паровой<n>\nбегун... Хм-м. Тут так много профессий на<n>выбор.\nТрудно остановиться на чём-то<n>одном."
         },
         {
             "name": "Токай Тэйо",
-            "text": "I'll go for the \"hard mode\" with no job! \nSounds more fun!"
+            "text": "А я, пожалуй, откажусь от профессии и<n>выберу\n«Сложный режим»! Кажется, так будет<n>веселее\nвсего!"
         },
         {
             "name": "Твин Турбо",
-            "text": "Hard mode!? Then Turbo will hard mode too!! \nAll done! <i>START</i>!!"
+            "text": "Ты берёшь «Сложный режим»?! Тогда и меня<n>\nзаписывай! Жму «Старт»!"
         },
         {
             "name": "Бива Хаяхидэ",
@@ -92,70 +95,71 @@
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "Here we are, in \"Wings of Iron: Hazy Tales\"……! \nWhoaaaaa……!! I can smell the smoke and machines!!"
+            "text": "Так вот он какой — мир «Хроник Стального<n>Крыла»!\nА-а-а-а! Я прямо чувствую запах<n>машинного масла\nи дыма в воздухе!"
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "Hey, it's someone from the city! I wonder if she's traveling, \ncarrying that bag!? Look at her clothes…! Woaaah!? \nLook at <i>my</i> clothes!! They're from the game!!"
+            "text": "О, смотрите, там горожанин! У него<n>чемодан, так\nчто он, наверное,<n>путешествует?! И костюмы — <i>ух\nты-ы-ы!</i> Моя<n>одежда тоже изменилась!"
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "Oh my goodness! It's a courier outfit!! \nWoah, you too, Taishin! Uoooooohh～～～～!"
+            "text": "Вау, вау, ва-а-ау! Я одета прямо как<n>Курьер! Ой,\nТайшин, посмотри на себя! ТАК<n>КРУТО!"
         },
         {
             "name": "Нарита Таисин",
-            "text": "Calm down… You saw them enough during the commercial. \nLook at the new jobs inste—"
+            "text": "Да потише ты... Ты же кучу раз видела эти<n>наряды\nв трейлере, да и с классами<n>профессий уже\nзнакома..."
         },
         {
             "name": "Нарита Таисин",
-            "text": "…… Uh, Hayahide? That outfit……"
+            "text": "Эм, Хаяхидэ? Твоя одежда..."
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "…… Ah. I think I missed out on job selection. \nI'm still in uniform…"
+            "text": "...Ох. Похоже, я вошла в игру, так и не<n>выбрав\nпрофессию. На мне всё ещё школьная<n>форма..."
         },
         {
             "name": "Токай Тэйо",
-            "text": "Weh!? Hayahide's in hard mode too! \nIs that what happens when you don't pick a job?"
+            "text": "Погоди, что?! Хаяхидэ тоже играет в<n>«Сложном\nрежиме»? То есть если не выбрать<n>профессию,\nавтоматически появляешься в<n>таком виде?"
         },
         {
             "name": "Твин Турбо",
-            "text": "Auu～…… sorry!! \nTurbo pressed start after picking a job……!"
+            "text": "Ох... Прости меня! Я уже определилась с<n>\nпрофессией и нажала «Старт» не подумав!"
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "No problem, Turbo. I can handle a little difficulty."
+            "text": "Всё в порядке, Турбо. Небольшое испытание<n>— это\nкак раз то, что мне нужно."
         },
         {
             "name": "Твин Турбо",
-            "text": "I-is that so…? Ehehe. Turbo's on hard mode too \nso let's do our bestest, Hayahide!!!"
+            "text": "П-правда? Хе-хе, тогда давай зажжём на<n>«Сложном»\nвместе, Хаяхидэ!"
         },
         {
             "name": "Токай Тэйо",
-            "text": "There's an \"EX Job Change\" that allows you to use \na job skill once! And, well, I'm here, aren't I? \nSo don't worry, I'll handle it!"
+            "text": "А ещё у нас есть «EX-смена профессии»,<n>которая\nпозволяет один раз использовать<n>профессиональный\nнавык! К тому же рядом с<n>вами <i>я</i>. Всё будет\nотлично! Как-нибудь<n>справимся!"
         },
         {
             "name": "Токай Тэйо",
-            "text": "Let's see, the end goal is to… \"Accomplish your mission\"! \nBut the details are blank, so maybe we learn later?"
+            "text": "Так, посмотрим. Чтобы пройти игру, нам<n>нужно\nвыполнять порученные миссии! Но тут<n>пока ничего\nне указано, может, инструкции<n>дадут позже?"
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "I see, information displays like this… I can tell you're familiar \nwith games. Things should go smoothly with Teio around."
+            "text": "А, так нужная информация отображается на<n>этом\nэкране... Ты действительно мастер в<n>играх, Тэйо.\nС тобой в команде всё должно<n>пройти гладко."
         },
         {
             "name": "Game NPC",
             "text": "Uuugh…………"
         },
         {
-            "text": "(Thud!!)"
+            "text": "(Thud!!)",
+            "name": "Монолог"
         },
         {
             "name": "Нарита Таисин",
-            "text": "Wahh!? Someone just……!"
+            "text": "Ого! Эта женщина только что..."
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "Hey, can you hear me?! Are you hurt anywhere?!"
+            "text": "Эй, ты в порядке?! У тебя что-то болит?!"
         },
         {
             "name": "Game NPC",

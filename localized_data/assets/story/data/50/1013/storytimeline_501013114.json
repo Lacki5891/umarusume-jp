@@ -2,107 +2,110 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Ryan! This way! Hurry!",
-            "name": "Young McQueen"
+            "text": "Райан! Сюда! Скорее!",
+            "name": "Юная МакКуин"
         },
         {
-            "text": "<i>Huff... puff...</i> Wait up!",
+            "text": "<i>Ха-а... фу-у...</i> Подожди<n>меня!",
             "name": "Young Ryan"
         },
         {
-            "text": "McQueen, you ran off too fast!",
+            "text": "МакКуин, ты слишком быстро убежала!",
             "name": "Young Ryan"
         },
         {
             "text": "Oh... I'm sorry.",
-            "name": "Young McQueen"
+            "name": "Юная МакКуин"
         },
         {
-            "text": "I just have so much fun running with you.\n<i>Sniff...</i>",
-            "name": "Young McQueen"
+            "text": "Мне просто так весело бегать с<n>тобой.\n<i>Шмыг...</i>",
+            "name": "Юная МакКуин"
         },
         {
-            "text": "O-okay, okay! Then, I'll make up for it\nand catch\nup to you!",
+            "text": "Л-ладно, ладно! Тогда я наверстаю<n>упущенное и\nдогоню тебя!",
             "name": "Young Ryan"
         },
         {
-            "text": "Really?! Hehe, yay!",
-            "name": "Young McQueen"
+            "text": "Правда?! Хи-хи, ура!",
+            "name": "Юная МакКуин"
         },
         {
-            "text": "<i>Patter, patter, patter...</i>",
+            "text": "<i>Топ, топ, топ...</i>",
             "name": "Монолог"
         },
         {
-            "text": "Ah... Hey! Wait for me to catch up fiiirst!",
+            "text": "А... Эй! Сначала подожди, пока я<n>догоню-ю-ю!",
             "name": "Young Ryan"
         },
         {
-            "text": "Ngh... Was that... a dream?",
+            "text": "Мгх... Это был... сон?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "(How nostalgic... It's been a long time\nsince I\ndreamt of my childhood.)",
+            "text": "(Как же ностальгично... Мне так<n>давно не\nснилось детство.)",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "(Could it be because I'm seeing her\ntoday?)",
+            "text": "(Неужели потому, что сегодня я с<n>ней увижусь?)",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Oh, now is no time to dawdle. I must\nhurry and\nget ready.",
+            "text": "Ох, сейчас не время мешкать. Нужно<n>скорее\nсобираться.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Chatter chatter...</i>",
+            "text": "<i>Шум, гомон...</i>",
             "name": "Монолог"
         },
         {
-            "text": "Well, this is certainly a crowd befitting a\nG1 race.\nNow then, where in the world\nis—",
-            "name": "Мэдзиро МакКуин"
+            "text": "Что ж, толпа вполне под стать<n>забегу G1. А\nтеперь, где же может<n>быть...",
+            "name": "Мэдзиро МакКуин",
+            "color_text_info_list": [
+                "G1"
+            ]
         },
         {
-            "text": "McQueen! Over here! Over heeere!",
+            "text": "МакКуин! Сюда! Сюда-а-а!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Oh, Ryan! I'll be right there!",
+            "text": "О, Райан! Сейчас подойду!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Impressive, Ryan. I can't believe you\nmanaged to\nget front-row seats.",
+            "text": "Впечатляет, Райан. Поверить не<n>могу, что тебе\nудалось занять места в<n>первом ряду.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The view is more impactful from the\nfront seats.\nHey, I'm sure you know that\nfrom baseba—",
+            "text": "С первых рядов зрелище куда более<n>захватывающе\nе. Эй, ты наверняка знаешь<n>это по бейсбо—",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Ack, sorry! I forgot that's a secret.",
+            "text": "Ой, прости! Совсем забыла, что это<n>секрет.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Hehe, I'm sure no one could hear you in\nall this\nnoise.",
+            "text": "Хи-хи, уверена, в таком шуме тебя<n>никто не\nуслышал.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Today, we're mere spectators ourselves.\nLet's just\nenjoy the race!",
+            "text": "Сегодня мы и сами простые<n>зрительницы. Давай\nпросто насладимся<n>забегом!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Good point. Right, I'm gonna cheer till\nI'm hoarse!",
+            "text": "И то верно. Так, я буду болеть,<n>пока не\nохрипну!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Today is a day off from training for\nMejiro\nMcQueen and I.",
+            "text": "Сегодня у нас с Мэджиро МакКуин<n>выходной от\nтренировок.",
             "name": "Монолог"
         },
         {
-            "text": "There's a G1 race being held today, so I\ndecide\nto watch at the racecourse.",
+            "text": "Сегодня проходит забег G1, поэтому<n>я решаю\nпосмотреть его на ипподроме.",
             "name": "Монолог"
         },
         {
-            "text": "Everyone's off to a great start! Now the\nbattle for\nthe lead begins!",
+            "text": "Все отлично стартовали! А теперь<n>начинается\nборьба за лидерство!",
             "name": "Комментатор"
         },
         {
@@ -110,15 +113,15 @@
             "name": "Монолог"
         },
         {
-            "text": "I'm astonished at how loud the crowd is.\nG1 races\nsure inspire great enthusiasm\nfrom the viewers.",
+            "text": "Я поражён тем, насколько шумит<n>толпа. Забеги\nG1 и вправду вызывают у<n>зрителей невероятный\nвосторг.",
             "name": "Монолог"
         },
         {
-            "text": "Gooooo! This is where the race really\nstarts!",
+            "text": "Вперёд! Вот сейчас забег<n>начинается по-\nнастоящему!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Everyone, this is your chance to take a\ngood\nposition!",
+            "text": "Девочки, сейчас ваш шанс занять<n>выгодную\nпозицию!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Is that McQueen and Мэдзиро Райан?"
@@ -129,11 +132,11 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "My apologies, but my attention is on the\nrace\nright now! If you want to talk,\nplease wait until\nafterward!",
+            "text": "Прошу прощения, но сейчас всё моё<n>внимание\nприковано к забегу! Если<n>хочешь поговорить, прошу,\nдавай после!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "—has just broken away from the pack\nand\nsnatched first place!",
+            "text": "—только что оторвалась от группы и<n>вырвала\nпервое место!",
             "name": "Комментатор"
         },
         {
@@ -141,68 +144,68 @@
             "name": "Монолог"
         },
         {
-            "text": "That was a good race. The competition\nremained\nclose all the way until the end.",
+            "text": "Это был прекрасный забег. Борьба<n>оставалась\nнапряжённой до самого финиша.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I could feel their drive and unrelenting\nwillpower.",
+            "text": "Я чувствовала их рвение и<n>несгибаемую силу\nволи.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Yeah, you could tell how much they\ndidn't want\nto lose to their rivals, and\nhow important this race\nwas to them.",
+            "text": "Да, было видно, как сильно они не<n>хотели\nуступать соперницам и насколько<n>важен для них был\nэтот забег.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Guess they've all got pretty big dreams,\nhuh?",
+            "text": "Похоже, у всех них по-настоящему<n>грандиозные\nмечты, да?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "On another note, I was really surprised\nto run into\nyou, Trainer.",
+            "text": "Кстати говоря, я была очень<n>удивлена\nвстретить тебя, Тренер.",
             "name": "Мэдзиро Райан",
             "choice_data_list": [
                 "Same here. What a coincidence."
             ]
         },
         {
-            "text": "Ahaha. No kidding.",
+            "text": "Аха-ха. И не говори.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Actually, I'm the one who invited\nMcQueen to\nwatch the G1 race with me\ntoday.",
+            "text": "Вообще-то, это я предложила<n>МакКуин пойти\nпосмотреть забег G1<n>сегодня.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "We decided to see for ourselves the\nlocation\nwhere we'd one day compete.",
+            "text": "Мы решили своими глазами увидеть<n>место, где\nоднажды будем соревноваться.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "After New Year's, you'll be classic racers."
             ]
         },
         {
-            "text": "Indeed. All Umamusume dream of\ncompeting in\nthe historic Classics.",
+            "text": "Именно. Все Умы мечтают выступить<n>в\nисторической Классике.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm no exception, even though my\nultimate goal is\nthe Tenno Sho.",
+            "text": "Я не исключение, хотя моя главная<n>цель —\nTenno Sho.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Let's give it everything we've got!"
             ]
         },
         {
-            "text": "Yes, I will focus my efforts in earnest to\nachieve\nsuccess.",
+            "text": "Да, я приложу все силы, чтобы<n>добиться успеха.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Now that the race is over, we should be\non our\nway.",
+            "text": "Раз забег окончен, нам пора идти.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Why don't we all go have tea together?",
+            "text": "Почему бы нам всем вместе не<n>выпить чаю?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Oh, sorry... I've got training to do now!",
+            "text": "Ой, прости... Мне сейчас нужно на<n>тренировку!",
             "name": "Мэдзиро Райан"
         },
         {
@@ -210,11 +213,11 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Then don't worry about it. Enjoy your\ntraining.",
+            "text": "Тогда не беспокойся. Удачной тебе<n>тренировки.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Okay. Later, you two!",
+            "text": "Хорошо. До скорого, вы двое!",
             "name": "Мэдзиро Райан"
         },
         {
@@ -229,39 +232,39 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I was just thinking about Ryan's strong\npassion for\nthe Classics.",
+            "text": "Я просто задумалась о том, с какой<n>страстью\nРайан стремится к Классике.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Of the Mejiro family, I'm the one who's\nexpected\nto win the Tenno Sho.",
+            "text": "В семье Мэджиро именно от меня<n>ждут победы в\nTenno Sho.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "And Ryan is expected to win the Classic\nTriple\nCrown.",
+            "text": "А от Райан ждут победы в<n>Классической Тройной\nКороне.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The curtain rises on this series of\n\nonce-in-a-lifetime Classic races.",
+            "text": "Поднимается занавес над чередой<n>этих\nединственных в жизни Классических<n>забегов.",
             "name": "Монолог"
         },
         {
-            "text": "Ryan! This way! Hurry!",
-            "name": "Young McQueen"
+            "text": "Райан! Сюда! Скорее!",
+            "name": "Юная МакКуин"
         },
         {
-            "text": "<i>Huff... puff...</i> Wait up!",
+            "text": "<i>Ха-а... фу-у...</i> Подожди<n>меня!",
             "name": "Young Ryan"
         },
         {
-            "text": "(...Ever since I was little, I've been\nchasing after\nyou.)",
+            "text": "(...С самого детства я бежала за<n>тобой.)",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "(After a certain point, I started to think\nit was\nnormal. But thinking back on it\nnow...)",
+            "text": "(В какой-то момент я стала считать<n>это само\nсобой разумеющимся. Но<n>вспоминая об этом сейчас...)",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "(I realize I still haven't managed to catch\nup.)",
+            "text": "(Я понимаю, что так и не смогла<n>тебя догнать.)",
             "name": "Мэдзиро Райан"
         }
     ]

@@ -6,30 +6,30 @@
             "name": "Монолог"
         },
         {
-            "text": "Thanks, Trainer! Laters!",
+            "text": "Спасибочки, Тренер! Бывай!",
             "name": "Голд Шип"
         },
         {
-            "text": "Now, time for some suppletrain! The\ngrind never\nends!",
+            "text": "А теперь настало время для<n>доптрена! Пахота\nне прекращается<n>никогда!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What's \"suppletrain\"?"
             ]
         },
         {
-            "text": "Are you serious? You don't know what\nsuppletrain\nis? What are you, stuck in\nthe Stone Age? Geez.",
+            "text": "Ты серьёзно? Не знаешь, что такое<n>доптрен? Ты\nчто, в каменном веке<n>застрял? Ну ты даёшь.",
             "name": "Голд Шип"
         },
         {
-            "text": "Supple as in \"supplementary.\" Train as in\n\n\"training.\" Duh.",
+            "text": "Доп — в смысле «дополнительная».<n>Трен — в\nсмысле «тренировка».<n>Элементарно же!",
             "name": "Голд Шип"
         },
         {
-            "text": "It's trending all over the Golshi\nmultiverse, in case\nyou've been living\nunder a rock!",
+            "text": "Это сейчас в тренде по всей<n>мультивселенной\nГолши, если ты вдруг в<n>танке!",
             "name": "Голд Шип"
         },
         {
-            "text": "If you're gonna be my trainer, you gotta\nkeep up\nwith what's going viral and\ncatch it like the\ncommon cold, yo!",
+            "text": "Раз уж взялся быть моим тренером,<n>изволь\nследить за трендами и<n>подхватывать всё вирусное,\nкак насморк,<n>сечёшь?!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "True, I can't fall behind the times.",
@@ -37,7 +37,7 @@
             ]
         },
         {
-            "text": "If you're gonna be my trainer, you gotta\nkeep up\nwith what's going viral and\ncatch it like the\ncommon cold, yo!",
+            "text": "Раз уж взялся быть моим тренером,<n>изволь\nследить за трендами и<n>подхватывать всё вирусное,\nкак насморк,<n>сечёшь?!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "True, I can't fall behind the times.",
@@ -45,50 +45,54 @@
             ]
         },
         {
-            "text": "I like your enthusiasm! With a mindset\nlike that,\nthere's a spot for you in the\nGolshi multiverse yet!",
+            "text": "Ценю твой энтузиазм! С таким<n>подходом для\nтебя ещё найдётся тёплое<n>местечко в\nмультивселенной Голши!",
             "name": "Голд Шип"
         },
         {
-            "text": "And since you're so motivated to stay in\nthe\nknow, I'll give you a crash course on\nall the\ntrends!",
+            "text": "А раз уж ты так рвёшься быть в<n>теме, я устрою\nтебе экспресс-курс по<n>всем передовым трендам!",
             "name": "Голд Шип"
         },
         {
-            "text": "\"See dee\"? Never heard of it. You sure\nthat's a\nthing?",
+            "text": "Пошли! Я покажу тебе во всей<n>красе, что такое\nнастоящий доптрен!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "In the Trainer multiverse, it is."
             ]
         },
         {
-            "text": "Huh. Well, what's it mean? Enlighten me.",
-            "name": "Голд Шип"
+            "text": "«Ка-дэ»? Впервые слышу. Уверен,<n>что такая\nштука вообще существует?",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "В мультивселенной тренеров — существует.",
+                "В мультивселенной тренеров — существует."
+            ]
         },
         {
             "text": "I tell Голд Шипп that \"CD\" stands for\n\"cool down,\"\nand she laughs.",
             "name": "Монолог"
         },
         {
-            "text": "Pffft, is that it?",
+            "text": "Я объясняю Голд Шип, что «КД»<n>означает\n«кулдаун», то есть заминка, и<n>она заливается\nсмехом.",
             "name": "Голд Шип"
         },
         {
-            "text": "Speaking of cooling down, though,\nthere's gotta\nbe a more efficient way to\ndo it.",
+            "text": "Пф-ф-ф, и всего-то?",
             "name": "Голд Шип"
         },
         {
-            "text": "Like eating shaved ice while cooling\ndown! We\ncan call it \"The Coolest Cool\nDown\"!",
+            "text": "Хотя, если уж заговорили об<n>охлаждении,\nдолжен же быть способ<n>делать это эффективнее.",
             "name": "Голд Шип"
         },
         {
-            "text": "Yeah, it'll be all the rage in the Golshi\nmultiverse!\nI can just feel it!",
+            "text": "Например, уплетать ледяную стружку<n>прямо во\nвремя заминки! Назовём это<n>«Холоднейший кулдаун»!",
             "name": "Голд Шип"
         },
         {
-            "text": "Come on! I'll show you what suppletrain\nis all\nabout!",
+            "text": "О да, это произведёт фурор во\nвсей<n>мультивселенной Голши! Прямо чую это!",
             "name": "Голд Шип"
         },
         {
-            "text": "One can only hope it stays in the Golshi\n\nmultiverse...",
+            "text": "Остаётся лишь надеяться, что<n>дальше\nмультивселенной Голши эта идея<n>не уйдёт...",
             "name": "Монолог"
         }
     ]

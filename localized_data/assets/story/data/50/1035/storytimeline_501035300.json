@@ -2,30 +2,34 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Is summer camp over already? We've\ngotta say\ngoodbye to this home away\nfrom home?!",
+            "text": "Летние сборы уже закончились? Нужно<n> прощаться\nс местом, которое стало<n> вторым домом?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Sniff...</i> Waaaahaaah!",
+            "text": "<i>Шмыг...</i> Уа-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll miss you, summer caaaamp! <i>Sob...</i> Are\nyou sure\nwe can't stay one more day?",
+            "text": "Я буду скучать по вам, летние сбо-о-оры!\n<i>Хнык...</i> Точно<n> нельзя остаться ещё на денёк?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "The Kikuka Sho is waiting!"
             ]
         },
         {
-            "text": "Oh! Yeah, you're right!",
+            "text": "О! Ага, точно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Taishin and Hayahide will be there too! I\ngotta\nmake it the best race <i>ever!</i>",
-            "name": "Уиннинг Тикит"
+            "text": "Тайшин и Хаяхиде тоже будут!<n> Надо устроить\n<i>самый лучший</i> забег!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Тайшин",
+                "Хаяхиде"
+            ]
         },
         {
-            "text": "Woohoo! It's full speed back to home!",
+            "text": "Ура! Домой на полной скорости!",
             "name": "Уиннинг Тикит"
         },
         {

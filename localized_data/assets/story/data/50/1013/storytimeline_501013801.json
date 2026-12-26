@@ -2,45 +2,45 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm working in my office alone one night\nafter a\nday of training with Mejiro\nMcQueen.",
+            "text": "Однажды поздним вечером после<n>дневной\nтренировки с Мэджиро МакКуин я<n>работаю в своём\nкабинете один.",
             "name": "Монолог"
         },
         {
-            "text": "Good evenin'! Coming through!",
-            "name": "Mejiro Palmer"
+            "text": "Добрый вечерок! Впустите!",
+            "name": "Мэджиро Палмер"
         },
         {
-            "text": "Sorry for barging in here so late.",
+            "text": "Прости, что завалились к тебе так<n>поздно.",
             "name": "Мэдзиро Райан",
             "choice_data_list": [
                 "...What's going on?"
             ]
         },
         {
-            "text": "It is understandable that you would be\nconfused.\nAllow me to fill you in on the\nparticulars.",
+            "text": "Вполне понятно, что ты озадачен.<n>Позволь мне\nввести тебя в курс дела.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The three of them explain their sudden\nentrance.\nApparently, they were about\nto watch a movie,\nbut the dorm's\ntelevision was broken.",
+            "text": "Все трое объясняют причину своего<n>внезапного\nвизита. Оказывается, они<n>собирались посмотреть\nфильм, но в<n>общежитии сломался телевизор.",
             "name": "Монолог"
         },
         {
-            "text": "So the conversation turned to them\npossibly\nwatching it in my office instead.",
+            "text": "Поэтому они решили предложить<n>посмотреть его\nу меня в кабинете.",
             "name": "Монолог"
         },
         {
-            "text": "I apologize for suddenly springing this\nupon you.\nWould you care to join us,\nperhaps?",
+            "text": "Прошу прощения за такую<n>неожиданность. Не\nжелаешь ли<n>присоединиться к нам?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Sure, I don't mind."
             ]
         },
         {
-            "text": "My, that's good to hear. Well then, I'll\nattend to\nthe preparations.",
+            "text": "Ах, как приятно это слышать. Что<n>ж, тогда я\nзаймусь приготовлениями.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Soon after, the four of us begin to watch\nthe\nmovie.",
+            "text": "Вскоре мы вчетвером начинаем<n>смотреть фильм.",
             "name": "Монолог"
         },
         {
@@ -48,19 +48,19 @@
             "name": "The Three"
         },
         {
-            "text": "My goodness! Just as I thought they had\nescaped\nfrom the monster, they're now\nlocked in this\nroom!",
+            "text": "Боже мой! И только я подумала, что<n>они\nсбежали от чудовища, как они<n>оказались заперты в\nэтой комнате!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Yikes, they're cornered from every\nangle! They're\ndone for!",
-            "name": "Mejiro Palmer"
+            "text": "Кошмар, их загнали в угол со всех<n>сторон! Им\nкрышка!",
+            "name": "Мэджиро Палмер"
         },
         {
-            "text": "They better get outta there and find\nsomewhere\nsafe, stat!",
-            "name": "Mejiro Palmer"
+            "text": "Им лучше поскорее убираться оттуда<n>и найти\nбезопасное место, срочно!",
+            "name": "Мэджиро Палмер"
         },
         {
-            "text": "Yes, I hold the same—",
+            "text": "Да, я придерживаюсь того же мн—",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -72,20 +72,20 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Think about it. The room is closed off.\nThe hero\nand heroine are all alone.",
+            "text": "Подумайте сами. Комната заперта.<n>Герой и\nгероиня совсем одни.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "This can only mean one thing... This is\ntheir\nmoment!",
+            "text": "Это может значить лишь одно...<n>Настал их\nзвёздный час!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "They should make the most of it and\nstay right\nthere together until the end!",
+            "text": "Они должны воспользоваться этим и<n>оставаться\nтам вдвоём до самого конца!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Nah, not gonna work! That's just plain\ndangerous!\nThey totally need to get\noutta there. Right,\nMcQueen?",
-            "name": "Mejiro Palmer"
+            "text": "Не, не вариант! Это же смертельно<n>опасно! Им\nкровь из носу надо<n>выбираться. Правда, МакКуин?",
+            "name": "Мэджиро Палмер"
         },
         {
             "text": "Oh, me? Um... What do you think of this,\nТренер?",
@@ -96,43 +96,43 @@
             ]
         },
         {
-            "text": "Yes, I see your point.",
+            "text": "Да, я понимаю твою точку зрения.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Palmer, I am in agreement with you. I too\nbelieve\nthey should try and escape.",
+            "text": "Палмер, я согласна с тобой. Я тоже<n>считаю,\nчто им следует попытаться<n>сбежать.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Nice choice, McQueen! Knew you'd have\nthe guts\nto make a run for it!",
-            "name": "Mejiro Palmer"
+            "text": "Отличный выбор, МакКуин! Знала,<n>что тебе\nхватит смелости дать дёру!",
+            "name": "Мэджиро Палмер"
         },
         {
-            "text": "But now that I think about it... just how\nare they\ngonna pull it off?",
-            "name": "Mejiro Palmer"
+            "text": "Но если подумать... как именно они<n>собираются\nэто провернуть?",
+            "name": "Мэджиро Палмер"
         },
         {
             "text": "Huh?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Oh, obvious! They need to get into an\nopen\nstance! Or maybe they should go\nfor a closed\nstance and get a good back\nswing in?",
-            "name": "Mejiro Palmer"
+            "text": "О, всё очевидно! Им нужно встать в<n>открытую\nстойку! Или, может, лучше в<n>закрытую и сделать\nхороший замах назад?",
+            "name": "Мэджиро Палмер"
         },
         {
-            "text": "What are you... No one here understands\nyour\ngolf jargon, you know!",
+            "text": "О чём ты вообще... Никто здесь не<n>понимает\nтвоего гольф-жаргона!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "If that's how you feel, Trainer... then I\nwill have to\nagree with Ryan.",
+            "text": "Кажется, ситуация окончательно<n>вышла за\nпределы понимания Мэджиро<n>МакКуин.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Oh, really? I'm happy to hear that!",
+            "text": "Если ты так считаешь, Тренер...<n>тогда мне\nпридётся согласиться с Райан.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "So, McQueen, what do you think will\nhappen\nnext?",
+            "text": "Правда? Я так рада это слышать!",
             "name": "Мэдзиро Райан"
         },
         {
@@ -140,27 +140,27 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Obviously, their heightened emotions\nwill make\nthem fall for each other! Or\nmaybe they'll start to\nremember how\nimportant they are to each other?",
+            "text": "...Что?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "I mean... they're in a closed room!\n<i>Something</i> has\nto happen, right? <i>Riiight?</i>",
+            "text": "Ясное дело, от нахлынувших чувств<n>они\nвлюбятся друг в друга! Или<n>вспомнят, как много\nзначат друг для<n>друга!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "I can't... I can't think with you staring me\ndown\nlike that!",
+            "text": "В смысле... они же в запертой<n>комнате! <i>Что-\nто</i> обязательно<n>должно произойти, да?\n<i>Правда же?</i>",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The situation seems to have gone\nbeyond Mejiro\nMcQueen's grasp.",
+            "text": "Я не могу думать, когда ты так<n>пристально\nсверлишь меня взглядом!",
             "name": "Монолог"
         },
         {
-            "text": "The situation seems to have gone\nbeyond Mejiro\nMcQueen's grasp.",
+            "text": "Кажется, ситуация окончательно<n>вышла за\nпределы понимания Мэджиро<n>МакКуин.",
             "name": "Монолог"
         },
         {
-            "text": "The movie progresses to its final act.",
+            "text": "Действие фильма переходит к<n>заключительной\nчасти.",
             "name": "Монолог"
         },
         {
@@ -168,19 +168,19 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The monster is growing in size! Aaah, it's\nlooking\nthis way!",
+            "text": "Чудовище увеличивается в размерах!<n>А-а-а, оно\nсмотрит прямо сюда!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I cannot take this any longer! We need\nrescue\nefforts, rescue efforts! Mobilize\nthe Mejiro\nDefense Team! Dispose of\nthis beast at once!",
+            "text": "Я больше не могу на это смотреть!<n>Нужны\nспасательные отряды, срочно<n>спасательные отряды!\nМобилизуйте Службу<n>обороны Мэджиро! Немедленно\nуничтожьте<n>это чудище!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Haha! You are way too invested in the\nmovie. At\nleast you're enjoying it!",
-            "name": "Mejiro Palmer"
+            "text": "Ха-ха! Ты слишком близко к сердцу<n>всё\nпринимаешь. Но главное, что тебе<n>нравится!",
+            "name": "Мэджиро Палмер"
         },
         {
-            "text": "Yeah... too bad the Mejiro family doesn't\nactually\nhave a defense squad.",
+            "text": "Ага... жаль только, что у семьи<n>Мэджиро на\nсамом деле нет никакой<n>службы обороны.",
             "name": "Мэдзиро Райан"
         }
     ]

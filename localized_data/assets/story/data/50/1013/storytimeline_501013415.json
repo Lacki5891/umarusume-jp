@@ -6,11 +6,15 @@
             "name": "Монолог"
         },
         {
-            "text": "As a stayer, her mind is set on winning\ntwo\nparticular races in her classic year:\nthe Kikuka Sho\nand its prelude, the\nKobe Shimbun Hai.",
-            "name": "Монолог"
+            "text": "Как стайер, в свой классический<n>год она\nтвёрдо намерена выиграть два<n>ключевых забега:\nKikuka Sho и<n>предшествующий ему Kobe Shimbun Hai.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Kikuka Sho",
+                "Kobe Shimbun Hai"
+            ]
         },
         {
-            "text": "She proclaims her desire to keep in good\nform\nand remain focused through her\nprogress forward.",
+            "text": "Она заявляет о своём желании<n>поддерживать\nотличную форму и сохранять<n>предельную концентрацию\nна пути вперёд.",
             "name": "Монолог"
         }
     ]

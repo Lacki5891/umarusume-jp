@@ -2,19 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "\"Hurry up, Brian!\"",
+            "text": "Скорее, Брайан!",
             "name": "Young Girl"
         },
         {
-            "text": "That dream again. I'm always chasing her in\nit. Every step I take is so\nsatisfying. So\nsweet. But...",
+            "text": "Снова этот сон. В нём я всё время бегу за ней.\nИ<n> каждый шаг приносит такое удовольствие.\nТакую<n> радость. Но...",
             "name": "Нарита Брайан"
         },
         {
-            "text": "It's just a dream now.",
+            "text": "Теперь это лишь сон.",
             "name": "Нарита Брайан"
         },
         {
-            "text": "There's a stir of excitement on the training\ncourse, and one runner is\nat the center of\nit all.",
+            "text": "На тренировочной трассе царит оживление.<n> Все\nвзгляды прикованы к одной<n> Уме.",
             "name": "Монолог"
         },
         {
@@ -22,47 +22,47 @@
             "name": "New Trainer"
         },
         {
-            "text": "I guess the rumors are true—she's\nchallenging prizewinners to\nunofficial\nraces!",
+            "text": "Значит, слухи не врут? Она и правда<n> вызывает\nпризёров на неофициальные<n> забеги!",
             "name": "Умамусумэ А"
         },
         {
-            "text": "How about we set the distance to\nwhatever you're best at? Which I'd\nsay is...\n2,000 meters?",
-            "name": "Senior Umamusume"
+            "text": "Как насчёт твоей лучшей<n> дистанции? Это у\nнас... две тысячи<n> метров?",
+            "name": "Старшая умамусумэ"
         },
         {
-            "text": "Can you offer a serious challenge at that\ndistance?",
+            "text": "На такой дистанции ты сможешь составить мне\nсерьёзную<n> конкуренцию?",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Sure, if it's against you. I'm the\nexperienced runner here, so it's only\nfair I\ngive you a handicap. That's\nnon-negotiable if I'm going to\naccept this\nrace.",
-            "name": "Senior Umamusume"
+            "text": "Против тебя? Конечно.<n> Я опытнее, так что будет\nчестно<n> дать тебе фору.<n> Иначе я на забег не<n>\nсоглашусь.",
+            "name": "Старшая умамусумэ"
         },
         {
-            "text": "Fine, if you insist.",
+            "text": "Ладно, раз настаиваешь.",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Wooo! Hayahide, here! Over here! Brian's\nrace is starting!",
+            "text": "У-у-у! Хаяхиде, сюда! Сюда! Забег<n> Брайан\nначинается!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Thank you, Ticket. The volume of your\nyelling is more than sufficient,\nso would\nyou kindly lower it?",
+            "text": "Спасибо, Тикет. Тебя более чем<n> хорошо слышно.\nНе могла бы ты<n> говорить потише?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Whoa, whoa—how could I keep quiet?!\nHer opponent today is <i>super</i>\nstrong!",
+            "text": "Да как тут молчать-то?!<n> Сегодня у неё\n<i>суперсильная</i> соперница!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Brian's a tough cookie, but if she fails\nbig-time, she's gonna be\nseriously bummed\nout!",
+            "text": "Брайан-то крепкий орешек, но если<n> разгромно\nпроиграет, ей будет ужасно<n> обидно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "She will not.",
+            "text": "Не будет.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm more acquainted with Brian's ability\nthan anyone. I also know the\nburden she\nbears because of it.",
+            "text": "Способности Брайан я знаю лучше кого бы<n> то ни\nбыло. И знаю, какое бремя они<n> на неё\nвозлагают.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -70,51 +70,51 @@
             "name": "Нарита Брайан"
         },
         {
-            "text": "(She's way ahead. Her hair and tail are\nwaving in the wind...)",
+            "text": "(Далеко впереди. Волосы и хвост<n> развеваются на\nветру...)",
             "name": "Нарита Брайан"
         },
         {
-            "text": "(They say she races at the G1 level, so her\ntalent is no fluke. Which\nmeans I don't\nneed... to hold back!)",
+            "text": "(Говорят, она выступает на уровне G1.<n> Значит,\nталант настоящий. И мне можно...<n> не\nсдерживаться!)",
             "name": "Нарита Брайан"
         },
         {
-            "text": "...There she is.",
+            "text": "...Вот она.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Waaagh! H-Hayahide! They're already past\nthe last turn, but look at\nthe gap between\nthem now...",
+            "text": "А-а-а! Х-Хаяхиде! Они уже прошли последний<n>\nповорот, а между ними до сих пор такой<n>\nразрыв...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yes, Brian is far behind. Any normal runner\nwouldn't be able to make\nup that\ndistance...",
+            "text": "Да, Брайан далеко позади. Обычная<n> Ума\nтакой отрыв уже не<n> отыграет...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But she is no normal runner.",
+            "text": "Но она не обычная Ума.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "<i>Thud, thud, thud!</i>",
+            "text": "<i>Топ-топ-топ!</i>",
             "name": "Монолог"
         },
         {
-            "text": "Wh-what the heck?! That speed is crazy!\nShe'll catch up at this rate!",
+            "text": "Ч-что это?! Да откуда такая скорость?!<n> Она же\nсейчас догонит!",
             "name": "Умамусумэ А"
         },
         {
-            "text": "Three lengths... Two lengths... Whoa, she's\nalready in passing range!\nGeez, this Brian's\namazing!",
+            "text": "Три корпуса... Два... Ого, уже<n> готова\nобгонять! Невероятная эта<n> Брайан!",
             "name": "New Trainer"
         },
         {
-            "text": "Agh... No way... I was in total control of\nthis race! How can a\npre-debut rookie...\npossibly... catch up to me?!",
-            "name": "Senior Umamusume"
+            "text": "Ах... Не может быть... Я же полностью\nконтролировала<n> забег! Как неопытная\nдевчонка... ещё даже<n> без дебюта... могла меня\nдогнать?!",
+            "name": "Старшая умамусумэ"
         },
         {
-            "text": "(You're strong, all right.)",
+            "text": "(А ты и правда сильная.)",
             "name": "Нарита Брайан"
         },
         {
-            "text": "(So keep letting me chase you like this.\nDon't let me pass you just\nyet.)",
+            "text": "(Так дай ещё побежать за тобой. Не позволяй<n>\nсебя обогнать. Ещё немного.)",
             "name": "Нарита Брайан"
         },
         {
@@ -122,27 +122,27 @@
             "name": "Монолог"
         },
         {
-            "text": "(Show me all the fight that's in you. Maybe\nthen...)",
+            "text": "(Покажи всё, на что способна. Может,<n>тогда...)",
             "name": "Нарита Брайан"
         },
         {
             "text": "Wha?!",
-            "name": "Senior Umamusume"
+            "name": "Старшая умамусумэ"
         },
         {
             "text": "...!",
             "name": "Нарита Брайан"
         },
         {
-            "text": "(It always happens right here...)",
+            "text": "(Всегда на этом месте...)",
             "name": "Нарита Брайан"
         },
         {
-            "text": "<i>Thud, thud... thud... thud...</i>",
+            "text": "<i>Топ-топ... топ... топ...</i>",
             "name": "Монолог"
         },
         {
-            "text": "(How many times have I seen this\nmoment—when the fire in their eyes\ngoes\nout, swallowed up by darkness? Too many\nto count...)",
+            "text": "(Сколько раз я уже видела<n> этот миг? Огонь в\nглазах гаснет,<n> его поглощает тьма... Не<n>\nсосчитать.)",
             "name": "Нарита Брайан"
         },
         {
@@ -150,51 +150,51 @@
             "name": "New Trainer"
         },
         {
-            "text": "Th-then the winner is...",
+            "text": "Т-тогда победила...",
             "name": "Умамусумэ А"
         },
         {
-            "text": "<i>Wheeze, pant... wheeze...</i>",
-            "name": "Senior Umamusume"
+            "text": "<i>Ха-ах, ха... ха-ах...</i>",
+            "name": "Старшая умамусумэ"
         },
         {
             "text": "...",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Ah, there you are! What were you thinking\naccepting a race without\ntalking to me\nfirst?!",
-            "name": "Skilled Trainer"
+            "text": "А, вот ты где! О чём ты думала, когда<n>\nсоглашалась на забег, не посоветовавшись со<n>\nмной?!",
+            "name": "Опытный тренер"
         },
         {
             "text": "I'm... s-sorry.",
-            "name": "Senior Umamusume"
+            "name": "Старшая умамусумэ"
         },
         {
-            "text": "Still, I'm impressed. She may be\ninexperienced, but beating her in a\n\n2,000-meter race is no small feat! You did\nwe—",
-            "name": "Skilled Trainer"
+            "text": "И всё же впечатляет! Пусть ей<n> недостаёт опыта,\nпобедить её на<n> двух тысячах — немалое\nдостижение!<n> Молоде...",
+            "name": "Опытный тренер"
         },
         {
-            "text": "Stop, please. She's so much better than\nme, it wasn't even a real\nrace... at all!",
-            "name": "Senior Umamusume"
+            "text": "Хватит, пожалуйста. Она настолько лучше<n> меня,\nчто это и забегом-то... не назовёшь!",
+            "name": "Старшая умамусумэ"
         },
         {
-            "text": "That was no win! I should never... have\ngone up against a beast like\nthat!",
-            "name": "Senior Umamusume"
+            "text": "Это не победа! Нельзя мне было...<n> выходить\nпротив такого чудовища!",
+            "name": "Старшая умамусумэ"
         },
         {
-            "text": "Whoa... What's up with this mood? How\ncome the winner isn't even a\nlittle happy?",
+            "text": "Ого... А что с настроением? Почему<n>\nпобедительница совсем не радуется?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Because she saw it. When you experience\nan insurmountable power\nup close, what\nyou feel isn't excitement—it's fear.",
+            "text": "Потому что она увидела. Когда вблизи ощущаешь<n>\nсилу, которую невозможно превзойти,<n> чувствуешь\nне восторг. Чувствуешь страх.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "A beast who instills despair in everyone\nshe faces... That's Narita\nBrian—my sister.",
+            "text": "Чудовище, повергающее соперниц в<n> отчаяние...\nЭто Нарита Брайан. Моя сестра.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "The race is over and an eerie silence falls\nover what was, seconds\nbefore, an exciting\ncompetition.",
+            "text": "Забег окончен. Над трассой, где ещё секунду<n>\nназад бушевали страсти, повисает жуткая<n>\nтишина.",
             "name": "Монолог"
         },
         {
@@ -205,11 +205,11 @@
             ]
         },
         {
-            "text": "It's rumored even amongst trainers that her\ntalent is immeasurable.\nThat's why I came\nhere today—to see it for myself.",
+            "text": "Даже среди тренеров ходят слухи о её<n>\nбезграничном таланте. Сегодня я пришёл, чтобы<n>\nувидеть его своими глазами.",
             "name": "Монолог"
         },
         {
-            "text": "But still, her race caught me off\nguard—both in how she stalled out\nafter\nthat beautiful final sprint and the pained\nlook on her face after.",
+            "text": "Но забег всё равно меня<n> озадачил. И то, как\nона сбавила ход<n> после великолепного рывка, и\nболь на её<n> лице после финиша.",
             "name": "Монолог",
             "choice_data_list": [
                 "Maybe I can figure her out if we talk\nface-to-face."

@@ -2,73 +2,73 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The autumn Tenno Sho is finally here!",
+            "text": "Осенний Tenno Sho наконец настал!",
             "name": "Монолог"
         },
         {
-            "text": "Countless spectators eager to see\nSilence\nSuzuka's overwhelming speed\nflood the\nracecourse for today's event.",
+            "text": "Бесчисленные зрители, жаждущие<n> увидеть\nсокрушительную скорость Сайленс<n> Сузуки,\nзаполнили ипподром.",
             "name": "Монолог"
         },
         {
-            "text": "I wonder what we're gonna see from\nSuzuka\ntoday!",
+            "text": "Интересно, что покажет нам Сузука<n>сегодня!",
             "name": "Наблюдатель A"
         },
         {
-            "text": "I bet she's even better than she was at\nthe\nMainichi Okan!",
+            "text": "Спорим, она стала ещё быстрее, чем<n>была на\nMainichi Okan!",
             "name": "Spectator B"
         },
         {
-            "text": "Definitely! I don't even care if she wins\nor loses, I\njust wanna see her run again!",
+            "text": "Однозначно! Мне даже всё равно,<n> выиграет она\nили проиграет, я просто<n> хочу снова увидеть её\nбег!",
             "name": "Наблюдатель A"
         },
         {
-            "text": "Excitement runs through the crowd as\nthey wait\nfor the race to begin. In the\nprep room, however,\nthe tension is\npalpable.",
+            "text": "Волнение проносится по толпе в<n>ожидании\nначала забега. Однако в<n>комнате подготовки\nнапряжение ощущается<n>почти физически.",
             "name": "Монолог"
         },
         {
-            "text": "Trainer, there's something we need to\ntalk about.",
+            "text": "Тренер, нам нужно поговорить.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She explains calmly, yet firmly that\nthere's a pain\nin her leg, but she won't\nlet it take her out of the\nrace.",
+            "text": "Она спокойно, но твёрдо объясняет,<n>что\nчувствует боль в ноге, однако не<n>позволит этому\nснять её с забега.",
             "name": "Монолог"
         },
         {
-            "text": "...But I still want to run today.",
+            "text": "...Но я всё равно хочу бежать<n>сегодня.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "(What do I do in this situation?)"
             ]
         },
         {
-            "text": "I'm not sure what the future holds.",
+            "text": "Я не знаю, что готовит будущее.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Yet, we <i>can</i> overcome our limits. There's\nnothing\nto do but believe in that and\njust run.",
+            "text": "И всё же мы <i>можем</i><n>преодолеть свои\nпределы. Остаётся лишь<n>верить в это и просто\nбежать.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Will you trust me just one more time?\nJust like\nyou did when we first started\nworking together?",
+            "text": "Доверишься ли ты мне ещё разок?<n> Так же, как\nдоверился, когда мы только<n> начали работать\nвместе?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "No matter what happens, I'll come back\nto you. I\npromise.",
+            "text": "Что бы ни случилось, я вернусь к<n>тебе. Обещаю.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I can see the strength in her eyes.",
+            "text": "Я вижу силу в её глазах.",
             "name": "Монолог",
             "choice_data_list": [
                 "...Okay."
             ]
         },
         {
-            "text": "I tell her I'll be waiting for her at the\nfinish line,\nand she responds with a\nbright smile.",
+            "text": "Я говорю ей, что буду ждать её на<n>финише, и\nона отвечает лучезарной<n>улыбкой.",
             "name": "Монолог"
         },
         {
-            "text": "I tell her I'll be waiting for her at the\nfinish line,\nand she responds with a\nbright smile.",
+            "text": "Я говорю ей, что буду ждать её на<n>финише, и\nона отвечает лучезарной<n>улыбкой.",
             "name": "Монолог"
         }
     ]

@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "As I walk down the hallway, I spot\nMejiro\nMcQueen coming my direction,\nlooking unwell.",
+            "text": "Проходя по коридору, я замечаю<n>идущую\nнавстречу Мэджиро МакКуин —<n>выглядит она неважно.",
             "name": "Монолог"
         },
         {
-            "text": "Urgh... My head... Why...",
+            "text": "Угх… Моя голова… Ну за что…",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Are you okay?"
@@ -17,11 +17,11 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm fine. Yes, I'm having no trouble at all.",
+            "text": "Я в порядке. Да, со мной всё<n>совершенно\nхорошо.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "As a proud member of the esteemed\nMejiro\nfamily, I shall endure... a\nheadache as minor as\nthis one.",
+            "text": "Как гордая представительница<n>благородного\nрода Мэджиро, я непременно<n>стерплю… столь\nпустяковую головную боль.",
             "name": "Мэдзиро МакКуин"
         },
         {

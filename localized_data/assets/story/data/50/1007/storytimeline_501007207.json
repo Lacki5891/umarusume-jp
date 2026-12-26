@@ -3,18 +3,21 @@
     "text_block_list": [
         {
             "text": "The day of the autumn Tenno Sho is\nhere. Gold\nShip's rival, Тосэн Джордан, is\nset to participate as\nwell.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "осеннего Tenno Sho"
+            ]
         },
         {
-            "text": "It's time for\nGolshi's☆Culinary☆Curiosities! ♪",
+            "text": "Время для Кулинарных☆Диковинок☆Голш<n>и! ♪",
             "name": "Голд Шип"
         },
         {
-            "text": "Today, we're going to make chestnuts\nstuffed\nwith sea urchin—aka Surprise in a\nShell! ☆",
+            "text": "Сегодня мы приготовим каштаны,<n>фаршированные\nморскими ежами, — проще<n>говоря, Сюрприз в\nскорлупе! ☆",
             "name": "Голд Шип"
         },
         {
-            "text": "Surprise! Though they look like ordinary\n\nchestnuts, the innards are totally\ndifferent! ☆ You\nshould try to surprise\nyour opponent during a\nrace too! ☆",
+            "text": "Сюрприз! Хоть с виду они и обычные<n>каштаны,\nначинка у них совершенно иная!<n>☆ Во время забега\nтоже стоит огорошить<n>соперниц неожиданным\nсюрпризом! ☆",
             "name": "Голд Шип"
         },
         {
@@ -26,7 +29,7 @@
             "name": "Монолог"
         },
         {
-            "text": "What're you lookin' at? Wanna have a\nchestnut\nknuckle sandwich?",
+            "text": "Ты чего уставился? Хочешь отведать<n>каштанового\nхука с левой?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Jordan will be out there today."
@@ -37,19 +40,19 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Ohhh! That's today! I totally forgot\ntoday is the\nbig one!",
+            "text": "О-о-о! Так это сегодня! Я совсем<n>забыла, что\nсегодня главный день!",
             "name": "Голд Шип"
         },
         {
-            "text": "By the way, on an unrelated note...",
+            "text": "Кстати, о птичках...",
             "name": "Голд Шип"
         },
         {
-            "text": "Is there a rule against pelting people\nwith\nchestnuts during the race?",
+            "text": "А правилами забега запрещено<n>швыряться\nкаштанами в других?",
             "name": "Голд Шип"
         },
         {
-            "text": "I confiscate every single one of Gold\nShip's\nchestnuts on the spot.",
+            "text": "Я тут же конфискую у Голд Шип все<n>каштаны до\nединого.",
             "name": "Монолог"
         }
     ]

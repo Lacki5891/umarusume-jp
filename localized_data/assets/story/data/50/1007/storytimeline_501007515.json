@@ -2,72 +2,72 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Famished after work, I head over to the\nshopping\ndistrict to grab a bite to eat.",
+            "text": "Ужасно проголодавшись после<n>работы, я\nнаправляюсь в торговый<n>квартал, чтобы перекусить.",
             "name": "Монолог"
         },
         {
-            "text": "Before long, I find a promising\nhole-in-the-wall\nramen shop. I step\ninside, only to find a familiar\nface.",
+            "text": "Вскоре мне на глаза попадается<n>многообещающая\nнеприметная рамэнная.<n>Зайдя внутрь, я вижу\nзнакомое лицо.",
             "name": "Монолог"
         },
         {
-            "text": "Welcome! C'mon in!",
+            "text": "Добро пожаловать! Заходи!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Голд Шип?!"
             ]
         },
         {
-            "text": "Oh, hey, Trainer! Finished for the day?\nGood for\nyou!",
+            "text": "О, привет, Тренер! Освободился на<n>сегодня?\nМолодцом!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What are you doing here?"
             ]
         },
         {
-            "text": "Well, you see, the ramen broth\nslumbering in my\nveins suddenly awoke\nwith a vengeance...",
+            "text": "Понимаешь ли, рамэнный бульон,<n>дремавший в\nмоих жилах, внезапно<n>взбунтовался со страшной\nсилой...",
             "name": "Голд Шип"
         },
         {
-            "text": "I was overcome with a burning desire to\ncraft\ndelicious ramen... so I got myself a\npart-time gig\nhere.",
+            "text": "Меня охватило жгучее желание<n>сотворить\nвкуснейший рамэн... вот я и<n>устроилась сюда на\nподработку.",
             "name": "Голд Шип"
         },
         {
-            "text": "Here, feel free to snack on some\nappetizers...\nwhile I tell you a tale of the\npast.",
+            "text": "Вот, угощайся пока закусками... а<n>я поведаю\nтебе историю из прошлого.",
             "name": "Голд Шип"
         },
         {
-            "text": "...It was a freezing winter day.",
+            "text": "...Был морозный зимний день.",
             "name": "Голд Шип"
         },
         {
-            "text": "I was out on the streets, selling metal\nbats in\norder to support my folks' screw\nproduction\nfactory.",
+            "text": "Я стояла на улице и продавала<n>железные биты,\nчтобы поддержать фабрику<n>шурупов моих предков.",
             "name": "Голд Шип"
         },
         {
-            "text": "But it was just so cold that day. The\nbitter chill\nseeped into my very bones,\nfreezing me to the\ncore.",
+            "text": "Но в тот день было так жутко<n>холодно. Лютый\nмороз пробирал до самых<n>костей, вымораживая до\nглубины души.",
             "name": "Голд Шип"
         },
         {
-            "text": "All I could do was weep all by my\nlonesome.",
+            "text": "Мне оставалось лишь горько плакать<n>в полном\nодиночестве.",
             "name": "Голд Шип"
         },
         {
-            "text": "I swallow the incredulous questions\nbubbling up\nabout the story's setting\nand quietly continue\nlistening.",
+            "text": "Я проглатываю недоумённые вопросы<n>о\nстранностях этой истории и молча<n>продолжаю слушать.",
             "name": "Монолог"
         },
         {
-            "text": "That's when an Umamusume appeared\nbefore me\nand changed my life forever.",
+            "text": "И тут передо мной появилась Ума,<n>изменившая\nмою жизнь навсегда.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "An Umamusume?"
             ]
         },
         {
-            "text": "That's right. From what I could tell, she\nwas\nprobably a few years older than me.",
+            "text": "Именно. Судя по всему, она была на<n>пару лет\nстарше меня.",
             "name": "Голд Шип"
         },
         {
-            "text": "Without saying a word, she held out a\nbowl of\npiping hot ramen.",
+            "text": "Не проронив ни слова, она<n>протянула мне миску\nобжигающе горячего<n>рамэна.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "(Who carries around hot ramen?!)"
@@ -78,46 +78,46 @@
             "name": "Монолог"
         },
         {
-            "text": "I thanked her once I thawed out, but she\nlooked\nat me with a hint of sadness.",
+            "text": "Когда я отогрелась, я<n>поблагодарила её, но\nона лишь с грустью<n>посмотрела на меня.",
             "name": "Голд Шип"
         },
         {
-            "text": "She said, \"I'm an Umamusume, but I'm\nnot good\nat running.\"",
+            "text": "Она сказала: «Я Ума, но бег мне не<n>даётся».",
             "name": "Голд Шип"
         },
         {
-            "text": "\"That's why I want to open my own\nramen shop.\nYou should choose the\nfuture that's right for you\ntoo.\"",
+            "text": "«Поэтому я хочу открыть<n>собственную рамэнную.\nИ ты тоже должна<n>выбрать будущее, которое\nподходит<n>именно тебе».",
             "name": "Голд Шип"
         },
         {
-            "text": "Those words shook my entire world... I\nmean, until\nthen, nobody'd ever told me\nI could make my own\nlife decisions.",
+            "text": "Эти слова перевернули весь мой<n>мир... В\nсмысле, до тех пор мне никто и<n>никогда не говорил,\nчто я могу сама<n>решать свою судьбу.",
             "name": "Голд Шип"
         },
         {
-            "text": "That's when I realized my future wasn't\nshackled\nto my family's screw production\nfactory. I could\ndo what was right for me.",
+            "text": "И тогда я поняла, что моё будущее<n>вовсе не\nприковано к семейной фабрике<n>шурупов. Я могу\nзаниматься тем, к чему<n>лежит душа.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "So that's what happened..."
             ]
         },
         {
-            "text": "It's a strange story to wrap my head\naround, but I\nstill find it touching.",
+            "text": "В эту странную историю трудно<n>поверить, но\nвсё же она трогает до<n>глубины души.",
             "name": "Монолог"
         },
         {
-            "text": "Knowing that she shook off the\ncircumstances of\nher birth to create her\nown path in life... It's\ninspiring.",
+            "text": "Осознание того, что она отринула<n>предначертанн\nую судьбу и проложила<n>собственный путь в жизни...\nвдохновляет.",
             "name": "Монолог"
         },
         {
-            "text": "Hehe! Sorry for talking your ear off.",
+            "text": "Хе-хе! Прости, что присела тебе на<n>уши.",
             "name": "Голд Шип"
         },
         {
-            "text": "But you'd get all fired up to make some\nramen\ntoo if that memory came back to\nyou, right?",
+            "text": "Но ты бы тоже загорелся идеей<n>сварить рамэн,\nесли бы к тебе вернулись<n>такие воспоминания, да?",
             "name": "Голд Шип"
         },
         {
-            "text": "I wonder what that Umamusume is up to\nnow. I'd\nlove to see her again, but I\nhaven't got a clue how\nto find her...",
+            "text": "Интересно, как сейчас поживает та<n>Ума. Мне бы\nтак хотелось снова её<n>увидеть, но я понятия не\nимею, как её<n>разыскать...",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Why not try recreating her soup?",
@@ -125,15 +125,15 @@
             ]
         },
         {
-            "text": "Recreate her soup? I don't even know if I\ncan...",
+            "text": "Воссоздать её бульон? Даже не<n>знаю, справлюсь\nли...",
             "name": "Голд Шип"
         },
         {
-            "text": "But I can't quit before I try! I've grown\nup since\nthen, so I bet I can do it!",
+            "text": "Но нельзя сдаваться, даже не<n>попробовав! С\nтех пор я подросла, так<n>что наверняка смогу!",
             "name": "Голд Шип"
         },
         {
-            "text": "That settles it! If I remember right, it had\nenough\ngarlic in it to off an elephant!",
+            "text": "Решено! Если мне не изменяет<n>память, чеснока\nтам было столько, что<n>слона бы свалило!",
             "name": "Голд Шип"
         },
         {
@@ -145,15 +145,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Aw yeah, I've nailed it! This garlicky,\n\nsinus-obliterating aroma sure takes me\nback!",
+            "text": "О да, точь-в-точь! Этот ядрёный<n>чесночный\nдух, вышибающий сопли, прямо<n>возвращает меня в\nпрошлое!",
             "name": "Голд Шип"
         },
         {
-            "text": "Here, you can have some too! All right,\ndown the\nhatch...",
+            "text": "На, ты тоже отведай! Ну что,<n>поехали...",
             "name": "Голд Шип"
         },
         {
-            "text": "Together, we taste the freshly made\nramen...",
+            "text": "Мы вместе пробуем свежесваренный<n>рамэн...",
             "name": "Монолог"
         },
         {
@@ -161,19 +161,19 @@
             "name": "Голд Шип"
         },
         {
-            "text": "It burns! It buuurns! My tongue! It's on\nfiiiiire!",
+            "text": "Жжёт! Жжё-о-от! Мой язык! Он гори-<n>и-ит!",
             "name": "Голд Шип"
         },
         {
-            "text": "The garlic is so overwhelming, it's\ninedible!",
+            "text": "Чеснока настолько много, что есть<n>это просто\nневозможно!",
             "name": "Монолог"
         },
         {
-            "text": "Huh, now that I think of it, garlic's\nsupposed to\npromote blood flow, right?\nI guess that's why it\nwarms your body\nup...",
+            "text": "Хм, если подумать, чеснок ведь<n>разгоняет\nкровь, да? Наверное, поэтому<n>он так согревает\nтело...",
             "name": "Голд Шип"
         },
         {
-            "text": "Maybe I only liked it because I was\nliterally frozen\nthat day... Nobody'd\nwant to sit down and eat\nthis normally!\n<i>Cough!</i>",
+            "text": "Может, он мне тогда понравился<n>только потому,\nчто я буквально<n>заледенела... В здравом уме никто\nтакое<n>есть не станет! <i>Кхе!</i>",
             "name": "Голд Шип"
         },
         {
@@ -181,15 +181,15 @@
             "name": "Монолог"
         },
         {
-            "text": "You mean, back to that fateful riverside\nlane?\n...Yeah, okay. It's probably worth a\nshot.",
+            "text": "И вот однажды, когда эта история<n>уже почти\nвыветрилась у меня из головы,<n>случается нечто\nстранное.",
             "name": "Голд Шип"
         },
         {
-            "text": "Wow, there's literally not a soul around.\nWelp,\nmakes sense, considering it's\nnight.",
+            "text": "Ты имеешь в виду ту самую<n>набережную у реки?\n...Ну ладно.<n>Пожалуй, стоит попробовать.",
             "name": "Голд Шип"
         },
         {
-            "text": "Oh well. No point in sticking around.\nLet's call it a\nday and—huh?",
+            "text": "Ого, тут буквально ни души.<n>Впрочем,\nнеудивительно, ночь на дворе<n>всё-таки.",
             "name": "Голд Шип"
         },
         {
@@ -197,31 +197,31 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Whoaaa! Suzuka?! Is that you?!",
+            "text": "<i>Уф... Уф...</i>",
             "name": "Голд Шип"
         },
         {
-            "text": "Um? Well, yes...",
+            "text": "Ого-о-о! Сузука?! Ты, что ли?!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Wait, wait, wait! Don't tell me <i>you</i> were\nthe\nUmamusume I met all those years\nago!",
+            "text": "Эм? Ну да...",
             "name": "Голд Шип"
         },
         {
-            "text": "Wh-what are you talking about?",
+            "text": "Погоди, погоди, погоди! Только не<n>говори, что\n<i>ты</i> и была той Умой,<n>которую я встретила\nмного лет назад!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I can't just let you go now that I know\nwho you\nare! You're comin' with me!",
+            "text": "О ч-чём ты вообще?",
             "name": "Голд Шип"
         },
         {
-            "text": "Eep! What's going on?!",
+            "text": "Теперь, когда я знаю, кто ты, я<n>тебя так\nпросто не отпущу! Ты идёшь со<n>мной!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Don't you go running away from me now!\nLet's\ntake a stroll down memory lane!",
+            "text": "Ой! Да что происходит?!",
             "name": "Голд Шип"
         },
         {
@@ -229,27 +229,27 @@
             "name": "Монолог"
         },
         {
-            "text": "If that's the case, even assuming this\nmystery\nsavior really exists, Silence\nSuzuka is an unlikely\ncandidate.",
+            "text": "Если верить рассказу Голд Шип,<n>спасшая её Ума\nбыла на несколько лет<n>старше неё.",
             "name": "Монолог"
         },
         {
-            "text": "One day, just when I thought I'd\nforgotten that\nlittle episode, something\nstrange happens.",
+            "text": "В таком случае, даже если<n>таинственная\nспасительница существовала<n>на самом деле, Сайленс\nСузука вряд ли<n>подходит на эту роль.",
             "name": "Монолог"
         },
         {
-            "text": "One day, just when I thought I'd\nforgotten that\nlittle episode, something\nstrange happens.",
+            "text": "И вот однажды, когда эта история<n>уже почти\nвыветрилась у меня из головы,<n>случается нечто\nстранное.",
             "name": "Монолог"
         },
         {
-            "text": "As I sift through a stack of fan mail, one\n\nparticular letter catches my eye. I can't\nhelp but\nread it.",
+            "text": "Разбирая стопку писем от фанатов,<n>я натыкаюсь\nна одно необычное послание.<n>Я невольно вчитываюсь\nв строки.",
             "name": "Монолог"
         },
         {
-            "text": "\"It seems you've been living life on your\nown\nterms ever since the day we met. I'll\ncontinue to\nwatch over you as you forge\nyour own path.\"",
+            "text": "«Похоже, со дня нашей встречи ты<n>живёшь так,\nкак велит твоё сердце. Я<n>продолжу приглядывать за\nтобой, пока ты<n>прокладываешь собственный путь».",
             "name": "Монолог"
         },
         {
-            "text": "...That's it. There's no name to be found\non it.",
+            "text": "...И всё. Ни подписи, ни имени.",
             "name": "Монолог"
         },
         {

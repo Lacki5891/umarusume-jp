@@ -2,18 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, while I'm out and about with\nGold\nShip...",
+            "text": "Как-то раз, когда мы гуляем с Голд<n>Шип...",
             "name": "Монолог"
         },
         {
-            "text": "Whoa?! The heck is that?!",
+            "text": "Ого?! Это ещё что за хрень?!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What's wrong?"
             ]
         },
         {
-            "text": "Look at that clear box over there! There\nare tons\nof Umamusume trapped in it!",
+            "text": "Глянь на во-он тот прозрачный<n>ящик! В нём\nзаточена куча Ум!",
             "name": "Голд Шип"
         },
         {
@@ -21,7 +21,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Who would do such a thing?! Hang on,\neveryone!\nHelp is on the way!",
+            "text": "Кто мог сотворить такое зверство?!<n>Держитесь!\nПомощь уже в пути!",
             "name": "Голд Шип"
         },
         {
@@ -29,14 +29,14 @@
             "name": "Монолог"
         },
         {
-            "text": "Hey, you're not the type that would\nabandon all\nthese poor Umamusume, are\nyou?",
+            "text": "Эй, ты ведь не из тех, кто бросит<n>всех этих\nбедных Ум на произвол судьбы?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "I-I guess not?"
             ]
         },
         {
-            "text": "Good! Go in there and show us your\nstuff! I'm\nready to witness the greatest\nrescue operation of\nthe century!",
+            "text": "Вот и славно! А ну марш вперёд,<n>покажи, на\nчто способен! Я готова<n>лицезреть величайшую\nспасательную<n>операцию века!",
             "name": "Голд Шип"
         },
         {

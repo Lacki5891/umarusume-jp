@@ -6,16 +6,19 @@
             "name": "Монолог"
         },
         {
-            "text": "However, seeing the other racers cry in\nfrustration\nat their losses causes her to\nquestion her reason\nfor running.",
+            "text": "Однако слёзы досады других<n>соперниц из-за\nпоражения заставляют её<n>усомниться в том, ради\nчего она бегает.",
             "name": "Монолог"
         },
         {
-            "text": "Worried she won't be able to stay\nfocused or run\nwell in her distracted\nstate, she requests to\nwithdraw from the\nupcoming Satsuki Sho.",
+            "text": "Опасаясь, что в таком смятенном<n>состоянии она\nне сможет сосредоточиться<n>и показать хороший\nрезультат, она<n>просит снять её с предстоящего\nSatsuki<n>Sho.",
             "name": "Монолог"
         },
         {
-            "text": "However, knowing it's no good to\ncontinue\nwithout a goal on the books, I\ndecide to enter her\nin the Kobe Shimbun\nHai.",
-            "name": "Монолог"
+            "text": "Однако, понимая, что нельзя<n>оставаться без\nцели, я решаю заявить её<n>на Kobe Shimbun Hai.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Kobe Shimbun Hai"
+            ]
         }
     ]
 }

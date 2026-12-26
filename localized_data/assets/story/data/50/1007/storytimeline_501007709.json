@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's so awesome how everyone gets a fire\nin their\neyes whenever it's time to race!",
+            "text": "До чего же круто, когда у всех<n>загорается\nогонь в глазах перед самым<n>забегом!",
             "name": "Голд Шип"
         },
         {
@@ -14,35 +14,35 @@
             ]
         },
         {
-            "text": "Well, that's true! But in terms of blazing\nfire, my\neyes burned the weakest!",
+            "text": "Ну, это да! Но если говорить о<n>яростном\nпламени, мои глаза горели<n>слабее всех!",
             "name": "Голд Шип"
         },
         {
-            "text": "If our drives were electrical\nconsumption, then\nthey were\ndishwashers and I... a mere electric\n\ntoothbrush.",
+            "text": "Будь наш запал потреблением<n>электричества,\nони были бы<n>посудомойками, а я...\nжалкой<n>электрической зубной щёткой.",
             "name": "Голд Шип"
         },
         {
-            "text": "Dang it! Why can't I get on their level?!",
+            "text": "Блин! Почему я не могу выйти на их<n>уровень?!",
             "name": "Голд Шип"
         },
         {
-            "text": "<i>Gasp!</i> It must be because their electric\nnetworks\nare series circuits! I need to get\nin on that!",
+            "text": "<i>Ох!</i> Наверное, у них в\nсети<n>последовательное соединение! Мне\nсрочно<n>нужно такое же!",
             "name": "Голд Шип"
         },
         {
-            "text": "I knew you'd get it!",
+            "text": "Мне приходится пустить в ход все<n>мыслимые\nуловки, чтобы удержать Голд<n>Шип от превращения\nсебя в<n>последовательную цепь — что бы это\nни<n>значило.",
             "name": "Голд Шип"
         },
         {
-            "text": "Now let's get me some contacts with LED\nlights so\nI can turn my eye-fire up to\neleven!",
+            "text": "Я знала, что ты поймёшь!",
             "name": "Голд Шип"
         },
         {
-            "text": "Wait, what if I go for ultimate stealth\ninstead?\nSneaking up on people and\ncooking them with\neye lasers\npoint-blank sounds cool...",
+            "text": "А теперь достань мне контактные<n>линзы со\nсветодиодами, чтобы я могла<n>выкрутить огонь в\nглазах на максимум!",
             "name": "Голд Шип"
         },
         {
-            "text": "What do you think?",
+            "text": "Погоди, а что, если вместо этого<n>сделать\nставку на скрытность?<n>Подкрадываться к народу и\nиспепелять<n>лазерами из глаз в упор — звучит\nже<n>круто...",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Uh..."
@@ -50,10 +50,13 @@
         },
         {
             "text": "Голд Шипп drags me out to an\noptometrist, but\nhas no choice but to\ngive up when she's told no\nsuch contacts\nexist.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "choice_data_list": [
+                "Э-э..."
+            ]
         },
         {
-            "text": "I have to use every trick in the book to\nstop Gold\nShip from transforming herself\ninto a series\ncircuit, whatever that\nentails.",
+            "text": "Голд Шип тащит меня к окулисту, но<n>ей ничего\nне остаётся, кроме как<n>смириться, когда ей\nговорят, что таких<n>линз в природе не существует.",
             "name": "Монолог"
         }
     ]

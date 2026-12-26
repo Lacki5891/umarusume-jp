@@ -6,7 +6,7 @@
             "name": "Монолог"
         },
         {
-            "text": "But it's not their heated rivalry that has\nleft an\nimpression on the spectators—all\nthe fans can\ntalk about is Taishin's\nexplosive sprinting.",
+            "text": "Но зрителям запоминается не их<n> жаркое\nсоперничество: все<n> только и говорят о взрывном<n>\nрывке Тайшин.",
             "name": "Монолог"
         },
         {
@@ -14,8 +14,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Ever enthusiastic, she sets her sights on\nthe\nTakarazuka Kinen, the race to\nconclude the first\nhalf of the Twinkle\nSeries.",
-            "name": "Монолог"
+            "text": "Полная энтузиазма, она нацеливается на<n>\nТакарадзука Кинэн — забег, завершающий<n> первую\nполовину года в серии<n> «Твинкл».",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Такарадзука Кинэн"
+            ]
         }
     ]
 }

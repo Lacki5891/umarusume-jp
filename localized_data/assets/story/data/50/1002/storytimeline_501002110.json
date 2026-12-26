@@ -3,22 +3,25 @@
     "text_block_list": [
         {
             "text": "Сайленс Судзука has managed to leave\nquite a\nmark on the Twinkle Series.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Twinkle Series"
+            ]
+        },
+        {
+            "text": "Вместе мы успешно преодолели<n>важнейшие первые\nтри года её карьеры.",
             "name": "Монолог"
         },
         {
-            "text": "Together, we've successfully navigated\nthe crucial\nfirst three years of her career.",
-            "name": "Монолог"
-        },
-        {
-            "text": "We get together to watch the recording\nof her\ndebut race.",
+            "text": "Мы собираемся вместе, чтобы<n>пересмотреть\nзапись её дебютного забега.",
             "name": "Монолог"
         },
         {
             "text": "\"Now, what does Сайленс Судзука have in\nstore for\nus today?\"",
-            "name": "Racing Commentator"
+            "name": "Комментатор забега"
         },
         {
-            "text": "Hehe, this really takes me back.",
+            "text": "Хе-хе, это так навевает<n>воспоминания.",
             "name": "Сайленс Судзука"
         },
         {
@@ -26,29 +29,29 @@
             "name": "Монолог"
         },
         {
-            "text": "In these past three years, her talent has\nbecome\nlegendary.",
+            "text": "За эти три года её талант обрёл<n>статус\nлегенды.",
             "name": "Монолог"
         },
         {
-            "text": "We've gone through so much together.",
+            "text": "Мы столько всего пережили вместе.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Do you think you've grown?"
             ]
         },
         {
-            "text": "Hmm... I don't know...",
+            "text": "Хм-м... Даже не знаю...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I feel like I haven't changed much these\nthree\nyears.",
+            "text": "Мне кажется, что я почти не<n>изменилась за эти\nтри года.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Why's that?"
             ]
         },
         {
-            "text": "I've seen her progress in each race with\nmy own\neyes. How can she think she\nhasn't changed?",
+            "text": "Я собственными глазами видел её<n>прогресс в\nкаждом забеге. Как она может<n>думать, что не\nизменилась?",
             "name": "Монолог"
         },
         {
@@ -56,37 +59,37 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I've always loved running. It's almost the\nonly\nthing I ever think of.",
+            "text": "Я всегда любила бег. Это едва ли<n>не\nединственное, о чём я думаю.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Or rather, I've always been fixated on\ngetting into\nthe lead.",
+            "text": "Или, вернее, я всегда была<n>зациклена на том,\nчтобы захватить<n>лидерство.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I see..."
             ]
         },
         {
-            "text": "She has a point. While we've\nencountered many\nups and downs, at\nthe end of the day, she's still\nthe same\nSuzuka.",
+            "text": "В её словах есть доля правды. Хоть<n>мы и\nстолкнулись со многими взлётами и<n>падениями, в\nглубине души она осталась<n>всё той же Сузукой.",
             "name": "Монолог"
         },
         {
-            "text": "Her desire to see the view from the front\nof the\nrace remains. It's what motivates\nher to run.",
+            "text": "Её стремление видеть простор<n> впереди всех в\nзабеге никуда не<n> исчезло. Именно оно побуждает\nеё бежать.",
             "name": "Монолог",
             "choice_data_list": [
                 "But that's one of your strengths."
             ]
         },
         {
-            "text": "Yes, I think so too.",
+            "text": "Да, я тоже так думаю.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "So long as I continue to run my own way,\nnothing\nneeds to change.",
+            "text": "Пока я продолжаю бежать по-своему,<n>ничто и не\nдолжно меняться.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe. But I suppose I've grown in the\nway I think\nabout things.",
+            "text": "Хе-хе. Но, полагаю, я повзрослела<n>в том, как\nотношусь к вещам.",
             "name": "Сайленс Судзука"
         },
         {
@@ -94,31 +97,31 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Her debut race, that she's only been\n\nhalf-watching, has reached its end.",
+            "text": "Её дебютный забег, за которым она<n>наблюдала\nлишь краем глаза, подошёл к<n>концу.",
             "name": "Монолог"
         },
         {
-            "text": "We catch a glimpse of her in the footage\nsmiling\nproudly.",
+            "text": "На кадрах записи мы видим её<n>гордую и сияющую\nулыбку.",
             "name": "Монолог"
         },
         {
-            "text": "I was so happy that day.",
+            "text": "Я была так счастлива в тот день.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And I can't wait to see how my running\nevolves\nfrom here on.",
+            "text": "И мне не терпится увидеть, как мой<n>бег будет\nразвиваться дальше.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Come to think of it, this is really just the\n\nbeginning.",
+            "text": "Если подумать, это ведь только<n>самое начало.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She says this all to herself, then turns to\nlook at\nme once more.",
+            "text": "Она говорит это тихо себе под нос,<n>а затем\nснова поворачивается ко мне.",
             "name": "Монолог"
         },
         {
-            "text": "Hehe. I look forward to seeing what we\ncan do in\nthe future, Trainer.",
+            "text": "Хе-хе. Я с нетерпением жду того,<n>чего мы\nсможем достичь в будущем,<n>Тренер.",
             "name": "Сайленс Судзука"
         }
     ]

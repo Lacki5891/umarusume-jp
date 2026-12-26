@@ -6,12 +6,15 @@
             "name": "Монолог"
         },
         {
-            "text": "After the strenuous undertaking, she\nstates\njoyfully that the gods have made\nher the\nincarnation of happiness.",
+            "text": "После изнурительного забега она с<n> радостью\nзаявляет, что боги сделали её<n> воплощением\nсчастья.",
             "name": "Монолог"
         },
         {
-            "text": "Concerned by the crazed glint in her\neye, I leave\nmost of her schedule open\nuntil the Kinko Sho\nnext spring.",
-            "name": "Монолог"
+            "text": "Обеспокоенный безумным блеском в<n> её глазах, я\nоставляю большую часть её<n> расписания открытой\nдо Kinko Sho<n> следующей весной.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Kinko Sho"
+            ]
         }
     ]
 }

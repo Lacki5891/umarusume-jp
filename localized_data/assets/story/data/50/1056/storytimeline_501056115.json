@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Walking through the park one day, I\nspot\nsomeone climbing over the barriers\nfencing the\npond. Is that who I think it\nis?!",
+            "text": "Прогуливаясь однажды по парку, я<n> замечаю кого-\nто, перелезающего через<n> ограждения пруда.\nНеужели это та, о ком<n> я думаю?!",
             "name": "Монолог"
         },
         {
-            "text": "It's all over... I should just chuck myself\nin and let\nthe waters claim me...",
+            "text": "Всё кончено... Мне нужно просто<n>броситься\nтуда и позволить водам<n>поглотить меня...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Wait!"
@@ -17,18 +17,18 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I should let the current whisk me away,\nhave the\nfish nibble at my body, and\nwait for the swans to\npull me out and\nresuscitate me!",
+            "text": "Я должна позволить течению унести<n> меня,\nпозволить рыбам пощипывать моё<n> тело и ждать,\nпока лебеди не вытащат<n> меня и не реанимируют!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Did something happen?"
             ]
         },
         {
-            "text": "It's... It's... Well, look at this.",
+            "text": "Это... Это... В общем, посмотри на<n>это.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "She shows me a news article about the\nKinko Sho.",
+            "text": "Она показывает мне новостную<n>статью о Kinko\nSho.",
             "name": "Монолог"
         },
         {
@@ -36,78 +36,78 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "\"Her results aren't the issue—it's simply\nthat the\nminiscule amount of effort she\nputs in on the\ntrack makes it\nuncomfortable to look at her.\"",
+            "text": "«Её результаты — не проблема.<n>Проблема в том,\nчто то мизерное<n>количество усилий, которые\nона<n>вкладывает на треке, заставляет<n>чувствовать\nдискомфорт, просто глядя на<n>неё».",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "\"She doesn't take any pride in herself as\nan\nathlete or show any sense of the\nshowmanship her\nfans desire.\"",
+            "text": "«В ней нет никакой гордости за<n> себя как за\nспортсмена, как и нет<n> чувства шоуменства,\nкоторого так жаждут<n> её фанаты».",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "\"As a racing fan, I find it difficult to\neven\"...\n<i>Sniffle...</i> \"call her an\nUmamusume. She's more like\na\"... <i>Sob...</i>",
+            "text": "«Как поклоннику забегов, мне<n>трудно даже»...\n<i>Шмыг...</i> «назвать<n>её Умой. Она скорее похожа\nна»...<n><i>Всхлип...</i>",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "\"A lazy scatterbrain.\""
             ]
         },
         {
-            "text": "Urk! You didn't have to read the last\npart!",
+            "text": "Урк! Тебе необязательно было<n>читать последнюю\nчасть!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Sorry..."
             ]
         },
         {
-            "text": "But... they're right. It's all true. Every\nword hurts\nso much to hear, I wish my\nears would just fall\noff...",
+            "text": "Но... они правы. Это всё правда.<n> Каждое слово\nранит так сильно, что мне<n> хочется, чтобы мои\nуши просто<n> отвалились...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I had it all wrong. I thought all I needed\nwas luck\non my side—that everyone\nwould be okay with\nit...",
+            "text": "Я всё поняла неправильно. Я<n> думала, всё, что\nмне нужно, это удача<n> на моей стороне — и что\nвсе будут с<n> этим согласны...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But I should have known it wasn't okay.\nNow I've\ngone too far and even said\nhorrible things to\nSuzuka...",
+            "text": "Но мне следовало знать, что это не<n>так.\nТеперь я зашла слишком далеко и<n>даже наговорила\nужасных вещей Сузуке...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Not to mention, I don't even know how\nto begin\napologizing to all my fans...",
+            "text": "Не говоря уже о том, что я даже не<n>знаю, как\nначать извиняться перед всеми<n>моими фанатами...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You still have the Takarazuka Kinen."
             ]
         },
         {
-            "text": "Huh?! Wait... you're right. Spring has\nonly begun.\nI could turn things around at\nthe Takarazuka\nKinen...",
+            "text": "А?! Погоди... ты прав. Весна<n>только началась.\nЯ могла бы всё<n>исправить на Takarazuka Kinen...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But... No, it's no good. It won't work,\nTrainer!",
+            "text": "Но... Нет, ничего не выйдет. Это<n>не\nсработает, тренер!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Why not?"
             ]
         },
         {
-            "text": "We're forgetting one crucial point. The\nfans\ndecide who runs at the Takarazuka\nKinen—not us!",
+            "text": "Мы забыли об одном критически<n> важном моменте.\nФанаты решают, кто<n> побежит на Takarazuka\nKinen, а не мы!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "After all I've done, who would bother\nthrowing my\nname in the hat? I've\nalready gone and betrayed\nthem.",
+            "text": "После всего, что я натворила, кто<n>вообще\nстанет закидывать моё имя в<n>шляпу? Я ведь уже\nпредала их.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "We can't just give up..."
             ]
         },
         {
-            "text": "Thank you for trying to make me feel\nbetter. I\nknow I've disappointed you too.",
+            "text": "Спасибо, что пытаешься подбодрить<n>меня. Я\nзнаю, что разочаровала и тебя<n>тоже.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's probably too late, but I'll try to find\nsome way\nto make it up to you...",
+            "text": "Возможно, уже слишком поздно, но я<n>постараюсь\nнайти какой-нибудь способ<n>загладить перед тобой\nвину...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "For now, I'll just feed the fish in the\npond and\nhead back.",
+            "text": "А пока что я просто покормлю рыб в<n>пруду и\nпойду обратно.",
             "name": "Матиканэфукукитару"
         },
         {

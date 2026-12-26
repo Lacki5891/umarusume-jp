@@ -2,60 +2,60 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I did it! I achieved my goal and earned\nmy star!",
+            "text": "Я сделала это! Я достигла своей<n>цели и\nзаслужила свою звезду!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Trainer, let's bring this star to\nGoryokaku as an\noffering!",
+            "text": "Тренер, давай принесём эту звезду<n>в Горёкаку\nв качестве подношения!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Why would we do that?"
             ]
         },
         {
-            "text": "Why? Because stars go together, that's\nwhy!",
+            "text": "Зачем? Потому что звёзды должны<n>быть вместе,\nвот почему!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Plus... I think it'll be fun to go\nsightseeing around\nthe fort... Together, I\nmean...",
+            "text": "К тому же... Думаю, будет весело<n> осмотреть\nдостопримечательности вокруг<n> крепости...\nВместе, я имею в виду...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Well, let's go then!"
             ]
         },
         {
-            "text": "You really mean it? Okay!",
+            "text": "Ты правда серьёзно? Отлично!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "After we finish exploring Goryokaku...",
+            "text": "После того как мы закончили<n>осматривать\nГорёкаку...",
             "name": "Монолог"
         },
         {
-            "text": "Trainer, I have an idea for our next race.\nI'd like\nto run in the Arima Kinen.",
+            "text": "Тренер, у меня есть идея для<n> нашего следующего\nзабега. Я бы хотела<n> пробежать в Arima Kinen.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It was only the compassion from my\ndevoted fans\nthat got me a spot in the\nTakarazuka Kinen...",
+            "text": "Только благодаря состраданию моих<n>преданных\nфанатов я получила место на<n>Takarazuka Kinen...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But this time, I want to actually earn all\nthose\nvotes!",
+            "text": "Но на этот раз я хочу по-<n>настоящему\nзаслужить все эти голоса!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Let's take all these wishes we've\ngathered and\nbring them to Nakayama\nat the end of the year.",
+            "text": "Давай соберём все эти пожелания,<n>что мы\nнакопили, и привезём их в<n>Накаяму в конце года.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Okay, Arima it is then."
             ]
         },
         {
-            "text": "Do you mean it? Thank you so much!",
+            "text": "Ты серьёзно? Огромное тебе спасибо!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's time for the final climactic battle of\nthe senior\nyear. With a star as great as\nGoryokaku, we can't\nlose!",
+            "text": "Пришло время для финальной<n> решающей битвы на\nпоследнем году<n> обучения. С такой великой\nзвездой, как<n> Горёкаку, мы не можем проиграть!",
             "name": "Матиканэфукукитару"
         }
     ]

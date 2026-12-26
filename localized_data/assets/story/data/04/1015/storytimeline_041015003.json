@@ -6,62 +6,62 @@
             "name": "Монолог"
         },
         {
-            "text": "Maybe I'll be able to find out at the race.",
+            "text": "Может, мне удастся выяснить это на забеге.",
             "name": "Монолог"
         },
         {
-            "text": "Aha... Your desire to see me won out at\nlast.",
+            "text": "Ага... Твоё желание увидеть меня наконец<n>\nпобедило.",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "I was thinking I'd like to get to know you better."
             ]
         },
         {
-            "text": "Heh, then I'd be overjoyed to show you!\nWatch my race and be\namazed!",
+            "text": "Хе, тогда я буду счастлива показать тебе!<n>\nСмотри мой забег и изумляйся!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Ah, but look now. My rivals have ventured\nforth in the midst of our\nconversation.",
+            "text": "А, но посмотри. Мои соперницы уже вышли<n>вперед\nпрямо посреди нашего разговора.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Hey, Oppy! I'm super excited to race\ntoday! ♪",
+            "text": "Эй, Оппи! Я так рада, что сегодня забег!<n>♪",
             "name": "Хару Урара"
         },
         {
-            "text": "I, uh... I w-won't do well, but... I'll try really\nhard!",
+            "text": "Я, э-э... У-у меня вряд ли получится,<n>но... Я\nочень постараюсь!",
             "name": "Мэйсё Дото"
         },
         {
-            "text": "Hahaha! What fine spirits you're both in! I\nlook forward to a\nmagnificently fierce bout\nbetween us!",
+            "text": "Ха-ха-ха! В каком вы обе прекрасном<n>настроении!\nС нетерпением жду великолепно<n>яростной битвы\nмежду нами!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "And with that, the fateful tryouts begin!",
+            "text": "И с этими словами начинаются судьбоносные\n<n>отборочные!",
             "name": "Монолог"
         },
         {
-            "text": "This glory... shall be mine!",
+            "text": "Эта слава... достанется мне!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "It's such a close race that anyone could\nseize it. As the finish draws\nnear, T.M.\nOpera O pulls ahead, and...",
+            "text": "Забег настолько плотный, что победить<n>может\nкаждая. По мере приближения к финишу<n>Т.М. Опера\nО вырывается вперед, и...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Huff... Puff... Sigh...</i>",
+            "text": "*Пых... Фух... Вздох...*",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Barely, just barely, she takes first.",
+            "text": "Едва, совсем едва она занимает первое<n>место.",
             "name": "Монолог"
         },
         {
-            "text": "Phew... So close, but... I couldn't make it...",
+            "text": "Фух... Так близко, но... у меня не<n>\nполучилось...",
             "name": "Мэйсё Дото"
         },
         {
-            "text": "<i>Huff... Wheeze...</i> You two were so fast!",
+            "text": "*Пых... Одышка...* Вы обе были такими<n>быстрыми!",
             "name": "Хару Урара"
         },
         {
@@ -69,14 +69,14 @@
             "name": "Т.М. Опера О"
         },
         {
-            "text": "And yet, despite the win, Opera O looks\nso... sullen.",
+            "text": "И всё же, несмотря на победу, Опера О<n>выглядит\nтакой... угрюмой.",
             "name": "Монолог",
             "choice_data_list": [
                 "Hey, good race. That was an impressive finish."
             ]
         },
         {
-            "text": "Impressive... To you, perhaps. But not I...",
+            "text": "Впечатляющий... Возможно, для тебя. Но не<n>для\nменя...",
             "name": "Т.М. Опера О"
         },
         {
@@ -84,123 +84,123 @@
             "name": "Мэйсё Дото"
         },
         {
-            "text": "Huh? Hey, what's the matter with Oppy?",
+            "text": "А? Эй, что с Оппи такое?",
             "name": "Хару Урара"
         },
         {
-            "text": "Well, uh, maybe she didn't win the way\nshe wanted to?",
+            "text": "Ну, э-э, может, она победила не так, как<n>\nхотела?",
             "name": "Мэйсё Дото",
             "choice_data_list": [
                 "The way she wanted?"
             ]
         },
         {
-            "text": "Um... This is just my own thought, and the\ntruth might be a little\ndifferent... No, I'm\nsure I'm totally off...",
+            "text": "Эм... Это просто мои собственные мысли, и<n>\nправда может быть немного другой... Нет, я<n>\nуверена, что я ошибаюсь...",
             "name": "Мэйсё Дото"
         },
         {
-            "text": "But Opera O... She sets really high bars all\nthe time. I learn a lot from\nher.",
+            "text": "Но Опера О... Она всё время задирает<n>планку\nочень высоко. Я многому у неё<n>учусь.",
             "name": "Мэйсё Дото"
         },
         {
-            "text": "She's always saying, \"My dignity as\nOverlord is at stake!\" Her heart's\nreally in\nit, you know? So winning by a tiny lead\nisn't quite, um...",
+            "text": "Она постоянно говорит: «На кону моё<n>достоинство\nПовелителя!» Она вкладывает в<n>это всю душу,\nпонимаешь? Поэтому победа с<n>крошечным отрывом —\nэто, э-э...",
             "name": "Мэйсё Дото"
         },
         {
-            "text": "Her \"dignity as Overlord...\" I think I get\nwhy she looked so\nuncharacteristically sad.",
+            "text": "Её «достоинство Повелителя»... Кажется, я <n>\nпонимаю, почему она выглядела такой<n>\nнехарактерно грустной.",
             "name": "Монолог"
         },
         {
-            "text": "She doesn't just want to win races. She\nwants to stand tall, true to her\nname.",
+            "text": "Она не просто хочет выигрывать забеги. Она<n>\nхочет стоять высоко, верная своему имени.",
             "name": "Монолог"
         },
         {
-            "text": "Unable to shake my concern, I chase after\nOpera O, and when I catch\nup, the sky's\novercast with dark clouds.",
+            "text": "Не в силах отбросить беспокойство, я<n>бросаюсь в\nпогоню за Оперой О, и когда<n>догоняю её, небо\nзатянуто тёмными тучами.",
             "name": "Монолог"
         },
         {
-            "text": "Ah, you found me...",
+            "text": "А, ты нашёл меня...",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Tell me, do you prefer a sunny sky or a\ncloudy one?",
+            "text": "Скажи, что ты предпочитаешь: солнечное<n>небо или\nоблачное?",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I favor one filled with sunlight. The shine\nof the radiant sun fills\npeople with\nbravery, you see.",
+            "text": "Я предпочитаю небо, наполненное солнечным\n<n>светом. Сияние лучезарного солнца<n>наполняет\nлюдей храбростью, понимаешь.",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "Uh, what are we talking about?"
             ]
         },
         {
-            "text": "I'm telling you about my dreams. Ah, but\nto tell the whole story, we\nmust travel into\nthe past...",
+            "text": "Я рассказываю тебе о своих мечтах. Ах, но<n>чтобы\nрассказать всю историю, нам нужно<n>отправиться в\nпрошлое...",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "When I was a young child, I once became\nlost in a gigantic forest.",
+            "text": "Когда я была маленьким ребёнком, я<n>однажды\nзаблудилась в гигантском лесу.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "In the middle of those dark woods, I had\nnot an inkling of my\nwhereabouts... I'll\nalways remember feeling as if I was the last\nperson\nin the world.",
+            "text": "Посреди тех темных лесов я ни малейшего<n>понятия\nне имела о своем<n>местонахождении... Я всегда\nбуду помнить,<n>как чувствовала себя так, будто я<n>\nпоследний человек на свете.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "But then... Oh, I was bestowed with a great\nblessing! For that was the\nplace where I\nmet <i>her...</i>",
+            "text": "Но потом... О, я была удостоена великого<n>\nблагословения! Ибо это было место, где я<n>\nвстретила *её...*",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "The Umamusume who would change my\ndestiny!",
+            "text": "Умамусумэ, которая изменит мою судьбу!",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "Someone changed your destiny?"
             ]
         },
         {
-            "text": "Indeed... In the deepest depths of that\nsurreal forest, I found her in a\nspring of\nsweet water.",
+            "text": "Именно так... В глубочайших глубинах<n>этого\nсюрреалистического леса я нашла её в<n>источнике\nсладкой воды.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "She smiled up at me from the water's\ncrystal clear surface and told me\nthat all\nwould work out in the end.",
+            "text": "Она улыбнулась мне с кристально чистой<n>\nповерхности воды и сказала, что в конце<n>концов\nвсё получится.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "She had the mightiest presence in the\nworld... The most beautiful... I\nwas moved\nto my very soul!",
+            "text": "Она обладала самым могущественным<n> присутствием\nв мире... Самая красивая... Я<n> была тронута до\nсамой души!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "To think that such a resplendent being had\nexisted in this wide world!",
+            "text": "Подумать только, что такое блистательное<n>\nсущество существовало в этом широком<n>мире!",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "Wait, when you say you found her <i>in</i> the\nspring..."
             ]
         },
         {
-            "text": "Yes, you understand now! The\nUmamusume gazing up at me from the\n\nwater was my very own reflection!",
+            "text": "Да, теперь ты понимаешь! Умамусумэ,<n>глядящая на\nменя из воды, была моим<n>собственным отражением!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I was stunned as if struck by the lightning\nof epiphany! Before that, I\nwas ignorant of\nmy own hope-inspiring brilliance!",
+            "text": "Я была ошеломлена, будто поражённая<n>молнией\nозарения! До того я была в<n>неведении о\nсобственном вдохновляющем<n>сиянии!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "If I were to truly become a lord absolute...\nhow astoundingly bright\nthe light of the\nCenturial Overlord would be!",
+            "text": "Если бы я действительно стала абсолютным<n>\nповелителем... каким поразительно ярким<n>был бы\nсвет Столетнего Повелителя!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I would become nothing less than the sun,\nwhich bathes the whole\nworld in its\nwarmth!",
+            "text": "Я стала бы не кем иным, как солнцем,<n>которое\nкупает весь мир в своём тепле!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I <i>must</i> become that! I must be the sun of\nUmamusume that brings\nprosperity to all!",
+            "text": "Я *должна* стать этим! Я должна быть<n>солнцем\nУмамусумэ, которое приносит<n>процветание всем!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I'm more confused than ever...",
+            "text": "Я смущен больше, чем когда-либо...",
             "name": "Монолог"
         },
         {
-            "text": "But I see at least that she's serious about\ntaking on the title of\nOverlord.",
+            "text": "Но я вижу по крайней мере, что она<n>серьёзно\nнастроена принять титул<n>Повелителя.",
             "name": "Монолог"
         },
         {
@@ -208,19 +208,19 @@
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Ah, behold! The heavens have opened!",
+            "text": "Ах, узри! Небеса открылись!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "The light that shines forth... That is the\nsupreme radiance I will\nachieve!",
+            "text": "Свет, который сияет... Это то высшее<n>сияние,\nкоторого я достигну!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Heh, now is not the time to mope about.\nThe Overlord must train for\nher next\nvictory!",
+            "text": "Хе, сейчас не время хандрить. Повелитель<n>должен\nтренироваться для своей следующей<n>победы!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "O sun! Praise be to you for showing me the\nlight! Hahaha! Haaah ha\nha ha ha!",
+            "text": "О солнце! Хвала тебе за то, что показало<n>мне\nсвет! Ха-ха-ха! Ха-ха-ха-ха-ха!",
             "name": "Т.М. Опера О"
         },
         {

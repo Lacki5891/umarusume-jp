@@ -2,95 +2,96 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Successfully reaching \"The Palace of Oberon\", the party \nstepped into a dim blue cave, illuminated by the moonlight."
+            "text": "Группа находит Дворец Оберона и входит<n>в синюю\nпещеру, залитую лунным светом.",
+            "name": "Монолог"
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "………! So this is Oberon's Palace, the end of the journey…!"
+            "text": "<i>Ах!</i> Вот он, Дворец Оберона!<n>Конечная остановка\nнашей истории!"
         },
         {
             "name": "Тайки Шаттл",
-            "text": "<i>Amazing</i>……! The walls really do be glowing blue!"
+            "text": "Потрясающе! Стены и правда светятся<n>синим!"
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "It's like another world…… \nI never expected to see a place like this……!"
+            "text": "Это просто неземная красота! Подумать<n>только, что\nтакое место действительно<n>существует..."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "Hmm? These tracks……?"
+            "text": "Ой? Здесь следы..."
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "Hey, over there……! It's too dark to see \nclearly, but that thing on the pedestal―"
+            "text": "Эй, вон там! В темноте плохо видно, но<n>там, на\nвершине того пьедестала..."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "Thaaa… That's the Dreamstone!"
+            "text": "Ах! Вот он! Камень снов!"
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "So that's it…… \nThe light of the moon at night really makes it look dreamy."
+            "text": "Так это и есть Камень снов... Он<n>выглядит прекрасно в\nлунном свете."
         },
         {
             "name": "Тайки Шаттл",
-            "text": "Yes, yes……! Thanks, Rob Roy! \nI feel very special right now!"
+            "text": "Да, да! Роб Рой, спасибо тебе! Всё<n>кажется таким\nособенным прямо сейчас!"
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "No, I should be thanking everyone……"
+            "text": "Нет, спасибо <i>вам!</i> Я очень всем<n>вам благодарна."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "… Apparently the \"Dreamstone\" is based on an ore \ncalled \"Rhodonite,\" like the main character's name."
+            "text": "Говорят, что Камень снов был создан по<n>образу\nкристалла под названием родонит,<n>а это еще и имя\nглавной героини."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "It's known as the ore of fraternity.…… One that can only \nbe found through the ties of the diverse villagers."
+            "text": "Это кристалл, символизирующий дружбу, и<n>в истории его\nможно найти только тогда,<n>когда все жители деревни\nобъединяются."
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "The ties of a diverse group……"
+            "text": "Самые разные люди работают вместе..."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "Yes. Do you remember? \nIn \"Rhodonite and the Dreamstone\"—"
+            "text": "Верно. Вы помните? В <i>«Родоните и<n>Камне снов»...</i>"
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "The wise villager analyzed the map, the brave paved the way, \nthe strong defeated the spirits, the kind supported everyone, \nand the calm brought together."
+            "text": "Умный житель расшифровывает карту,<n>храбрый расчищает\nпуть, сильный<n>побеждает монстра, добрый оказывает\n<n>эмоциональную поддержку, а<n>рассудительный всех\nобъединяет."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "If even 1 was missing, they would never reach the Dreamstone."
+            "text": "Если бы не хватало хотя бы одного<n>человека, они бы ни\nза что не добрались<n>до Камня снов."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "Most of the traps on the way to this palace were \nphysically impossible to solve alone."
+            "text": "Чтобы добраться до этой точки, мы<n>столкнулись с\nтрудностями, которые<n>физически невозможно было бы\nпреодолеть<n>в одиночку."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "I believe the person who built this place… \nThey must have also wished for everyone to unite."
+            "text": "Человек, создавший это место, должно<n>быть, тоже\nхотел, чтобы люди собирались<n>вместе и объединяли\nсвои силы."
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "I see… Yes, that's right! Like just earlier, Taiki gathered \ninformation, and Rob Roy deciphered it…"
+            "text": "Да, это правда! Только сегодня Тайки<n>собрала\nинформацию, Роб Рой<n>расшифровала надпись—"
         },
         {
             "name": "Эль Кондор Паса",
-            "text": "If Dober didn't stop us we would've simply \ngone back to the tree house and leeeft!"
+            "text": "А если бы Добер не остановила нас, мы<n>бы все сдались\nи вернулись в наш домик<n>на дереве!"
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "That's right! Thinking about it like that, \nwe gathered just the right people, didn't we?"
+            "text": "Вот уж точно! Знаете, я думаю, что мы<n>все сыграли\nсвою роль наилучшим образом!"
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "(… Honestly, at the start I thought this would be \nnothing more than a vicarious experience, \nand I was happy enough with that, but—)"
+            "text": "(Честно говоря, в самом начале я<n>думала, что мы будем\nлишь подражать<n>истории. И меня бы этo вполне\nустроило.<n>Но...)"
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "(All those places we've been, all traps we \novercame together… And most of all—)"
+            "text": "(Я благодарна за все прекрасные виды,<n>что мы увидели,\nза ловушки, которые мы<n>преодолели вместе, и больше\nвсего...)"
         },
         {
             "name": "Зенно Роб Рой",
@@ -98,63 +99,63 @@
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "(………I like books, and that's fine. \n…And I'm really happy that I do.)"
+            "text": "(Я... рада, что люблю книги. Правда!)"
         },
         {
             "name": "Эль Кондор Паса",
-            "text": "Wooooooooooooooooo! \nThe last night of our trip calls for a paaartyy!"
+            "text": "Уху! Последняя ночь нашей поездки —<n>время вечеринки!"
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "Are you sure about it, Rob Roy? \nLeaving the Dreamstone there after we finally found it?"
+            "text": "Роб Рой, ты уверена насчет того, что<n>было раньше?\nПосле всех этих поисков,<n>мы положили Камень снов\nобратно туда,<n>где нашли его."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "…… There were signs of people visiting the cave. \nThinking about it, there must be plenty of others \nwho realized the link to the story."
+            "text": "...Я видела следы внутри пещеры. Это<n>заставило меня\nпонять, что должны быть<n>и другие люди, которые\nтоже знают эту<n>историю."
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "So…… I want to leave the dream for the next \"Villagers\". \n…… Because the dreams of stories transcend time and space."
+            "text": "Так что... Я хотела бы сохранить мечту<n>для следующих\n«жителей деревни»,<n>которые придут после нас.\nПотому что<n>истории преодолевают время\nи<n>пространство, чтобы пробуждать в нас<n>мечты."
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "…… I see. Dreams of stories, huh.… Right! Tell me more \nabout your favorite books some time, Rob Roy!"
+            "text": "Да? Пробуждать мечты, говоришь? ...О,<n>слушай! Я хочу\nкак-нибудь узнать<n>побольше о твоих любимых книгах!"
         },
         {
             "name": "Эль Кондор Паса",
-            "text": "Tell El too! I didn't know much about books, but this \nadventure story was super fun and excitiiing!"
+            "text": "Я тоже! Я никогда многого не знала о<n>книгах, но это\nполное адреналина<n>приключение,которое мы только\nчто<n>пережили, было просто супер<n>захватывающим!"
         },
         {
             "name": "Зенно Роб Рой",
-            "text": "I-I'd be happy to…!"
+            "text": "С-с радостью!"
         },
         {
             "name": "Тайки Шаттл",
-            "text": "<i>Say cheese</i>! ……Oww, the battery died! Ahaha! \nBut I got plenty of shots already!"
+            "text": "Скажите сыр! Ой, у меня села батарея!<n>Ха-ха! Ну и\nладно, я уже сделала много<n>отличных фоток!"
         },
         {
             "name": "Тайки Шаттл",
-            "text": "And I got a lot of fantastic memories at this great place! \nI'm happy I came to this Summer Walk!"
+            "text": "У меня осталось так много прекрасных<n>воспоминаний на\nфоне этой красоты! Я<n>так счастлива, что пошла на\nэту Летнюю<n>Прогулку!"
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "…… I see. You had a lot of fun, didn't you? \nThen I guess that's a goal achieved……"
+            "text": "Я вижу, тебе было весело, да? Тогда,<n>миссия\nвыполнена, я полагаю!"
         },
         {
             "name": "Тайки Шаттл",
-            "text": "A goal achieved…? Oh! \nDid you… bring that pamphlet for me!?"
+            "text": "Какая миссия? О! Случайно, когда ты<n>принесла ту\nброшюру в комнату, это было<n>для меня?!"
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "Huh!? Uhh, umm, well you haven't been back home \nfor a long time right? I thought… maybe you could \nuse a change of scenery…"
+            "text": "Что?! Эм, ну... Ты уже давно не была<n>дома, не так ли?\nВот я и подумала...<n>это может помочь тебе немного\nотвлечься<n>от этих мыслей..."
         },
         {
             "name": "Тайки Шаттл",
-            "text": "Oh, that's why…… \nI'll have to do my best to stop feeling lonely so easily～"
+            "text": "Оу, так вот почему? Наверное, мне нужно<n>научиться\nлучше справляться с<n>одиночеством!"
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "…… I don't think you have to."
+            "text": "Я так не думаю."
         },
         {
             "name": "Тайки Шаттл",
@@ -162,35 +163,35 @@
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "I mean… I spoke to Rob Roy earlier. \nShe said your pictures brought her joy."
+            "text": "Ну, Роб Рой только что сказала это.<n>Твои фотографии\nпринесли ей много<n>радости."
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "There are a lot of smiling faces in your pictures. \nMaybe it's because you have a way with people \nthat those sorts of smiles naturally come out."
+            "text": "Фотографии, которые ты делаешь, полны<n>улыбок.\nПоскольку ты любишь людей, эти<n>чувства проявляются\nестественным<n>образом."
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "It was because of your sociable nature that \nwe even reached the Dreamstone in the end."
+            "text": "В конце концов, мы добрались до Камня<n>снов именно\nблагодаря твоему<n>приветливому характеру."
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "So I mean, umm…… your loneliness is proof that you \nlike people that much. I think that's a great positive."
+            "text": "Так что, по сути, то, что тебе быстро<n>становится\nодиноко — это лишь<n>доказательство того, что ты любишь\n<n>людей. И я считаю, что это твое<n>прекрасное качество."
         },
         {
             "name": "Тайки Шаттл",
-            "text": "Loneliness is proof that I like people…? Ahaha!"
+            "text": "Чувство одиночества — это<n>доказательство того, что я\nлюблю людей?<n>Ха-ха!"
         },
         {
             "name": "Тайки Шаттл",
-            "text": "You mean I… \nDon't have to worry about feeling lonely! Right?"
+            "text": "Тогда в таком случае, я прекрасна<n>такая, какая я\nесть, разве нет?"
         },
         {
             "name": "Тайки Шаттл",
-            "text": "Let's go somewhere again sometime, Dober!"
+            "text": "Давайте как-нибудь приедем сюда вместе<n>снова!"
         },
         {
             "name": "Мэдзиро Добер",
-            "text": "Ahaha, I'm the one who got invited again… \n…… But sure. It's a promise."
+            "text": "Хе-хе, ты снова опередила меня с<n>приглашением. Но да.\nОбещаю."
         }
     ]
 }

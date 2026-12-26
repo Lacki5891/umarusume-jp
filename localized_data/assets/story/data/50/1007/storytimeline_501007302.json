@@ -6,121 +6,127 @@
             "name": "Монолог"
         },
         {
-            "text": "Hehe! I snagged some sesame-miso\nflavored\nspace macarons.",
+            "text": "Хе-хе! Я умыкнула космические<n>макаруны со\nвкусом кунжутного мисо.",
             "name": "Голд Шип"
         },
         {
-            "text": "I wanna try the sweet and savory fried\nchicken\nand the boiled egg flavors too,\nso they're on my\nlist for next time.",
+            "text": "Ещё охота попробовать со вкусом<n>кисло-сладкой\nжареной курочки и варёных<n>яиц, так что они на\nочереди в следующий<n>раз.",
             "name": "Голд Шип"
         },
         {
-            "text": "Hm? What's with all the hustle and\nbustle over\nthere?",
+            "text": "Хм? А что это там за шум и суета?",
             "name": "Голд Шип"
         },
         {
-            "text": "Step right up and try your luck with our\nNew\nYear's raffle! This year's grand-prize\nis a hot\nspring vacation for two!",
+            "text": "Подходите, испытайте удачу в нашей<n>новогодней\nлотерее! Главный приз в этом<n>году — поездка на\nгорячие источники на<n>двоих!",
+            "name": "Raffle Clerk",
+            "color_text_info_list": [
+                "поездка на горячие источники"
+            ]
+        },
+        {
+            "text": "За первое место полагается<n>роскошный\nморковный гамбургер-стейк! За<n>второе — целая\nкорзина моркови! А за<n>третье можно унести домой\nодну морковку!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "First-prize winners get a deluxe carrot\nhamburger\nsteak! Second-prize winners\nget a bushel of\ncarrots! And third-prize\nwinners can take home a\nsingle carrot!",
+            "text": "Не упустите свой шанс! Берите<n>билетик и\nкрутите барабан ради победы!",
             "name": "Raffle Clerk"
         },
         {
-            "text": "Don't let this opportunity pass you by!\nGet a\nticket now and spin for your\nchance to win!",
-            "name": "Raffle Clerk"
-        },
-        {
-            "text": "Did you hear that?! There's a raffle!",
+            "text": "Слыхал?! Тут лотерея!",
             "name": "Голд Шип"
         },
         {
-            "text": "Speaking of, I got a piece of paper when\nI bought\nthe macarons. Must be a raffle\nticket.",
+            "text": "Кстати, мне дали какую-то бумажку,<n>когда я\nпокупала макаруны. Должно быть,<n>это лотерейный\nбилет.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Want to give it a try?"
             ]
         },
         {
-            "text": "Yeah! Forget going big or going home.\nI'm aiming\nfor the booby prize!",
+            "text": "Ага! Забудь про «всё или ничего».<n>Я мечу в\nутешительный приз!",
             "name": "Голд Шип"
         },
         {
-            "text": "Hey, so you guys got a booby prize for\nlosers\ntoo? What is it? The carrot, or the\nstick? Or\nmaybe even a wrecking ball!",
+            "text": "Эй, а для неудачников у вас тоже<n>есть\nутешительный приз? И что там?<n>Морковка или кнут?\nИли вообще таранное<n>ядро!",
             "name": "Голд Шип"
         },
         {
-            "text": "Boldly aiming for the worst prize, Gold\nShip turns\nthe handle!",
+            "text": "Дерзко целясь в худший приз, Голд<n>Шип крутит\nручку барабана!",
             "name": "Монолог"
         },
         {
-            "text": "A small plastic ball drops from the\ntumbler's\nopening...",
+            "text": "Из отверстия барабана выпадает<n>маленький\nпластиковый шарик...",
             "name": "Монолог"
         },
         {
-            "text": "Holy mackerel! We've got ourselves a\ngrand-prize\nwinner! Come and get the\ncoupon for your hot\nspring vacation!\nCongratulations!",
+            "text": "Ничего себе! У нас победитель<n>главного приза!\nПолучите купон на отдых<n>на горячих источниках!\nПоздравляем!",
             "name": "Raffle Clerk"
         },
         {
             "text": "Вы получили:\n<itemname>",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "I-I got the grand-prize?!",
+            "text": "Я... я выиграла главный приз?!",
             "name": "Голд Шип"
         },
         {
-            "text": "Holy beneficial gut bacteria! That's like\nthe polar\nopposite of the booby prize!",
+            "text": "Святые полезные лактобактерии! Это<n>же полная\nпротивоположность<n>утешительному призу!",
             "name": "Голд Шип"
         },
         {
-            "text": "I really got the ticket for a hot spring\nvacation...",
+            "text": "Я впрямь выиграла путёвку на<n>горячие\nисточники...",
             "name": "Голд Шип"
         },
         {
-            "text": "I was after the booby prize, but hey, this\nis\nawesome!",
+            "text": "Я-то охотилась за утешительным<n>призом, но эй,\nэто же крутота!",
             "name": "Голд Шип"
         },
         {
-            "text": "A hot spring, huh? They're not fun to go\nto alone,\nthough. Who should I—oh!",
+            "text": "Горячие источники, значит? Одной<n>туда ехать\nскучновато. С кем бы мне...<n>О!",
             "name": "Голд Шип"
         },
         {
-            "text": "If I just make a shadow clone of myself\nto go with,\nthen all my problems will be\nsolved! Perfect!",
+            "text": "Если я создам своего теневого<n>клона за\nкомпанию, то все проблемы<n>решены! Идеально!",
             "name": "Голд Шип"
         },
         {
-            "text": "Time to try it out! Hiyaaah!",
+            "text": "Пора опробовать! Ийя-а-ах!",
             "name": "Голд Шип"
         },
         {
-            "text": "Shadow clooone! SPLIT!",
+            "text": "Теневой кло-о-он! РАЗДЕЛЕНИЕ!",
             "name": "Голд Шип"
         },
         {
-            "text": "<i>Wheeze... huff... puff...</i> Well, that didn't\nwork.",
+            "text": "<i>Кхе... пых... фух...</i> М-да,<n>не\nсработало.",
             "name": "Голд Шип"
         },
         {
-            "text": "How could I, Goddess Golshi the\nAll-Capable, fail\nto make a simple\nshadow clone?",
+            "text": "Как я, Богиня Голши Всемогущая,<n>могла\nпровалить создание простого<n>теневого клона?",
             "name": "Голд Шип"
         },
         {
-            "text": "Dang... Welp, you hang onto the ticket\nfor now.\nHere.",
+            "text": "Блин... Короче, подержи-ка пока<n>билет у себя.\nНа.",
             "name": "Голд Шип"
         },
         {
-            "text": "Keep it someplace I can't see it until I\nmaster how\nto shadow clone.",
+            "text": "Спрячь его куда-нибудь с глаз<n>долой, пока я\nне научусь теневому<n>клонированию.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Are you sure?"
             ]
         },
         {
-            "text": "Yeah, otherwise I'll end up using it\nbefore I\nmaster the art!",
+            "text": "Ага, а не то я не сдержусь и<n>использую его до\nтого, как овладею этим<n>искусством!",
             "name": "Голд Шип"
         },
         {
-            "text": "Looks like we have another first-prize\nwinner!\nCongratulations! You get one\ndeluxe carrot\nhamburger steak!",
+            "text": "Я не особо верю, что Голд Шип<n>когда-либо\nосвоит теневое клонирование,<n>но делаю, как она\nпросит, и забираю<n>билет на хранение.",
             "name": "Raffle Clerk"
         },
         {
@@ -128,38 +134,44 @@
             "name": "Монолог"
         },
         {
-            "text": "Whoa! A deluxe carrot hamburger\nsteak?! Lucky\nme!",
+            "text": "Получено: <itemname>",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Ого-го! Роскошный морковный<n>гамбургер-стейк?!\nВот это подфартило!",
             "name": "Голд Шип"
         },
         {
-            "text": "We're having marbled steaks for dinner\ntonight,\nso this'll be perfect for desser―",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "Hold up a sec. This could be a golden\nopportunity\nto develop a brand-new\nspace macaron flavor!",
+            "text": "У нас сегодня на ужин мраморные<n>стейки, так\nчто это пойдёт прямо на<n>десе―",
             "name": "Голд Шип",
             "choice_data_list": [
                 "How so?"
             ]
         },
         {
-            "text": "First, I eat the deluxe carrot hamburger\nsteak,\nyeah? Then, I write a review,\nyeah?",
+            "text": "Погоди-ка секунду. Это же золотая<n>возможность\nразработать совершенно<n>новый вкус космических\nмакарунов!",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "Это как же?"
+            ]
+        },
+        {
+            "text": "Сперва я съедаю этот роскошный<n>морковный\nгамбургер-стейк, смекаешь?<n>Затем пишу отзыв,\nсмекаешь?",
             "name": "Голд Шип"
         },
         {
-            "text": "And then, I send it directly to the big\nshots at the\nspace macaron factory.",
+            "text": "А потом отправляю его прямиком<n>шишкам на\nфабрику космических макарунов.",
             "name": "Голд Шип"
         },
         {
-            "text": "They love the idea, and next thing you\nknow,\nthey're releasing their brand new\ncarrot\nhamburger steak flavor space\nmacarons!",
+            "text": "Они в восторге от идеи, и вот уже<n>выпускают\nновенькие космические<n>макаруны со вкусом\nморковного гамбургер-<n>стейка!",
             "name": "Голд Шип"
         },
         {
-            "text": "I can see it now! C'mon! We've got a\nfoodie\nreview to write!",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "We got a second-prize winner! It's your\nlucky day!\nYou're going home with a\nbushel of carrots!",
+            "text": "Я уже это вижу! Погнали! Нам надо<n>накатать\nгастрономический отзыв!",
             "name": "Raffle Clerk"
         },
         {
@@ -167,27 +179,30 @@
             "name": "Монолог"
         },
         {
-            "text": "Whoa, that's more of a mountain than a\nbushel.\nWhat should I do with all these?",
+            "text": "У нас победитель второго приза!<n>Ваш\nсчастливый день! Вы уносите домой<n>целую корзину\nморкови!",
             "name": "Голд Шип"
         },
         {
-            "text": "Oh yeah! Almost forgot. There's an\nintense\ntraining session for hopeful\nrestaurant\nproprietresses coming up\nsoon.",
+            "text": "Получено: <itemname>",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Ого, это скорее гора, чем корзина.<n>И что мне\nсо всем этим делать?",
             "name": "Голд Шип"
         },
         {
-            "text": "Slicing and dicing these carrots will be\nperfect\npractice!",
+            "text": "А, точно! Чуть не забыла. Скоро же<n>будет\nсуровый тренинг для будущих<n>хозяек традиционных\nзаведений.",
             "name": "Голд Шип"
         },
         {
-            "text": "I'll master how to cut them into flowers,\nstars, and\nbutterflies, then move onto\nshaping them like\nGothic architecture...",
+            "text": "Нарезка этой моркови станет<n>идеальной\nтренировкой!",
             "name": "Голд Шип"
         },
         {
-            "text": "That'll knock the socks off the current\n\nproprietress for sure!",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "Would you lookie here! You've won the\n\nthird-prize! Here's your carrot!",
+            "text": "Я научусь вырезать из неё<n>цветочки, звёздочки\nи бабочек, а потом<n>перейду к готической\nархитектуре...",
             "name": "Raffle Clerk"
         },
         {
@@ -195,23 +210,26 @@
             "name": "Монолог"
         },
         {
-            "text": "Aw man! Third-prize? And it's just one\ncarrot!",
+            "text": "Вернувшись в общежитие, я наблюдаю<n>за тем,\nкак Голд Шип упражняется в<n>фигурной нарезке\nморкови.",
             "name": "Голд Шип"
         },
         {
-            "text": "It's neither the booby prize nor the\ngrand-prize...\nI don't even know how to\nreact. But!",
+            "text": "Вы только поглядите! Вы выиграли<n>третий приз!\nДержите вашу морковку!",
             "name": "Голд Шип"
         },
         {
-            "text": "I turned a piece of paper into a carrot.\nThat's\ngotta be a miracle of some kind,\nright?",
+            "text": "Получено: <itemname>",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "text": "Эх, блин! Третий приз? И всего<n>одна морковка!",
             "name": "Голд Шип"
         },
         {
-            "text": "Thank you, paper! Thank you, carrot! It\njust goes\nto show that food is precious!",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "Ohhh, tough luck! Looks like you pulled\na blank\none! Take this pack of tissues as\na consolation\nprize.",
+            "text": "Ни утешительный приз, ни<n>главный... Я даже не\nзнаю, как<n>реагировать. Но!",
             "name": "Raffle Clerk"
         },
         {
@@ -219,23 +237,26 @@
             "name": "Монолог"
         },
         {
-            "text": "The booby prize! That's what I'm talkin'\nab—",
+            "text": "Спасибо тебе, бумага! Спасибо,<n>морковка! Это\nдоказывает, что еду надо<n>ценить!",
             "name": "Голд Шип"
         },
         {
-            "text": "Hold up. A pack of tissues? That's it? So\nmuch for\nthe carrot or the stick, then.\nNot even a little a\nwrecking ball...",
+            "text": "Всю дорогу домой мы обсуждаем, как<n>же мы\nблагодарны этой единственной<n>морковке.",
             "name": "Голд Шип"
         },
         {
-            "text": "On a side note, do you know what\nhappens when\nyou make a paper\nairplane out of a tissue?",
+            "text": "О-ох, не повезло! Похоже,<n>пустышка! Держите\nпачку салфеток в<n>качестве утешительного приза.",
             "name": "Голд Шип"
         },
         {
-            "text": "Some say it's shocking how poorly it\nflies, but\nothers say it's so light that it\nnever lands.",
-            "name": "Голд Шип"
+            "text": "Получено: <itemname>",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
         },
         {
-            "text": "Let's go find out who's right!",
+            "text": "Утешительный приз! Вот об этом я и<n>гово―",
             "name": "Голд Шип"
         },
         {
@@ -243,11 +264,11 @@
             "name": "Монолог"
         },
         {
-            "text": "In order to revolutionize space\nmacarons, we start\nconducting research\non carrot hamburger steaks.",
+            "text": "Кстати говоря, знаешь, что будет,<n>если\nсделать самолётик из салфетки?",
             "name": "Монолог"
         },
         {
-            "text": "We discuss just how grateful we are for\nthe single\ncarrot the whole way home.",
+            "text": "Одни говорят, он летает до<n>смешного паршиво,\nа другие — что он<n>настолько лёгкий, что вообще\nникогда не<n>приземлится.",
             "name": "Монолог"
         },
         {

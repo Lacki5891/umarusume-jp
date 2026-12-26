@@ -2,46 +2,46 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The day of the Fan Fest has arrived, and\nthe\nentire area is jam-packed with\npeople. Peeking\nthrough the crowd, I\nspot familiar faces by the\ngate.",
+            "text": "Настал день Fan Fest, и вся<n>территория забита\nлюдьми. Выглядывая из<n>толпы, я замечаю у ворот\nзнакомые лица.",
             "name": "Монолог"
         },
         {
-            "text": "Reports of lost children are on the rise.\nPlease be\nextra careful.",
+            "text": "Сообщений о потерявшихся детях<n>становится всё\nбольше. Пожалуйста,<n>будьте предельно осторожны.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "If you don't know where to go, find an\n\nUmamusume! Just look for—",
+            "text": "Если вы не знаете, куда идти,<n>найдите Уму!\nПросто ищите—",
             "name": "Спешл Уик"
         },
         {
-            "text": "—ears like these, and—",
+            "text": "—вот такие ушки, и—",
             "name": "Грасс Вандер"
         },
         {
-            "text": "—a tail like this!",
+            "text": "—вот такой хвостик!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Please let us know if there is anything\nelse you\nrequire.",
+            "text": "Пожалуйста, дайте нам знать, если<n>вам\nпонадобится что-нибудь ещё.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ngh! This pose... It's so hard to keep up!",
+            "text": "Нгх! Эта поза... Её так трудно<n>удерживать!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Hehe. I know. It's meant to be visually\nappealing,\nbut it is rather awkward.",
+            "text": "Хе-хе. Я знаю. Это должно быть<n>визуально\nпривлекательно, но довольно<n>неловко.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "I see you're taking your guide job seriously."
             ]
         },
         {
-            "text": "Ahh?! I'm right here to help you! Don't\nbe scared!",
+            "text": "А-а-а?! Я здесь, чтобы помочь<n>тебе! Не бойся!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Oh dear... Calm down, Spe. You're not\ntalking\nwith a lost child.",
+            "text": "О боже... Успокойся, Спе. Ты<n>разговариваешь\nне с потерявшимся<n>ребёнком.",
             "name": "Грасс Вандер"
         },
         {
@@ -49,35 +49,35 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Phew... You aren't lost, then? What a\nrel—",
+            "text": "Фух... Значит, ты не потерялся?<n>Какое обл—",
             "name": "Спешл Уик"
         },
         {
-            "text": "Uwaaaaah! Big Brotherrrr!",
+            "text": "Ува-а-а-а-а! Старший брати-и-ик!",
             "name": "Girl"
         },
         {
-            "text": "Oh my! But this little girl actually does\nseem lost.",
+            "text": "Ох, Боже мой! А вот эта маленькая<n>девочка,\nкажется, и правда потерялась.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "L-l-lost?! Then it's our job to—",
+            "text": "П-п-потерялась?! Тогда наша работа—",
             "name": "Спешл Уик"
         },
         {
-            "text": "Wh-where'd she go?! ...Graaass?!",
+            "text": "К-куда она ушла?! ...Гра-а-асс?!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Yes, I see... You became separated from\nyour\nolder brother, yes?",
+            "text": "Да, я понимаю... Ты разлучилась со<n>своим\nстаршим братом, так?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Uh-huh... He ran off somewhere... And\nnow I can't\nfind him...",
+            "text": "Угу... Он куда-то убежал... И<n>теперь я не\nмогу его найти...",
             "name": "Girl"
         },
         {
-            "text": "<i>Huff... Huff...</i> This way, madam! Your\ndaughter's\nright over here!",
+            "text": "<i>Пых... Пых...</i> Сюда, мадам!<n>Ваша дочь\nпрямо здесь!",
             "name": "Спешл Уик"
         },
         {
@@ -85,15 +85,15 @@
             "name": "Girl"
         },
         {
-            "text": "Thank goodness! I was looking all\naround for you!",
+            "text": "Слава богу! Я везде тебя искала!",
             "name": "Mother"
         },
         {
-            "text": "Thank you both so much... And I believe\nsomeone\nelse has something to say as\nwell?",
+            "text": "Огромное вам обеим спасибо... И,<n>кажется, кто-\nто ещё хочет что-то<n>сказать?",
             "name": "Mother"
         },
         {
-            "text": "...Hmph. She can stay lost for all I care.",
+            "text": "...Хмф. Как по мне, так пусть<n>остаётся\nпотерянной.",
             "name": "Boy"
         },
         {
@@ -101,19 +101,19 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "You know, your sister was calling for you\nthis\nwhole time.",
+            "text": "Знаешь, твоя сестра всё это время<n>звала тебя.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And? She's a loud, annoying brat, and I\nwish she'd\ngo away!",
+            "text": "И что? Она шумная, надоедливая<n>соплячка, и я\nхочу, чтобы она исчезла!",
             "name": "Boy"
         },
         {
-            "text": "Hey! Don't talk about your sister like\nthat!",
+            "text": "Эй! Не говори так о своей сестре!",
             "name": "Mother"
         },
         {
-            "text": "I guess I'll just volunteer to take your\nplace and\nbecome her \"big sister.\"",
+            "text": "Наверное, я просто вызовусь занять<n>твоё место\nи стать её «старшей сестрой».",
             "name": "Грасс Вандер"
         },
         {
@@ -121,27 +121,27 @@
             "name": "Boy"
         },
         {
-            "text": "I'd be so happy to have another cute\nlittle sister\naround. Hehehe. ♪",
+            "text": "Я была бы так счастлива иметь<n>рядом ещё одну\nмилую младшую сестрёнку.<n>Хе-хе-хе. ♪",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Wha? B-Big Brother?",
+            "text": "А? С-Старший братик?",
             "name": "Girl"
         },
         {
-            "text": "S-stop! Where do you think you're\ntaking her?!\nShe's <i>my</i> sister!",
+            "text": "П-прекрати! Куда, по-твоему, ты\nеё<n>забираешь?! Она <i>моя</i> сестра!",
             "name": "Boy"
         },
         {
-            "text": "Hehe. I guess someone wants to be a big\nbrother\nnow after all.",
+            "text": "Хе-хе. Думаю, кое-кто всё же<n>захотел быть\nстаршим братом.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Spilled water never returns... There's no\nerasing\nwords once said.",
+            "text": "Пролитую воду не собрать... Слова<n>не стереть,\nесли они уже сказаны.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "If there's something you hold dear, you\nshould\ntake proper actions to preserve\nit.",
+            "text": "Если есть что-то, чем ты дорожишь,<n>ты должен\nпредпринимать должные<n>действия, чтобы сохранить\nэто.",
             "name": "Грасс Вандер"
         },
         {
@@ -149,41 +149,41 @@
             "name": "Boy"
         },
         {
-            "text": "W-we made up, okay?! What more do\nyou want?!",
+            "text": "М-мы помирились, хорошо?! Чего ещё<n>тебе надо?!",
             "name": "Boy"
         },
         {
-            "text": "Hehe... Just for you to run along and\nhave fun\ntogether!",
+            "text": "Хе-хе... Лишь того, чтобы вы<n>бежали дальше и\nвесело проводили время<n>вместе!",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You handled that perfectly."
             ]
         },
         {
-            "text": "Oh, you flatter me. It's only proper to be\na good\nrole model for those younger\nthan you.",
+            "text": "Ох, ты мне льстишь. Быть хорошим<n>примером для\nподражания для тех, кто<n>младше тебя — это\nправильно.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Though I must say, being strict for a\nchild's sake\ndoes sting inside.",
+            "text": "Хотя должна сказать, что быть<n>строгой ради\nблага ребёнка всё же<n>немного колет внутри.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You did good."
             ]
         },
         {
-            "text": "Hehe. I'll quietly accept your words of\n\nappreciation.",
+            "text": "Хе-хе. Я тихо приму твои слова<n>признательности\n.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hehe... Just for you to run along and\nhave fun\ntogether!",
+            "text": "Несмотря на её противоречивые<n> чувства, Грасс\nВандер отлично<n> справляется с работой гида,\nоставаясь<n> твёрдой, вежливой и верной самой\nсебе.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hmph! ...C'mon, where are we going\nnext?",
+            "text": "Хе-хе... Лишь того, чтобы вы<n>бежали дальше и\nвесело проводили время<n>вместе!",
             "name": "Boy"
         },
         {
-            "text": "Ehehe, anywhere you want!",
+            "text": "Хмф! ...Пошли, куда направимся<n>дальше?",
             "name": "Girl"
         },
         {
@@ -194,34 +194,41 @@
             ]
         },
         {
-            "text": "Yes, it makes me a little jealous. His\nyounger\nsister clearly adores him\ndearly...",
-            "name": "Грасс Вандер"
+            "text": "...Мда уж.",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Он хороший брат.",
+                "Он хороший брат."
+            ]
         },
         {
-            "text": "Eheh. Perhaps I'll call my sister tonight.\nIt's been\nso long since we spoke.",
+            "text": "Да, это вызывает у меня небольшую<n> зависть. Его\nмладшая сестра явно очень<n> сильно его\nобожает...",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You have a sister?"
             ]
         },
         {
-            "text": "Oh, dear me. Have I never told you\nabout her?",
+            "text": "Эхе-хе. Возможно, я позвоню сестре<n>сегодня\nвечером. Мы так давно не<n>общались.",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "У тебя есть сестра?"
+            ]
+        },
+        {
+            "text": "Ох, Боже мой. Разве я никогда тебе<n>о ней не\nрассказывала?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I must not have mentioned it, but I'm an\nolder\nsister.",
+            "text": "Должно быть, я не упоминала об<n>этом, но я\nстаршая сестра.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ehehe. ♪ My sister's such an excellent\nstudent,\nshe even got invited to a\nboarding school back in\nthe States.",
-            "name": "Грасс Вандер"
-        },
-        {
-            "text": "From there, I sit through nearly an hour\nof Grass\ngushing about her little sister in\nAmerica.",
+            "text": "Эхе-хе. ♪ Моя сестра такая<n>отличница, её даже\nпригласили в школу-<n>интернат в Штатах.",
             "name": "Монолог"
         },
         {
-            "text": "Despite her conflicting feelings, Grass\nWonder\ndoes an excellent job as a\nguide, staying firm,\npolite, and true to\nherself.",
+            "text": "После этого я почти час слушал,<n> как Грасс\nвосхищённо рассказывает о<n> своей младшей\nсестрёнке в Америке.",
             "name": "Монолог"
         }
     ]

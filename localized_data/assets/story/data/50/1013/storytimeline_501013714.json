@@ -6,11 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "It seems I was a little fatigued. I'm sorry\nto have\nworried you.",
+            "text": "Похоже, я немного переутомилась.<n>Прости, что\nзаставила тебя волноваться.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "But thanks to you, my mood has also\nrebounded.\nNow, shall we resume\ntraining?",
+            "text": "Но благодаря тебе ко мне вернулось<n>хорошее\nрасположение духа. Ну что,<n>продолжим тренировку?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Nuh-uh. No training until you've fully recovered.",
@@ -18,7 +18,7 @@
             ]
         },
         {
-            "text": "But thanks to you, my mood has also\nrebounded.\nNow, shall we resume\ntraining?",
+            "text": "Но благодаря тебе ко мне вернулось<n>хорошее\nрасположение духа. Ну что,<n>продолжим тренировку?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Nuh-uh. No training until you've fully recovered.",
@@ -26,22 +26,22 @@
             ]
         },
         {
-            "text": "You forbid it?! But I understand\nthoroughly how\nto cope with my\nweakened condition.",
+            "text": "Ты запрещаешь?! Но я прекрасно<n>знаю, как\nсправляться со слабостью.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "With a little rest, I'll surely—",
+            "text": "Если я немного переведу дух, то<n>наверняка...",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Nice try, but no!"
             ]
         },
         {
-            "text": "Urgh... Well, you're being unusually\nstrict today!",
+            "text": "Угх... Надо же, ты сегодня на<n>редкость строг!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Fine, then. Unfortunate as it may be, I'll\ndo as you\nsay and rest for the moment.",
+            "text": "Ладно. Как бы ни было досадно, я<n>послушаю\nтебя и пока отдохну.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -49,11 +49,11 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "What?! But you went through so much\ntrouble to\nput it together!",
+            "text": "Я решаю, что остаток дня Мэджиро<n>МакКуин\nлучше посвятить отдыху.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I can judge for myself whether I've\nreached my\nlimits or not. This small\nsetback is no proble—",
+            "text": "Что?! Но ты же приложил столько<n>усилий, чтобы\nсоставить его!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "By the time you collapse, it'll be too late."
@@ -61,26 +61,29 @@
         },
         {
             "text": "Ugh!",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Когда ты свалишься без сил, будет уже слишком поздно."
+            ]
+        },
+        {
+            "text": "Угх!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I've inconvenienced you with my poor\n\nself-management... I'm truly sorry.",
+            "text": "Я доставила тебе хлопоты из-за<n>того, что не\nуследила за собой... Мне<n>искренне жаль.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ngh... I understand.",
+            "text": "Травма Мэджиро МакКуин заживает<n>долго.\nВозможно, её душевное состояние<n>тоже повлияло на\nвосстановление.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "This is all the result of my own\ninadequacies. This\ntime, I will graciously\naccept my lot.",
+            "text": "Кх... Я понимаю.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "However, I wish for my next training\nregimen to\nbe stricter than this one!",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "I will get better as soon as possible, and\nnext\ntime, I will complete your tests\nwithout fail!",
+            "text": "Всё это — лишь следствие моей<n>собственной\nнезрелости. На этот раз я<n>со смирением приму свою\nучасть.",
             "name": "Мэдзиро МакКуин"
         },
         {

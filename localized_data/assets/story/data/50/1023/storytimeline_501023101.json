@@ -2,39 +2,48 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "And that concludes our first lesson of\nthe new\nyear. I look forward to spending\na productive\nyear with everyone.",
+            "text": "На этом наш первый урок в новом году<n> окончен.\nНадеюсь, этот год пройдёт<n> для всех нас\nплодотворно.",
             "name": "Teacher"
         },
         {
-            "text": "Happy New Year, Hayahideee! Let's\nmake it a\ngreat one!",
+            "text": "С Новым годом, Хаяхиде-е-е! Пусть он<n> будет\nзамечательным!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Хаяхиде-е-е"
+            ]
+        },
+        {
+            "text": "Хе-хе. С Новым годом, Тикет. Но<n> сколько раз ты\nсобираешься это<n> говорить? Уже третий раз\nпоздравляешь.",
+            "name": "Бива Хаяхидэ",
+            "color_text_info_list": [
+                "Тикет"
+            ]
+        },
+        {
+            "text": "Правда? Точно?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hehe. Happy New Year, Ticket. How\nmany times\ndo you plan to say that,\nthough? This is already\nyour third time.",
-            "name": "Бива Хаяхидэ"
-        },
-        {
-            "text": "Really? Are you sure?",
+            "text": "Ну и ладно! Слушай, а за какую корону ты<n>\nбудешь бороться в этом году?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Well, that's okay! Hey, which crown are\nyou\ngunning for this year?",
+            "text": "За классическую Тройную корону? Или за Тройную<n>\nтиару? Я вот выбрала...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The Classic Triple Crown? The Triple\nTiara? I\nchose—",
+            "text": "Дай угадаю. Классическую Тройную<n> корону,\nпотому что в неё входит<n> Японское дерби?",
+            "name": "Нарита Таисин",
+            "color_text_info_list": [
+                "Японское дерби"
+            ]
+        },
+        {
+            "text": "<i>Не может быть!</i> Как ты догадалась?!<n> Именно!\nПробежать дерби — моя<n> мечта!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Let me guess. You chose the Classic\nTriple Crown\ntour because it has the\nJapanese Derby, right?",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "No <i>way!</i> How'd you know?! That's\nexactly right!\nRunning in the Derby's my\ndream!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "The Japanese Derby is SO awesome! I\nremember\nhow wild the crowd went\nwhen I watched it with\nmy mom as a kid!",
+            "text": "Японское дерби ТАКОЕ потрясающее!<n> Помню, как в\nдетстве смотрела<n> его с мамой и как ликовали\nзрители!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -42,47 +51,47 @@
             "name": "Spectator"
         },
         {
-            "text": "What's wrong? Does your tummy hurt?!",
+            "text": "Что случилось? Животик болит?!",
             "name": "Young Ticket"
         },
         {
-            "text": "<i>Sniff.</i> It's not that. I'm just—<i>hic!</i>—so\nhappy she\nwon!",
+            "text": "<i>Шмыг.</i> Нет, не это. Я просто... <i>ик!</i> ...так<n>\nрадуюсь её победе!",
             "name": "Spectator"
         },
         {
-            "text": "My dream has always been to see her\nwin the\nDerby!",
+            "text": "Я всегда мечтала увидеть её победу<n> на дерби!",
             "name": "Spectator"
         },
         {
-            "text": "<i>Sniffle... Sob...</i> The Derby is filled with\nso many\ndreams...",
+            "text": "<i>Хнык... У-у...</i> Сколько же мечтаний<n> связано с\nдерби...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I swear, she must've told that story a\nmillion times\nalready.",
+            "text": "Она, наверное, эту историю уже миллион<n> раз\nрассказывала.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Haha, well, that's how important it is to\nher.",
+            "text": "Ха-ха, значит, это так много для неё<n> значит.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I swear—one day, I'll be the Derby\nChampiooon!",
+            "text": "Клянусь, однажды я стану чемпионкой<n> де-е-ерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hehe. You should wipe your nose,\nTicket. Do you\nhave any tissues on you?",
+            "text": "Хе-хе. Вытри нос, Тикет.<n> У тебя есть салфетки?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Anyway, what tour did you choose,\nHayahide?",
+            "text": "Так какой путь ты выбрала,<n> Хаяхиде?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "The Classic Triple Crown, of course.",
+            "text": "Разумеется, классическую Тройную корону.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Huh. Then all three of us chose the same\none...",
+            "text": "Хм. Значит, все трое выбрали одно и то<n> же...",
             "name": "Нарита Таисин"
         },
         {
@@ -90,89 +99,95 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Taishin, are you okay?!",
+            "text": "Тайшин, ты в порядке?!",
+            "name": "Бива Хаяхидэ",
+            "color_text_info_list": [
+                "Тайшин"
+            ]
+        },
+        {
+            "text": "...В порядке. Просто споткнулась.",
+            "name": "Нарита Таисин"
+        },
+        {
+            "text": "Точно? Ты опять не пропустила<n> завтрак? Если\nтебе<n> нехорошо...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "...I'm fine. I just tripped.",
+            "text": "Говорю же, всё нормально. И я<n> завтракала,\nясно? Хватит уже.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Are you sure? You didn't skip breakfast\nagain,\ndid you? If you're not feeling\nwell—",
-            "name": "Бива Хаяхидэ"
-        },
-        {
-            "text": "I said I'm fine. And I had breakfast,\nokay? I really\nwish you'd stop already.",
+            "text": "Знаю: увидела, как я споткнулась,<n> и\nзабеспокоилась. Понимаю. Просто... Больше<n> не\nхочу это слышать.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I know—you saw me trip and got\nworried. I get it,\nbut I just... I don't\nwanna hear it anymore.",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "Are you sure you're cut out for racing?\nMaybe\nyou should reconsider. I don't\nthink you have the\nconstitution for it...",
+            "text": "Ты уверена, что тебе стоит бегать?<n> Может,\nпередумаешь? Не думаю,<n> что тебе позволяет\nздоровье...",
             "name": "Woman"
         },
         {
-            "text": "Huh? You're seriously planning to go to\nTracen\nAcademy? You can't be for real. I\ndoubt they'd\nlet a runt like you enter\nthe Twinkle Series.",
-            "name": "Elementary School Classmate A"
+            "text": "А? Ты серьёзно собралась в<n> академию Трейсен?\nНе смеши. Не пустят<n> такую мелюзгу, как ты, в<n>\nсерию «Твинкл».",
+            "name": "Одноклассница из начальной школы А",
+            "color_text_info_list": [
+                "академию Трейсен"
+            ]
         },
         {
-            "text": "Keep dreaming, shorty. Not like\nanything you try\nwill turn out good\nanyway.",
-            "name": "Elementary School Classmate B"
+            "text": "Мечтай дальше, коротышка. Всё<n> равно у тебя ни\nза что ничего не<n> получится.",
+            "name": "Одноклассница из начальной школы Б"
         },
         {
-            "text": "I'm going to win. Even if I have to go up\nagainst\nboth of you, I'm going to win the\nClassic Triple\nCrown.",
+            "text": "Я выиграю. Даже если против меня<n> будете вы\nобе, я завоюю классическую<n> Тройную корону.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Otherwise, there's no point. I have to win\nand\nmake my haters eat their words.",
+            "text": "Иначе всё бессмысленно. Я должна победить и\nзаставить<n> всех, кто меня списал, взять слова\nобратно.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I understand, Taishin. I wouldn't expect\nanything\nless from you.",
+            "text": "Понимаю, Тайшин. Другого я от<n> тебя и не ждала.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But I don't intend to lose either. No\nmatter if I\nrace against you or Ticket, I\nwon't hold back.",
+            "text": "Но я тоже не собираюсь проигрывать.<n> Ни тебе,\nни Тикет. Сдерживаться<n> не буду.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Good. It'll be more satisfying when I\nbeat you,\nthen. See you at the Satsuki\nSho.",
+            "text": "Отлично. Тем приятнее будет<n> вас обойти.\nУвидимся на Сацуки<n> Сё.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm looking forward to it.",
+            "text": "С нетерпением жду.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Come to think of it, this is our first\nmeeting this\nyear, isn't it?",
+            "text": "Кстати, в этом году мы встречаемся<n> впервые,\nверно?",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Happy New Year!"
             ]
         },
         {
-            "text": "Happy New Year to you too.",
+            "text": "И вас с Новым годом.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Now, getting down to business... My\ngoals haven't\nchanged.",
+            "text": "Теперь к делу... Мои цели<n> не изменились.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I still plan on becoming a racer whom no\none can\nbeat. I'm going to become the\ngreatest\nUmamusume of all time.",
+            "text": "Я по-прежнему хочу стать Умой,<n> которую\nникто не сможет победить.<n> Величайшей умамусумэ\nвсех времён.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "I assume winning against Brian is also one of\nyour goals?"
             ]
         },
         {
-            "text": "That's right—which is why I want to\nfinalize my\nwinning equation as quickly\nas possible.",
+            "text": "Верно. Поэтому я хочу как можно<n> скорее довести\nуравнение победы до<n> совершенства.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "What do you think is lacking from my\nequation at\nthe moment?",
+            "text": "Как вы считаете, чего моему<n> уравнению пока\nнедостаёт?",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Theory.",
@@ -181,65 +196,72 @@
             ]
         },
         {
-            "text": "Heh, you're right.",
+            "text": "Хех, вы правы.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Then let's get started with our meeting.\nThat's\nwhy we're here in the first place.",
+            "text": "Тогда начнём обсуждение.<n> Ради него мы и\nсобрались.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We can test things out in practice\nafterwards.",
+            "text": "А затем проверим всё на<n> практике.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Ah, good point. Food is not only\nessential for\nmaintaining health, it's also\nimportant for\nmoderating stress.",
+            "text": "Мы с Бивой Хаяхиде увлечённо<n> обсуждаем забеги.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Maybe I should have a banana parfait\nonce in a\nwhile...",
+            "text": "Хорошее замечание. Питание<n> необходимо не\nтолько для здоровья,<n> но и для снижения\nстресса.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "You like banana parfaits?"
             ]
         },
         {
-            "text": "Um, well... I mean, I like other things\ntoo. Like\nbanana cake...",
+            "text": "Может, стоит иногда позволять себе<n> банановое\nпарфе...",
+            "name": "Бива Хаяхидэ",
+            "choice_data_list": [
+                "Тебе нравится банановое парфе?",
+                "Тебе нравится банановое парфе?"
+            ]
+        },
+        {
+            "text": "Эм, ну... Мне и другое нравится.<n> Например,\nбанановый торт...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Anyway, stop distracting me from our\nreal topic!",
+            "text": "Впрочем, не отвлекайте меня от<n> основной темы!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Technique? Interesting...",
+            "text": "Закончив первую встречу в этом<n> году, мы с\nБивой Хаяхиде балуем<n> себя банановым парфе.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Let's start by gathering the data we\nneed.",
-            "name": "Бива Хаяхидэ"
-        },
-        {
-            "text": "We'll look at the Classic winners from\nthe past ten\nyears and see if we can\nidentify any trends.",
+            "text": "Техники? Любопытно...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "From the past <i>ten</i> years?"
             ]
         },
         {
-            "text": "You're absolutely right. That's not\nenough, is it?\nLet's go through <i>twenty</i>\nyears' worth of data.",
+            "text": "Начнём со сбора необходимых<n> данных.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I wish I'd kept my mouth shut, but still,\nit's a\nproductive use of time.",
+            "text": "Изучим победительниц классических<n> забегов за\nпоследние десять лет и поищем<n> закономерности.",
+            "name": "Монолог",
+            "choice_data_list": [
+                "За последние <i>десять</i> лет?"
+            ]
+        },
+        {
+            "text": "Совершенно верно. Этого недостаточно,<n> да?\nВозьмём данные за <i>двадцать</i><n> лет.",
             "name": "Монолог"
         },
         {
-            "text": "Having finished our first meeting of the\nyear,\nBiwa Hayahide and I treat\nourselves to a banana\nparfait.",
-            "name": "Монолог"
-        },
-        {
-            "text": "I share a spirited discussion with Biwa\nHayahide\nabout racing.",
+            "text": "Лучше бы я промолчал. Но время мы<n> всё-таки\nпроводим с пользой.",
             "name": "Монолог"
         }
     ]

@@ -2,41 +2,41 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's time for the Sapporo Kinen, Trainer!",
+            "text": "Настало время Sapporo Kinen,<n>тренер!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hm? There's a decorative tree over in\nthe\ncorner...",
+            "text": "Хм? Там в углу декоративное<n>дерево...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "It's a lilac tree."
             ]
         },
         {
-            "text": "The name has a nice ring to it and all,\nbut what's\nit doing here?",
+            "text": "Название звучит красиво и всё<n>такое, но что\nона здесь делает?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh, it says here that the lilac is the\nofficial tree of\nSapporo.",
+            "text": "Ох, здесь сказано, что сирень —<n>это\nофициальное дерево Саппоро.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ooh! This is a very auspicious omen!",
+            "text": "О-о-о! Это очень благоприятное<n>предзнаменовани\nе!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What are the chances that this lilac\nwould be\nblooming now?! Lilac has the\nsame amount of\nletters as \"lucky\", and\nthey both start with <i>l</i>. This\nhas to mean\nsomething!",
+            "text": "Каковы шансы, что эта сирень<n> расцветёт именно\nсейчас?! В слове<n> «сирень» столько же букв,\nсколько и в<n> слове «удача»*. Это должно что-то<n>\nзначить!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Um, sure..."
             ]
         },
         {
-            "text": "O great gods of the north, I humbly\naccept this\nblessing.",
+            "text": "О великие боги севера, я со<n>смирением\nпринимаю это благословение.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Grant us good fortune. And, if possible,\nsome of\nthat famous Sapporo lamb\nbarbecue too.",
+            "text": "Даруйте нам удачу. И, если<n> возможно, немного\nтого знаменитого<n> саппоровского барбекю из\nбаранины тоже.",
             "name": "Матиканэфукукитару"
         }
     ]

@@ -2,16 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "After running in the Kobe Shimbun Hai,\nSilence\nSuzuka appears lighter and\nrefreshed.",
+            "text": "После участия в Kobe Shimbun Hai<n>Сайленс\nСузука выглядит посвежевшей и<n>полной сил.",
             "name": "Монолог"
         },
         {
-            "text": "Bolstered by a newfound sense of\nunwavering\ndetermination, Silence\nSuzuka sets her sights on\nthe autumn\nTenno Sho.",
-            "name": "Монолог"
+            "text": "Окрылённая вновь обретённой<n> непоколебимой\nрешимостью, Сайленс<n> Сузука нацеливается на\nосенний Tenno<n> Sho.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "осенний Tenno Sho"
+            ]
         },
         {
-            "text": "She still needs more experience in order\nto reach\nher lofty goals, so we decide to\nenter her into the\nKinko Sho next.",
-            "name": "Монолог"
+            "text": "Ей всё ещё требуется больше опыта<n> для\nдостижения столь высоких целей,<n> поэтому\nследующим мы решаем заявить её<n> на Kinko Sho.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Kinko Sho"
+            ]
         }
     ]
 }

@@ -2,18 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Whew. I managed to come in first place.",
+            "text": "Уф. Мне удалось прийти первой.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Well done!"
             ]
         },
         {
-            "text": "Yes, but this win is nothing special. It's\nmerely the\nnatural consequence of our\ndaily efforts.",
+            "text": "Да, но в этой победе нет ничего<n> особенного.\nЭто просто естественное<n> следствие наших\nежедневных усилий.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Our training must continue, and we\nshould not\ngrow complacent.",
+            "text": "Наши тренировки должны<n>продолжаться, и мы не\nдолжны<n>успокаиваться на достигнутом.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Even so, I'm glad you won!",
@@ -21,7 +21,7 @@
             ]
         },
         {
-            "text": "Our training must continue, and we\nshould not\ngrow complacent.",
+            "text": "Наши тренировки должны<n>продолжаться, и мы не\nдолжны<n>успокаиваться на достигнутом.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Even so, I'm glad you won!",
@@ -29,19 +29,19 @@
             ]
         },
         {
-            "text": "Hehe, thank you. I didn't think you'd be\nthis\nexcited, though.",
+            "text": "Хе-хе, спасибо. Но я не думала,<n>что ты будешь\nв таком восторге.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Yes. One must wear one's helm most\nfirmly in the\nmoment of victory, as the\nsaying goes.",
+            "text": "Однако это лишь одна остановка на<n>пути к\nвершине. Так что, пожалуйста —<n>продолжай это\nпутешествие вместе со<n>мной.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "However, this is only one stop on the\nway to the\ntop. So please—continue on\nthis journey with me.",
+            "text": "Да. Как говорится, в момент победы<n>нужно\nзавязывать шлем крепче.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "So please remain vigilant as you guide\nme\nforward. ♪",
+            "text": "Поэтому, пожалуйста, сохраняй<n>бдительность,\nнаправляя меня вперёд. ♪",
             "name": "Грасс Вандер"
         }
     ]

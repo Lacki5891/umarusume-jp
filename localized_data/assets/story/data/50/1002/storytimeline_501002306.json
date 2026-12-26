@@ -2,53 +2,53 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I think I ran pretty well today.",
+            "text": "Мне кажется, сегодня я пробежала<n>весьма\nнеплохо.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "How was the scenery from the lead?"
             ]
         },
         {
-            "text": "Hehe, very pretty!",
+            "text": "Хе-хе, очень красивый!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I think I'm going to be just fine.",
+            "text": "Думаю, теперь со мной всё будет<n>хорошо.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It seems that running in the Kobe\nShimbun Hai\nhas helped Suzuka to feel\nsure of the answer she\nfound at summer\ncamp.",
+            "text": "Похоже, участие в Kobe Shimbun Hai<n> помогло\nСузуке утвердиться в ответе,<n> который она нашла\nв летнем лагере.",
             "name": "Монолог"
         },
         {
-            "text": "In consideration of this step forward, I\nthink we\nshould start putting together\nher new agenda.",
+            "text": "Учитывая этот шаг вперёд, я<n>считаю, что нам\nпора составить её новый<n>план забегов.",
             "name": "Монолог"
         },
         {
-            "text": "I've had my eye on the Kikuka Sho for a\nwhile\nnow. But just as I'm about to bring\nit up—",
+            "text": "Я уже давно присматривался к<n>Kikuka Sho. Но\nтолько я собираюсь<n>заговорить об этом...",
             "name": "Монолог"
         },
         {
-            "text": "Um, I actually have a request.",
+            "text": "Эм, вообще-то у меня есть просьба.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Sure, what's is it?"
             ]
         },
         {
-            "text": "The whole time I was racing today, I was\nthinking\nto myself—\"this is who I am.\"",
+            "text": "Всё время, пока я бежала сегодня,<n>я думала\nпро себя: «Вот кто я такая».",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "That thought is what pushed me past the\nothers\nand into the lead. And the\nscenery there was...\nastounding.",
+            "text": "Именно эта мысль помогла мне<n>обойти остальных\nи вырваться в лидеры.<n>И открывшийся вид был...\nпоразительным.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Looking at it, I started to wonder.",
+            "text": "Глядя на него, я задумалась.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "If I run against even faster opponents\nand still\nmanage to take the lead, how\namazing will that\nview be?",
+            "text": "Если я побегу против ещё более<n>быстрых\nсоперниц и всё равно сумею<n>захватить лидерство,\nнасколько же<n>прекрасным будет тот простор?",
             "name": "Сайленс Судзука"
         },
         {
@@ -60,26 +60,33 @@
             "name": "Монолог"
         },
         {
-            "text": "I want to run in the autumn Tenno Sho!",
+            "text": "Я хочу выступить на осеннем Tenno<n>Sho!",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "...!"
+            ],
+            "color_text_info_list": [
+                "осеннем Tenno Sho"
             ]
         },
         {
-            "text": "I'm sure I'll be able to see sights there I\nnever\nimagined!",
+            "text": "Я уверена, что смогу увидеть там<n>то, чего\nникогда прежде даже не<n>представляла!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The autumn Tenno Sho is the pinnacle of\nthe G1\nmedium-distance races. All of\nthe best\nracers—including senior\nracers—will be present.",
+            "text": "Осенний Tenno Sho — это вершина<n> забегов G1 на\nсредние дистанции. Там<n> соберутся все\nсильнейшие, включая<n> старших участниц.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "G1",
+                "старших"
+            ]
+        },
+        {
+            "text": "Я хочу уважить её желание. На<n>самом деле, с\nеё мастерством на средних<n>дистанциях победа на\nосеннем Tenno Sho<n>вовсе не выглядит чем-то\nневозможным.",
             "name": "Монолог"
         },
         {
-            "text": "I want to respect her wishes. In fact, with\nher\nprowess in medium-distance races,\nwinning the\nautumn Tenno Sho isn't\nbeyond the realm of\npossibility.",
-            "name": "Монолог"
-        },
-        {
-            "text": "But still, she needs more experience.",
+            "text": "Но всё же ей нужно больше опыта.",
             "name": "Монолог",
             "choice_data_list": [
                 "All right then, let's make that our main\nobjective for next year!"
@@ -90,30 +97,36 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "If we're going to take on the autumn\nTenno Sho,\nthen the long distance\nKikuka Sho won't help us\nprepare. We'll\nneed a more suitable agenda.",
+            "text": "Если мы собираемся бросить вызов<n>осеннему\nTenno Sho, то длинная<n>дистанция Kikuka Sho не\nпоможет нам<n>подготовиться. Понадобится\nболее<n>подходящая программа.",
             "name": "Монолог"
         },
         {
-            "text": "We should be running in as many\nmedium G2\nraces—the same length as\nthe autumn Tenno\nSho—as we can. So\ninstead of the Kikuka Sho...",
+            "text": "Нам нужно пробежать как можно<n> больше средних\nзабегов категории G2 —<n> той же длины, что и\nосенний Tenno Sho.<n> Поэтому вместо Kikuka\nSho...",
             "name": "Монолог",
             "choice_data_list": [
                 "Why don't we start by giving the Kinko Sho a\nshot?"
+            ],
+            "color_text_info_list": [
+                "G2"
             ]
         },
         {
-            "text": "The Kinko Sho... Okay!",
-            "name": "Сайленс Судзука"
+            "text": "Kinko Sho... Хорошо!",
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "Kinko Sho"
+            ]
         },
         {
-            "text": "So, we set our sights on the autumn\nTenno Sho,\nusing the upcoming Kinko\nSho as a stepping\nstone.",
+            "text": "Так мы нацеливаемся на осенний<n>Tenno Sho,\nиспользуя предстоящий Kinko<n>Sho как трамплин.",
             "name": "Монолог"
         },
         {
-            "text": "I have to make much more progress for\nthe\nautumn Tenno Sho!",
+            "text": "Мне нужно добиться гораздо<n>большего прогресса\nперед осенним Tenno<n>Sho!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Seeing her so hopeful for what lies\nahead, I can't\nhelp but think about how\nmuch she's grown.",
+            "text": "Видя, с какой надеждой она смотрит<n> в будущее,\nя не могу не думать о том,<n> как сильно она\nвыросла.",
             "name": "Монолог"
         }
     ]

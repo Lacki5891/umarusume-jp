@@ -6,8 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "She wants to race against her rivals again\nsoon, so\nwith that in mind, we choose\nthe likeliest place\nthey'll be—the Osaka\nHai.",
-            "name": "Монолог"
+            "text": "Ей хочется поскорее снова выйти против\nсоперниц.<n> Поэтому следующей целью мы выбираем<n>\nОсака Хай, где они, вероятнее всего,<n> появятся.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Осака Хай"
+            ]
         },
         {
             "text": "However, Нарита Таисин and Biwa\nHayahide are\ndistant in their attitude\ntoward Уиннинг Тикит.",

@@ -3,10 +3,13 @@
     "text_block_list": [
         {
             "text": "To prepare for the Japanese Derby, it's\nessential\nfor Уиннинг Тикит to condition\nherself to\nlong-distance races—so we\naim for the Hopeful\nStakes first.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Хоупфул Стейкс"
+            ]
         },
         {
-            "text": "Despite how much we train for the race,\nthough,\nher time isn't improving.",
+            "text": "Однако, сколько бы мы ни тренировались<n> перед\nзабегом, время не улучшается.",
             "name": "Монолог"
         },
         {
@@ -14,11 +17,11 @@
             "name": "Монолог"
         },
         {
-            "text": "After racing against them, Winning\nTicket\nescapes her slump and even\nimproves her own\nrecord.",
+            "text": "После забега с подругами Уиннинг<n> Тикет выходит\nиз застоя и даже<n> улучшает личный рекорд.",
             "name": "Монолог"
         },
         {
-            "text": "I realize that having rivals is of great\nimportance\nto her.",
+            "text": "Я понимаю, насколько важны для<n>неё соперницы.",
             "name": "Монолог"
         }
     ]

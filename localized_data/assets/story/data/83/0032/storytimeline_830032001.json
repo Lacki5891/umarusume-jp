@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, as I head to the arcade for\nsome fun...",
+            "text": "Однажды, когда я направляюсь в игровой<n>клуб,\nчтобы развлечься...",
             "name": "Монолог"
         },
         {
-            "text": "Yaeno! What the heck's going on with\nyou?",
+            "text": "Яэно! Чёрт возьми, да что с тобой<n>происходит?",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "I heard you've been practically living in\nthe\narcade lately!",
+            "text": "Я слышала, ты в последнее время буквально<n>\nживешь в игровом клубе!",
             "name": "Бамбу Мемори"
         },
         {
@@ -18,19 +18,19 @@
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Any free time you've got is always spent\ntraining,\nbut not now... Something must\nbe up!",
+            "text": "Всё свободное время ты всегда тратишь на<n>\nтренировки, а тут такое... Что-то точно<n>\nстряслось!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Oh no. Have you gone to... the dark\nside?!",
+            "text": "О нет. Неужели ты перешла на... тёмную<n>\nсторону?!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Absolutely not, Bamboo. On the\ncontrary...",
+            "text": "Вовсе нет, Бамбо. Как раз наоборот...",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "I am not merely playing here. I am\ntraining.",
+            "text": "Я здесь не просто играю. Я тренируюсь.",
             "name": "Yaeno Muteki"
         },
         {
@@ -38,43 +38,43 @@
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Seeing is believing, I suppose. Watch\nthis\ngame—no—this <i>match</i> with your very\nown eyes.",
+            "text": "Лучше один раз увидеть, чем сто раз<n>услышать.\nПосмотри на эту игру — нет — на<n>этот <i>поединок</i>\nсвоими собственными глазами.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Bam, bam, bam, bam! Hah! Take that!",
-            "name": "Arcade Regular"
+            "text": "Бам, бам, бам, бам! Ха! Получай!",
+            "name": "Посетитель автомата"
         },
         {
-            "text": "What?! Hi-yah!",
+            "text": "Что?! Ки-ай!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Ooh, I see! You don't just win by landing\nheavy\nblows one after another. You have\nto counter\ntheir moves as well?!",
+            "text": "О-о-о, теперь я понимаю! Для победы<n>\nнедостаточно просто наносить мощные удары<n> один\nза другим. Нужно ещё и отбивать атаки<n>\nсоперника?!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Indeed. To seize victory in fighting\ngames, one\nmust remain \"one step\nahead\" by unleashing an\nunrelenting\nbarrage of combos... and then go\n\"one\nstep beyond\" with a counterattack!",
+            "text": "Именно. Чтобы вырвать победу в файтингах,<n>нужно\nпостоянно быть «на шаг впереди»,<n>обрушивая\nнепрерывный каскад комбо... а<n>затем уходить «на\nшаг дальше» с помощью<n>контратаки!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Amazing! So it's like choosing between\nbeing a\nfront runner or a late surger!",
+            "text": "Потрясающе! Это всё равно что выбирать<n>между\nтем, чтобы бежать впереди всех или<n>вырываться\nвперед на финише!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Hey! Keep your eyes on the game! Or\nelse...\nIronbreaker Kick!",
-            "name": "Arcade Regular"
+            "text": "Эй! Смотри на экран! Иначе...<n>Сокрушительный\nудар ногой!",
+            "name": "Посетитель автомата"
         },
         {
-            "text": "Ah! This is bad! You're low on health!",
+            "text": "Ах! Дело плохо! У тебя почти не осталось<n>\nздоровья!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Time to finish this!",
-            "name": "Arcade Regular"
+            "text": "Пора с этим кончать!",
+            "name": "Посетитель автомата"
         },
         {
-            "text": "It is in the face of death that the path to\nsurvival\ncomes into view! This is my\nchance!",
+            "text": "Именно перед лицом смерти открывается<n>путь к\nспасению! Вот мой шанс!",
             "name": "Yaeno Muteki"
         },
         {
@@ -86,63 +86,63 @@
             "name": "Yaeno Muteki"
         },
         {
-            "text": "I can see it! I can see it! It's right behind\nher... the\nwilderness, expanding as far as\nthe eye can see!",
+            "text": "Я вижу это! Я вижу! Прямо за её спиной...\n<n>пустошь, простирающаяся насколько хватает<n>глаз!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Denno Yaegaki Technique. Rockslide\nCascade!",
+            "text": "Техника Дэнно Яэгаки. Каскадный оползень!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "...Oh! What a comeback!",
+            "text": "...Ого! Вот это камбэк!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Heh, you've got skills, Yaeno. That was a\ngood\nmatch. See you next time.",
-            "name": "Arcade Regular"
+            "text": "Хех, а ты хороша, Яэно. Отличный был бой.\n<n>Увидимся в следующий раз.",
+            "name": "Посетитель автомата"
         },
         {
-            "text": "Osu! I thank you for the battle!",
+            "text": "Осс! Благодарю за битву!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "You were amazing, Yaeno! That was such\nan\nintense fight!",
+            "text": "Ты была невероятна, Яэно! Это был такой<n>\nнапряжённый поединок!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Hehe, I see you've come to appreciate\nthe depth\nof fighting games.",
+            "text": "Хи-хи, вижу, ты смогла оценить всю<n>глубину\nфайтингов.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "...I, too, once thought little of such\ngames.",
+            "text": "...Я ведь и сама раньше невысокого мнения<n> была\nо подобных играх.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "It was only after a friend brought me to\nthis\narcade that I realized my error in\njudgment.",
+            "text": "И только после того, как подруга привела<n>меня в\nэтот игровой клуб, я осознала свою<n>ошибку.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "This place is meant for honing skills,\nbattling the\nmighty in the hopes of\nmutual improvement, and\nelevating\noneself.",
+            "text": "Это место предназначено для оттачивания<n>\nнавыков, сражений с сильнейшими ради<n> взаимного\nсовершенствования и возвышения<n> над собой.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Ah, it's just like a dojo!",
+            "text": "А-а, прямо как в додзё!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Quite. Martial arts, racing,\ngames—whatever the\ndiscipline, the\npath to mastery reveals itself to\nthe\ncommitted.",
+            "text": "Вот именно. Боевые искусства, забеги,<n>игры —\nкакова бы ни была дисциплина, путь<n>к мастерству\nоткрывается преданным делу.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Moreover, what is learned on one path\nwill surely\nprove useful on others! That is\nwhat I believe and\nstrive for.",
+            "text": "Более того, то, чему учишься на одном<n> пути,\nобязательно пригодится и на других!<n> Вот во что\nя верю и к чему стремлюсь.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "I see, I see! Wow! I kinda wanna take a\nwhirl too!",
+            "text": "Понимаю, понимаю! Вау! Мне тоже<n>захотелось\nпопробовать свои силы!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Heh, then allow me to be your\nopponent. Come,\nstep up to the\nmachine.",
+            "text": "Хех, тогда позволь мне стать твоим<n>соперником.\nИди, вставай за автомат.",
             "name": "Yaeno Muteki"
         }
     ]

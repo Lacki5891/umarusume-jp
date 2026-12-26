@@ -2,19 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Gah! I thought this one was in the bag!",
+            "text": "Эх! Я думала, эта победа у нас в<n>кармане!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "That's what you're thinking, right?! But\ndon't you\nfret! I have luck on my side!",
+            "text": "Ты ведь тоже так думаешь, верно?!<n>Но не\nволнуйся! Удача на моей стороне!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "When I saw my time in today's race, my\nlucky\nnumber happened to be there!",
+            "text": "Когда я увидела своё время в<n>сегодняшнем\nзабеге, там случайно<n>оказалось моё счастливое\nчисло!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Which means I'm definitely going to win\nnext\ntime... In fact, consider it already\nwon!",
+            "text": "А это значит, что в следующий раз<n> я\nобязательно выиграю... На самом деле<n> считай,\nчто победа уже за нами!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "That's the spirit!",
@@ -22,7 +22,7 @@
             ]
         },
         {
-            "text": "Which means I'm definitely going to win\nnext\ntime... In fact, consider it already\nwon!",
+            "text": "Именно! Я ведь всё-таки счастливая<n>Ума!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "That's the spirit!",
@@ -30,35 +30,35 @@
             ]
         },
         {
-            "text": "Yep! I <i>am</i> the lucky-musume after all!",
+            "text": "Я плыву на корабле сокровищ вместе<n>с Семью\nбогами удачи, так что сиди и<n>смотри, как удача\nкатится к нам в руки!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm riding on a treasure ship with the\nseven gods\nof fortune, so sit back and\nwatch the luck come\nrolling in!",
+            "text": "<i>Бум! Плюх!</i> Всё больше и<n>больше\nсокровищ несут волны ко мне!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ah, haha! But of course! I'll give it my all!",
+            "text": "А, ха-ха! Ну конечно! Я выложусь<n>на полную!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "As you can see, I take these things very\nseriously!\nSerious is my middle name!",
+            "text": "Как видишь, я отношусь к этому<n>очень\nсерьёзно! Серьёзность — моё<n>второе имя!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Wait, hold on a minute! Where did my\nleft cleat\ngo?!",
+            "text": "Погоди, минутку! Куда делся мой<n>левый шип?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "No no no... That's my lucky cleat!\nWh-where'd it\ngo?!",
+            "text": "Нет-нет-нет... Это же мой<n>счастливый шип! К-\nкуда он делся?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "More challenges are sure to lie ahead.\nWe resolve\nto work harder to bring more\nfortunate results in\nthe future.",
+            "text": "Впереди наверняка ждут новые<n>испытания. Мы\nрешаем работать усерднее,<n>чтобы принести больше\nсчастливых<n>результатов в будущем.",
             "name": "Монолог"
         },
         {
-            "text": "<i>Crash! Splash!</i> More and more treasures,\nriding\nthe waves my way!",
+            "text": "",
             "name": "Матиканэфукукитару"
         }
     ]

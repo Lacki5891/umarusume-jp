@@ -2,92 +2,98 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "While I'm out shopping, I see Biko\nPegasus\npatrolling the district... with\nШинко Винди\nsecretly trailing behind\nher.",
+            "text": "While I'm out shopping, I see Biko\nPegasus\npatrolling the district... with\nШинко Уинди\nsecretly trailing behind\nher.",
             "name": "Монолог",
             "choice_data_list": [
                 "What're you doing?"
             ]
         },
         {
-            "text": "Gah! Ya really wanna know what my plan\nis? All\nright, you've backed me into a\ncorner, so I'll tell\nya!",
-            "name": "Шинко Винди"
+            "text": "Гя! Правда хочешь знать, в чем мой<n>план? Ладно,\nты загнал меня в<n>угол, так что я расскажу тебе!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "I'm gonna steal all the glory of Biko's\npatrol! I call\nit... Operation: Justice\nExtermination!",
-            "name": "Шинко Винди"
+            "text": "Я украду всю славу патруля<n>Бико! Я называю\nэто... Операция:<n>Искоренение Правосудия!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "She's so full of herself! I asked her to\nplay tag, but\nshe turned me down to do\nthis stupid patrol!",
-            "name": "Шинко Винди"
+            "text": "Она так о себе возомнила! Я звала ее<n> поиграть\nв салки, но она отказала мне ради<n> этого\nдурацкого патруля!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "I even tried waiting till she was done to\nask again,\nbut she just went back to her\ndorm...",
-            "name": "Шинко Винди"
+            "text": "Я даже попыталась дождаться, пока она<n>\nзакончит, чтобы спросить снова, но она<n> просто\nвернулась в свое общежитие...",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "So this is my plan! If anything bad\nhappens, I'll\nswoop in and save the day\nfirst so she won't be\nable to—",
-            "name": "Шинко Винди"
+            "text": "Так что вот мой план! Если случится что-то<n>\nплохое, я налечу и спасу всех<n> первой, чтобы\nона не смогла—",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "See you later, granny! Take care to\nwatch your\nstep now!",
+            "text": "До свидания, бабушка! Будьте осторожны<n> и\nсмотрите под ноги!",
             "name": "Бико Пегасус"
         },
         {
             "text": "What?!",
-            "name": "Шинко Винди"
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Hey, Biko! Did you just help someone?! I\nwas\nsupposed to do that and get all the\nglory!",
-            "name": "Шинко Винди"
+            "text": "Эй, Бико! Ты что, только что кому-то<n> помогла?!\nЭто я должна была сделать<n> это и получить всю\nславу!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Glory? Oh, are you offering to help?\nThanks!\nThere's always so much\nhappening around here\nthat I'll take all\nthe help I can get!",
+            "text": "Славу? О, ты предлагаешь помощь?<n> Спасибо!\nЗдесь всегда столько всего<n> происходит, что я\nприму любую<n> помощь, которую смогу получить!",
             "name": "Бико Пегасус"
         },
         {
-            "text": "You got it all wrong! I'm not offering to\nhelp!\nUgh, why would you even ask me\nto do something\nso draining?",
-            "name": "Шинко Винди",
+            "text": "Ты всё неправильно поняла! Я не предлагаю<n>\nпомощь! Угх, с чего бы тебе вообще просить<n>\nменя делать что-то настолько<n> утомительное?",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "Just tell her the truth!",
                 "Come on, help lessen her burden."
             ]
         },
         {
-            "text": "Huh?! I-I have no idea what you're\ntalking about!",
-            "name": "Шинко Винди"
+            "text": "А?! Я-я понятия не имею, о чем ты<n>говоришь!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "The truth? Is there something you want\nto say to\nme? It's okay! Lay it on me!",
+            "text": "Правду? Ты хочешь мне что-то<n>сказать?\nВсё в порядке! Выкладывай!",
             "name": "Бико Пегасус",
             "choice_data_list": [
                 "Come on. Be brave."
             ]
         },
         {
-            "text": "Nngh... Nnnngh... No! Just shut up! I hate\nall of\nyou!",
-            "name": "Шинко Винди"
+            "text": "Ннгх... Ннннгх... Нет! Просто заткнитесь! Я\nвас<n> всех ненавижу!",
+            "name": "Шинко Уинди"
         },
         {
             "text": "I point out that Бико Пегасус might be\ndeclining\nher offers to play tag because\nshe's too tired from\nher patrols.",
             "name": "Монолог"
         },
         {
-            "text": "If I help her, does that mean she'll still\nhave\nenough energy to play tag with me\nafter she's\ndone?!",
-            "name": "Шинко Винди",
+            "text": "Я отмечаю, что Бико Пегас, возможно,<n>\nотказывается играть в салки, потому что<n> она\nслишком устает от своих патрулей.",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "Yep!"
             ]
         },
         {
-            "text": "F-fine! I'll help out! You'd better be\ngrateful,\nBiko!",
-            "name": "Шинко Винди"
+            "text": "Если я помогу ей, значит ли это, что у нее<n>\nостанется достаточно энергии, чтобы<n> поиграть\nсо мной в салки после того,<n> как она закончит?!",
+            "name": "Шинко Уинди",
+            "choice_data_list": [
+                "Ага!"
+            ]
         },
         {
-            "text": "So the pair patrol together... and peace\nonce\nagain prevails in the shopping\ndistrict.",
+            "text": "Л-ладно! Я помогу! Тебе лучше быть<n>благодарной,\nБико!",
             "name": "Монолог"
         },
         {
-            "text": "Шинко Винди turns beet-red and blurts\nout her\nwords hastily before sprinting\naway as fast as she\ncan.",
+            "text": "Шинко Уинди turns beet-red and blurts\nout her\nwords hastily before sprinting\naway as fast as she\ncan.",
+            "name": "Монолог"
+        },
+        {
             "name": "Монолог"
         }
     ]

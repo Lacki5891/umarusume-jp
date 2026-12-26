@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Argh! What an unexpected twist of\nfate...",
+            "text": "Арх! Какой неожиданный поворот<n>судьбы...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Sorry..."
             ]
         },
         {
-            "text": "Oh, it wasn't your fault, Trainer! Don't\nworry\nabout it!",
+            "text": "О, это не твоя вина, тренер! Не<n>беспокойся об\nэтом!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But still, how could this have\nhappened?!",
+            "text": "Но всё же, как такое могло<n>произойти?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I must seek the truth from Shiraoki!\nWoiya, haiya!",
+            "text": "Я должна узнать истину у Шираоки!<n>Войя, хайя!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Well, that was disappointing.",
+            "text": "Что ж, это было разочаровывающе.",
             "name": "Монолог"
         }
     ]

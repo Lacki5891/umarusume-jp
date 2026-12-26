@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's my day off, so I decide to go watch\nan\noff-campus marathon for inspiration...",
+            "text": "Сегодня у меня выходной, поэтому я решаю<n>\nсходить посмотреть городской марафон,<n> чтобы\nнабраться вдохновения...",
             "name": "Монолог"
         },
         {
@@ -11,107 +11,107 @@
         },
         {
             "text": "And the winner iiiis... Найс Нэйчер!",
-            "name": "Marathon Director"
+            "name": "Ведущий марафона"
         },
         {
-            "text": "...Phew! I finished off strong!",
+            "text": "...Фух! Отличный получился финиш!",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "Nice work!"
             ]
         },
         {
-            "text": "Oh, uh, thanks... You came to watch,\nhuh?",
+            "text": "Ой... Спасибо. Пришёл посмотреть?",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "YЭпизод So I guess you felt like racing?"
             ]
         },
         {
-            "text": "Well, yeah. Do you remember what\nPalmer told\nme before?",
+            "text": "Ну да. Помнишь, что мне тогда сказала<n>Палмер?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "I wanted to try that whole \"escape the\nordinary\"\nthing she suggested.",
+            "text": "Я решила попробовать выбраться из<n>привычной\nрутины, как она советовала.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Look around... Not all these participants\nare from\nthe academy. I figured that\nracing against new\nfaces might feel kind\nof refreshing...",
+            "text": "Посмотри вокруг... Здесь участвуют не<n>только\nученицы академии. Подумала, что<n>будет интересно\nпосоревноваться с новыми<n>лицами...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "<i>Huff, huff...</i> Dang it! I lost!",
-            "name": "Black-Haired Umamusume"
+            "text": "<i>Ха... ха...</i> Чёрт! Проиграла!",
+            "name": "Темноволосая Умамусумэ"
         },
         {
-            "text": "But that was so incredible, Nature! I\nhope I can\nbeat you someday!",
-            "name": "Black-Haired Umamusume"
+            "text": "Но ты была просто невероятной, Нэйчер!<n>\nКогда-нибудь я обязательно тебя обгоню!",
+            "name": "Темноволосая Умамусумэ"
         },
         {
             "text": "...Huh?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Ahaha, I know how you feel, but I'm not\nso sure\nwe stand a chance!",
-            "name": "Long-Haired Umamusume"
+            "text": "Ха-ха, понимаю твои чувства, но не думаю,<n>что у\nнас есть хоть какие-то шансы.",
+            "name": "Длинноволосая Умамусумэ"
         },
         {
-            "text": "Your specialty's short races, right? Why\ndon't you\njust stick to those?",
-            "name": "Long-Haired Umamusume"
+            "text": "Ты ведь лучше выступаешь на коротких<n>\nдистанциях? Может, стоит сосредоточиться<n> на\nних?",
+            "name": "Длинноволосая Умамусумэ"
         },
         {
-            "text": "No way! I won't give up! I <i>can't</i> give up!\nI've got\nthis feeling inside me that I can't\nignore...",
-            "name": "Black-Haired Umamusume"
+            "text": "Ни за что! Я не сдамся! Я просто не могу<n>\nсдаться! Внутри меня есть чувство,<n>которое\nневозможно игнорировать...",
+            "name": "Темноволосая Умамусумэ"
         },
         {
-            "text": "I <i>will</i> win someday! My heart, my body,\nand my\nsoul are all crying out for victory!",
-            "name": "Black-Haired Umamusume"
+            "text": "Однажды я обязательно выиграю! Сердце,<n>тело и\nдуша — всё во мне<n>жаждет победы!",
+            "name": "Темноволосая Умамусумэ"
         },
         {
-            "text": "Her heart... is crying out?",
+            "text": "Её сердце... жаждет победы?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Everything was perfect! I had the win in\nthe bag!\nBut that darn Teio just had to...",
+            "text": "Всё ведь шло идеально! Победа уже была у<n>меня в\nруках! Но эта Тейо...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Dang it, dang it, <i>dang it!</i> I can't <i>believe</i>\nthis!",
+            "text": "Чёрт... Чёрт! <i>Да чёрт возьми!</i> Не могу в это\n<n>поверить!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "...Huh. I guess I felt the same way.",
+            "text": "...Хм. Значит, я чувствовала то же самое.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "It's because she hasn't given up that\nshe's frustrated and\neager to win.",
+            "text": "Она расстроена и так хочет победить<n>именно\nпотому, что ещё не сдалась.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "I get it now... That's why when I lost to\nTeio, I felt so...",
+            "text": "Теперь понятно... Поэтому, когда я<n>проиграла\nТейо, я чувствовала...",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "What's wrong?"
             ]
         },
         {
-            "text": "Huh?! N-nothing! Anyway!",
+            "text": "А?! Н-ничего! В общем...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "<i>Siiigh...</i> My face's burning up here...\nGuess I didn't\nrealize I was this\nstubborn...",
+            "text": "<i>Фух...</i> Лицо так горит... Даже не думала,<n>что я\nнастолько упрямая...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "...Um, hey. Can I ask you something?",
+            "text": "...Слушай. Можно тебя кое о чём спросить?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "I don't suppose you know any tricks\npeople can\ntry to, you know, cool their\nheads?",
+            "text": "Не знаешь случайно способа, как...<n>немного\nостудить голову?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Out of the blue, she asks me for advice.\nAnd what\ncomes to mind in the moment\nis...",
+            "text": "Совершенно неожиданно она просит у меня<n>совета.\nИ первое, что приходит мне в<n>голову...",
             "name": "Монолог",
             "choice_data_list": [
                 "Go eat something sweet.",
@@ -119,73 +119,76 @@
             ]
         },
         {
-            "text": "Oh, so you think I should get some sugar\nto calm\ndown? Nice idea!",
+            "text": "Думаешь, сахар поможет успокоиться?<n>Отличная\nидея!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Okay! I'm gonna go all in! Who cares\nabout a\nlittle heartburn?!\nRub-a-dub-dub, bring on the\ngrub!",
+            "text": "Ладно! Сегодня гулять так гулять!<n>Подумаешь,\nнемного изжоги! Несите сюда<n>вкусняшки!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Pardon me, ma'am, I'd like a chocolate\ncarrot.\nOh, and a fanfare soda, please!",
+            "text": "Будьте добры, шоколадную морковку. И ещё<n>\nфанфарную газировку, пожалуйста.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Here ya are, Natie! Your sweet tooth's\nreally\nacting up today, huh?",
-            "name": "Candy Store Owner"
+            "text": "Держи, Нэйчер! Сегодня у тебя прямо<n>настоящий\nприступ любви к сладкому.",
+            "name": "Хозяйка кондитерской"
         },
         {
-            "text": "It's just been one of those days! So, any\nother\nrecommendations?",
+            "text": "Сегодня просто такой день... Кстати, что<n>ещё\nпосоветуете?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Oh, Nature! Sweet stuff always hits the\nspot after\na hard day of work, huh?",
-            "name": "Black-Haired Umamusume"
+            "text": "О, Нэйчер! После тяжёлого дня нет ничего<n>лучше\nсладостей!",
+            "name": "Темноволосая Умамусумэ"
         },
         {
-            "text": "...Whoa! You're those racers from before!",
+            "text": "...Ого! Это же ты с марафона!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Oh my. Do y'all know Natie?",
-            "name": "Candy Store Owner"
+            "text": "Надо же. Вы знакомы с Нэйчей?",
+            "name": "Хозяйка кондитерской"
         },
         {
-            "text": "Yes! We ran together in today's\nmarathon! Nature\nwas <i>so</i> amazing!",
-            "name": "Long-Haired Umamusume",
+            "text": "Да! Сегодня вместе бежали марафон! Нэйчер<n>была\nпросто потрясающей!",
+            "name": "Длинноволосая Умамусумэ",
             "choice_data_list": [
                 "She really respects you..."
             ]
         },
         {
-            "text": "Hey, now... If you keep that up...",
+            "text": "Эй... Ну хватит уже...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "My face is gonna burn up just as I was\nstarting to\ncool down!",
+            "text": "Только лицо начало остывать, а вы опять<n>\nзаставляете меня краснеть...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Oh, I get it. But that sounds a little like\na line out\nof a sports movie or\nsomething.",
+            "text": "Несмотря на всё своё смущение, Найс Нэйчер<n>ушла\nдомой не только со сладостями, но и с<n>новыми\nдрузьями.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "But sure! I'm in! That's exactly what I\nneed right\nnow!",
+            "text": "А, поняла. Звучит прямо как реплика из<n>\nспортивного фильма.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "<i>Wheeze... Huff...</i> That was harder than\nthe\nmarathon.",
+            "text": "Но знаешь... Хорошая идея! Именно это мне<n>\nсейчас и нужно!",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "I didn't think you'd be running till sunset."
             ]
         },
         {
-            "text": "Ahaha... Well, me neither. Surprised\neven myself\nthere.",
-            "name": "Найс Нэйчер"
+            "text": "<i>Ха... ха...</i> Это оказалось тяжелее, чем сам\n<n>марафон.",
+            "name": "Найс Нэйчер",
+            "choice_data_list": [
+                "Не думал, что ты будешь бегать до самого\nзаката."
+            ]
         },
         {
-            "text": "But all that running sure set things\nstraight up\nthere in the old noggin.",
+            "text": "Ха-ха... Я тоже. Сама себя удивила.",
             "name": "Найс Нэйчер"
         },
         {
@@ -196,15 +199,18 @@
             ]
         },
         {
-            "text": "Oh, it's nothing. A little something just\noccurred\nto me is all.",
+            "text": "...Хе-хе.",
+            "name": "Найс Нэйчер",
+            "choice_data_list": [
+                "...?"
+            ]
+        },
+        {
+            "text": "Да ничего. Просто кое-что вдруг поняла.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "I just figured... I'm actually pretty good\nat\nrunning, you know?",
-            "name": "Найс Нэйчер"
-        },
-        {
-            "text": "With a clear head, it looks like she's\ngained a\nlittle confidence.",
+            "text": "Оказывается... я ведь действительно<n>неплохо\nбегаю.",
             "name": "Монолог"
         },
         {

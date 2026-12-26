@@ -2,15 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's summer, and preparations for the\nautumn\nTenno Sho are underway.",
-            "name": "Монолог"
+            "text": "На дворе лето, и подготовка к<n>autumn Tenno\nSho идёт полным ходом.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "autumn Tenno Sho"
+            ]
         },
         {
             "text": "Мэдзиро МакКуин is more focused than\never,\ndetermined to achieve the feat of\nsuccessive wins\nin both the spring and\nautumn races.",
             "name": "Монолог"
         },
         {
-            "text": "Filled to the brim with motivation, she\nbegins her\nfinal summer camp!",
+            "text": "Переполненная решимостью, она<n>начинает свой\nпоследний летний лагерь!",
             "name": "Монолог"
         }
     ]

@@ -2,67 +2,67 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Excuse me. I'd like to buy those beans\nand some\nfresh milk, pl—",
+            "text": "Прошу прощения. Взвесьте мне тех<n>бобов и\nдайте свежего молока, пож...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "You've got quite the eye for quality\nbeans, miss!",
-            "name": "Store Employee"
+            "text": "У вас отличный глаз на<n>качественные бобы,\nюная леди!",
+            "name": "Работник магазина"
         },
         {
-            "text": "Indeed. I heard you carry very\nhigh-quality goods\nhere.",
+            "text": "Благодарю. Я слышала, что у вас<n>товар\nвысочайшего качества.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Big fan of beans, huh?"
             ]
         },
         {
-            "text": "Oh, hello, Trainer! Not exactly... I need\nthem for\nGrandmother's special sweet\nbean soup.",
+            "text": "О, здравствуй, Тренер! Не<n>совсем... Они нужны\nмне для особого<n>сладкого бобового супа Бабушки.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "It's something she used to make for me\nwhen I was\nsick in bed.",
+            "text": "Она всегда варила его для меня,<n>когда я\nболела и лежала в постели.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "If I close my eyes, I can still recall its\ngentle\nwarmth... I want to try and\nreplicate that flavor\nmyself.",
+            "text": "Если закрыть глаза, я до сих пор<n>чувствую его\nласковое тепло... Мне<n>захотелось попробовать\nвоссоздать этот<n>вкус самой.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I'd love to try it too."
             ]
         },
         {
-            "text": "Wh-what? <i>You?!</i>",
+            "text": "Ч-что? <i>Ты?!</i>",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Not that I mind, but... W-well...",
+            "text": "Не то чтобы я против, но... Н-ну...",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "You'd rather I didn't?"
             ]
         },
         {
-            "text": "N-no, that's not it at all!",
+            "text": "Н-нет, вовсе нет!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "This is a rare opportunity for you to\ntaste a dish\nfrom the esteemed Mejiro\nfamily. I will do my best\nto make sure it\nis worthy of the name!",
+            "text": "Это редкая возможность отведать<n>блюдо\nуважаемой семьи Мэджиро. Я сделаю<n>всё возможное,\nчтобы оно оказалось<n>достойным нашего имени!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I've been given permission to use the\ncafeteria\nkitchen. My preparations are\ncomplete. Now...",
+            "text": "Мне разрешили воспользоваться<n>кухней в\nкафетерии. Все приготовления<n>завершены. Итак...",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "What's the first step?"
             ]
         },
         {
-            "text": "J-just a moment! Let's see... According\nto what\nGrandmother taught me...",
+            "text": "С-секундочку! Посмотрим... Судя по<n>тому, чему\nучила меня Бабушка...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "That's right! The beans! The first thing is\nto\nsimmer the beans! I remember it\nperfectly!",
+            "text": "Точно! Бобы! Первым делом нужно<n>потушить\nбобы! Я прекрасно это помню!",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -70,45 +70,45 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...Um, Trainer. May I ask you a question?",
+            "text": "...Эм, Тренер. Могу я задать<n>вопрос?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "How does one… \"simmer\" something?",
+            "text": "А как именно… «тушат» продукты?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Huh?"
             ]
         },
         {
-            "text": "O-oh, nothing! Never mind! What I\nmeant to say\nwas, well... Umm...",
+            "text": "О-ой, ничего! Забудь! Я хотела<n>сказать...\nну... эм-м...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Sigh...</i> I have a confession to make. I'm\nstill\nlearning how to cook, you see...",
+            "text": "<i>Вздох...</i> Должна признаться.<n>Видишь ли,\nя ещё только учусь<n>готовить...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I don't think I can replicate the dish\nfaithfully.",
+            "text": "Боюсь, я не смогу в точности<n>воссоздать это\nблюдо.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I can lend you a hand."
             ]
         },
         {
-            "text": "Really? I feel guilty after promising to\nmake it for\nyou, but... I'd gladly accept\nyour help!",
+            "text": "Правда? Мне неловко после того,<n>как я\nпообещала приготовить его для<n>тебя, но... я с\nрадостью приму твою<n>помощь!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The first thing to do is to explain what\nsimmering\nis.",
+            "text": "Первым делом приходится объяснить<n>ей, что\nзначит тушить.",
             "name": "Монолог"
         },
         {
-            "text": "I see, low heat to make the mixture\nbubble. I shall\nbegin at once!",
+            "text": "Понятно, слабый огонь, чтобы смесь<n>тихо\nпобулькивала. Немедленно приступаю!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...Forgive me. <i>How</i> low should the heat\nbe,\nexactly?",
+            "text": "...Прости меня. А <i>насколько</i><n>слабым\nдолжен быть огонь?",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -116,22 +116,22 @@
             "name": "Монолог"
         },
         {
-            "text": "It's finished! Hehe, the sweet fragrance\nof the milk\nmatches my childhood\nmemories to a T!",
+            "text": "Готово! Хе-хе, сладкий аромат<n>молока в\nточности такой, как в моих<n>воспоминаниях из\nдетства!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "You tried really hard, huh?"
             ]
         },
         {
-            "text": "Hehe. But of course I did. Recreating\n\nGrandmother's cooking calls for nothing\nshort of\nmy best.",
+            "text": "Хе-хе. Разумеется. Воссоздание<n>бабушкиного\nблюда требует полной<n>самоотдачи.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "And... I also have you to thank for\nassisting me.",
+            "text": "И... я также должна поблагодарить<n>тебя за\nпомощь.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Therefore, as a sign of my gratitude, I\nshall let\nyou have the first taste. Go\nahead, try it while it's\nstill warm.",
+            "text": "Поэтому в знак благодарности я<n>уступаю тебе\nпервую пробу. Давай,<n>попробуй, пока он ещё тёплый.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Let's take our time and enjoy it together.",
@@ -139,41 +139,44 @@
             ]
         },
         {
-            "text": "Grandmother once said something very\nsimilar a\nlong time ago...",
+            "text": "Бабушка когда-то давным-давно<n>говорила нечто\nочень похожее...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "She told me the best thing for a cold\nwas to eat\nthis soup together. And she\nwas right. I forgot all\nabout how sick I\nwas.",
+            "text": "Она говорила, что лучшее лекарство<n>от\nпростуды — есть этот суп вместе. И<n>она была права.\nЯ напрочь забывала о<n>болезни.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Making good memories from difficult\ntimes...\nThat's what this recipe means to\nme.",
+            "text": "Превращать трудные времена в<n>тёплые\nвоспоминания... Вот что значит<n>для меня этот\nрецепт.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Let's make some new memories together."
             ]
         },
         {
-            "text": "Yes, let's. Now, without further ado...",
+            "text": "Да, давай. Ну а теперь без лишних<n>слов...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Take care not to burn yourself drinking\nit that\nfast!",
+            "text": "Мы с Мэджиро МакКуин вместе едим<n>молочно-\nбелый суп. Вкус просто<n>восхитительный.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "It's really good!"
             ]
         },
         {
-            "text": "Is that so? ...Hehe, I'm glad. I'm not yet\n\naccustomed to cooking, so hearing that\nis a relief.",
+            "text": "Осторожнее, не обожгись, если<n>пьёшь так\nбыстро!",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Очень вкусно!"
+            ]
+        },
+        {
+            "text": "Правда? ...Хе-хе, я рада. Я ещё не<n>привыкла\nготовить, так что услышать это<n>— огромное\nоблегчение.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "From now on, this dish will always\nremind me of\nspending time together\nwith you as well.",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "Our first time cooking together has\nturned out to\nbe a rousing success.",
+            "text": "Отныне это блюдо всегда будет<n>напоминать мне\nи о времени, проведённом<n>вместе с тобой.",
             "name": "Монолог"
         },
         {

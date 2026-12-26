@@ -6,18 +6,18 @@
             "name": "Монолог"
         },
         {
-            "text": "So, are you ready?! Don't hold back...",
+            "text": "Итак, ты готов?! Не сдерживайся...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Cleanse me of all evil spirits, I beg you!",
+            "text": "Очисти меня от всех злых духов,<n>умоляю тебя!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Do what now?!"
             ]
         },
         {
-            "text": "Well, I haven't been feeling too great\nlately. Then\nyesterday, the great\nShiraoki appeared before me\nand said...",
+            "text": "Ну, в последнее время я чувствую<n> себя не очень\nхорошо. А вчера передо<n> мной явилась великая\nШираоки и<n> сказала...",
             "name": "Матиканэфукукитару"
         },
         {
@@ -25,49 +25,49 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So please, I'm begging you! My\noh-so-divine\nTrainer!",
+            "text": "Так что, пожалуйста, умоляю тебя!<n>Мой\nбожественный тренер!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "F-fine. If you insist!"
             ]
         },
         {
-            "text": "Yippee! I knew I could rely on you! They\ndon't call\nyou \"Trusty Trainer\" for\nnothing!",
+            "text": "Ура! Я знала, что могу на тебя<n>положиться! Не\nзря тебя зовут «Надёжным<n>тренером»!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Now, repeat after me! Ready, and...",
+            "text": "А теперь повторяй за мной! Три-<n>четыре...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Squishy toe beans! Meow!",
+            "text": "Мягкие лапки! Мяу!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Sq-squishy toe beans! Meow?!"
             ]
         },
         {
-            "text": "Oh my... Whoooa!",
+            "text": "О боже... Ого!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Guess who's been reborn! Me! ☆",
+            "text": "Угадайте, кто переродился! Я! ☆",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "See! My aura's completely different,\nright?",
+            "text": "Смотри! Моя аура ведь совсем<n>изменилась,\nправда?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What a relief! No more days cowering in\nthe face\nof bad luck! And not only that...",
+            "text": "Какое облегчение! Больше никаких<n> дней,\nпроведённых в страхе перед<n> неудачей! И мало\nтого...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Pfft, hahaha! That meow just now was\npriceless!\nAhahaha!",
+            "text": "Пха-ха-ха! Это «мяу» только что<n>было просто\nбесценным! Ахаха!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "That was so funny, I could listen to that\nforev—",
+            "text": "Это было так смешно, я бы слушала<n>это веч—",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "..."
@@ -78,15 +78,15 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh! You wouldn't happen to be hungry,\nwould\nyou?",
+            "text": "О! Ты случайно не проголодался?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Cleansing evil spirits really works up\nyour\nappetite! Why don't we head back\nand grab\nsomething to eat?! Yeah, let's\ndo that!",
+            "text": "Очищение от злых духов<n> действительно\nпробуждает аппетит!<n> Почему бы нам не вернуться\nи не<n> перекусить?! Да, давай так и сделаем!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Meow? Mew mew...",
+            "text": "У меня смешанные чувства по этому<n>поводу, но,\nпо крайней мере, к<n>Матиканэфукукитару вернулись\nсилы.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Huh?"
@@ -94,34 +94,37 @@
         },
         {
             "text": "Meow?! Meooow?!",
-            "name": "Матиканэфукукитару"
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "А?"
+            ]
         },
         {
             "text": "Матиканэфукукитару is desperately trying\nto\ncommunicate with her eyes!",
             "name": "Монолог"
         },
         {
-            "text": "Meow! Meow meow! (I think I've been\npossessed\nby a cat!)",
+            "text": "Матиканэфукукитару отчаянно<n>пытается общаться\nглазами!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Meow, meow meow meow! (It's probably\nangry\nabout the cleansing ritual... Now\nit's gone and\ntaken charge of my body!)",
+            "text": "Мяу! Мяу-мяу! (Кажется, в меня<n>вселился кот!)",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "From the looks of it, she's angered an\nevil spirit\nenough for it to reveal itself.",
+            "text": "Мяу, мяу-мяу-мяу! (Он, должно<n> быть, разозлился\nиз-за ритуала<n> очищения... И теперь взял под\nконтроль<n> моё тело!)",
             "name": "Монолог"
         },
         {
-            "text": "Meowwwww!\n(Nooo! What do I dooo?!)",
+            "text": "Судя по всему, она достаточно<n>разозлила злого\nдуха, чтобы он явил<n>себя.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I pull out all the stops to calm her down.\nShe's\nsoon back to speaking normally,\nbut nothing can\nfix her mood.",
+            "text": "Мяу-у-у-у-у!\n(О-о-о нет! Что мне<n>дела-а-ать?!)",
             "name": "Монолог"
         },
         {
-            "text": "I have mixed feelings about this, but at\nleast\nMatikanefukukitaru has her energy\nback.",
+            "text": "Я прикладываю все усилия, чтобы<n> успокоить её.\nВскоре она снова начинает<n> говорить нормально,\nно её настроение<n> уже ничем не исправить.",
             "name": "Монолог"
         }
     ]

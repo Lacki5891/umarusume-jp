@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The head-to-head between the\nOtherworldly\nFront-Runner and the\nEmpress has been settled!\nSilence\nSuzuka is victorious!",
+            "text": "Схватка между Потусторонней<n>фавориткой побега\nи Императрицей<n>подошла к концу! Сайленс\nСузука<n>одерживает победу!",
             "name": "Комментатор"
         },
         {
@@ -14,27 +14,27 @@
             "name": "Наблюдатель A"
         },
         {
-            "text": "You're right! I couldn't keep my eyes off\nher!",
+            "text": "И не говори! Я глаз от неё<n>оторвать не мог!",
             "name": "Spectator B"
         },
         {
-            "text": "Argh! How disgraceful...",
+            "text": "Гр-р! Какой позор...",
             "name": "Эйр Грув"
         },
         {
-            "text": "What kind of an empress can't even\nsurpass a\nsingle \"ideal\"?",
+            "text": "Что это за императрица, которая не<n>может\nпревзойти один-единственный<n>«идеал»?",
             "name": "Эйр Грув"
         },
         {
-            "text": "No, I can't waste time sulking like this.",
+            "text": "Нет, нельзя тратить время на<n>пустые терзания.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Suzuka! Once I become worthy of the\nname\n\"Empress,\" I'm coming back for\nyou!",
+            "text": "Сузука! Как только я стану<n>достойна титула\n«Императрицы», я<n>вернусь за тобой!",
             "name": "Эйр Грув"
         },
         {
-            "text": "And when that time comes, I will be\nchallenging\nyou once again!",
+            "text": "И когда этот миг настанет, я снова<n>брошу тебе\nвызов!",
             "name": "Эйр Грув"
         },
         {
@@ -46,7 +46,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Yes, of course!",
+            "text": "Да, непременно!",
             "name": "Сайленс Судзука"
         },
         {
@@ -54,7 +54,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I don't think I'll forget what happened\ntoday for a\nlong while...",
+            "text": "Не думаю, что я скоро забуду то,<n>что\nпроизошло сегодня...",
             "name": "Сайленс Судзука"
         },
         {
@@ -62,11 +62,11 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And I could feel her passion burning\nright beside\nme.",
+            "text": "И чувствовала, как её страсть<n>пылает прямо\nрядом со мной.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "That's precisely why I couldn't give up\nmy lead to\nher.",
+            "text": "Именно поэтому я не могла уступить<n>ей\nлидерство.",
             "name": "Сайленс Судзука"
         },
         {
@@ -74,7 +74,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I want to become even faster.",
+            "text": "Я хочу стать ещё быстрее.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "We've got summer camp to get through first."
@@ -85,51 +85,57 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "A few hours later, the worked-up\nUmamusume are\nreturning to their\ndorms.",
+            "text": "Несколько часов спустя<n>разгорячённые Умы\nвозвращаются в<n>общежитие.",
             "name": "Монолог"
         },
         {
-            "text": "Por quuuuué?! I can't believe it!\nSUZUKAAA!",
+            "text": "Por qué-э-э?! Поверить не могу!<n>СУЗУКА-А-А!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "El, it's late. Keep your voice down,\nokay?",
-            "name": "Грасс Вандер"
+            "text": "Эль, уже поздно. Говори потише,<n>ладно?",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Эль"
+            ]
         },
         {
             "text": "Right! Sorry!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "But... we were just in the stands <i>watchin'</i>\nthe race!\nWhy do I feel like I was the one\nwho lost?!",
+            "text": "Но... мы ведь просто сидели на<n>трибунах и\n<i>смотрели</i> забег!<n>Почему у меня такое\nчувство, будто<n>проиграла я?!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "It makes me think there's no way I can\nbeat her!\nThis sucks! This sucks, this\nsucks, this sucks, this\nsucks!",
+            "text": "Мне кажется, что победить её<n>просто\nнереально! Это отстой! Полный<n>отстой, отстой,\nотстой, отстой!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "How can I ever become the world's\nstrongest\nracer now?!",
+            "text": "Как я теперь стану сильнейшей в<n>мире?!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Gaaah! You've got this, El! Fight! FIGHT!\nRun!\nRun! ÁNDALE!",
+            "text": "Гья-а-а! Ты справишься, Эль! В<n>бой! В БОЙ!\nБеги! Беги! ÁNDALE!",
             "name": "Эль Кондор Паса"
         },
         {
             "text": "Эль Кондор Паса dashes away yelling into\nthe\nnight, leaving a concerned Grass\nWonder in a\ncloud of dust.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Грасс Вандер"
+            ]
         },
         {
-            "text": "<i>Sigh.</i> El, you really need to keep it\ndown.",
+            "text": "<i>Вздох.</i> Эль, тебе правда<n>стоит вести\nсебя тише.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "She really took off like the wind,\nthough, didn't\nshe?",
+            "text": "А ведь сорвалась с места прямо как<n>ветер,\nправда?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And so, the curtains open on a new\nchallenge.",
+            "text": "И так открывается занавес перед<n>новым\nиспытанием.",
             "name": "Монолог"
         }
     ]

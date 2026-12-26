@@ -6,8 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Convinced that Eden is a land of the\ndivine, Gold\nShip decides to become a\ngod in order to reach\nit. However, Super\nCreek stands in her path.",
-            "name": "Монолог"
+            "text": "Уверенная, что Эдем — обитель<n>богов, Голд Шип\nрешает сама стать<n>божеством, чтобы добраться туда.\nОднако<n>на её пути встаёт Супер Крик.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Супер Крик"
+            ]
         },
         {
             "text": "Despite Голд Шип's self-proclaimed\ndeity powers,\nSuper Creek deflects her\nattacks like it's child's\nplay—for even\ngods have their makers.",

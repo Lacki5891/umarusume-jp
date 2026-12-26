@@ -2,59 +2,60 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "name": "Mejiro Palmer",
-            "text": "And that's the red and violet cellophane taken care of! \nWe also managed to get some colored markers… \nI guess we're done shopping for today?"
+            "name": "Мэджиро Палмер",
+            "text": "Отлично! Красный и фиолетовый целлофан:<n>есть.\nНовый набор маркеров: есть. Думаю,<n>на этом мы\nзакончили."
         },
         {
             "name": "Дайтаку Гелиос",
-            "text": "That was one hell of a shopping spree. \nAll our shopping bags are about to burst LMAO☆"
+            "text": "Йоу, мы, походу, весь магазин скупили! ☆<n>\nОфигеть, у всех такие баулы здоровенные!"
         },
         {
             "name": "Мэйсё Дото",
-            "text": "Hehe, they sure are. We really filled up on prop and costume supplies. \nWe got acrylic paints, cardboard, chocolate bars…"
+            "text": "Хе-хе, и правда! Такими темпами мы точно<n>\nобеспечены декорациями и материалами для<n>\nкостюмов. У нас есть акриловые краски,<n>картон...\nи шоколадные батончики тоже!"
         },
         {
             "name": "Мэйсё Дото",
-            "text": "Huh? C-Chocolate bars? When did we get snacks…?"
+            "text": "Погодите... Шоколадки? А когда это мы<n>успели\nзайти в магазин сладостей?"
         },
         {
-            "name": "Шинко Винди",
-            "text": "Bwahaha! Took you look enough to notice!! \n…You're wide open!!"
+            "name": "Шинко Уинди",
+            "text": "Бва-ха-ха-ха! Возможно, вам стоит быть<n>\nповнимательнее, например прямо сейчас!"
         },
         {
-            "text": "(Rustle Rustle!!)"
+            "text": "<i>Шорох, шорох</i>",
+            "name": "Монолог"
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "Uwah! Candies and chips are in my bag too! \nYou really got me～…!"
+            "name": "Мэджиро Палмер",
+            "text": "Ого, откуда столько вкусняшек? И в моем<n>пакете\nтоже? Меня провели!"
         },
         {
             "name": "Дайтаку Гелиос",
-            "text": "Ahahahaha! And donuts in mine! Sheesh! \nOur Demon Queen savage out here!"
+            "text": "Ха-ха-ха-ха! А у меня в пакете куча<n>пончиков!\nИстинно коварно, моя госпожа! ☆"
         },
         {
-            "name": "Шинко Винди",
-            "text": "Do you get it now? Never let your guard down! \nNow, contemplate that as you lament having to carry this all back."
+            "name": "Шинко Уинди",
+            "text": "Глазам своим не верю, вы только сейчас<n>заметили!\nНе время расслабляться! В<n>качестве искупления\nнесение пакетов<n>полностью на вас! ☆"
         },
         {
-            "name": "Шинко Винди",
-            "text": "…But, afterwards, you may share those \nsnacks with everyone as a reward."
-        },
-        {
-            "name": "Агнес Диджитал",
-            "text": "Pant pant… Oh Windy-chan-sama's pranking skills, \nhow godly… how positively godly…! I am thankful I can witness this live…!"
+            "name": "Шинко Уинди",
+            "text": "Полагаю, как только вернемся, вы сможете<n>\nперекусить этими сладостями в награду за<n>другие\nхорошо выполненные поручения."
         },
         {
             "name": "Агнес Диджитал",
-            "text": "Hm… Doto-san? Is something the matter? \nYou seem to be deep in thought there."
+            "text": "<i>Ха-а, ха-а...</i> Истинная богиня озорства,<n>моя\nгоспожа. Благодарю высшие силы за<n>возможность\nлицезреть это!"
+        },
+        {
+            "name": "Агнес Диджитал",
+            "text": "Хм? Дото? Что-то случилось? Ты уже<n>какое-то\nвремя о чем-то глубоко<n>задумалась."
         },
         {
             "name": "Мэйсё Дото",
-            "text": "Oh, it's nothing… it's just… I was holding onto our project \nwallet this whole time, so…"
+            "text": "Ой, да ничего особенного. Просто кошелек<n>с нашим\nбюджетом весь день был у меня, так<n>что..."
         },
         {
             "name": "Мэйсё Дото",
-            "text": "A prank is still a prank, but these snacks… \nprobably came out of Windy's own wallet…"
+            "text": "Ты говоришь «озорство», но мне кажется,<n>что\nВинди купила все эти сладости на свои<n>карманные\nденьги."
         },
         {
             "name": "Агнес Диджитал",
@@ -62,175 +63,175 @@
         },
         {
             "name": "Мэйсё Дото",
-            "text": "Kyaa!? D-D-D-Digital-san!?!?"
+            "text": "Чего-о-о?! Д-Д-Диджитал!"
         },
         {
-            "name": "Шинко Винди",
-            "text": "Doto, you're walking way too slow! \nYou're now fired from supply carrying duty. \nToo bad for you, these supplies now belong to Windy-chan!"
+            "name": "Шинко Уинди",
+            "text": "Эй, Дото! Чего плетешься? Ты отстранена<n>от\nпереноски пакетов! Все твои конфеты<n>достанутся\nмне!"
         },
         {
             "name": "Дайтаку Гелиос",
-            "text": "Sheesh Demon Queen, you're so villainous today! Slay～!"
+            "text": "Воу, какая жестокость, моя госпожа! ☆"
         },
         {
-            "name": "Шинко Винди",
+            "name": "Шинко Уинди",
             "text": "Mwahaha!"
         },
         {
             "name": "Мэйсё Дото",
-            "text": "But Windy-san, those bags are really heavy… \nuhm uhm, at least let me carry them with you～…!"
+            "text": "В-Винди, эти пакеты такие тяжелые!<n>П-пожалуйста,\nдай мне нести хотя бы один!"
         },
         {
-            "name": "Шинко Винди",
-            "text": "NO! \nCatch me if you can～!!"
+            "name": "Шинко Уинди",
+            "text": "И не подумаю! Разве что ты сможешь меня<n>поймать!"
         },
         {
             "name": "Мэйсё Дото",
-            "text": "W-Wait for me～…!"
+            "text": "П-подожди минуточку, пожа-а-алуйста!"
         },
         {
             "name": "Дайтаку Гелиос",
-            "text": "Runner battle!? Are we having a Runner battle!? \nI won't lose—!! Ahahaha!!"
+            "text": "О, у нас тут гонка началась! Я<n>проигрывать не\nнамерена! Ха-ха-ха!"
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "…Man, they sure are having fun."
-        },
-        {
-            "name": "Агнес Диджитал",
-            "text": "Ehehehe, they sure are… ehehehehe…"
-        },
-        {
-            "name": "Mejiro Palmer",
-            "text": "Ahaha, you're having extra fun yourself too! \n…Yup, I love this sort of thing."
-        },
-        {
-            "name": "Mejiro Palmer",
-            "text": "Events like All Hooves' Day are a chance for \npeople who rarely get together to make something \namazing happen! Yup, this is the best."
-        },
-        {
-            "name": "Mejiro Palmer",
-            "text": "Digital, I'm so glad we were able to become friends, I've been \nhaving so much fun! I'd like to thank you and Doto for inviting \nthe two of us to this project."
+            "name": "Мэджиро Палмер",
+            "text": "Что ж, похоже, кое-кому весело."
         },
         {
             "name": "Агнес Диджитал",
-            "text": "HOHYA!? F-F-F-F-F-Friend!? Nono, I have not leveled up enough \nto be deserving of such an honorable title!"
+            "text": "Хе-хе-хе-хе, не то слово. Гхе-хе-хе-хе..."
+        },
+        {
+            "name": "Мэджиро Палмер",
+            "text": "Хех, ты тоже выглядишь счастливой! Вайб<n>тут и\nправда просто нереальный."
+        },
+        {
+            "name": "Мэджиро Палмер",
+            "text": "Такие события, как Осенняя ярмарка,<n>удивительным\nобразом объединяют самых<n>неожиданных людей.\nЗдорово ведь, правда?"
+        },
+        {
+            "name": "Мэджиро Палмер",
+            "text": "Никогда бы не подумала, что буду вот так<n>\nтусоваться и так сдружусь с тобой,<n>Диджитал.\nСпасибо вам обеим с Дото за<n>приглашение."
         },
         {
             "name": "Агнес Диджитал",
-            "text": "B-But, uhm, uhm… uh. \nI-I am happy to hear you say that… yes."
-        },
-        {
-            "name": "Mejiro Palmer",
-            "text": "Ahaha, come on, that's not something to sound so thankful for!"
-        },
-        {
-            "name": "Mejiro Palmer",
-            "text": "…but seriously, thank you, really. \nYou see– I was in a frantic mess before you invited us."
-        },
-        {
-            "name": "Mejiro Palmer",
-            "text": "I kept thinking \"I need to do well in the Autumn races\" \nand pointlessly intensified my own training. \nNaturally that just wore out my body…"
+            "text": "Ого, д-д-д-друзьями, говоришь? Я ни в<n>коей мере\nне достойна столь высокого<n>звания!"
         },
         {
             "name": "Агнес Диджитал",
-            "text": "Eh? I had no idea!? I'm really sorry. \nYou're so busy, yet here we were inviting you to something like this…"
+            "text": "Н-но эм... Эм-м-м... Мне безумно приятно<n>это\nслышать... Да-а."
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "You got it all wrong! Thanks to your invite and Helios's pushing, \nI was able to get away from racing for a bit, \nand now I'm completely refreshed."
+            "name": "Мэджиро Палмер",
+            "text": "Ха-ха, да брось ты смущаться!"
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "So… as we continued to prepare for All Hooves' Day, \nI watched how everyone was… and I got me thinking again…"
+            "name": "Мэджиро Палмер",
+            "text": "Но если серьезно, я так вам благодарна.<n>До того\nкак вы появились, я, честно<n>говоря, уверенно\nвела себя к катастрофе."
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "–that maybe I should be a bit selfish too."
+            "name": "Мэджиро Палмер",
+            "text": "Я была настолько зациклена на грядущем<n>осеннем\nсезоне, что безрассудно загоняла<n>себя\nтренировками. Меня прямо плющило от<n>дикого\nстресса."
+        },
+        {
+            "name": "Агнес Диджитал",
+            "text": "Ох... В-вот как? Прости, что мы<n>побеспокоили\nтебя в столь напряженный<n>период..."
+        },
+        {
+            "name": "Мэджиро Палмер",
+            "text": "Да нет же, вовсе нет! Гелиос немного<n>подтолкнула\nменя принять ваше приглашение.<n>Она понимала, что\nмне пойдет на пользу<n>ненадолго отвлечься."
+        },
+        {
+            "name": "Мэджиро Палмер",
+            "text": "И глядя на то, как усердно все трудятся<n>над\nподготовкой к Осенней ярмарке, я кое о<n>чем\nвспомнила."
+        },
+        {
+            "name": "Мэджиро Палмер",
+            "text": "О том, что быть эгоисткой порой вполне<n>\nнормально."
         },
         {
             "name": "Агнес Диджитал",
             "text": "Palmer-san…"
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "That's why—Windy! And everyone else too. \nI've got something I want you all to hear."
+            "name": "Мэджиро Палмер",
+            "text": "Пора. Винди, девчонки! Я хочу вам кое-что\n<n>сказать."
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "Starting next week… \nHelios and I will start training more for our Autumn races."
+            "name": "Мэджиро Палмер",
+            "text": "Со следующей недели мы с Гелиос хотим<n>снова\nсосредоточиться на тренировках перед<n>осенним\nгоночным сезоном."
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "So… I'm sorry, but I think we won't be able to help out with the \nproject as much as before."
+            "name": "Мэджиро Палмер",
+            "text": "Так что простите... В классе вы будете<n>видеть\nнас уже не так часто."
         },
         {
             "name": "Дайтаку Гелиос",
-            "text": "I know we said we'd help, so I'm really sorry! \nBut, for us, this is something we really wanna do."
+            "text": "Нам правда хотелось бы помогать и дальше,<n>но\nсорян. У нас тоже есть цель, в которой<n>мы\nбезумно хотим преуспеть."
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "Yup. The two of us want to make waves. We'll start the Autumn \nRace season by leaving everyone in the dust."
+            "name": "Мэджиро Палмер",
+            "text": "Да. Мы вдвоем подумали и поняли — мы<n>безумно\nхотим устроить настоящий фурор на<n>осенних\nтрассах."
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "I was praised by our unyielding Demon Queen herself, \nafter all. That's why, I'm not just thinking of \ndoing my best anymore. I want to win!"
+            "name": "Мэджиро Палмер",
+            "text": "Сама Королева Демонов научила нас<n>кое-чему очень\nважному. Дело не в том, что<n>мы обязаны победить\nили обязаны выложиться<n>на полную."
         },
         {
-            "name": "Mejiro Palmer",
-            "text": "\"I have to win\", \"I have to give it my all\" is all \nI could think about. If it's with my bestie, then \nI gotta run the best possible run I can, right?"
+            "name": "Мэджиро Палмер",
+            "text": "Дело в том, что мы <i>хотим</i> победить и <i>хотим</i>\n<n>выложиться на полную. И как лучшие<n>подруги, мы\nпросто обязаны воплотить это в<n>жизнь!"
         },
         {
-            "name": "Шинко Винди",
+            "name": "Шинко Уинди",
             "text": "……!"
         },
         {
-            "name": "Шинко Винди",
+            "name": "Шинко Уинди",
             "text": "……Fine then."
         },
         {
-            "name": "Шинко Винди",
-            "text": "I don't care. Do what you want! Demon Queen Windy-chan's army is \na lot bigger now. Two people leaving is not that big a deal!"
+            "name": "Шинко Уинди",
+            "text": "Не то чтобы мне было дело до того, чем вы<n>там\nзаняты! Ряды Королевы Демонов не<n>дрогнут из-за\nпотери всего двух жалких<n>миньонов!"
         },
         {
-            "name": "Шинко Винди",
-            "text": "But don't forget! You two are number 3 and 4 \nof Windy-chan's Four Heavenly Lords!"
+            "name": "Шинко Уинди",
+            "text": "ОДНАКО! Никогда не забывайте, что вы —<n>третий и\nчетвертый номер среди моих<n>четырех божественных\nгенералов!"
         },
         {
-            "name": "Шинко Винди",
-            "text": "If you run a boring race, I'll ne～～ver forgive you! \nAs subjects of an evil queen, I won't accept anything but a perfect victory!"
+            "name": "Шинко Уинди",
+            "text": "Я не потерплю позорных результатов в<n>забегах, вам\nясно? Вы обязаны показать<n>всем, насколько крута\nваша истинная<n>правительница!"
         },
         {
-            "name": "Mejiro Palmer",
+            "name": "Мэджиро Палмер",
             "text": "Windy…!"
         },
         {
             "name": "Дайтаку Гелиос",
-            "text": "Aha, o―――f course!! \nLeave it to us, Demon Queen☆"
+            "text": "Ха-ха, принято, моя госпожа! Не спускай<n>глаз со\nсвоих миньонов! ☆"
         },
         {
             "name": "Мэйсё Дото",
-            "text": "I see, so it's gonna get a bit more lonely from now on… \nbut we should still cheer those two on."
+            "text": "Это правильное решение. Немного грустно,<n>но... я\nбуду болеть за вас обеих."
         },
         {
             "name": "Мэйсё Дото",
-            "text": "…Huh? Digital-san…?"
+            "text": "Хм? Диджитал?"
         },
         {
             "name": "Агнес Диджитал",
-            "text": "(…At the time, I somehow failed to hear Doto-san's words, \nbut even then, I couldn't help thinking about it.)"
+            "text": "(Я знала, что игнорировать ее — тяжкий<n>грех, но\nбыла настолько погружена в мысли,<n>что слова Дото\nпролетели мимо моих ушей.)"
         },
         {
             "name": "Агнес Диджитал",
-            "text": "(When summer ends, autumn begins. \nWe're even excited for this year's races, so that much should be obvious…)"
+            "text": "(Пока летний зной отступал и поднимался<n>осенний\nветерок, гоночный сезон, которого<n>я всегда ждала\nс таким нетерпением,<n>неумолимо приближался...)"
         },
         {
             "name": "Агнес Диджитал",
-            "text": "(But it was only when the cold wind blew on my cheek that \nI finally remembered that fact. At the time, I thought to myself…)"
+            "text": "(Но в тот самый миг, ощущая щекой<n>прохладный\nзефир...)"
         },
         {
             "name": "Агнес Диджитал",
-            "text": "(\"Things are going to get lonelier-\")"
+            "text": "(Я поймала себя на желании, чтобы это<n>лето\nникогда не кончалось.)"
         }
     ]
 }

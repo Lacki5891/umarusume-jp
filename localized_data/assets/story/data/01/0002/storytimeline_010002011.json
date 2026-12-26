@@ -2,15 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The two selected Legacy Umamusume\nand\nyour Trainee Umamusume have an\naffinity\nlevel determined by their\nrelationship.",
-            "name": "Тазуна Хаякава"
+            "text": "Уровень совместимости между выбранными<n>Умамусумэ-ветеранами и\nвашей воспитанницей<n>зависит от их взаимоотношений.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "совместимости"
+            ]
         },
         {
-            "text": "It's said that if they share a good\naffinity,\nit becomes a little more likely\nfor\nsomething nice to happen.",
-            "name": "Тазуна Хаякава"
+            "text": "Говорят, что если у них хорошая<n>совместимость, то вероятность того,\nчто<n>произойдет что-то хорошее, немного возрастает.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "что-то хорошее",
+                "немного возрастает"
+            ]
         },
         {
-            "text": "This might be good to remember when\n\nyou're making arrangements in the\n\nfuture. ♪",
+            "text": "Это стоит иметь в виду, когда вы будете<n>делать\nприготовления в будущем. ♪",
             "name": "Тазуна Хаякава"
         }
     ]

@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The Derby draws closer. One night, after\nanother\nhard session of diligent\ntraining...",
+            "text": "Derby всё ближе. Однажды ночью,<n>после\nочередной тяжёлой сессии усердных<n>тренировок...",
             "name": "Монолог"
         },
         {
@@ -14,139 +14,148 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh, Trainer! I-I-I-I saw it! I-it's right over\nthere!",
+            "text": "О, тренер! Я-я-я видела это! О-оно<n>прямо вон\nтам!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "A ghost?!"
             ]
         },
         {
-            "text": "Worse! Have a look, if you dare! Right\nthere on\nthe wall, in the list of Derby\nentrants!",
+            "text": "Даже хуже! Взгляни, если<n>осмелишься! Прямо\nтам на стене, в<n>списке участников Derby!",
             "name": "Матиканэфукукитару"
         },
         {
             "text": "A name I never thought I'd see... Look, it\nsays...\n<i>Сайленс Судзука!</i>",
-            "name": "Матиканэфукукитару"
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Сайленс Сузука"
+            ]
         },
         {
-            "text": "Aiiieee! Her name is so bright my eyes\ncan hardly\ntake it!",
+            "text": "А-и-и-и-и! Её имя такое яркое, что<n>мои глаза\nедва могут это вынести!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Hey, get a grip!"
             ]
         },
         {
-            "text": "R-right... Sorry. I was just so surprised.",
+            "text": "Т-точно... Прости. Я просто была<n>так поражена.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Trainer, let's pray together! As I am, I\ndon't have\nthe confidence to race\nagainst the likes of\nSuzuka!",
+            "text": "Тренер, давай помолимся вместе!<n> Будучи такой,\nкакая я есть, у меня нет<n> уверенности\nсоревноваться в забеге<n> против таких, как\nСузука!",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Сузука"
+            ]
+        },
+        {
+            "text": "О боги, услышьте мои мольбы!<n> Даруйте мне\nбожественный щит против<n> пронзающего света\nСузуки!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "O gods, hear my supplication! Grant me\na divine\nshield against Suzuka's piercing\nlight!",
+            "text": "Такая колоссальная сила может<n>навлечь ужасные\nпроклятия. Поэтому<n>умоляю вас—",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Such tremendous power may wreak\nterrible\ncurses. So, I beg of you—",
+            "text": "О чём ты молишься, Фукукитару?",
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "Фукукитару"
+            ]
+        },
+        {
+            "text": "Разве не очевидно? Я молюсь о том,<n>чтобы не\nбыть поглощённой твоим<n>всемогущим—",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What are you praying for, Fukukitaru?",
+            "text": "А-и-и-и-и! Сузука?! Что ты здесь<n>делаешь?! Ты\nпришла сокрушить меня раз<n>и навсегда?!",
+            "name": "Матиканэфукукитару"
+        },
+        {
+            "text": "Эм... Я здесь только для того,<n>чтобы\nпомолиться, как и ты.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Isn't it obvious? I'm praying not to be\nconsumed\nby your all-powerful—",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "Aiiieee! Suzuka?! What are you doing\nhere?! Have\nyou come to vanquish me\nonce and for all?!",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "Um... I'm only here to pray, just like you.",
+            "text": "Я хочу выложиться на полную в<n>Derby.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I want to do my best in the Derby.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "You want to... do your best? But why\nwould\nsomeone like you need to pray for\nsomething like\nthat?",
+            "text": "Ты хочешь... выложиться на полную?<n>Но зачем\nкому-то вроде тебя нужно<n>молиться о чём-то\nподобном?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I think we all feel the same way in the\nrun-up to\nthe Derby.",
+            "text": "Думаю, все мы чувствуем одно и то<n>же в\nпреддверии Derby.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "We don't want this monster of a race to\nget the\nbetter of us... It's that\nintimidating.",
+            "text": "Мы не хотим, чтобы этот забег-<n>монстр взял\nнад нами верх... Настолько<n>он устрашает.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You know, it's just like when your rival\nsuddenly\nstarts to look unbeatable. But\nthere's no reason\nto panic.",
+            "text": "Знаешь, это как когда твой<n> соперник внезапно\nначинает казаться<n> непобедимым. Но нет причин\nдля паники.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's only natural to be scared.",
+            "text": "Бояться — это совершенно<n>естественно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Being scared is... natural?",
+            "text": "Бояться — это... естественно?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Well, if even someone like you can get\nscared...",
+            "text": "Ну, если даже кто-то вроде тебя<n>может\nиспугаться...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It makes sense why I'd be terrified. For\nsome\nreason, I feel a little better hearing\nthat.",
+            "text": "Тогда становится понятно, почему я<n> была в\nтаком ужасе. По какой-то причине<n> мне стало\nнемного легче после того, как<n> я это услышала.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Thanks a lot, Suzuka!",
+            "text": "Огромное спасибо, Сузука!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm just happy to see that you're feeling\nbetter.",
+            "text": "Я просто рада видеть, что тебе<n>стало лучше.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Why don't you both pray for victory together?"
             ]
         },
         {
-            "text": "Together? Yeah, good idea! Thank you!",
+            "text": "Вместе? Да, отличная идея! Спасибо!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Well Suzuka, since we're both here, we\nmay as\nwell pray together!",
+            "text": "Что ж, Сузука, раз уж мы обе<n>здесь, мы с\nтаким же успехом можем<n>помолиться вместе!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "After they finish their prayers, Silence\nSuzuka\ntakes her leave.",
+            "text": "Закончив свои молитвы, Сайленс<n>Сузука\nудаляется.",
             "name": "Монолог"
         },
         {
-            "text": "Phew! All's well that ends well. That's\nquite a\nweight off my sh—",
+            "text": "Фу-ух! Всё хорошо, что хорошо<n>кончается. Это\nпросто гора с пле—",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Wait! Oh, no! Since we prayed together,\ndoesn't\nthat mean Suzuka will get the\nsame amount of\nluck as me?",
+            "text": "Погодите-ка! О, нет! Раз уж мы<n>молились\nвместе, разве это не значит,<n>что Сузука получит\nстолько же удачи,<n>сколько и я?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "If she has the same great blessing as me,\nthen her\nnatural ability will surely seal\nher victory!",
+            "text": "Если у неё будет такое же огромное<n>благословен\nие, как и у меня, то её<n>природные способности\nнаверняка<n>обеспечат ей победу!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Oh no! What should we do?!"
             ]
         },
         {
-            "text": "We've got no choice but to ask for\ndivine\nintervention!",
+            "text": "Нам не остаётся ничего другого,<n>кроме как\nпросить о божественном<n>вмешательстве!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "O gods, hear me! Grant me the greatest,\nbest,\nmost supremely sublime blessing\nthat Umakind\nhas known or will ever\nknow!",
+            "text": "О боги, услышьте меня! Даруйте мне<n> самое\nвеликое, лучшее, самое<n> превосходное\nблагословение из всех, что<n> когда-либо знал или\nбудет знать род Ум!",
             "name": "Матиканэфукукитару"
         }
     ]

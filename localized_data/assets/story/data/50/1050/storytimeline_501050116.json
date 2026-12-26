@@ -2,33 +2,38 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Нарита Таисин isn't here today either."
+            "text": "Нарита Таисин isn't here today either.",
+            "name": "Монолог"
         },
         {
-            "text": "I hear that she hasn't been seen around\nthe\nacademy for some time."
+            "text": "Говорят, в академии её уже какое-то<n> время не\nвидели.",
+            "name": "Монолог"
         },
         {
-            "text": "While I'm worried about her, she's still\nthe only\none who can decide whether\nshe'll continue to\nrace or not."
+            "text": "Я волнуюсь за неё. Но решить,<n> продолжать\nбегать или нет,<n> может только она сама.",
+            "name": "Монолог"
         },
         {
             "text": "So...",
             "choice_data_list": [
                 "(I'm going to wait here for you.)"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "I always have and always will believe in\nher."
+            "text": "Я всегда верил в неё. И буду верить<n> дальше.",
+            "name": "Монолог"
         },
         {
             "text": "...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "(What should I do now?)",
+            "text": "(Что мне теперь делать?)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Oh... Taishiiiin! You have a visitor!",
+            "text": "О... Тайши-и-ин! К тебе пришли!",
             "name": "Супер Крик"
         },
         {
@@ -40,15 +45,15 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ticket... What's gotten into—",
+            "text": "Тикет... Что на тебя...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Come with me! Now!",
+            "text": "Пойдём со мной! Сейчас же!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The heck? You want me to watch a\nbasketball\ngame?",
+            "text": "Что за... Хочешь, чтобы я посмотрела<n>\nбаскетбол?",
             "name": "Нарита Таисин"
         },
         {
@@ -56,35 +61,35 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "There's a player I've been following\nlately, and\nshe's in the starting five in\ntoday's game! It's been\nages since she\nstarted!",
+            "text": "Я слежу за одной баскетболисткой.<n> Сегодня она\nв стартовой пятёрке!<n> Сто лет уже не выходила с\nсамого<n> начала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I mean, I know you like sports, but did\nyou have\nto drag me into this?",
+            "text": "Знаю, ты любишь спорт, но меня-то<n> зачем в это\nвпутывать?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I get really energized when I watch\nsports. Like\nall, \"Yaaah!\" Fired up,\ny'know what I mean?",
+            "text": "Когда смотрю соревнования, столько сил<n>\nпоявляется. Прямо: «Йа-а-а!» Так и<n> загораюсь,\nпонимаешь?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So, well... I figured if you watched too...",
+            "text": "Вот я и... подумала: может, если ты тоже\nпосмотришь...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You could feel like me and get all...\nYAAAH!",
+            "text": "То почувствуешь то же самое и тоже...<n> ЙА-А-А!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah, yeah. Okay, I get you.",
+            "text": "Да-да. Ладно, поняла.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'll watch the game, so stop yelling\nalready.",
+            "text": "Посмотрю матч, только хватит уже<n> орать.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Yay, Taishin! Hehe! I'll turn on the TV!",
+            "text": "Ура, Тайшин! Хе-хе! Включаю телевизор!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -92,23 +97,23 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "(I'm pretty sure I've seen that player with\nthe red\nhair before.)",
+            "text": "(Кажется, я уже видела<n> эту рыжую.)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Count that basket! With her eleventh\n\nthree-pointer, she nails the\nbuzzer-beater and\nclinches the game for\nher team!",
+            "text": "Мяч в корзине! Её одиннадцатый<n> трёхочковый\nвлетает вместе с<n> финальной сиреной и приносит\nкоманде<n> победу!",
             "name": "Комментатор"
         },
         {
-            "text": "Whoooaaa! That was so, so, <i>so</i> amazing!\n\nWoooow!",
+            "text": "Ого-о-о! Это было так, так, <i>так</i> потрясающе!<n>\nНевероятно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Did you see that, Taishin?! The girl with\nthe red\nhair was incredible, right?!",
+            "text": "Видела, Тайшин?! Рыжая девочка<n> просто\nневероятная, да?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "She didn't seem to be doing well last\nyear, but\nthen she suddenly got super\ngood this spring!",
+            "text": "В прошлом году у неё вроде не очень<n> шло, а\nэтой весной она вдруг стала<n> ужасно сильной!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -116,67 +121,67 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I mean, come on! No one's rooting for\nyou! No\none thinks you can win!",
-            "name": "Red-haired Girl"
+            "text": "Ну сама подумай! За тебя никто не болеет!<n>\nНикто не верит, что ты выиграешь!",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "Doesn't that make you want to give up?\nMost\npeople would...",
-            "name": "Red-haired Girl"
+            "text": "Разве не хочется всё бросить? Большинство<n> бы\nбросили...",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "Oh! It's the postgame interview—they're\ngonna\ntalk to her!",
+            "text": "О! Послематчевое интервью! Сейчас<n> с ней\nпоговорят!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You were amazing on the court!",
+            "text": "Сегодня на площадке вы были великолепны!",
             "name": "Репортёр"
         },
         {
-            "text": "Thank you! I'm glad my training paid off.",
-            "name": "Red-haired Girl"
+            "text": "Спасибо! Рада, что тренировки принесли плоды.",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "We heard that you'd been struggling for\nsome\ntime—did something snap you out\nof it?",
+            "text": "Говорят, какое-то время вы испытывали<n>\nтрудности. Что помогло их<n> преодолеть?",
             "name": "Репортёр"
         },
         {
-            "text": "Well, I'm a basketball player, but I\nwasn't blessed\nwith height, as you can\nsee.",
-            "name": "Red-haired Girl"
+            "text": "Ну, я баскетболистка, но, как<n> видите, высоким\nростом не<n> одарена.",
+            "name": "Рыжеволосая девушка"
         },
         {
             "text": "...!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I was getting left behind because of my\nstature,\nand I was in a pretty bad place\nthis spring.",
-            "name": "Red-haired Girl"
+            "text": "Из-за роста я отставала от<n> остальных. Этой\nвесной мне было совсем<n> тяжело.",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "I wanted to give it all up since I figured\nno one\nexpected anything of me, but...",
-            "name": "Red-haired Girl"
+            "text": "Хотела всё бросить. Казалось, никто<n> ничего от\nменя не ждёт, но...",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "Someone gave me the courage not to\ngive up.\nHer way of thinking's a bit odd,\nbut she's not a\nquitter. She's stronger\nthan anyone I know.",
-            "name": "Red-haired Girl"
+            "text": "Одна девушка придала мне смелости<n> не\nсдаваться. Мыслит немного странно,<n> но никогда\nне отступает. Она сильнее<n> всех, кого я знаю.",
+            "name": "Рыжеволосая девушка"
         },
         {
             "text": "(It's her...)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "We don't play the same sport, but she's\nthe\nathlete I admire the most.",
-            "name": "Red-haired Girl"
+            "text": "Мы занимаемся разным спортом, но из всех<n>\nспортсменок я больше всего восхищаюсь ею.",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "That's why I decided to show the world\nwho I\nreally am—no matter how weak or\npathetic they\nmight see me!",
-            "name": "Red-haired Girl"
+            "text": "Поэтому я решила показать миру<n> настоящую себя,\nкакой бы слабой и<n> жалкой меня ни считали!",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "I want to be proud to show everyone the\nreal me!",
-            "name": "Red-haired Girl"
+            "text": "Хочу с гордостью показывать всем, какая я на<n>\nсамом деле!",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "Waaah! That's sooo touching!",
+            "text": "Уа-а-а! Как трогательно!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -184,11 +189,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "What is that? Some passive-aggressive\njab at me?\n\"Ooh, look at her! She's so\nsmall, but she's trying!\nWhat an\ninspiration!\" Ugh.",
+            "text": "Это что, завуалированная шпилька в<n> мой адрес?\n«Ой, гляньте, она такая<n> маленькая, но\nстарается! Как<n> вдохновляет!» Ух.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You're wrong!",
+            "text": "Ты неправа!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -196,23 +201,23 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "You refuse to lose even when the odds\nare\nagainst you, and you never give up\nno matter how\ntough things are!",
+            "text": "Ты не соглашаешься на поражение,<n> даже когда\nвсё против тебя! И не<n> сдаёшься, как бы тяжело\nни было!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Your determination is what makes you so\ncool!\nYou really inspire and encourage\nme!",
+            "text": "Из-за этой решимости ты такая крутая!<n> Именно\nона меня вдохновляет и<n> поддерживает!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "At least, that's what I've always thought\nabout\nyou, Taishin!",
+            "text": "По крайней мере, я всегда думала о<n> тебе так,\nТайшин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You're not my rival because you're small!",
+            "text": "Ты моя соперница не из-за того, что маленькая!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You're my rival because you're <i>you!</i>",
+            "text": "Ты моя соперница, потому что ты — <i>это ты!</i>",
             "name": "Уиннинг Тикит"
         },
         {
@@ -220,35 +225,37 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I can't even count the number of times\nI've\nflip-flopped between leaving or\nwaiting a little\nlonger for Нарита Таисин."
+            "text": "I can't even count the number of times\nI've\nflip-flopped between leaving or\nwaiting a little\nlonger for Нарита Таисин.",
+            "name": "Монолог"
         },
         {
-            "text": "But just as the sun begins to set... she\nappears."
+            "text": "Но когда солнце начинает садиться... она<n>\nпоявляется.",
+            "name": "Монолог"
         },
         {
-            "text": "Have you been here this whole time?",
+            "text": "Ты всё это время был здесь?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "...Yeah."
             ]
         },
         {
-            "text": "You mean, like, every day?",
+            "text": "То есть каждый день?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Yeah."
             ]
         },
         {
-            "text": "Why do you have so much faith in me?",
+            "text": "Почему ты так в меня веришь?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You've been like that ever since you\nscouted me,\neven though I don't have\nthe slightest bit of faith\nin myself.",
+            "text": "С самого дня, когда взялся<n> меня тренировать.\nХотя у меня<n> самой в себя ни капли веры.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I just don't know what to do anymore. I...",
+            "text": "Я уже просто не знаю, что делать. Я...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Do you want to quit?"
@@ -270,15 +277,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "No! I don't want to give up! As if I'd do\nthat right\nnow!",
+            "text": "Нет! Не хочу сдаваться! Ещё чего, вот так<n> всё\nбросить!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But I don't know what to do! I'm not\nproud of who\nI am! I just see someone\nrevoltingly pathetic!",
+            "text": "Но не знаю, что делать! Я собой не<n> горжусь!\nВижу только кого-то до<n> отвращения жалкого!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "How am I supposed to believe that I'm\nfine the\nway I am—that I can continue to\nrace like this?\nThere's no way!",
+            "text": "Как поверить, что я и такая<n> нормальная? Что\nмогу и<n> дальше бегать? Никак!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "If you can't believe in yourself, then I'll just\ndouble my faith in you!"
@@ -292,29 +299,29 @@
             ]
         },
         {
-            "text": "A-all of them?",
+            "text": "В-все?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "I'll keep reassuring you until you believe in\nyourself!"
             ]
         },
         {
-            "text": "Seriously, what the heck? What are you\neven\nsaying right now...",
+            "text": "Да что вообще такое? Ты хоть слышишь,<n> что\nсейчас говоришь?..",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Look, I've come this far, but my mindset\nhasn't\nchanged at all.",
+            "text": "Я дошла до этого места, а внутри<n> совсем не\nизменилась.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Why would you double your faith to\ncover for\nme? What if you're stuck with\nthat crap forever?",
+            "text": "Зачем тебе верить вдвойне за<n> меня? Вдруг тебе\nпридётся вечно с<n> этим возиться?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "I don't care how long it takes!"
             ]
         },
         {
-            "text": "What if it takes your entire lifetime,\nstupid?!",
+            "text": "А если на это вся твоя жизнь уйдёт,<n> дурак?!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "I'd still do it!"
@@ -333,37 +340,45 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I can't believe you'd agree to believe in\nme for\nyour entire life.",
+            "text": "Поверить не могу: согласился верить<n> в меня всю\nжизнь.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You really are an idiot.",
+            "text": "Ну ты и идиот.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Нарита Таисин says that she'll try running\na little\nmore."
+            "text": "Нарита Таисин says that she'll try running\na little\nmore.",
+            "name": "Монолог"
         },
         {
-            "text": "Her decision made, we begin to talk\nabout our\nnext race."
+            "text": "Решение принято. Мы начинаем обсуждать<n>\nследующий забег.",
+            "name": "Монолог"
         },
         {
-            "text": "There's one I want to suggest that might\nhelp her\ngain a more positive outlook on\nthings."
+            "text": "Я хочу предложить один вариант, который,<n>\nвозможно, поможет ей взглянуть на всё<n> светлее.",
+            "name": "Монолог"
         },
         {
-            "text": "The Nikkei Sho?",
+            "text": "Никкэй Сё?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "It's held at Nakayama Racecourse, just like the\nSatsuki Sho."
+            ],
+            "color_text_info_list": [
+                "Никкэй Сё"
             ]
         },
         {
-            "text": "The Satsuki Sho is where Нарита Таисин\nleft her\nmark on the world—where\neveryone finally\nrecognized her abilities."
+            "text": "The Satsuki Sho is where Нарита Таисин\nleft her\nmark on the world—where\neveryone finally\nrecognized her abilities.",
+            "name": "Монолог"
         },
         {
-            "text": "I put forward the idea of racing again at\nthe place\nshe had her major turning\npoint."
+            "text": "Предлагаю снова пробежать там, где<n> в её жизни\nслучился важный<n> перелом.",
+            "name": "Монолог"
         },
         {
-            "text": "Okay, I'll give it a shot.",
+            "text": "Ладно, попробую.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Really?"
@@ -374,7 +389,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'll go with you again... and try.",
+            "text": "Снова пойду с тобой... и попробую.",
             "name": "Нарита Таисин"
         }
     ]

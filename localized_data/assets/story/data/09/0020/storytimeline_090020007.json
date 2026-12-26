@@ -2,8 +2,8 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "name": "Event Manager",
-            "text": "――The countdown begins! 10, 9, 8, 7, 6, 5, 4――!"
+            "name": "Организатор мероприятия",
+            "text": "Обратный отсчёт пошёл! Десять, девять,<n>восемь,\nсемь, шесть, пять, четыре..."
         },
         {
             "name": "Дайва Скарлет",
@@ -11,66 +11,66 @@
         },
         {
             "name": "Дайва Скарлет",
-            "text": "(―I should be running far away, but I \ncan hear her breath. I'm sure it's because……I \nremember it on the grass.)"
+            "text": "(Пусть сейчас между нами стены, я всё<n>равно\nслышу её дыхание. Да и как я могла<n>бы его забыть\nпосле стольких схваток на<n>треке?)"
         },
         {
             "name": "Водка",
-            "text": "(We don't mesh at all. But there's one time when \nit fits perfectly. It's on the turf.)"
+            "text": "(Мы ни в чём, чёрт возьми, не можем<n>сойтись. Но\nесть одно мгновение, где мы<n>понимаем друг друга\nбез слов. И это<n>мгновение... на газоне трека!)"
         },
         {
             "name": "Водка",
-            "text": "――She's got perfect control of her pace. She's \nprobably keeping her initial momentum. Me too……!"
+            "text": "Её темп ни с чьим не спутаешь. Спорим,<n>она\nудерживает стартовый разгон. Я тоже не<n>сбавлю!"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "…I'm sure she's right on top of you. She's \nprobably swelling up in the corner, so… I need \nto make it bigger too!"
+            "text": "Уверена, она ни на сантиметр от меня не<n>отстаёт.\nНо на поворотах она всегда<n>забирает шире...\nТогда и я пойду по<n>внешнему радиусу!"
         },
         {
             "name": "Водка",
-            "text": "Crap! Did I overexert myself?! …No, it's not a \nproblem. I know her. At this rate…!"
+            "text": "Чёрт! Слишком широко взяла?! Нет, всё<n>путём. Она\nже знает мою повадку. Надо<n>держать темп!"
         },
         {
             "name": "Водка",
-            "text": "(It's true that we're bumpy. That's \nwhy we're seriously clashing, and each \ntime…… we're firmly in sync.)"
+            "text": "(Мы и правда как кусочки пазла. Стоило<n>нам\nтолько надавить друг на друга со всей<n>дури...\nкак всё встало на свои места!)"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "(That annoyed me, irritated me…… I absolutely \ndidn't want to lose! No matter how much I denied \nit…… with words! We――)"
+            "text": "(Это злило меня пуще всего на свете.<n>Мысль о\nпроигрыше ей была для меня<n>невыносима! Но как бы\nмы ни<n>отнекивались... нам никуда не деться друг\n<n>от друга! Потому что...)"
         },
         {
             "name": "Both",
-            "text": "She's my rival!"
+            "text": "Мы — соперницы!"
         },
         {
-            "name": "Sakura Laurel",
-            "text": "Wow…! They're in perfect sync! \nWe can't see each other at all!"
+            "name": "Сакура Лорель",
+            "text": "Невероятно! Они идут в идеальный унисон!<n>Не\nверится, что они даже не видят друг<n>друга!"
         },
         {
             "name": "Нарита Брайан",
-            "text": "…I see. So they're racing right now."
+            "text": "Вот оно что. Прямо сейчас они...<n>наперегонки\nбегут друг против друга."
         },
         {
-            "name": "Event Manager",
-            "text": "――Now, soon! Two Santas are \ntrying to reach the top……!"
+            "name": "Ведущий мероприятия",
+            "text": "Мы в шаге от кульминации! Наши Санты<n>вот-вот\nвзбегут на самую верхушку!"
         },
         {
             "name": "Both",
             "text": "Haaaaaah…!"
         },
         {
-            "name": "Event Moderator",
-            "text": "Look! Santa has made it to the top, and the \nentirety of Harron Tower is lit up!"
+            "name": "Ведущий мероприятия",
+            "text": "Вы только взгляните! Наши Санты виртуозно\n<n>достигли вершины, озарив сиянием всю<n>Башню\nФёрлонг!"
         },
         {
-            "name": "Event Moderator",
-            "text": "Light radiates from the top and pours down on us \nlike a present!"
+            "name": "Ведущий мероприятия",
+            "text": "Ослепительный свет струится вниз, словно<n>\nлучезарные подарки щедро осыпают каждого<n>из нас!"
         },
         {
             "name": "Crowd",
-            "text": "Wow, that's amazing! It's \nso pretty! Thanks, Santa!"
+            "text": "Ого! Потрясающе! Какая красотища!<n>Умы-Санты,\nспаси-и-ибо!"
         },
         {
-            "name": "Event Manager",
+            "name": "Организатор мероприятия",
             "text": "U-Uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu!!"
         },
         {
@@ -82,31 +82,32 @@
             "text": "Водка!"
         },
         {
-            "text": "(――!)"
+            "text": "(――!)",
+            "name": "Монолог"
         },
         {
             "name": "Эйр Грув",
-            "text": "Thank you both for your hard work. You've done a \nwonderful job as an official ambassador. They \nwere very grateful to you."
+            "text": "Прежде всего — отличная работа, вы обе.<n>Вы\nблестяще исполнили свой долг<n>официальных послов.\nОрганизаторы тоже<n>просили передать вам\nглубочайшую<n>признательность."
         },
         {
             "name": "Эйр Грув",
-            "text": "Brian, Laurel, and I will help you clean up. You \ncan rest here and enjoy the night view."
+            "text": "Мы с Браян и Лорель поможем завершить<n>оставшиеся\nдела. Так что отдохните здесь и<n>насладитесь\nночным пейзажем."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Huh? We'll help too!"
+            "text": "Что? Но ведь мы тоже можем помочь!"
         },
         {
             "name": "Эйр Грув",
-            "text": "Do I look inhuman enough to put you guys to work \nfor a great service?"
+            "text": "Неужели я и вправду кажусь вам такой<n>злодейкой?\nЯ не стану нагружать вас<n>работой после всего,\nчто вы сделали."
         },
         {
             "name": "Эйр Грув",
-            "text": "…I'd like to thank you too. Thank you for making \nthe event a lot more exciting. We can have a \nnice chat once in a while."
+            "text": "Я и от себя обязана выразить<n>благодарность.\nСпасибо, что сделали это<n>событие грандиозным\nуспехом. А теперь<n>попробуйте хоть раз поговорить\nначистоту."
         },
         {
             "name": "Водка",
-            "text": "…………Umm… What do you mean……talk \nto each other? Haha……"
+            "text": "...Э-э, и что она имела в виду? Ха-ха..."
         },
         {
             "name": "Дайва Скарлет",
@@ -118,15 +119,15 @@
         },
         {
             "name": "Дайва Скарлет",
-            "text": "I said I'm sorry! I said it was \nlame, and made fun of you."
+            "text": "Я сказала: прости! Прости за то, что<n>назвала\nтебя жалким зрелищем."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "I hit her. I… I actually…"
+            "text": "Я просто сорвала на тебе свою досаду. Но<n>на\nсамом деле... вообще-то..."
         },
         {
             "name": "Водка",
-            "text": "…It's fine. It's not like you to be stubborn."
+            "text": "...Да забей. Не веди себя странно.<n>Упрямство\nидёт тебе куда больше."
         },
         {
             "name": "Дайва Скарлет",
@@ -134,43 +135,43 @@
         },
         {
             "name": "Водка",
-            "text": "I said something terrible. I think… I felt the \nsame way as you."
+            "text": "Я ведь тоже наговорила всяких гадостей.<n>\nПохоже... я чувствовала то же самое, что<n>и ты."
         },
         {
             "name": "Водка",
-            "text": "So I'm sorry too. Let's end this. Okay?"
+            "text": "Так что... ты тоже меня прости. Давай<n>просто\nзабудем обо всём, лады?"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "…No. I'll say it."
+            "text": "...Не могу. Я должна это сказать."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Even if this happens again, I'll understand! I… \nI really don't like you!"
+            "text": "Я хочу, чтобы ты знала, даже если<n>подобное\nповторится вновь! Ты... ты <i>ужасно</i><n>действуешь мне\nна нервы!"
         },
         {
             "name": "Водка",
-            "text": "Huh?! Hey, what are you—"
+            "text": "Чего-чего-о-о?! Ты с дуба рух—"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "But I don't want to lose because it pisses me \noff. It's because you're here that I'm stronger."
+            "text": "<i>Но</i> именно это и заставляет меня<n>стремиться к\nпобеде! Я становлюсь сильнее<n>только потому, что\nрядом есть ты."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "To me, you… make me want to win… I hate to admit \nit, but you're the person I want to be."
+            "text": "Для меня ты... та, кто подстёгивает меня<n>\nпобеждать. Тяжело признавать, но ты<n>соперница,\nкоторую я жажду превзойти<n>больше всех на свете."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "…What about you? What do you think of me?!"
+            "text": "...А как насчёт тебя? Что ты <i>на самом<n>деле</i>\nдумаешь обо мне?!"
         },
         {
             "name": "Водка",
-            "text": "Aren't you an idiot?! N-No, I'm not!"
+            "text": "Да ты свихнулась! Т-ты правда думаешь,<n>что я\nскажу это вслух?!"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Say it! …Say it."
+            "text": "Выкладывай! ...Пожалуйста."
         },
         {
             "name": "Водка",
@@ -178,15 +179,15 @@
         },
         {
             "name": "Водка",
-            "text": "…It's the same. I think of you \nas my one and only rival."
+            "text": "...У меня то же самое. Я считаю тебя<n>своей\nглавной соперницей."
         },
         {
             "name": "Водка",
-            "text": "…Also! Let me just say this! That outfit… It \nreally suits you!!"
+            "text": "...Погоди! Дай ещё кое-что сказать! Этот<n>\nкостюм... Ты чертовски хороша в нём!"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "…! Hmph. You're cool, too…"
+            "text": "<i>Ах!</i> Хмф! Ну... ты и сама выглядишь<n>довольно\nкруто..."
         }
     ]
 }

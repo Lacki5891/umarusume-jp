@@ -2,7 +2,8 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Chatter, chatter...</i>"
+            "text": "<i>Гомон...</i>",
+            "name": "Монолог"
         },
         {
             "text": "...",
@@ -10,14 +11,17 @@
         },
         {
             "text": "Hey, is that true?! Бива Хаяхидэ's\nquitting\nrunning because of her injury\nfrom the Tenno Sho\nlast fall?",
-            "name": "Умамусумэ А"
+            "name": "Умамусумэ А",
+            "color_text_info_list": [
+                "Тэнно Сё"
+            ]
         },
         {
-            "text": "That's what I heard. <i>Sigh...</i> It's a real\nshame. I\nloved watching Hayahide run.",
+            "text": "Так слышала. <i>Эх...</i> Как жалко.<n> Любила смотреть,\nкак Хаяхиде бежит.",
             "name": "Умамусумэ Б"
         },
         {
-            "text": "No kidding. I really wanted to see her\nface off\nagainst Brian too.",
+            "text": "И не говори. Так хотелось увидеть<n> её поединок\nс Брайан.",
             "name": "Умамусумэ А"
         },
         {
@@ -25,34 +29,35 @@
             "name": "Нарита Брайан"
         },
         {
-            "text": "Say, Brian. How about a scrimmage?",
+            "text": "Брайан, как насчёт тренировочного забега?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm looking forward to the day I can face\noff\nagainst you as a rival. I still can't do\nthe distance\nof a regular race, but\nperhaps if it was shor—",
+            "text": "Очень жду дня, когда смогу выйти<n> против тебя\nкак соперница. Полную<n> дистанцию пока не\nвыдержу,<n> но если покоро...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Brian, just keep on running ahead. Don't\nlook\nback.",
+            "text": "Брайан, продолжай бежать вперёд. Не<n>\nоглядывайся.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "...Why'd she say it wasn't possible back\nthen?",
+            "text": "...Почему она тогда сказала, что это<n>\nневозможно?",
             "name": "Нарита Брайан"
         },
         {
-            "text": "What did she mean by \"don't look\nback\"?!",
+            "text": "Что значит «не<n> оглядывайся»?!",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Нарита Брайан tackles her training with a\nghastly\nvigor in preparation for her next\nbig race—the\nJapan Cup."
+            "text": "Нарита Брайан tackles her training with a\nghastly\nvigor in preparation for her next\nbig race—the\nJapan Cup.",
+            "name": "Монолог"
         },
         {
-            "text": "<i>Gasp... Huff... Gasp... Huff</i>",
+            "text": "<i>Ах... Фух... Ах... Фух.</i>",
             "name": "Нарита Брайан"
         },
         {
-            "text": "<i>Huff...</i> One more time... Trainer!",
+            "text": "<i>Фух...</i> Ещё раз... Тренер!",
             "name": "Нарита Брайан",
             "choice_data_list": [
                 "Catch your breath first!"
@@ -70,11 +75,11 @@
             ]
         },
         {
-            "text": "Just excuse me for a few seconds! With\nBiwa\nHayahide's return to the Twinkle\nSeries being\nruled hopeless, what do\nyou—",
+            "text": "Уделите буквально пару секунд! Раз<n> возвращение\nБивы Хаяхиде в серию<n> «Твинкл» считают\nбезнадёжным, что<n> вы...",
             "name": "Репортёр"
         },
         {
-            "text": "...Cut it out.",
+            "text": "...Хватит.",
             "name": "Нарита Брайан"
         },
         {
@@ -82,11 +87,12 @@
             "name": "Репортёр"
         },
         {
-            "text": "Stop talking about my sister!",
+            "text": "Хватит говорить о моей сестре!",
             "name": "Нарита Брайан"
         },
         {
-            "text": "The air goes ice cold in an instant. Her\nvoice is\nfilled with an astonishing anger."
+            "text": "Воздух мгновенно леденеет. В её<n> голосе —\nпоразительная ярость.",
+            "name": "Монолог"
         },
         {
             "text": "...Ugh!",
@@ -96,14 +102,15 @@
             ]
         },
         {
-            "text": "I spare one last glance for the reporter,\nwhose\nface is pale and stricken, and\nthen run after\nНарита Брайан."
+            "text": "I spare one last glance for the reporter,\nwhose\nface is pale and stricken, and\nthen run after\nНарита Брайан.",
+            "name": "Монолог"
         },
         {
-            "text": "Tch! What do you do when your dream\nturns out\nto be an illusion you can never\ncatch?!",
+            "text": "Тц! Что делать, если мечта оказывается<n>\nпризраком, которого никогда не<n> догонишь?!",
             "name": "Нарита Брайан"
         },
         {
-            "text": "All these idiots blabbing nonsense about\nmy\nsister—",
+            "text": "Эти идиоты, несущие всякую чушь о<n> сестре...",
             "name": "Нарита Брайан",
             "choice_data_list": [
                 "What exactly is going on?"
@@ -114,31 +121,33 @@
             "name": "Нарита Брайан"
         },
         {
-            "text": "Sorry for the outburst. I'll go back to the\ntraining\ntrack later.",
+            "text": "Прости, что сорвалась. Потом<n> вернусь на\nтрассу.",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Just leave me alone for now. Go on and\nget out\nof here.",
+            "text": "Пока просто оставь меня.<n> Давай, уходи.",
             "name": "Нарита Брайан",
             "choice_data_list": [
                 "I can't do that!"
             ]
         },
         {
-            "text": "First there was the news after the\nautumn Tenno\nSho a few days ago. And\nnow, the reporter's\nquestions today..."
+            "text": "Сначала новости после недавнего<n> осеннего Тэнно\nСё. Теперь<n> сегодняшние вопросы репортёра...",
+            "name": "Монолог"
         },
         {
             "text": "Нарита Брайан seems to have a\ndisproportionately\nstrong reaction\nwhenever her sister, Biwa\nHayahide, is\nbrought up.",
             "choice_data_list": [
                 "Are you worried about your sister?"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
             "text": "Stop!",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Just... stop talking about her. Please.",
+            "text": "Просто... хватит о ней говорить. Пожалуйста.",
             "name": "Нарита Брайан"
         },
         {
@@ -146,41 +155,41 @@
             "name": "Нарита Брайан"
         },
         {
-            "text": "Hurry up, Brian!",
-            "name": "Young Hayahide"
+            "text": "Скорее, Брайан!",
+            "name": "Маленькая Хаяхиде"
         },
         {
-            "text": "She was always ahead of me...",
+            "text": "Она всегда была впереди...",
             "name": "Нарита Брайан"
         },
         {
-            "text": "I'm not going to give up on that race so\neasily!",
+            "text": "Я не откажусь от того забега так<n> просто!",
             "name": "Нарита Брайан",
             "choice_data_list": [
                 "...Brian."
             ]
         },
         {
-            "text": "...Just leave me alone already.",
+            "text": "...Просто оставь меня уже.",
             "name": "Нарита Брайан"
         },
         {
-            "text": "I get it. Even without my sister, there are\nstill\nhordes of strong opponents to face\nin the Twinkle\nSeries.",
+            "text": "Понимаю. Даже без сестры в<n> серии «Твинкл»\nполно<n> сильных соперниц.",
             "name": "Нарита Брайан"
         },
         {
-            "text": "This is a place where only the most\ndauntless\nremain, after all. It's hardly\nsurprising that some\nwould be cast aside.",
+            "text": "Здесь остаются лишь самые<n> бесстрашные.\nНеудивительно, что<n> кто-то оказывается за\nбортом.",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Even if it's Sis...",
+            "text": "Даже если это сестра...",
             "name": "Нарита Брайан",
             "choice_data_list": [
                 "Do you actually believe that?"
             ]
         },
         {
-            "text": "...She's not coming back. That's the\nreality of it.",
+            "text": "...Она не вернётся. Такова<n> реальность.",
             "name": "Нарита Брайан",
             "choice_data_list": [
                 "Reality and feelings are different."
@@ -191,32 +200,35 @@
             "name": "Нарита Брайан"
         },
         {
-            "text": "The thought of hurting someone else just\nby\nexisting is... scary, sad, and really\nawful. But...",
+            "text": "Мысль о том, что одним своим существованием<n>\nпричиняешь кому-то боль... страшная,\nпечальная,<n> ужасная. Но...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "But I don't want to give up on running...",
+            "text": "Но я не хочу отказываться от бега...",
             "name": "Райс Шоуэр"
         },
         {
-            "text": "You were always up ahead, out of reach.\nThen,\nbefore I knew it, it was over. ...But\nthen again,\nthis is what usually happens.",
+            "text": "Ты всё время была впереди, недосягаемая.<n> Не\nуспела оглянуться — всё закончилось.<n> ...Хотя\nсо мной обычно так и бывает.",
             "name": "Матиканэтангейзер"
         },
         {
-            "text": "But I'll catch up for sure next time!",
+            "text": "Но в следующий раз я обязательно догоню!",
             "name": "Матиканэтангейзер"
         },
         {
-            "text": "The racer called the Sable Assassin..."
+            "text": "Ума, которую зовут Чёрной убийцей...",
+            "name": "Монолог"
         },
         {
-            "text": "And the one that everyone thinks can't\nwin."
+            "text": "И та, в чью победу никто не<n> верит.",
+            "name": "Монолог"
         },
         {
-            "text": "Both have feelings that differ from the\nreality that\nothers see.",
+            "text": "У обеих чувства расходятся с тем, что\nокружающие<n> считают реальностью.",
             "choice_data_list": [
                 "The Twinkle Series is full of strong racers."
-            ]
+            ],
+            "name": "Монолог"
         },
         {
             "text": "...",
@@ -237,49 +249,51 @@
             "name": "Нарита Брайан"
         },
         {
-            "text": "Of course she's strong! She's my sister!",
+            "text": "Конечно, она сильная! Она же моя сестра!",
             "name": "Нарита Брайан"
         },
         {
-            "text": "In an effort not to disturb her, I gently\nclose my\neyes and turn the other way."
+            "text": "Чтобы не мешать, я мягко прикрываю<n> глаза и\nотворачиваюсь.",
+            "name": "Монолог"
         },
         {
-            "text": "But I can hear her choked sobs behind\nme."
+            "text": "Но за спиной слышны сдавленные<n> всхлипы.",
+            "name": "Монолог"
         },
         {
             "text": "...Ah.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hayahide? What's up?",
+            "text": "Хаяхиде? Что такое?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "...I'm wondering if she's still doing her\nbest right\nnow.",
+            "text": "...Интересно, она сейчас тоже старается<n> изо\nвсех сил?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hehe. But we're not about to lose either!\nAre you\nready, Ticket?",
+            "text": "Хе-хе. Но и мы проигрывать не собираемся!<n>\nГотова, Тикет?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "You bet! Hey, Doc!",
+            "text": "Ещё как! Эй, доктор!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yes, sorry to keep you waiting! Today's\nrehab is\ngoing to be especially difficult.",
-            "name": "Physical Therapist"
+            "text": "Да, простите за ожидание! Сегодня<n>\nвосстановительные упражнения будут особенно\nсложными.",
+            "name": "Физиотерапевт"
         },
         {
-            "text": "I'm counting on it!",
+            "text": "На это и рассчитываю!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hehe, your spirits haven't fallen at all\nsince last\nyear. You're both very\nimpressive.",
-            "name": "Physical Therapist"
+            "text": "Хе-хе, с прошлого года вы ничуть<n> не пали\nдухом. Обе очень<n> впечатляете.",
+            "name": "Физиотерапевт"
         },
         {
-            "text": "Naturally. I want to get back to the\nTwinkle Series\nas soon as possible.",
+            "text": "Разумеется. Хочу как можно скорее<n> вернуться в\nсерию «Твинкл».",
             "name": "Бива Хаяхидэ"
         },
         {

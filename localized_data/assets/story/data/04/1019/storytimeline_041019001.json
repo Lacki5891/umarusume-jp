@@ -2,19 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "――An ancient philosopher once said:",
+            "text": "Как сказал один мудрый философ...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "<i>\"To gain joy through incidents arousing pity and fear;</i> \n<i>That purification of emotion, is catharsis.\"</i> \nIn other words――",
+            "text": "«Стыд очищает душу, ведь за его оковами<n>кроется\nистиннейшее из чувств —<n>невыразимый катарсис\nрадости». А это<n>значит...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "<i>\"Moe\"</i> is the purification of my very soul!!! The love and awe I \noffer my faves illuminate my soul like a ray of hope――!",
+            "text": "Фанатеть от милых девочек — это<n>священный обряд,\nочищающий моё грешное<n>сердце! Уважение рождает\nблагоговейный<n>трепет, и принятие этой истины\n<n>наполняет мою душу небесным светом!\n<n>Надежда, столь чистая, что она, она...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "――Oh. Just a dream, huh...",
+            "text": "Ах... Э-это был всего лишь сон...",
             "name": "Агнес Диджитал"
         },
         {
@@ -22,7 +22,7 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "(Today, like always, I take in the air through an invisible filter. \nAfter all, I'm at――)",
+            "text": "(Сейчас я пытаюсь мысленно фильтровать<n>воздух,\nкоторым дышу. Спросите, зачем?)",
             "name": "Агнес Диджитал"
         },
         {
@@ -30,23 +30,23 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Now hang on, you, just how long are you going to keep following \nme?!",
+            "text": "Да хватит уже! Перестань за мной<n>таскаться!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "I'm not, dang it! I'm going to the track too! <i>I'm </i>the one who \noughtta tell <i>you </i>to stop following <i>me!</i>",
+            "text": "Кто ещё за кем таскается?! Я просто шла<n>на\nтренировочный трек. Это ты вечно ко<n>мне цепляешься!",
             "name": "Водка"
         },
         {
-            "text": "(Ehhhh!? They're pretending to argue, just to have an excuse to \nstop and talk to each other!? Right...!?)",
+            "text": "(Что?! Они делают вид, будто ненавидят<n>друг друга, но\nведь реально<n>остановились поболтать...)",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "(Even though they could've run off without a word?! What is \ngoing on here?! What sort of<i> feelings </i>are driving them?!)",
+            "text": "(Любая из них могла просто убежать и<n>проигнорировать\nдругую! Но они этого не<n>сделали! И как вы думаете,\nпочему?)",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "(It's got to be... feelings... <i>for each other...!!!?</i>)",
+            "text": "(Потому что эти двое определённо<n>больше, чем просто\nсоперницы...)",
             "name": "Агнес Диджитал"
         },
         {
@@ -54,7 +54,7 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "(――That's right, I enrolled just to see my faves up close!! \nI stand here, now, for the sake of experiencing those \"Best Fave \nMoments\"!!)",
+            "text": "(И именно ради этого я сюда и<n>поступила! Чтобы\nфанатеть по своим<n>любимицам прямо с передовой!\nПереживать<n>все лучшие моменты в реальном времени\nи<n>мысленно болеть за них лично!)",
             "name": "Агнес Диджитал"
         },
         {
@@ -62,68 +62,73 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Good work again today, Trainer-san. \nAre you settled in to the academy already?",
+            "text": "Что ж, Тренер, на сегодня, пожалуй,<n>всё. Надеюсь, вы\nполучили хорошее<n>представление об академии.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "There's quite a variety of talented Umamusume enrolled here. \nI encourage you to find someone you'd like to train with ♪",
+            "text": "В Трейсен поддерживают самые разные<n>стили бега и самых\nразных учениц.<n>Осмотритесь вокруг и попробуйте\nнайти<n>ту, кого захотите тренировать. ♪",
             "name": "Тазуна Хаякава",
             "choice_data_list": [
                 "Right, I'll do my best!"
             ]
         },
         {
-            "text": "――Tracen Academy. The institution dedicated to training the \nUmamusume who race in the Twinkle Series."
+            "text": "Академия Трейсен... Учебное заведение<n>для Умамусумэ,\nмечтающих выступать в<n>серии «Twinkle».",
+            "name": ""
         },
         {
-            "text": "I worked really hard and finally managed to become a trainer at \nthe Academy. I may be inexperienced, but I'd like to think my \npassion makes up for it.",
+            "text": "Это потребовало немалых усилий, но<n>наконец-то я —\nполноценный тренер. Чего<n>мне не хватает в опыте, я\nнамерен<n>наверстать страстью!",
             "choice_data_list": [
                 "(Time to give it my all today, too!)",
                 "(Time to give it my all today, too!)"
-            ]
+            ],
+            "name": ""
         },
         {
-            "text": "I psyched myself up and went down to observe the running \nUmamusume. Seeing them giving it their all, I couldn't help but \nraise my fist and cheer.",
+            "text": "Правда, кажется, я слегка переборщил с<n>настроем...\nНаблюдая за забегом учениц,<n>я невольно выкрикиваю\nслова поддержки.",
             "choice_data_list": [
                 "Keep it uuup!"
-            ]
+            ],
+            "name": ""
         },
         {
-            "text": "Ghh... She really gets on my nerves...! \nAlways butting into my space――",
+            "text": "А-а-ах, ну что за невыносимая Водка!<n>Почему она вечно\nпытается занять моё<n>место?!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "No way am I going to lose to <i>her</i>!!",
+            "text": "Клянусь, я ни за что не проиграю этой<n>занозе!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Yes――! You may stand among the great and powerful! \nBut you are undeniably a goddess in your own right!!",
+            "text": "Да... Каким бы сильным ни казался твой<n>соперник, на\nтреке ты — настоящая<n>богиня, и никто не смеет\nутверждать<n>обратное!",
             "name": "？？？"
         },
         {
-            "text": "I exist to kneel before thy brilliance!",
+            "text": "Для меня такая честь поклоняться самой<n>земле у твоих\nног!",
             "name": "？？？"
         },
         {
-            "text": "Rightgeousness! Pweciousness! \nYou're our holy goddeeeeess~~~~~~!!!!",
+            "text": "Сияющая! Ослепительная! Совершенно<n>божественная-а-а!",
             "name": "？？？"
         },
         {
-            "text": "With our cheers behind her, she pushed through the final straight \nat incredible speed...!!"
+            "text": "Окутанная восторженными возгласами,<n>Дайва Скарлет с\nослепительной скоростью<n>устремляется по финишной\nпрямой!",
+            "name": ""
         },
         {
-            "text": "Feeling pretty pleased with things, I took a curious glance beside \nme――"
+            "text": "Я сжимаю кулаки, сердце бешено<n>колотится! ...И тут я\nвспоминаю, где<n>нахожусь, и украдкой кошусь в\nсторону.",
+            "name": ""
         },
         {
-            "text": "Wheeze... wheeze... huff.... huff....",
+            "text": "Хеххх, хвииигх, ха-ха... хах...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "She felt the threat of her pursuers, but turned that fear into her \npower. Power enough to push through those last three \nfurlongs...",
+            "text": "Прямо чувствовалось, как она сражается<n>с воображаемой\nВодкой. Одна лишь мысль<n>о том, что соперница её\nдогоняет, дала<n>ей сил пронестись последние\nтри<n>фурлонга...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "And the moment she crossed the finish line, oh, she just couldn't \nhelp but smile! Ahhh, that blessed smile is our divine reward! \nDon't you agree!?",
+            "text": "А эта крохотная довольная ухмылочка на<n>её лице, когда\nона пересекла финиш,<n>была просто — хааахджкфсдк!\nНебеса<n>сегодня щедро нас кормят... Ну скажи<n>же,\nскажи?!",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "What?"
@@ -134,36 +139,37 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Ah. Sorry. My inner <i>asuras</i> were going wild... \nUmamusume-chans are the best, amirite? Hehehhe...",
+            "text": "Ой, эм, п-простите. Что-то я немного<n>увлеклась... Но\nэта Умамусумэ и правда<n>нечто, да? Хе-хе...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "I could feel it, you know. You, too, infuse your cheers with a \npassionate <i>karma</i>. As a fellow traveler on this karmic path, I can't \nafford to fall behind...",
+            "text": "Зато вы так громко кричали, чтобы<n>богиня победы точно\nуслышала ваши<n>молитвы. Придётся и мне подтянуть\nсвой<n>уровень фанатства.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "I kind of got caught up in the flow there, but I wonder what she's \nup to. Wait, is she not going to run too?",
+            "text": "Внезапный отаку-монолог на пару секунд<n>ставит мой\nмозг в ступор, а затем до<n>меня доходит: почему эта\nученица стоит<n>здесь, а не бежит по треку?",
             "choice_data_list": [
                 "Sorry, do you have a second?"
-            ]
+            ],
+            "name": ""
         },
         {
-            "text": "Wh- There's no way. ...Wait, now they're running together!? \nBut didn't you just say \"she really gets on my nerves\"<i>...!!!?</i>",
+            "text": "Ч-что?! О божечки, погодите, они сейчас<n>побегут\nвместе?! После всей этой<n>ругани?!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Wait, then, you mean, she was hiding how she <i>really</i> felt!? \n<i>WHAAA~!</i> \nMy oh my, what forbidden fruit!! <i>Le mariage </i>of sweet and bitter―",
+            "text": "Неужели всё это цундэрэ-поведение было<n>лишь попыткой\nскрыть истинные чувства?!<n>Иииии, нам вообще можно\nна такое<n>смотреть?! Греховно сладко-горький\nвкус<n>перехода от соперниц к...",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "I said, have a second!?"
             ]
         },
         {
-            "text": "――Oh. Yeah!? What's up...!?",
+            "text": "Ах, т-точно. В-валяйте.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Oh, was I being too loud...? \nWould you accept an Umamusume-chan anecdote as an apology?",
+            "text": "Наверняка это из-за того, что я слишком<n>громкая, да?\nЧтобы загладить вину,<n>просто назовите любую\nУму, и я<n>расскажу вам весь лор, который знаю.",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "Are you not going to run?",
@@ -175,37 +181,39 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Whaaat? Nonono!! You <i>just</i> got to see those precious \nUmamusume-chan run, and you're going to say something like \n<i>that!?</i>",
+            "text": "Ч-чего? Вы в своём уме? Вы же сами<n>видели, какая у\nнеё прекрасная техника!<n>Я бы только всё зрелище\nиспортила!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Nope, nope, that's no good! No running from me! \nNone! None! Absolutely none!",
+            "text": "Мне так не пробежать даже во сне! Не<n>говоря уже о\nтом, что это перешло бы<n>все границы. Понятно? Не\nбывать этому!",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "But aren't you a student here?"
             ]
         },
         {
-            "text": "Look, I know, but I won't do it!",
+            "text": "Это ещё не значит, что моё место — на<n>одном треке с\nними!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "It'd be like the fall of the Tower of Babel! The final Armageddon! \nIf I go out there without steeling myself it'll turn out all \nwishy-was―― Never mind! Anyway!",
+            "text": "Это было бы преступлением против<n>искусства — уровня\n«сожжения<n>Александрийской библиотеки»!\nИменно<n>такая гордыня и погубила Вавилонскую\n<n>башню! Как бы то ни было...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Saying you want to see <i>me</i> run after getting to see those \n<i>unbearably</i> precious Umamusume-chans run is like saving room \nfor natto after dessert!",
+            "text": "Слушайте, это всё равно что<n>наслаждаться роскошным\nпятизвёздочным<n>десертом, а потом заесть его\nмерзкой,<n>полусырой, чуть тёплой брюссельской\n<n>капустой!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "100% would <i>not</i> recommend! \nNow then. See you later, Umamusume-chan-loving Trainer!",
+            "text": "Такой же фанат, как вы, должен<n>понимать, насколько\nэто неправильно!<n>Ладно? Пожалуй, я пойду, так\nчто<n>увидимся, Тренер!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...And there she goes."
+            "text": "И-и-и она испарилась.",
+            "name": ""
         },
         {
-            "text": "There's something off about her. \nI'm a little curious how on earth it'd turn out if she really did run."
+            "text": "Она определённо... своеобразная. Но<n>после её речи\nмне, честно говоря,<n>только сильнее захотелось\nузнать о её<n>собственных способностях.",
+            "name": ""
         }
     ]
 }

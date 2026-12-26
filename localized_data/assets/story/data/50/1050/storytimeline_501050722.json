@@ -2,32 +2,33 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I happen to spot Нарита Таисин and am\nabout to\ncall out to her when she stops\nme with a deadly\nglare."
+            "text": "I happen to spot Нарита Таисин and am\nabout to\ncall out to her when she stops\nme with a deadly\nglare.",
+            "name": "Монолог"
         },
         {
-            "text": "Halt! Don't you dare come any closer!",
+            "text": "Стоять! Даже не думай подходить!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "What'd I do?!"
             ]
         },
         {
-            "text": "I can't deal with noisy dimwits like you\nor Ticket\nright now.",
+            "text": "Сейчас я не выдержу ни тебя, ни Тикет —<n> шумных\nбестолочей.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "My head'll split apart if you screech at\nme like\nyou always do!",
+            "text": "Начнёшь верещать, как обычно, —<n> голова\nрасколется!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "One step closer... and I'll seriously punt\nyou into\nspace.",
+            "text": "Ещё шаг... и я всерьёз отправлю тебя<n> пинком в\nкосмос.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Should we cancel training today, then?"
             ]
         },
         {
-            "text": "As if! I'll be fine once I rest for a bi—",
+            "text": "Ещё чего! Немного передохну, и всё бу...",
             "name": "Нарита Таисин"
         },
         {
@@ -38,11 +39,12 @@
             ]
         },
         {
-            "text": "Ugh, fine! I'll go to the infirmary! You\nhappy\nnow?!",
+            "text": "Ух, ладно! Пойду в медпункт!<n> Доволен?!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "She looks at me with the desperation of\na\nwounded beast as she stalks off."
+            "text": "Удаляясь, она смотрит на меня<n> с отчаянием\nраненого зверя.",
+            "name": "Монолог"
         }
     ]
 }

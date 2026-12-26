@@ -2,41 +2,47 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Ever since we decided to aim for the\nClassics,\nwe've been steadily building\nstrength through\ncontinued training and\nracing.",
+            "text": "С тех пор как мы решили нацелиться<n> на\nКлассику, мы неуклонно наращиваем<n> силу\nблагодаря регулярным тренировкам и<n> забегам.",
             "name": "Монолог"
         },
         {
-            "text": "The first of the Classics is the Satsuki\nSho, where\nshe can take advantage of\nher special skills.",
+            "text": "Первый забег из серии Классики —<n>Satsuki Sho,\nгде она сможет в полной<n>мере проявить свои\nуникальные навыки.",
             "name": "Монолог",
             "choice_data_list": [
                 "(I do worry about the jump to such a big race,\nhowever.)"
+            ],
+            "color_text_info_list": [
+                "Satsuki Sho"
             ]
         },
         {
-            "text": "I wonder if it would be better to work up\nto it\nwith smaller races, like—",
+            "text": "Интересно, не лучше ли сначала<n>подвести её к\nнему через менее крупные<n>забеги, например...",
             "name": "Монолог"
         },
         {
-            "text": "The Yayoi Sho?",
-            "name": "Сайленс Судзука"
+            "text": "Yayoi Sho?",
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "Yayoi Sho"
+            ]
         },
         {
-            "text": "Like the Satsuki Sho, the Yayoi Sho also\ntakes\nplace at Nakayama Racecourse.\nIt's the perfect\nrace to ease her in.",
+            "text": "Как и Satsuki Sho, забег Yayoi Sho<n>проходит\nна ипподроме Накаяма. Это<n>идеальный вариант для\nплавной<n>подготовки.",
             "name": "Монолог",
             "choice_data_list": [
                 "Think of it as a warm-up for the Satsuki Sho."
             ]
         },
         {
-            "text": "Understood. As long as I get to run fast,\nany race\nwill do.",
+            "text": "Поняла. Лишь бы бежать быстро, а<n>какой именно\nзабег — не имеет значения.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And so, we decide to participate in the\nYayoi\nSho.",
+            "text": "И мы принимаем решение участвовать<n>в Yayoi\nSho.",
             "name": "Монолог"
         },
         {
-            "text": "I'm going to run another lap then.",
+            "text": "Тогда я пробегу ещё один круг.",
             "name": "Сайленс Судзука"
         },
         {
@@ -44,22 +50,22 @@
             "name": "Монолог"
         },
         {
-            "text": "Um... Would you like to go hiking?",
+            "text": "Эм... Не хочешь сходить в поход в<n>горы?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Hiking?"
             ]
         },
         {
-            "text": "I thought that hiking would be good for\nbuilding\nmy stamina. What do you think?",
+            "text": "Мне кажется, подъём в гору отлично<n>развивает\nвыносливость. Что думаешь?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You're more than welcome to come with\nme.",
+            "text": "Я буду очень рада, если ты пойдёшь<n>со мной.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm open to the idea, so we take a trip to\nthe\nmountains.",
+            "text": "Мне нравится эта идея, и мы<n>отправляемся в\nгоры.",
             "name": "Монолог"
         },
         {
@@ -70,29 +76,29 @@
             ]
         },
         {
-            "text": "Are you doing okay?",
+            "text": "Ты в порядке?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Don't let me slow you down. Go on ahead!"
             ]
         },
         {
-            "text": "No, we came here together. I'll wait.",
+            "text": "Нет, мы ведь пришли сюда вместе. Я<n>подожду.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "This is so refreshing. I'm usually out here\nrunning\nby myself.",
+            "text": "Здесь так свежо. Обычно я бегаю в<n>этих краях\nодна.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I-I'm dying!"
             ]
         },
         {
-            "text": "(I wonder if I should be giving\nencouragement at\ntimes like this...)",
+            "text": "(Интересно, стоит ли подбадривать<n>в такие\nмоменты...)",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Y-you can do it!",
+            "text": "Т-ты сможешь!",
             "name": "Сайленс Судзука"
         },
         {
@@ -100,14 +106,14 @@
             "name": "Монолог"
         },
         {
-            "text": "The view from the top is absolutely\nstunning.",
+            "text": "Вид с вершины открывается просто<n>неописуемый.",
             "name": "Монолог",
             "choice_data_list": [
                 "Wow!"
             ]
         },
         {
-            "text": "The snow atop the distant mountains\nfaintly\nglimmers beneath the deep blue\nsky.",
+            "text": "Снег на вершинах далёких гор едва<n>заметно\nискрится под глубоким синим<n>небом.",
             "name": "Монолог"
         },
         {
@@ -118,37 +124,37 @@
             ]
         },
         {
-            "text": "Only sometimes, as training. Particularly\nin spring,\nwhen the cherry blossoms are\nin bloom. And also\nfall, when the leaves\nturn red.",
+            "text": "Изредка, на тренировках. Особенно<n>весной,\nкогда цветёт сакура. И осенью,<n>когда листья\nстановятся багряными.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But I think it's the most beautiful during\nthis time\nof the year.",
+            "text": "Но красивее всего здесь, мне<n>кажется, именно\nв это время года.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "How come?"
             ]
         },
         {
-            "text": "When it's cold out... the earth smells so\nfresh.",
+            "text": "Когда на улице морозно... земля<n>пахнет такой\nчистотой и свежестью.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And I come flying up that narrow trail\nknowing\n<i>this</i> is what's waiting for me.",
+            "text": "И ты взлетаешь по этой узкой<n>тропе, зная, что\nнаверху тебя ждёт<n><i>это</i>.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I always feel happy to have made it all\nthe way to\nthe end.",
+            "text": "Я всегда испытываю счастье от<n>того, что\nпреодолела весь путь до<n>самого конца.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "...Kind of like a race."
             ]
         },
         {
-            "text": "If you put it that way... Yes, I can see it.",
+            "text": "Если подумать об этом так... Да,<n>пожалуй,\nочень похоже.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I've been wanting to share this view with\nyou for\nsome time.",
+            "text": "Я уже давно хотела разделить этот<n>вид с тобой.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I'm also happy to have made it all the way here."
@@ -163,7 +169,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She chuckles softly to herself. I get the\nfeeling\nthat we've grown a little closer.",
+            "text": "Она тихонько смеётся себе под нос.<n>Мне\nкажется, мы стали ещё немного ближе.",
             "name": "Монолог"
         }
     ]

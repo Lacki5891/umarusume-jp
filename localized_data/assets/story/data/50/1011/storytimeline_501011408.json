@@ -2,15 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Fans have piled into the stands to see\ntoday's big\nG1 race, the Asahi Hai F.S.",
-            "name": "Монолог"
+            "text": "Фанаты заполнили трибуны, чтобы<n>увидеть\nсегодняшний большой забег G1,<n>Asahi Hai F.S.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "G1"
+            ]
         },
         {
             "text": "Грасс Вандер is determined to prove\nthat she's\nmore than Марузенски's\n\"Successor,\" and will\nreach the top\nherself.",
             "name": "Монолог"
         },
         {
-            "text": "With this purpose in mind, she heads for\nthe\ntrack.",
+            "text": "С этой целью она направляется на<n>дорожку.",
             "name": "Монолог"
         }
     ]

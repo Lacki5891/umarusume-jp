@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Congratulations, Tickezo!",
+            "text": "Поздравляем, Тикезо!",
             "name": "Fan A"
         },
         {
@@ -10,19 +10,19 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Th-thank you!",
+            "text": "С-спасибо!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I reached my limit... The race is over...\nbut I'm still\nout of breath...",
+            "text": "Я выложилась до предела... Забег уже\nзакончился...<n> а отдышаться всё никак не\nмогу...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I gotta say, though, the way Taishin was\nrunning\nout there was <i>wild!</i>",
+            "text": "Но Тайшин сегодня бежала<n>просто <i>безумно!</i>",
             "name": "Fan B"
         },
         {
-            "text": "Yeah, that intensity! It makes you want\nto root\nfor her even more!",
+            "text": "Ага, с каким напором! Сразу хочется<n> болеть за\nнеё ещё сильнее!",
             "name": "Fan C"
         },
         {
@@ -37,26 +37,26 @@
             ]
         },
         {
-            "text": "Heh... Thanks... Phew...",
+            "text": "Хех... Спасибо... Фух...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I won, but that really did me in... I'm\nkinda\nsurprised I got first...",
+            "text": "Я выиграла, но совсем вымоталась... Даже<n>\nудивительно, что пришла первой...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Are you okay?"
             ]
         },
         {
-            "text": "Yeah... but Taishin's energy today was,\nlike,\n<i>wow</i>... It was really, really intense...",
+            "text": "Ага... Но от Тайшин сегодня такая сила шла —<n>\nпросто <i>ух</i>... Очень, очень мощно...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It makes me wanna work harder!",
+            "text": "Так и хочется стараться ещё больше!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hey, did you pick my next race yet? I\nwanna run a\nbig one!",
+            "text": "Слушай, мой следующий забег уже выбрали? Хочу<n>\nна какой-нибудь большой!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -64,27 +64,33 @@
             "name": "Монолог"
         },
         {
-            "text": "So for our next challenge, I think we\nshould aim\nfor the big race that tops off\nthe first half of the\nTwinkle Series year...",
+            "text": "Поэтому следующей целью стоит<n> выбрать крупный\nзабег, завершающий<n> первую половину года в\nсерии «Твинкл»...",
             "name": "Монолог",
             "choice_data_list": [
                 "Let's enter the Takarazuka Kinen!"
             ]
         },
         {
-            "text": "Whoa! A Grand Prix race! I bet a lot of\nBIG\ncompetitors will show up there!",
+            "text": "Ух ты! Забег Гран-при! Наверняка там<n> соберётся\nкуча СИЛЬНЕЙШИХ соперниц!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Гран-при"
+            ]
+        },
+        {
+            "text": "А если Тайшин и Хаяхиде тоже примут участие?<n>\nПолучится такой же жаркий поединок,<n> как на\nДерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What if Taishin and Hayahide enter too,\nand it\nbecomes a super hot match like\nthe Derby?!",
+            "text": "Все эти крики! Все эти улыбки!<n> Только подумаю\n— и уже хочется...<n> <i>пла-а-акать!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All the cheers! All the smiles! Just\nthinking about\nit makes me wanna...\n<i>cryyyy!</i>",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "All right! I'm gonna go full blast for the\n\nTakarazuka Kinen!",
-            "name": "Уиннинг Тикит"
+            "text": "Та-а-ак! На Такарадзука Кинэн выложусь<n> на\nполную!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Такарадзука Кинэн"
+            ]
         }
     ]
 }

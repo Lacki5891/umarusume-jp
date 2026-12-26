@@ -3,26 +3,26 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "There are some really great runners taking part in \nthis race. They don't call it the Mile \nChampionship for nothing."
+            "text": "В этом забеге участвуют по-<n> настоящему сильные\nУмы. Не зря его<n> называют Mile Championship."
         },
         {
             "name": "Oguri Cap",
-            "text": "But it doesn't matter—I won't lose. As long as I \ngive it all I've got, surely I'll win."
+            "text": "Но это не важно — я не проиграю.<n>Если\nвыложусь на полную, то непременно<n>выиграю."
         },
         {
             "name": "Monologue",
-            "text": "I'm confident that Oguri Cap will be able to pull \nthis off. Winning this race will solidify both her \nskills and her popularity.",
+            "text": "Я уверен, что Огури Кап всё под<n>силу. Победа\nв этом забеге закрепит и<n>её мастерство, и её\nпопулярность.",
             "choice_data_list": [
                 "Let's conquer this race!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah! Let's do this!"
+            "text": "Да! Сделаем это!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm gonna be the mile race champion—just you \nwait and see!"
+            "text": "Я стану чемпионкой мильного забега<n>— вот\nувидишь!"
         }
     ],
     "title": "Before the Mile Ch."

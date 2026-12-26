@@ -3,35 +3,35 @@
     "text_block_list": [
         {
             "name": "Inari One",
-            "text": "—— Oho, I found somethin'! This the Threading of Memories, \nain't it? And this here… ain't this a hoofplaque?"
+            "text": "О, вот оно! Этот свиток про Сплетение,<n>так? А\nэтот... должен быть про глиняные<n>дощечки, я\nполагаю?"
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Thank you. These look to be records regarding the hoofplaque \ncraftsmen…… \"Artisans massed at the green of autumn, each \none packing lumber to set upon the hoofplaques' craft…\""
+            "text": "Благодарю. Похоже на... записи мастера по\n<n>дощечкам. «Осень. Сошлись вместе разные<n>\nремесленники, дабы заготовить древесину,<n>из коей\nсоздавали дощечки для подков»."
         },
         {
             "name": "Inari One",
-            "text": "That sayin' the craftsmen all gathered 'round to make them \nhoofplaques in the past? Gotta say, I'm impressed you can \neven read them squiggly marks, Ardan."
+            "text": "Значит, в старину мастера собирались в<n>круг и\nмастерили дощечки сообща? И кстати,<n>в толк не\nвозьму, как ты вообще<n>умудряешься разбирать эту\nкашу из<n>закорючек."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "You could say it started as a pastime. I still rely heavily \non a dictionary, but I'm glad to be of use in this manner."
+            "text": "Можно сказать, это моё увлечение. Без<n>\nсправочника по каллиграфии я мало что<n>пойму, но\nрада, что эти навыки наконец-то<n>пригодились."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "\"Let thy voice be heard\"… \"like the flame's dance\"… \"be thine \nevil-banishing bow\"… \"reverberating sound\"… \"entwine the \nwandering threads of fate\"… \"into one brilliant strand\" ——"
+            "text": "«Голос возвысив... в танце огня... дабы<n>развеять\nскверну взамен звона тетивы...<n>поступью\nгромоподобной... утраченные узы<n>сплетая\nвоедино... сияя неделимо...»"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "…… This entry appears significant as well. \n'T would do me good to take notes ——"
+            "text": "...Эта часть выглядит важной. Надо<n>записать."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "<i>Ngaaah!</i> Look how many pages we've left… \nCould be reading kanji for the rest of our lives…"
+            "text": "Гвах! Тут ещё столько страниц! Этого<n>чтива мне\nна всю жизнь хватит..."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "Ain't no time to kick back though…! What's this… \n\"The origins of the Sacred Equine Relay are still \nlargely unknown. One prominent theory states —\""
+            "text": "Но рассиживаться некогда! Так,<n>поглядим...\n«Истоки Церемонии Пламени<n>Сердец по сей день\nсокрыты во мраке веков,<n>однако одна из\nубедительных теорий<n>гласит...»"
         },
         {
             "name": "Огури Кэп",
@@ -39,14 +39,15 @@
         },
         {
             "name": "Огури Кэп",
-            "text": "…… Oh no. I'm getting sleepy. Focus, focus……"
+            "text": "Ой. Чуть не заснула. Соберись,<n>соберись..."
         },
         {
-            "text": "…… A few study sessions later, the end \nof the camp was approaching ——"
+            "text": "За чередой занятий с архивами дни сборов<n>\nнезаметно подошли к концу.",
+            "name": "Монолог"
         },
         {
             "name": "Mejiro Ardan",
-            "text": "—— Shall we go over what we have learned \nfrom poring through the old records then?"
+            "text": "Что ж, почему бы нам не обсудить всё то,<n>что мы\nузнали из прочитанных записей?"
         },
         {
             "name": "Inari One",
@@ -54,7 +55,7 @@
         },
         {
             "name": "Тамамо Кросс",
-            "text": "Shifted from blessings to prayin' for safety 'n success in races. \nSo n'fact, it wasn't about the past at first…… but the future."
+            "text": "Всё перешло от простой удачи к молитвам о\n<n>здравии и триумфах в забегах. То бишь<n>сперва\nцеремония обращалась вовсе не к<n>прошлому — она\nбыла устремлена в будущее."
         },
         {
             "name": "Yaeno Muteki",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Огури Кэп",
-            "text": "By expanding from a wish for the future into a prayer to the past, \nboth future and past were connected… something like that?"
+            "text": "Значит, сначала это было упованием на<n>будущее, а\nпотом обросло молитвами о<n>прошлом, связавшими\nбылое и грядущее<n>воедино... Как-то так?"
         },
         {
             "name": "Mejiro Ardan",
@@ -70,46 +71,46 @@
         },
         {
             "name": "Огури Кэп",
-            "text": "…… And each ritual has its own meaning, or more like, \nfeelings and wishes involved, doesn't it?"
+            "text": "...Выходит, каждый обряд несёт<n>собственный\nсмысл, за каждым стоит<n>сокровенная надежда или\nмолитва."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "…… I must concede that I had selfishly assumed what \nSacred Equines ought be like without understanding \na thing about the meaning of their prayers."
+            "text": "Я же была глуха к чаяниям, сокрытым в<n>каждом из\nних, и притом посмела навязывать<n>церемонии\nсобственные пустые представления<n>о том, какой\nнадлежит быть Хранительнице."
         },
         {
             "name": "Огури Кэп",
-            "text": "Is that so? You had assumptions?"
+            "text": "Собственные представления? О чём ты?"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "I did…… I had considered Sacred Equines as the heart of this \nhistoric ceremony, convinced that they must maintain a pure \nand solemn mind."
+            "text": "Да, видите ли... В моих мыслях<n>Хранительница\nПламени представлялась<n>средоточием древнего\nобряда и оттого<n>должна была воплощать\nбезупречную чистоту<n>и величие."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Convinced that by doing so… I would be able to pride myself \non having fulfilled the noble role of Sacred Equine……"
+            "text": "И если бы мне удалось... если бы я смогла<n>стать\nтакой Хранительницей... то ходила бы<n>с высоко\nподнятой головой."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "'Tis no different from seeking the role of Sacred Equine \nout of self-indulgence. That which was truly important \nwas to embrace the prayers within the ritual…"
+            "text": "Но подобное стремление оказалось не более<n>чем\nпотаканием собственной гордыне.<n>По-настоящему\nважно лишь одно — пропустить<n>через сердце\nмолитвы, лежащие в самой сути<n>церемонии."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "…… Ain't much different here. I was only \nthinking 'bout my goal of winning, remember? \nJus' tryna make this thing happen."
+            "text": "...Я тоже хороша. Настолько зациклилась<n>на мысли\nурвать побольше побед, что только<n>и думала, как\nбы добиться успеха любой<n>ценой."
         },
         {
             "name": "Inari One",
-            "text": "Guess I didn't respect them who came before me enough either. \nJust thinkin' about the excitement… so crummy a' me."
+            "text": "Да и мне не помешала бы добрая порция<n>почтения к\nнашим предшественницам. Я ведь<n>думала лишь о\nтом, как закатить гулянку на<n>славу... Ну и дурой\nже я себя чувствую."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "…… I can see it now. The element we were missing, \nthat which we should have taken to heart……"
+            "text": "Кажется, теперь я понимаю... Чего именно<n>нам\nнедоставало. К чьим голосам нам<n>следовало\nприслушиваться всё это время."
         },
         {
             "name": "Огури Кэп",
-            "text": "…… Hey, everyone? I have something \nI'd like to ask Ms. Mukai ——"
+            "text": "Девочки, послушайте. Если вы не против,<n>есть\nкое-что, о чём я хочу расспросить<n>госпожу\nМукаи..."
         },
         {
-            "name": "President Mukai",
+            "name": "Госпожа Мукаи",
             "text": "—— You wish to know how Умамусумэs racing in the past felt?"
         },
         {
@@ -118,47 +119,47 @@
         },
         {
             "name": "Огури Кэп",
-            "text": "I came to this camp with only a vague idea of wanting to fulfill \nthe role of Sacred Equine to help everyone in the present."
+            "text": "До сих пор у меня было лишь смутное<n>чувство, что\nстать Хранительницей Пламени<n>— это прекрасный\nпоступок ради тех, кто<n>живёт сегодня. Только с\nэтим я сюда и<n>пришла."
         },
         {
             "name": "Огури Кэп",
             "text": "But now…… I also want to fulfill my duties \nto the past Умамусумэs. Please tell me."
         },
         {
-            "name": "President Mukai",
-            "text": "…… Very well. Having come to this point, I believe \nyou all have earned the right to see this."
+            "name": "Госпожа Мукаи",
+            "text": "...Что ж, превосходно. Есть то, что я<n>могу вам\nоткрыть. Полагаю, теперь вы<n>готовы это увидеть."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "What is this……?"
+            "text": "Что это за книги?"
         },
         {
-            "name": "President Mukai",
+            "name": "Госпожа Мукаи",
             "text": "These are all the emotions Умамусумэs have offered to the flames \nof the Sacred Equine Relay. It is a collection of transcripts from \nevery hoofplaque written to this day."
         },
         {
-            "name": "President Mukai",
-            "text": "I am lending this to you so that you may read them."
+            "name": "Госпожа Мукаи",
+            "text": "Я позволю вам взять их, так что прочтите<n>всё от\nкорки до корки."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "H-Hol' on! This really something we can look at……?!"
+            "text": "П-погодите секундочку! Вы уверены, что<n>нам можно\nк ним прикасаться?!"
         },
         {
-            "name": "President Mukai",
-            "text": "You may, yes. Now that you all are fully embracing your \nroles as Sacred Equines, you will surely find use in it."
+            "name": "Госпожа Мукаи",
+            "text": "Да. Раз уж вы стремитесь постичь истинное\n<n>призвание Хранительницы Пламени, они без<n>\nсомнения послужат вам верную службу."
         },
         {
             "name": "Огури Кэп",
-            "text": "…… Thank you so much!"
+            "text": "...Огромное вам спасибо!"
         },
         {
             "name": "Тамамо Кросс",
-            "text": "\"I've always regretted that even after racing for a long time \nI could never win one of the all-important graded races\"…"
+            "text": "«Я отдала бегу столько лет, но так и<n>оступилась\nна том единственном рейтинговом<n>забеге, где\nрешалось всё. И поныне грежу о<n>том, что могло бы\nсвершиться»."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "\"So I pray\"… \"with the hope that somebody out there in \nthe future\"… \"can win the races they really want to\" ——"
+            "text": "«И посему молюсь о той будущей Уме, чей<n>лик мне\nникогда не узреть — пусть она<n>вырвет победу в\nтом самом забеге, где<n>жаждет победить больше\nжизни»."
         },
         {
             "name": "Тамамо Кросс",
@@ -166,27 +167,27 @@
         },
         {
             "name": "Inari One",
-            "text": "\"I was forced to give up running early……\" \n\"In the end I was able to make a name for \nmyself outside of racing, but —\"……"
+            "text": "«Мне пришлось оставить забеги слишком<n>рано. И\nпускай мне удалось заявить о себе<n>за пределами\nтрека...»"
         },
         {
             "name": "Inari One",
-            "text": "\"If I had the chance, I would have \nwanted to do so on the track\" ……mm."
+            "text": "«Если б судьба сложилась иначе, я бы<n>хотела\nснискать славу именно своим бегом»."
         },
         {
             "name": "Inari One",
-            "text": "…… Ain't that right. Once ya choose to race, runnin' is what \ndefines ya, an' ya wanna build yerself on it, don'tcha……"
+            "text": "...Я её не виню. Стоит выйти на трек, и<n>на свете\nне остаётся ничего желаннее, чем<n>заявить о себе\nвсему миру собственным<n>бегом."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "\"I'd found a companion, an incredibly gifted friend with whom I \nwished to compete on the greatest of stages. Yet, circumstances \noutside her control abruptly forced her to retire from racing\"…"
+            "text": "«Рядом со мной шла грозная соперница — и<n>верная\nподруга, — с коей я мечтала сойтись<n>на великой\nарене. Однако непредвиденная<n>беда внезапно\nоборвала её путь в забегах»."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "\"I still remember how empty I felt in that moment. \nIt is my most sincere wish that the future may be \nfree of such sorrow\"……"
+            "text": "«Пустота в моей груди, оставленная её<n>уходом, по\nсей день зияет раной. Молю, да<n>не познает никто\nв грядущем сей<n>невыносимой муки»."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "…… If I were to lose a beloved rival in this way… \nI don't know what I would……"
+            "text": "Потеряй я столь драгоценную сердцу<n>соперницу,\nпрямо как она... Что сталось бы<n>со мной?"
         },
         {
             "name": "Mejiro Ardan",
@@ -194,15 +195,15 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "\"I hope no one else will ever have to go through this\" \n\"Never to have to know this feeling\"… \"Never be left with\"… \n\"this eternal yearning\"……"
+            "text": "«И посему молю... да не повторит никто<n>моей\nучасти. Да не ощутит никто той<n>неутолимой жажды,\nчто сжигает меня ныне»."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Aah… her bitter despair must run far deeper than words… \nan emotion so poignant. Please, allow me to bear your grief…"
+            "text": "Ах... Могу лишь догадываться о ледяной<n>пучине её\nотчаяния... Сердце сжимается от<n>печали.\nПозвольте мне завершить то, что вы<n>начали."
         },
         {
             "name": "Огури Кэп",
-            "text": "\"Running and winning for the people who supported me \nwas very fulfilling\". \"They were all so happy to see me on \nthe cover of a magazine, and that made me happy in turn\"."
+            "text": "«Бежать ради тех, кто верил в меня,<n>побеждать\nради них — в этом было наивысшее<n>блаженство. И\nкогда моё лицо украсило<n>обложку журнала, они\nбыли так счастливы, а<n>вместе с ними и я»."
         },
         {
             "name": "Огури Кэп",
@@ -210,19 +211,19 @@
         },
         {
             "name": "Огури Кэп",
-            "text": "So many of them ran… and their feeling remained here…… \nToday… it's me standing in their place……"
+            "text": "Столько судеб... и их мечты продолжают<n>жить\nздесь... И теперь... теперь я..."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "Looks like we're all done reading. …Haha, every one a' ya \nstanding there with the same face's a proper laugh."
+            "text": "Кажись, дочитали. Хех, гляньте-ка, у всех<n>одни и\nте же лица — вот уж зрелище."
         },
         {
             "name": "Inari One",
-            "text": "Have ya seen yer own?"
+            "text": "У тебя между прочим тоже, Тама."
         },
         {
             "name": "Тамамо Кросс",
-            "text": "…… Hey, listen. Before we hit the last presentation, \nI wanna discuss summ'n together ——"
+            "text": "Слушайте, перед генеральной репетицией<n>мне надо\nкое-что с вами обкашлять."
         }
     ]
 }

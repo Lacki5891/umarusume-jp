@@ -3,14 +3,17 @@
     "text_block_list": [
         {
             "text": "After defeating many formidable\nopponents,\nГолд Шип finally obtains the\nticket to Eden, only\nto find Director\nAkikawa waiting for her! Figures!",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Акикава"
+            ]
         },
         {
             "text": "The truth comes out that the Book of\nSecrets was\na plot by Директор Акикава\nto keep Голд Шип\nexcited about racing.\nAs for Eden, the supposed\nUmamusume\nutopia...",
             "name": "Монолог"
         },
         {
-            "text": "The director indicates it is in fact the\nTwinkle\nSeries. In other words, Gold\nShip has already\narrived. However, there\nis no connection between\nDirector\nAkikawa and the dreams.",
+            "text": "Директор поясняет, что это на<n>самом деле\nTwinkle Series. Иными<n>словами, Голд Шип уже на\nместе. Однако<n>между директором Акикавой и её\nснами<n>нет никакой связи.",
             "name": "Монолог"
         },
         {

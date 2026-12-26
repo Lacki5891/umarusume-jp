@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Thank you so much for your support,\neveryone!\nThank you, thank you!",
+            "text": "Большое спасибо всем за поддержку!<n>Спасибо\nвам, спасибо!",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -13,11 +13,11 @@
             ]
         },
         {
-            "text": "Hehe. It's wonderful to hear that.",
+            "text": "Хе-хе. Приятно это слышать.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "This is the first step toward achieving my\ngoal. I'm\nglad I managed to make an\nimpressive start.",
+            "text": "Это первый шаг на пути к моей<n>цели. Я рада,\nчто мне удалось так ярко<n>стартовать.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -28,61 +28,64 @@
             ]
         },
         {
-            "text": "Ah, Trainer. I was just... absorbed in the\nmoment.",
+            "text": "Ах, Тренер. Я просто...<n>погрузилась в этот\nмомент.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I was just thinking of how, having been\nsuccessful\nin my debut, I've gained the\nopportunity to strive\nfor my goal.",
+            "text": "Я просто подумала о том, что после<n>успешного\nDebut у меня появилась<n>возможность стремиться к\nсвоей цели.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "By which you mean..."
             ]
         },
         {
-            "text": "Conquering the Tenno Sho.",
+            "text": "Покорение Tenno Sho.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The Tenno Sho is a race treasured in the\n\nmemories of both my grandmother and\n\ngrandfather, the pillars of the Mejiro\nfamily.",
+            "text": "Tenno Sho — это забег, который<n>дорог памяти\nкак моей бабушки, так и<n>моего дедушки, столпов\nсемьи Мэджиро.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Therefore, my desire is to win the Tenno\nSho, no\nmatter what it takes.",
+            "text": "Поэтому я хочу выиграть Tenno Sho,<n>чего бы\nмне это ни стоило.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "My abilities as a stayer have been valued\nhighly.",
+            "text": "Мои способности стайера всегда<n>оценивали\nвысоко.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "That's why I want to set a goal of\nconquering the\nspring Tenno Sho...",
+            "text": "Вот почему я хочу поставить перед<n>собой цель\nпокорить spring Tenno Sho...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "To honor the Mejiro family and its\nmembers, who\nhave showered me with\nlove all my life.",
+            "text": "Чтобы почтить семью Мэджиро и всех<n>её членов,\nкоторые окружали меня<n>любовью всю мою жизнь.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Then let's aim for the spring Tenno Sho!"
             ]
         },
         {
-            "text": "Yes, I'm looking forward to it!",
+            "text": "Да, я с нетерпением жду этого!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "That said, I'm merely at the starting\npoint right\nnow. The Tenno Sho is still a\nways in the future.",
+            "text": "Впрочем, сейчас я нахожусь лишь на<n>самой\nстартовой точке. До Tenno Sho ещё<n>долгий путь.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I have plenty of time, so I must carefully\nhone my\nabilities.",
+            "text": "У меня предостаточно времени,<n>поэтому я\nдолжна тщательно оттачивать<n>свои навыки.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "We can start by gaining some experience in the\njunior- and classic-year races."
             ]
         },
         {
-            "text": "Yes, so that I can claim victory in the\nspring\nTenno Sho without fail!",
-            "name": "Мэдзиро МакКуин"
+            "text": "Да, чтобы непременно одержать<n>победу в spring\nTenno Sho!",
+            "name": "Мэдзиро МакКуин",
+            "color_text_info_list": [
+                "spring Tenno Sho"
+            ]
         }
     ]
 }

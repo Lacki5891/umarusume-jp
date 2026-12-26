@@ -2,8 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Huge crowds gather on the day of the\nHopeful\nStakes, a G1 race.",
-            "name": "Монолог"
+            "text": "В день Хоупфул Стейкс, забега категории G1,<n>\nсобирается огромная толпа зрителей.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "G1"
+            ]
         },
         {
             "text": "Уиннинг Тикит takes on the challenge\nwith\neverything she has, viewing this as\nan opportunity\nto get used to longer\nraces in preparation for the\nJapanese\nDerby.",

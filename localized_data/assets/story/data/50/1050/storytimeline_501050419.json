@@ -6,16 +6,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Drawing the eyes of the entire\nracecourse, she\nproudly declares that\nthe track is where she\nbelongs.",
+            "text": "Приковав к себе взгляды всего<n> ипподрома, она\nгордо заявляет:<n> её место здесь, на трассе.",
             "name": "Монолог"
         },
         {
-            "text": "In the stands is a young, redheaded girl\nwho is\nmoved to tears by her incredible\nrun.",
+            "text": "На трибунах юная рыжеволосая девушка не может<n>\nсдержать слёз, тронутая её невероятным<n> бегом.",
             "name": "Монолог"
         },
         {
             "text": "Уиннинг Тикит, having lost the race,\nfirmly vows\nto win the next race—the\nJapanese Derby.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Японское дерби"
+            ]
         }
     ]
 }

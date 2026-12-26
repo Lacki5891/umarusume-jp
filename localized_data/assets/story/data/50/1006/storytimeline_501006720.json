@@ -3,41 +3,41 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "One day, I bring <chrname> to the \ninfirmary for a checkup."
+            "text": "Однажды я привожу <chrname> в<n>медпункт на\nосмотр."
         },
         {
             "name": "???",
-            "text": "Oh! A custo―I mean, a student! Hello!"
+            "text": "О! Клиент... кхм, то есть ученица!<n>Приветик!"
         },
         {
             "name": "???",
-            "text": "Are you hurt? Sick? Stressed? Whatever it is, I \ntreat it all!",
+            "text": "Ушиб? Болезнь? Стресс? Что бы там<n>ни было, я\nлечу абсолютно всё!",
             "choice_data_list": [
                 "Who are you?!"
             ]
         },
         {
             "name": "???",
-            "text": "Well, considering you're at the academy \ninfirmary, I'd say that makes me your trusty \nschool nurse! Yup, just your average school \nemployee!",
+            "text": "Ну, раз уж ты в медпункте<n> академии, логично\nпредположить, что я<n> ваша верная школьная\nмедсестра! Ага,<n> самый обычный сотрудник\nакадемии!",
             "choice_data_list": [
                 "...No you aren't?"
             ]
         },
         {
             "name": "???",
-            "text": "Ahaha! Guess there's no fooling you. I suppose I \nshould start by giving you my name."
+            "text": "Аха-ха! Тебя не проведёшь.<n>Пожалуй, стоит\nначать со знакомства."
         },
         {
             "name": "???",
-            "text": "Ahem! Allow me to introduce myself!"
+            "text": "Кхм! Позвольте представиться!"
         },
         {
             "name": "???",
-            "text": "I am (likely) the savior of all Umamusume, the \n(self-proclaimed) legendary acupuncturist with a \nmagic touch..."
+            "text": "Я (возможно) спасительница всех<n>Ум,\n(самопровозглашённый) легендарный<n>мастер\nиглоукалывания с волшебным<n>прикосновением..."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "The one and only Sasami Anshinzawa! See? No \nworries! ☆",
+            "name": "Сасами Аншинзава",
+            "text": "Единственная и неповторимая Сасами<n>Аншинзава!\nНу что? Никаких тревог! ☆",
             "choice_data_list": [
                 "..."
             ],
@@ -50,115 +50,115 @@
             "text": "No... What?"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Gosh! You sure seem worried! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "Батюшки! Да на тебе лица нет от<n>тревоги! ☆"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "No matter! No matter! We've made our \nintroductions, so lie down and let me put these \nneedles to work!"
+            "name": "Сасами Аншинзава",
+            "text": "Не беда! Не беда! Мы уже<n>познакомились, так\nчто ложись и дай<n>моим иголочкам сотворить чудо!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Needles?! Needles make me very worried! They \nhurt!"
+            "text": "Иголкам?! От иголок мне становится<n>очень\nтревожно! Они же колются!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Hahaha! No need to be scared! All I'm going to do \nis slip these extraordinary needles precisely into \nyour chakra points."
+            "name": "Сасами Аншинзава",
+            "text": "Ха-ха-ха! Не стоит бояться! Я<n>всего лишь\nвведу эти невероятные иглы<n>точно в твои чакры."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Then voilà, presto! Something indescribable will \nhappen!",
+            "name": "Сасами Аншинзава",
+            "text": "И вуаля, раз-два! Произойдёт\nнечто<n>неописуемое!",
             "choice_data_list": [
                 "(This is indescribably sketchy...)"
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "And let me assure you, there's absolutely nothing \nsketchy about this at all! It's never gone anything \nless than perfectly!"
+            "name": "Сасами Аншинзава",
+            "text": "И заверяю тебя, здесь нет<n> абсолютно ничего\nподозрительного! Всё<n> всегда проходит\nисключительно идеально!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "...For my master.",
+            "name": "Сасами Аншинзава",
+            "text": "...У моего мастера.",
             "choice_data_list": [
                 "For your master?! What about for you?!"
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Don't fret! This'll be my first time, so technically, \nI've never failed a patient either!"
+            "name": "Сасами Аншинзава",
+            "text": "Не переживай! Для меня это будет<n> первый раз,\nтак что технически я тоже<n> ещё ни разу не\nошибалась с пациентами!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "And it's not like I have no experience! I spent ten \nyears under a legendary master, fetching dri—I \nmean, training!"
+            "name": "Сасами Аншинзава",
+            "text": "И нельзя сказать, что у меня нет<n> опыта! Я\nцелых десять лет провела под<n> началом\nлегендарного мастера, подавая<n> ча... кхм, то\nесть обучаясь мастерству!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "See? No worries! ☆",
+            "name": "Сасами Аншинзава",
+            "text": "Ну что? Никаких тревог! ☆",
             "choice_data_list": [
                 "(We need to get outta here, stat!)"
             ]
         },
         {
             "name": "Monologue",
-            "text": "There's no way we're doing this. I take \n<chrname> and head for the door, \nwhen..."
+            "text": "Этому ни за что не бывать. Я беру<n>\n<chrname> и направляюсь к двери, как<n>\nвдруг..."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "W-wait! Where are you going?!"
+            "name": "Сасами Аншинзава",
+            "text": "С-стойте! Вы куда?!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "You're Oguri Cap, right? The Umamusume who's \nfighting like crazy to make the folks back home \nproud!",
+            "name": "Сасами Аншинзава",
+            "text": "Ты ведь Огури Кап, верно? Та самая<n> Ума,\nкоторая изо всех сил старается<n> прославить\nродной край!",
             "choice_data_list": [
                 "You've heard of her?"
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Have I heard of her? Of course I have! I'm a big \nfan!"
+            "name": "Сасами Аншинзава",
+            "text": "Слышала ли я о ней? Да конечно<n>слышала! Я её\nбольшая фанатка!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "That's precisely why I'm here! To give you my \nsupport! Let me help you!"
+            "name": "Сасами Аншинзава",
+            "text": "Именно поэтому я здесь! Чтобы<n>поддержать\nтебя! Позволь мне помочь!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Just give me a chance! Pleeease!"
+            "name": "Сасами Аншинзава",
+            "text": "Ну дайте мне хотя бы один шанс!<n>Пожа-а-\nалуйста!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Hmmm... What do you think, Trainer?"
+            "text": "Хм-м-м... Что думаешь, Тренер?"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Please! Pretty please with a carrot on top! I'll even \nlet you choose which chakra to activate!"
+            "name": "Сасами Аншинзава",
+            "text": "Пожалуйста! Очень-очень прошу, с<n>морковочкой\nсверху! Я даже позволю вам<n>самим выбрать, какую\nчакру активировать!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "I'm <i>sure</i> I won't mess up!"
+            "name": "Сасами Аншинзава",
+            "text": "Я <i>уверена</i>, что ничего не<n>испорчу!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Well, pretty sure.",
+            "name": "Сасами Аншинзава",
+            "text": "Ну, почти уверена.",
             "choice_data_list": [
                 "<i>Pretty</i> sure?!"
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "I mean, it's on the sure side! That's <i>good,</i> right? \nAnyway, don't get hung up on the details!"
+            "name": "Сасами Аншинзава",
+            "text": "В смысле, перевес в сторону<n>уверенности! Это\nведь <i>хорошо</i>,<n>правда? В общем, не\nпридирайтесь к<n>мелочам!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Let's get to the good stuff! Which chakra should I \nactivate? Do you want a boost to your abilities? \nYour health? Or maybe your <i>charm?</i>"
-        },
-        {
-            "name": "Monologue",
-            "text": "I smell danger in the air, but I figure there \nmight—and I emphasize <i>might</i>—be a chance of \ngetting something special out of this treatment."
+            "name": "Сасами Аншинзава",
+            "text": "Перейдём к самому главному! Какую<n>чакру\nактивируем? Хотите усилить<n>характеристики?\nПоправить здоровье?<n>Или, может, добавить\n<i>обаяния?</i>"
         },
         {
             "name": "Monologue",
-            "text": "What should we do?",
+            "text": "Я чую неладное, но всё же понимаю:<n> шанс\nполучить от этой процедуры нечто<n> невероятное\nвсё- таки есть — пусть и<n> крохотный."
+        },
+        {
+            "name": "Monologue",
+            "text": "Что же нам делать?",
             "choice_data_list": [
                 "Activate the strength chakra.",
                 "Activate the winning chakra.",
@@ -168,27 +168,27 @@
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "I see, I see. So you want me to activate the \nstrength chakra?"
+            "name": "Сасами Аншинзава",
+            "text": "Ясно, ясно. Значит, активируем<n>чакру силы?"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Then let's get started! Are you ready? There's no \ngoing back after this!",
+            "name": "Сасами Аншинзава",
+            "text": "Тогда начнём! Вы готовы? Пути<n>назад уже не\nбудет!",
             "choice_data_list": [
                 "Go ahead.",
                 "Wait, hold on."
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "All right, leave it to me! Time to locate that \nchakra! Ollie, ollie, oxen free!"
+            "name": "Сасами Аншинзава",
+            "text": "Отлично, положитесь на меня! Пора<n>нащупать\nэту чакру! Раз, два, три,<n>чакра, выходи!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Now, just relaaax... See? No worries! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "А теперь рассла-а-абься... Ну что?<n>Никаких\nтревог! ☆"
         },
         {
-            "name": "Sasami Anshinzawa",
+            "name": "Сасами Аншинзава",
             "text": "Aaand poke!"
         },
         {
@@ -197,78 +197,78 @@
         },
         {
             "name": "Monologue",
-            "text": "Puncture perfect!"
+            "text": "Идеальное попадание!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I think I feel something!"
+            "text": "Кажется, я что-то чувствую!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm gonna go train! I know I can live up to \neveryone's expectations now!"
+            "text": "Я побегу тренироваться! Теперь я<n>точно\nоправдаю всеобщие ожидания!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "<i>Gasp...</i> You're kidding... It actually worked?!"
+            "name": "Сасами Аншинзава",
+            "text": "<i>Ах...</i> Да ладно...<n>Сработало?!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "No waaay! I can't believe it! I'm a total genius!"
-        },
-        {
-            "name": "Monologue",
-            "text": "<chrname> is overflowing with so \nmuch power she's almost unrecognizable."
+            "name": "Сасами Аншинзава",
+            "text": "Не может бы-ы-ыть! Глазам не верю!<n>Да я\nпросто гений!"
         },
         {
             "name": "Monologue",
-            "text": "We took a chance and it paid off! This is a great \nleap toward achieving our goal!"
+            "text": "<chrname> переполняет такая<n> невероятная\nсила, что её просто не<n> узнать."
+        },
+        {
+            "name": "Monologue",
+            "text": "Мы рискнули, и риск оправдался!<n>Это огромный\nшаг к нашей цели!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I don't feel so good..."
+            "text": "Мне что-то нехорошо..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sorry... I feel... totally drained all of a sudden..."
+            "text": "Прости... Все силы... разом<n>улетучились..."
         },
         {
             "name": "Monologue",
-            "text": "<chrname>'s condition deteriorates \nrapidly."
+            "text": "Состояние <chrname> стремительно<n>\nухудшается."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "So... That's that, I guess..."
+            "name": "Сасами Аншинзава",
+            "text": "Ну... похоже, как-то так..."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Well, would you look at the time? I should get \ngoing! Bye! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "Ой, вы только посмотрите на время!<n>Мне пора\nбежать! Чао! ☆"
         },
         {
             "name": "Monologue",
-            "text": "I should've known better than to test our luck. \nEven though I'm not the one suffering, I'm \nsomehow filled with a sense of regret."
+            "text": "Мне стоило быть благоразумнее и не<n>испытывать\nсудьбу. И хотя страдаю не я,<n>меня всё равно\nпереполняет горькое<n>сожаление."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "I see, I see. So, you want me to activate the \nwinning chakra?"
+            "name": "Сасами Аншинзава",
+            "text": "Ясно, ясно. Значит, активируем<n>чакру победы?"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Then let's get started! Are you ready? There's no \ngoing back after this!",
+            "name": "Сасами Аншинзава",
+            "text": "Тогда начнём! Вы готовы? Пути<n>назад уже не\nбудет!",
             "choice_data_list": [
                 "Go ahead.",
                 "Wait, hold on."
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "All right, leave it to me! Time to locate that \nchakra! Ollie, ollie, oxen free!"
+            "name": "Сасами Аншинзава",
+            "text": "Отлично, положитесь на меня! Пора<n>нащупать\nэту чакру! Раз, два, три,<n>чакра, выходи!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Now, just relaaax... See? No worries! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "А теперь рассла-а-абься... Ну что?<n>Никаких\nтревог! ☆"
         },
         {
-            "name": "Sasami Anshinzawa",
+            "name": "Сасами Аншинзава",
             "text": "Aaand poke!"
         },
         {
@@ -277,78 +277,78 @@
         },
         {
             "name": "Monologue",
-            "text": "Puncture perfect!"
+            "text": "Идеальное попадание!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I think I feel something!"
+            "text": "Кажется, я что-то чувствую!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm gonna go train! I know I can live up to \neveryone's expectations now!"
+            "text": "Я побегу тренироваться! Теперь я<n>точно\nоправдаю всеобщие ожидания!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "<i>Gasp...</i> You're kidding... It actually worked?!"
+            "name": "Сасами Аншинзава",
+            "text": "<i>Ах...</i> Да ладно...<n>Сработало?!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "No waaay! I can't believe it! I'm a total genius!"
-        },
-        {
-            "name": "Monologue",
-            "text": "I can sense a huge improvement in \n<chrname>'s skills."
+            "name": "Сасами Аншинзава",
+            "text": "Не может бы-ы-ыть! Глазам не верю!<n>Да я\nпросто гений!"
         },
         {
             "name": "Monologue",
-            "text": "We took a chance and it paid off! This is a great \nleap toward achieving our goal!"
+            "text": "Я чувствую, как мастерство<n> <chrname>\nвыросло в разы."
+        },
+        {
+            "name": "Monologue",
+            "text": "Мы рискнули, и риск оправдался!<n>Это огромный\nшаг к нашей цели!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I don't feel so good..."
+            "text": "Мне что-то нехорошо..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sorry... I feel... totally drained all of a sudden..."
+            "text": "Прости... Все силы... разом<n>улетучились..."
         },
         {
             "name": "Monologue",
-            "text": "<chrname>'s condition deteriorates \nrapidly."
+            "text": "Состояние <chrname> стремительно<n>\nухудшается."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "So... That's that, I guess..."
+            "name": "Сасами Аншинзава",
+            "text": "Ну... похоже, как-то так..."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Well, would you look at the time? I should get \ngoing! Bye! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "Ой, вы только посмотрите на время!<n>Мне пора\nбежать! Чао! ☆"
         },
         {
             "name": "Monologue",
-            "text": "I should've known better than to test our luck. \nEven though I'm not the one suffering, I'm \nsomehow filled with a sense of regret."
+            "text": "Мне стоило быть благоразумнее и не<n>испытывать\nсудьбу. И хотя страдаю не я,<n>меня всё равно\nпереполняет горькое<n>сожаление."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "I see, I see. So, you want me to activate the \nhealth chakra?"
+            "name": "Сасами Аншинзава",
+            "text": "Ясно, ясно. Значит, активируем<n>чакру здоровья?"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Then let's get started! Are you ready? There's no \ngoing back after this!",
+            "name": "Сасами Аншинзава",
+            "text": "Тогда начнём! Вы готовы? Пути<n>назад уже не\nбудет!",
             "choice_data_list": [
                 "Go ahead.",
                 "Wait, hold on."
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "All right, leave it to me! Time to locate that \nchakra! Ollie, ollie, oxen free!"
+            "name": "Сасами Аншинзава",
+            "text": "Отлично, положитесь на меня! Пора<n>нащупать\nэту чакру! Раз, два, три,<n>чакра, выходи!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Now, just relaaax... See? No worries! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "А теперь рассла-а-абься... Ну что?<n>Никаких\nтревог! ☆"
         },
         {
-            "name": "Sasami Anshinzawa",
+            "name": "Сасами Аншинзава",
             "text": "Aaand poke!"
         },
         {
@@ -357,78 +357,78 @@
         },
         {
             "name": "Monologue",
-            "text": "Puncture perfect!"
+            "text": "Идеальное попадание!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I think I feel something!"
+            "text": "Кажется, я что-то чувствую!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm gonna go train! I know I can live up to \neveryone's expectations now!"
+            "text": "Я побегу тренироваться! Теперь я<n>точно\nоправдаю всеобщие ожидания!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "<i>Gasp...</i> You're kidding... It actually worked?!"
+            "name": "Сасами Аншинзава",
+            "text": "<i>Ах...</i> Да ладно...<n>Сработало?!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "No waaay! I can't believe it! I'm a total genius!"
-        },
-        {
-            "name": "Monologue",
-            "text": "<chrname>'s entire body is radiating a \nhealthy glow. She's the absolute picture of health."
+            "name": "Сасами Аншинзава",
+            "text": "Не может бы-ы-ыть! Глазам не верю!<n>Да я\nпросто гений!"
         },
         {
             "name": "Monologue",
-            "text": "We took a chance and it paid off! This is a great \nleap toward achieving our goal!"
+            "text": "Всё тело <chrname> излучает<n> здоровое\nсияние. Она выглядит<n> воплощением жизненной\nсилы."
+        },
+        {
+            "name": "Monologue",
+            "text": "Мы рискнули, и риск оправдался!<n>Это огромный\nшаг к нашей цели!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I don't feel so good..."
+            "text": "Мне что-то нехорошо..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sorry... I feel... totally drained all of a sudden..."
+            "text": "Прости... Все силы... разом<n>улетучились..."
         },
         {
             "name": "Monologue",
-            "text": "<chrname>'s condition deteriorates \nrapidly."
+            "text": "Состояние <chrname> стремительно<n>\nухудшается."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "So... That's that, I guess..."
+            "name": "Сасами Аншинзава",
+            "text": "Ну... похоже, как-то так..."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Well, would you look at the time? I should get \ngoing! Bye! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "Ой, вы только посмотрите на время!<n>Мне пора\nбежать! Чао! ☆"
         },
         {
             "name": "Monologue",
-            "text": "I should've known better than to test our luck. \nEven though I'm not the one suffering, I'm \nsomehow filled with a sense of regret."
+            "text": "Мне стоило быть благоразумнее и не<n>испытывать\nсудьбу. И хотя страдаю не я,<n>меня всё равно\nпереполняет горькое<n>сожаление."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "I see, I see. So, you want me to activate the \ncharm chakra?"
+            "name": "Сасами Аншинзава",
+            "text": "Ясно, ясно. Значит, активируем<n>чакру обаяния?"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Then let's get started! Are you ready? There's no \ngoing back after this!",
+            "name": "Сасами Аншинзава",
+            "text": "Тогда начнём! Вы готовы? Пути<n>назад уже не\nбудет!",
             "choice_data_list": [
                 "Go ahead.",
                 "Wait, hold on."
             ]
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "All right, leave it to me! Time to locate that \nchakra! Ollie, ollie, oxen free!"
+            "name": "Сасами Аншинзава",
+            "text": "Отлично, положитесь на меня! Пора<n>нащупать\nэту чакру! Раз, два, три,<n>чакра, выходи!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Now, just relaaax... See? No worries! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "А теперь рассла-а-абься... Ну что?<n>Никаких\nтревог! ☆"
         },
         {
-            "name": "Sasami Anshinzawa",
+            "name": "Сасами Аншинзава",
             "text": "Aaand poke!"
         },
         {
@@ -437,79 +437,79 @@
         },
         {
             "name": "Monologue",
-            "text": "Puncture perfect!"
+            "text": "Идеальное попадание!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I think I feel something!"
+            "text": "Кажется, я что-то чувствую!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm gonna go train! I know I can live up to \neveryone's expectations now!"
+            "text": "Я побегу тренироваться! Теперь я<n>точно\nоправдаю всеобщие ожидания!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "<i>Gasp...</i> You're kidding... It actually worked?!"
+            "name": "Сасами Аншинзава",
+            "text": "<i>Ах...</i> Да ладно...<n>Сработало?!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "No waaay! I can't believe it! I'm a total genius!"
-        },
-        {
-            "name": "Monologue",
-            "text": "<chrname> is overflowing with charm. \nShe's bound to turn heads everywhere she goes."
+            "name": "Сасами Аншинзава",
+            "text": "Не может бы-ы-ыть! Глазам не верю!<n>Да я\nпросто гений!"
         },
         {
             "name": "Monologue",
-            "text": "We took a chance and it paid off! This is a great \nleap toward achieving our goal!"
+            "text": "<chrname> прямо-таки лучится<n> обаянием.\nТеперь все вокруг будут<n> провожать её\nвосхищёнными взглядами."
+        },
+        {
+            "name": "Monologue",
+            "text": "Мы рискнули, и риск оправдался!<n>Это огромный\nшаг к нашей цели!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I don't feel so good..."
+            "text": "Мне что-то нехорошо..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sorry... I feel... totally drained all of a sudden..."
+            "text": "Прости... Все силы... разом<n>улетучились..."
         },
         {
             "name": "Monologue",
-            "text": "<chrname>'s condition deteriorates \nrapidly."
+            "text": "Состояние <chrname> стремительно<n>\nухудшается."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "So... That's that, I guess..."
+            "name": "Сасами Аншинзава",
+            "text": "Ну... похоже, как-то так..."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Well, would you look at the time? I should get \ngoing! Bye! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "Ой, вы только посмотрите на время!<n>Мне пора\nбежать! Чао! ☆"
         },
         {
             "name": "Monologue",
-            "text": "I should've known better than to test our luck. \nEven though I'm not the one suffering, I'm \nsomehow filled with a sense of regret."
+            "text": "Мне стоило быть благоразумнее и не<n>испытывать\nсудьбу. И хотя страдаю не я,<n>меня всё равно\nпереполняет горькое<n>сожаление."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Aww, c'mon! Don't be like that!",
+            "name": "Сасами Аншинзава",
+            "text": "Ну э-э-эй! Не надо так!",
             "choice_data_list": [
                 "Decline.",
                 "Reconsider."
             ]
         },
         {
-            "name": "Tazuna Hayakawa",
-            "text": "Hey! You there! I hope you know trespassers <i>will</i> \nbe prosecuted!"
+            "name": "Тазуна Хаякава",
+            "text": "Эй! Вы там! Нарушители границ<n>академии\nпривлекаются к ответственности!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Gah! I've been found out!"
+            "name": "Сасами Аншинзава",
+            "text": "Ой! Меня раскусили!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Welp, I'm outta here! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "Всё, я смываюсь! ☆"
         },
         {
-            "name": "Tazuna Hayakawa",
-            "text": "Hey! Stop right there!"
+            "name": "Тазуна Хаякава",
+            "text": "Эй! Немедленно стойте!"
         },
         {
             "name": "Oguri Cap",
@@ -517,7 +517,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "You know how homemade pickles are the most \ndelicious? It's the time and effort required to \nprepare them that makes them taste so good. I \nthink it's best for us to work hard every day too!",
+            "text": "Знаешь, домашние соленья ведь<n> самые вкусные? В\nних вкладывают столько<n> сил и времени, оттого\nони и хороши.<n> Думаю, и нам лучше каждый день\nусердно<n> трудиться!",
             "choice_data_list": [
                 "Agreed.",
                 "Agreed."
@@ -525,43 +525,43 @@
         },
         {
             "name": "Monologue",
-            "text": "I'm curious who this Anshinzawa character really \nis, but there's no use ruminating over it. Best to \nforget about today and move on."
+            "text": "Мне любопытно, кто же на самом<n> деле эта\nАншинзава, но ломать над этим<n> голову\nбессмысленно. Лучше забыть о<n> сегодняшнем дне и\nдвигаться дальше."
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Had a change of heart, did you? No worries, it \nhappens!"
+            "name": "Сасами Аншинзава",
+            "text": "Передумали, да? Никаких тревог,<n>бывает!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Go ahead and tell me which chakra you want me \nto activate, then!"
+            "name": "Сасами Аншинзава",
+            "text": "Ну же, говорите, какую чакру мне<n>активировать!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Well?! Don't leave me hanging! Wait a second... \nHow long have I been here?"
+            "name": "Сасами Аншинзава",
+            "text": "Ну?! Чего застыли? Стоп... А<n>сколько я вообще\nздесь нахожусь?"
         },
         {
-            "name": "Tazuna Hayakawa",
-            "text": "Hey! You there! I hope you know trespassers <i>will</i> \nbe prosecuted!"
+            "name": "Тазуна Хаякава",
+            "text": "Эй! Вы там! Нарушители границ<n>академии\nпривлекаются к ответственности!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Gah! I've been found out!"
+            "name": "Сасами Аншинзава",
+            "text": "Ой! Меня раскусили!"
         },
         {
-            "name": "Sasami Anshinzawa",
-            "text": "Welp, I'm outta here! ☆"
+            "name": "Сасами Аншинзава",
+            "text": "Всё, я смываюсь! ☆"
         },
         {
-            "name": "Tazuna Hayakawa",
-            "text": "Hey! Stop right there!"
-        },
-        {
-            "name": "Monologue",
-            "text": "The situation takes a sharp turn before I can \nmake a decision."
+            "name": "Тазуна Хаякава",
+            "text": "Эй! Немедленно стойте!"
         },
         {
             "name": "Monologue",
-            "text": "What was that all about? <chrname> \nand I look at each other in bewilderment."
+            "text": "Ситуация принимает крутой оборот<n>прежде, чем\nя успеваю принять решение."
+        },
+        {
+            "name": "Monologue",
+            "text": "Что это вообще было? Мы с<n><chrname>\nозадаченно переглядываемся."
         }
     ],
     "title": "Just an Acupuncturist, No Worries! ☆"

@@ -2,123 +2,126 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "While visiting Bubblyland, I see Winning\nTicket\ntending to someone."
+            "text": "В Бабблленде я замечаю Уиннинг Тикет,<n> которая\nкому-то помогает.",
+            "name": "Монолог"
         },
         {
-            "text": "Are you okay?! You must have twisted\nyour ankle!\nHold onto my shoulders!",
+            "text": "Ты в порядке?! Наверное, лодыжку<n> подвернул!\nДержись за мои плечи!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yowch! Geez Louise, that smarts!",
+            "text": "Ай-яй! Ёлки-палки, вот же больно!",
             "name": "???"
         },
         {
-            "text": "You poor thing! I'll go call the park staff!",
+            "text": "Бедняжка! Позову сотрудников парка!",
             "name": "Марузенски"
         },
         {
-            "text": "No way! I'm about to go on stage! They\nwon't let\nme dance if they find out I'm\nhurt!",
+            "text": "Ни за что! Мне вот-вот на сцену!<n> Узнают о\nтравме — не дадут<n> танцевать!",
             "name": "???"
         },
         {
-            "text": "Wait, are you... You're the star of\nBubblyland,\nFuzzy Buddy, right?!",
+            "text": "Погоди, ты ведь... Звезда<n> Бабблленда, Пушистый\nДружок?!",
             "name": "Марузенски"
         },
         {
-            "text": "Yes. It is I, Fuzzy Buddy, star to kiddos\n\neverywhere. Even if I have to sacrifice my\nfeet\nand my Friday night, I <i>will</i> stand on\nthat stage\nand bring a smile to their\nfaces!",
+            "text": "Да. Это я, Пушистый Дружок, кумир всех<n>\nдетишек. Даже если придётся пожертвовать\nногами<n> и пятничным вечером, я <i>всё равно</i> выйду<n>\nна сцену и подарю им<n> улыбки!",
             "name": "Fuzzy Buddy",
             "choice_data_list": [
                 "You're seriously planning to dance in this state?"
             ]
         },
         {
-            "text": "...Uwaaaagh! That's such a cool way to\nliiive!",
+            "text": "...Уа-а-а! Какой же ты<n>круто-о-ой!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It takes a lot of guts to sacrifice your\nlegs!\nEntertainment must really mean the\nworld to\nyou... You're such a bright,\nsparkly staaarrr!",
+            "text": "Нужна огромная сила духа, чтобы пожертвовать<n>\nногами! Значит, радовать людей для<n> тебя важнее\nвсего... Ты такая яркая,<n> сияющая звезда-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I gotta help you! How about I stand in\nfor you?!",
+            "text": "Надо тебе помочь! Давай я тебя<n>заменю?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Let me help too! You always put on such\ngreat\nshows for us, Fuzzy Buddy. Now\nwe can do\nsomething for you! ♪",
+            "text": "И я помогу! Ты всегда устраиваешь для нас\nтакие<n> замечательные шоу, Пушистый Дружок.<n>\nТеперь наша очередь тебя выручить! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "But you're totally unprepared! I can't let\nyou two\ngo up on that stage like this!",
+            "text": "Но вы же совершенно не готовы! Не могу<n>\nвыпустить вас на сцену вот так!",
             "name": "Fuzzy Buddy"
         },
         {
-            "text": "Please! We'll make sure the show's\nspectacular!\nWe won't let you down!",
+            "text": "Пожалуйста! Мы обязательно устроим<n> потрясающее\nшоу! Не подведём!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Th-those eyes! They're burning with true\nbubbly\nfire! ...All right. I believe in you\ntwo!",
+            "text": "Э-эти глаза! В них горит настоящий<n> огонь\nдиско! ...Хорошо. Я в вас<n> верю!",
             "name": "Fuzzy Buddy"
         },
         {
-            "text": "Tonight's show is up to you guys!",
+            "text": "Сегодняшнее шоу за вами!",
             "name": "Fuzzy Buddy"
         },
         {
-            "text": "Having taken Fuzzy Buddy to the\ninfirmary, we\nhead back to the stage\nwhere we can already hear\nlively music.\nIt sounds like the show is starting!"
+            "text": "Проводив Пушистого Дружка<n> в медпункт, мы\nвозвращаемся<n> к сцене. Уже слышна задорная<n>\nмузыка. Похоже, шоу начинается!",
+            "name": "Монолог"
         },
         {
-            "text": "YAAAY! Hey, everyone! Tonight we've\ngot\nsomething extra special for all of\nyou!",
+            "text": "УРА-А-А! Всем привет! Сегодня<n> вас ждёт кое-что<n>\nособенное!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Woohoo! Let that fever rock your whole\nbody!",
+            "text": "Ю-ху-у-у! Пусть эта лихорадка захватит всё<n>\nтело!",
             "name": "Марузенски"
         },
         {
-            "text": "Huh? Where's Fuzzy Buddy?",
+            "text": "А? А где Пушистый Дружок?",
             "name": "Audience"
         },
         {
-            "text": "Nighttime Bubblyland starts now! Let's\nget things\nbubbly!",
+            "text": "Ночной Бабблленд начинается! Пора как следует<n>\nвспенить этот вечер!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "BOOO! You call that dancing?!/nGet\nFuzzy\nBuddy out here already!",
+            "text": "БУ-У-У! Это, по-вашему, танцы?!<n> Выпускайте\nПушистого Дружка!",
             "name": "Audience"
         },
         {
-            "text": "Oh my... What a tough crowd. This is\nrough!",
+            "text": "Ой-ой... Суровая публика. Тяжело<n>придётся!",
             "name": "Марузенски"
         },
         {
-            "text": "Regroup, Maruzen! As you'd say, it's\ntime to\nboogie-woogie!",
+            "text": "Соберись, Марузен! Как ты говоришь,<n> самое\nвремя для буги-вуги!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Wahooo! Are y'all feeling it?! My\nengine's going\n<i>full throttle!</i>",
+            "text": "Ю-ху-у-у! Чувствуете?! Мой двигатель<n> работает\n<i>на полную!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Are they seriously going to dance all\nnight?\nThey're gonna regret that in the\nmorning!",
+            "text": "Они что, правда всю ночь<n> танцевать собрались?\nУтром<n> пожалеют!",
             "name": "Audience"
         },
         {
-            "text": "The two desperate dancers go nonstop\nfor over\nan hour, and the audience starts\nto see them in a\nnew light!"
+            "text": "Две отчаянные танцовщицы не<n> останавливаются\nбольше часа, и зрители начинают<n> смотреть на\nних иначе!",
+            "name": "Монолог"
         },
         {
-            "text": "Ahaha! This is so fun! Come on,\neveryone! Get\nlouder! Give in to the\nFEVER!",
+            "text": "А-ха-ха! Как же весело! Ну же,<n> все! Ещё\nгромче! Поддайтесь<n> ЛИХОРАДКЕ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Who cares about time? We're back in\nthe bubble\nera now!/nBack in time, back\nin style!",
+            "text": "Кому нужно это время? Мы снова в<n> эпохе\n«пузыря»! Назад в прошлое, назад<n> к стилю!",
             "name": "Audience"
         },
         {
-            "text": "It's working, Tickezo! They're all in sync!",
+            "text": "Получается, Тикезо! Все поймали наш ритм!",
             "name": "Марузенски"
         },
         {
-            "text": "We're just getting warmed up! Let's go,\neveryone!\nGet it MOVING!",
+            "text": "Мы только разогрелись! Ну же,<n>все! ДВИГАЕМСЯ!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -126,32 +129,36 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Splaaash!</i>"
+            "text": "<i>Splaaash!</i>",
+            "name": "Монолог"
         },
         {
-            "text": "Уиннинг Тикит performs a flip in midair,\nbefore\ndiving into the pool with\nacrobatic flair!"
+            "text": "Уиннинг Тикит performs a flip in midair,\nbefore\ndiving into the pool with\nacrobatic flair!",
+            "name": "Монолог"
         },
         {
-            "text": "WOOHOOO!/nRock our socks off!",
+            "text": "Ю-ХУ-У-У! Вот это зажгли!",
             "name": "Audience"
         },
         {
-            "text": "The spectators start diving in one after\nanother! It\nlooks like Уиннинг Тикит's\nenthusiasm has caught\nhold of them!"
+            "text": "The spectators start diving in one after\nanother! It\nlooks like Уиннинг Тикит's\nenthusiasm has caught\nhold of them!",
+            "name": "Монолог"
         },
         {
-            "text": "Hehe! They're totally into it! Looks like\nthey all\nwanna make the most of their\ntime here!",
+            "text": "Хе-хе! Они прямо загорелись! Видно,<n> что все\nхотят отдохнуть здесь на<n> полную!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Check you out, thinking of the fans!\nYou're\npractically a star yourself! ♪",
+            "text": "Вот молодец, о поклонниках думаешь!<n> Да ты сама\nпочти звезда! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "If they wish hard enough for it, anyone\ncan be\nwhoever they wanna be! I'm so\nhappy I got to\nshow that to them!",
+            "text": "Если очень захотеть, каждый сможет<n> стать тем,\nкем мечтает! Я так<n> рада, что показала им это!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "With their improvised show, Winning\nTicket and\nМарузенски bring more fun\nto Bubblyland than\nit's ever known!"
+            "text": "With their improvised show, Winning\nTicket and\nМарузенски bring more fun\nto Bubblyland than\nit's ever known!",
+            "name": "Монолог"
         }
     ]
 }

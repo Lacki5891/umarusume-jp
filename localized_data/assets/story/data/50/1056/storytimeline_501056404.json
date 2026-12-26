@@ -2,8 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "As the autumn Tenno Sho draws closer,\nSilence\nSuzuka questions\nMatikanefukukitaru about\nwhether she is\nhappy or not.",
-            "name": "Монолог"
+            "text": "По мере приближения осеннего Tenno<n>Sho\nСайленс Сузука спрашивает<n>Матиканэфукукитару,\nсчастлива она или<n>нет.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "осеннего Tenno Sho"
+            ]
         },
         {
             "text": "Матиканэфукукитару answers that, thanks\nto her\nfans and I, she's very happy being\nable to run her\nheart out now.",

@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Whoa, we're already back at the\nacademy! Today\nwent by in a flash!",
+            "text": "Ого, мы уже вернулись в академию!<n>Сегодняшний\nдень пролетел в мгновение<n>ока!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Huh? Isn't that...",
+            "text": "Хм? Разве это не...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What is it?"
@@ -17,26 +17,26 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What if she's found out that it was me\nwho placed\nthe whoopee cushions in the\nstudent council\noffice?!",
+            "text": "Что, если она узнала, что это я<n>подложила\nподушки-пердушки в кабинете<n>студсовета?!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What did you do that for?!"
             ]
         },
         {
-            "text": "Don't get the wrong idea! It was a spell!\nIf\nsuccessful, it's supposed to give you\ncourage!",
+            "text": "Не пойми меня неправильно! Это<n> было\nзаклинание! Если всё сработает,<n> оно должно\nпридать храбрости!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Still, I can't have her finding out the\ntruth! If she\ndoes, the spell becomes a\ncurse!",
+            "text": "И всё же я не могу допустить,<n>чтобы она\nузнала правду! Если она<n>узнает, заклинание\nпревратится в<n>проклятие!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Trainer... Nay! <i>Divine Trainer!</i>",
+            "text": "Тренер... Нет! *Божественный<n>тренер!*",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I entrust this life of mine into your care!\nPlease do\nwell by me!",
+            "text": "Я вверяю свою жизнь в твои руки!<n>Пожалуйста,\nпозаботься обо мне!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -44,18 +44,18 @@
             "name": "Монолог"
         },
         {
-            "text": "Where did Fukukitaru get off to? I swear\nI just\nsaw her over here...",
+            "text": "И куда подевалась Фукукитару?<n>Клянусь, я\nтолько что видела её здесь...",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "She said something came up."
             ]
         },
         {
-            "text": "Is that so... Then, could you pass on this\nmessage\nfor me?",
+            "text": "Вот как... Тогда не мог бы ты<n>передать ей\nкое-что от меня?",
             "name": "Эйр Грув"
         },
         {
-            "text": "I'd prefer to tell her in person, but I have\nan\nemergency meeting to get to. I'm\nafraid I can't\nspare the time.",
+            "text": "Я бы предпочла сказать ей лично,<n>но мне нужно\nспешить на экстренное<n>собрание. Боюсь, у меня\nсовсем нет<n>времени.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "Sure.",
@@ -63,26 +63,26 @@
             ]
         },
         {
-            "text": "Please tell her I said... thank you.",
+            "text": "Пожалуйста, передай ей... спасибо.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "Wh-why?"
             ]
         },
         {
-            "text": "This morning at the dorm, she forced this\nhole\npunch into my hands with all this\ntalk that it was\nmy lucky item.",
+            "text": "Сегодня утром в общежитии она<n> буквально\nвсучила мне в руки этот<n> дырокол, твердя, что\nэто мой счастливый<n> предмет.",
             "name": "Эйр Грув"
         },
         {
-            "text": "To be honest, I wasn't sure I believed in\n\nfortune-telling, but thanks to her, I was\nable to\nprepare for my upcoming\nmeeting effectively.",
+            "text": "Честно говоря, я не была уверена,<n>что верю в\nгадания, но благодаря ей мне<n>удалось эффективно\nподготовиться к<n>предстоящему собранию.",
             "name": "Эйр Грув"
         },
         {
-            "text": "That being said, her usual reckless\nbehavior is not\nacceptable. She\nshouldn't get carried away.",
+            "text": "При этом её обычное безрассудное<n>поведение\nнеприемлемо. Ей не стоит<n>зарываться.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Tell her that for me too.",
+            "text": "Передай ей это тоже.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "...And that's what Эйр Грув had to say."
@@ -93,26 +93,26 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Wahhh! I'm so happy!",
+            "text": "Ва-а-а-а! Я так рада!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Having someone validate my\ndivinations... It's like\nI'm being validated\ntoo!",
+            "text": "Когда кто-то признаёт мои<n>гадания... Это\nсловно признают и меня<n>саму!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I know why this happened...",
+            "text": "Я знаю, почему это произошло...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's because I put myself at risk placing\nall those\nwhoopee cushions! I'm sure of\nit!",
+            "text": "Это потому, что я подвергла себя<n> риску,\nраскладывая все те подушки-<n> пердушки! Я\nуверена в этом!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Try not to overdo it, okay?"
             ]
         },
         {
-            "text": "Sure! I don't really understand what you\nmean,\nbut I'll try not to!",
+            "text": "Конечно! Я не совсем понимаю, о<n>чём ты, но я\nпостараюсь!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -120,46 +120,49 @@
             "name": "Эйр Грув"
         },
         {
-            "text": "Gah! You traitooor!",
+            "text": "Вон там?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hey, what's with the attitude? I'm only\nhere to\nthank you for this morning.",
+            "text": "Ах! Предатель!",
             "name": "Эйр Грув"
         },
         {
-            "text": "Huh? Thank me? Oh, are you talking\nabout the\nlucky item?",
+            "text": "Эй, что за поведение? Я пришла<n>лишь\nпоблагодарить тебя за сегодняшнее<n>утро.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Yes, that's right. Thanks to that hole\npunch you\ngave me—",
+            "text": "А? Поблагодарить? О, ты о<n>счастливом предмете?",
             "name": "Эйр Грув"
         },
         {
-            "text": "Oh, so that's what it was! I thought you\nfound out\nthat it was me who planted all\nthe whoopee\ncushions last week!",
+            "text": "Да, верно. Благодаря тому<n>дыроколу, что ты\nмне дала—",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Oof..."
             ]
         },
         {
-            "text": "Oh? So that was <i>your</i> doing?",
-            "name": "Эйр Грув"
+            "text": "А, так вот в чём дело! А я-то<n>думала, ты\nузнала, что это я подложила<n>все те\nподушки-пердушки на прошлой<n>неделе!",
+            "name": "Эйр Грув",
+            "choice_data_list": [
+                "Ой..."
+            ]
         },
         {
             "text": "Oops...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Why don't the two of us go to the\nstudent council\noffice now so everyone\ncan... thank you... for you\ncontributions?",
+            "text": "Ой-ёй...",
             "name": "Эйр Грув"
         },
         {
-            "text": "Arghh! Someone save meee!",
+            "text": "Почему бы нам двоим не пройти<n>сейчас в\nкабинет студсовета, чтобы все<n>могли...\nотблагодарить тебя... за твой<n>вклад?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "...Well, she's on her way to retrieve the\nwhoopee\ncushions at least.",
+            "text": "Арх-х-х! Спасите меня кто-нибудь!",
             "name": "Монолог"
         },
         {

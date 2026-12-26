@@ -6,26 +6,26 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Woohoooo! I won! I WON! I got first\nplace!",
+            "text": "Ю-ху-у-у! Я выиграла! ВЫИГРАЛА! Первое<n>место!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Trainer! Trainer, I won!",
+            "text": "Тренер! Тренер, я победила!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Great job, Ticket!"
             ]
         },
         {
-            "text": "I... <i>Sob...</i> I-I did it!",
+            "text": "Я... <i>Хнык...</i> Я-я справилась!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Waaaaah! I'm so overwhelmed right\nnooow!",
+            "text": "Уа-а-а! Меня сейчас просто переполняют<n>\nчу-у-увства!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I ran as hard as I could, even more than\nfull\npower... And I got first! I'm so happy!",
+            "text": "Я бежала изо всех сил, даже сильнее, чем на<n>\nполную... И стала первой! Как же я счастлива!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "You really did great!",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "text": "I ran as hard as I could, even more than\nfull\npower... And I got first! I'm so happy!",
+            "text": "Я бежала изо всех сил, даже сильнее, чем на<n>\nполную... И стала первой! Как же я счастлива!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "You really did great!",
@@ -45,57 +45,61 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I know exactly why I won too...",
+            "text": "И я точно знаю, почему победила...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It's 'cause I have a trainer who ALWAYS\ngoes all\nout in helping me!",
+            "text": "Потому что мой тренер ВСЕГДА помогает<n> мне изо\nвсех сил!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What I'm saying is... we got this win\ntogether!",
+            "text": "В общем... эту победу мы одержали<n>вместе!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So congratulations, Trainer!",
+            "text": "Так что поздравляю тебя, тренер!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Then how about we celebrate tonight?"
             ]
         },
         {
-            "text": "Ooh! A celebration!",
+            "text": "О-о-о! Праздник!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Okay, you got it!",
+            "text": "Отличная идея! Давай отпразднуем<n>нашу победу!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm gonna go full blast at the next one\ntoo!\nThere's no way I'll ever lose!",
+            "text": "Хорошо, договорились!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "It's great to see you so confident!"
             ]
         },
         {
-            "text": "Of course I'm confident! I feel like I can't\npossibly\nlose!",
+            "text": "В следующий раз тоже побегу на<n> полную! Ни за\nчто не проиграю!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Радует твоя уверенность!",
+                "Радует твоя уверенность!"
+            ]
+        },
+        {
+            "text": "Конечно, я уверена в себе! Такое чувство,\nбудто проиграть<n> просто невозможно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Not if I'm running my best, that's for\nsure! And I\nknow you're doing your best\nto help me too...",
+            "text": "Если бегу изо всех сил — точно не<n> проиграю! И\nзнаю, что ты тоже стараешься<n> мне помочь...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "When I think about it like that, both my\nbody and\nspirit can run at full power!",
+            "text": "Как подумаю об этом — и тело, и<n> дух заряжаются\nна полную мощь!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All riiiight! Look forward to the next\nrace! It's\ngonna be GREAT!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "Great idea! Let's have a celebration of\nour\nvictory!",
+            "text": "Ла-а-адно! Жди следующего<n> забега! Будет\nЗДОРОВО!",
             "name": "Уиннинг Тикит"
         }
     ]

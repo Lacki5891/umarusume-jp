@@ -3,11 +3,11 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "Today is the first day of summer camp and the \nstart of a more rigorous performance-improving \ntraining routine."
+            "text": "Сегодня первый день летнего лагеря<n>— старт\nусиленных тренировок для вывода<n>показателей на\nновый уровень."
         },
         {
             "name": "Oguri Cap",
-            "text": "So this is the camp dorm... I just have one \nquestion.",
+            "text": "Так вот оно какое, общежитие<n>лагеря... У меня\nтолько один вопрос.",
             "choice_data_list": [
                 "What is it?",
                 "What is it?"
@@ -15,7 +15,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Is there an all-you-can-eat buffet here?",
+            "text": "Здесь есть шведский стол с<n>неограниченным\nчислом подходов?",
             "choice_data_list": [
                 "...You remember this is a training camp, right?",
                 "...You remember this is a training camp, right?"
@@ -23,19 +23,19 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I haven't forgotten. And I know how important it \nis."
+            "text": "Я ничего не забыла. И прекрасно<n>понимаю,\nнасколько это важно."
         },
         {
             "name": "Oguri Cap",
-            "text": "If I want to win all of my races, I'm gonna have to \ntrain hard."
+            "text": "Если я хочу побеждать во всех<n>забегах, мне\nпридётся вкалывать до<n>седьмого пота."
         },
         {
             "name": "Oguri Cap",
-            "text": "Don't worry. I'm gonna go all-out. It's just that... \nfood's important too."
+            "text": "Не волнуйся. Я выложусь на<n>максимум.\nПросто... еда тоже очень<n>важна."
         },
         {
             "name": "Monologue",
-            "text": "And so marks the beginning of an action-packed \nsummer camp with Oguri Cap."
+            "text": "Так начинается наш насыщенный<n>событиями\nлетний лагерь с Огури Кап."
         }
     ],
     "title": "Summer Camp (Year 2) Begins!"

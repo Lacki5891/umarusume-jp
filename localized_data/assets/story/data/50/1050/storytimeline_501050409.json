@@ -2,16 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's time for the Hopeful Stakes.",
+            "text": "Приходит время Хоупфул Стейкс.",
             "name": "Монолог"
         },
         {
-            "text": "But the audience only talks about two\nparticular\nUmamusume who have\ncontinued to shine after\ntheir debut.",
+            "text": "Но зрители обсуждают лишь двух<n> умамусумэ,\nкоторые<n> после дебюта всё ярче сияют.",
             "name": "Монолог"
         },
         {
             "text": "The buzz is all about Уиннинг Тикит and\nBiwa\nHayahide, and which of them will\nwin the Satsuki\nSho.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Сацуки Сё"
+            ]
         },
         {
             "text": "Нарита Таисин steps up to the racecourse\nto show\nthe world her true abilities and\nmake her presence\nknown.",

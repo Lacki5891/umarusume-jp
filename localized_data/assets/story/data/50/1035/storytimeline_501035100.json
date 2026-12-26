@@ -3,114 +3,130 @@
     "text_block_list": [
         {
             "text": "Starting today, Уиннинг Тикит will be\ntaking on\nthe Twinkle Series!",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Уиннинг Тикет",
+                "серии «Твинкл»"
+            ]
         },
         {
-            "text": "Back when I first watched the Japanese\nDerby...",
+            "text": "Когда я впервые смотрела<n>Японское дерби...",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Японское дерби"
+            ]
+        },
+        {
+            "text": "«Дерби — это забег, полный мечтаний!»",
+            "name": "Woman",
+            "color_text_info_list": [
+                "Дерби"
+            ]
+        },
+        {
+            "text": "Так мне сказала женщина,<n>которая сидела рядом!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "\"The Derby is a race filled with dreams!\"",
-            "name": "Woman"
-        },
-        {
-            "text": "That's what the lady sitting next to me\ntold me!",
+            "text": "И она была права — страсть<n> просто витала в\nвоздухе! У всех<n> так горели глаза от волнения<n> и\nпредвкушения!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "And she was right—I could feel the\npassion in the\nair! Everyone's eyes were\nsparkling with all the\ntension and\nexcitement!",
+            "text": "Но больше всего мне запомнилось...<n> что было\nпосле финиша!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But the thing I remember most is... what\n\nhappened when the race finished!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "Amazing! She finally did it! Her dream\ncame true!",
+            "text": "Потрясающе! Она всё-таки смогла!<n> Её мечта\nсбылась!",
             "name": "Spectator"
         },
         {
-            "text": "The crowd went wild! It was like the air\nwas\nbooming with all the cheers!",
+            "text": "Трибуны просто взорвались!<n> От криков\nболельщиков дрожал воздух!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "There were shouts of excitement and\njoy... But\nthe lady next to me started\ncrying.",
+            "text": "Все кричали от восторга и радости...<n> А женщина\nрядом со мной<n> вдруг заплакала.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What's wrong?! Do you have a\nstomachache?",
+            "text": "Что случилось?!<n>У вас живот болит?",
             "name": "Young Ticket"
         },
         {
-            "text": "No, it's just... I'm so happy she won.",
+            "text": "Нет, просто... Я так рада, что она победила.",
             "name": "Woman"
         },
         {
-            "text": "<i>That's</i> when I knew.",
+            "text": "<i>Тогда-то</i> я и поняла.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I wanna move people like that too! I\nwanna\ninspire people to dream!",
+            "text": "Я тоже хочу так трогать людей!<n> Хочу дарить им\nмечту!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's why... I wanna enter the Japanese\nDerby!",
+            "text": "Поэтому... я хочу участвовать<n>в Японском дерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So I applied and joined the Academy.\nBut...",
+            "text": "Вот я и подала документы в академию.<n>Но...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Sniff... sob...</i> Just thinking about it...\nmakes me so\nemotional! Waaaagh!",
+            "text": "<i>Шмыг... хнык...</i> Стоит об этом подумать...<n> и\nчувства так и захлёстывают! Уа-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "On the first day of practice, Winning\nTicket is full\nof vigor.",
+            "text": "В первый день тренировок<n> Уиннинг Тикет полна\nэнтузиазма.",
             "name": "Монолог"
         },
         {
-            "text": "While cooling down with her friends, she\ntells the\nothers about her inspiration.",
+            "text": "Во время заминки она рассказывает<n> подругам,\nоткуда взялась её мечта.",
             "name": "Монолог"
         },
         {
-            "text": "Oh, can it already. We've heard that\nstory a\nmillion times.",
+            "text": "Ой, да хватит уже.<n> Мы эту историю миллион раз\nслышали.",
             "name": "Нарита Таисин"
         },
         {
             "text": "That's Нарита Таисин, a cool, stoic\nclassmate of\nУиннинг Тикит's.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Нарита Тайшин"
+            ]
         },
         {
-            "text": "At this rate, we'll be able to recite it\nword for\nword soon enough.",
+            "text": "Скоро мы уже сможем пересказывать её<n> слово в\nслово.",
             "name": "Бива Хаяхидэ"
         },
         {
             "text": "And this is Бива Хаяхидэ, a classmate\nwith a love\nfor logic and reason.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Бива Хаяхиде"
+            ]
         },
         {
             "text": "I'm not sure if Уиннинг Тикит heard her\nfriends'\ndismissive words, but she wipes\nher tears and\ngoes on...",
             "name": "Монолог"
         },
         {
-            "text": "It's not long now before I'll be officially\njoining\nthe Twinkle Series!",
+            "text": "Совсем скоро я официально начну<n> выступать в\nсерии «Твинкл»!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm one step closer to becoming a Derby\n\nChampion!",
+            "text": "Я ещё на шаг ближе к званию<n> победительницы\nДерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Trainer! Thanks a bunch for picking me!",
+            "text": "Тренер! Огромное спасибо за выбор!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Uh, didn't you pick your trainer\nyourself?",
+            "text": "Эм, разве это не ты сама<n>выбрала себе тренера?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I bet there's gonna be tons of ups and\ndowns and\nderbies on the road ahead!",
+            "text": "Впереди наверняка куча взлётов,<n> падений и\nвсяких дерби!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -118,7 +134,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But all the same, I'm counting on you!",
+            "text": "Но всё равно — я на тебя рассчитываю!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -126,26 +142,26 @@
             "name": "Монолог"
         },
         {
-            "text": "Let's go for the Derby <i>together!</i>",
+            "text": "Давай добьёмся победы в Дерби <i>вместе!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "This is what convinced me to become\nWinning\nTicket's trainer—her genuine\npassion for the\nJapanese Derby.",
+            "text": "Вот почему я и взялся тренировать<n> Уиннинг\nТикет — из-за её искренней<n> страсти к Японскому\nдерби.",
             "name": "Монолог",
             "choice_data_list": [
                 "I'm excited to work with you!"
             ]
         },
         {
-            "text": "All riiight! Let's DO THIIIS!",
+            "text": "Ура-а-а! ВПЕРЁ-Ё-ЁД!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ugh, is all the yelling necessary?",
+            "text": "Ух, обязательно так орать?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Now, now. Let her have at it today. She's\nbeen\nlooking forward to this for a long\ntime.",
+            "text": "Ну-ну, пусть сегодня порадуется.<n> Она ведь так\nдавно<n> этого ждала.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -153,15 +169,15 @@
             "name": "Монолог"
         },
         {
-            "text": "After training, I take the runners to a\n\nnewly-opened taiyaki shop.",
+            "text": "После тренировки я веду девушек<n> в недавно\nоткрывшуюся лавку тайяки.",
             "name": "Монолог"
         },
         {
-            "text": "Look at all these new stores. Takoyaki,\ncrepes,\nsteamed buns...",
+            "text": "Сколько тут новых заведений. Такояки,<n>\nблинчики, паровые булочки...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "And they'll all taste three times as\nyummy with\nfriends!",
+            "text": "А с друзьями всё это<n>будет втрое вкуснее!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -172,39 +188,42 @@
             ]
         },
         {
-            "text": "Heh heh! Right? That's 'cause we've\nbeen rivals\nsince we joined the academy!",
+            "text": "Хе-хе! Правда же? Мы ведь соперницы<n> с самого\nпоступления в академию!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Back at the start of the school year,\nwhen\neveryone was recording their first\nrun times...",
+            "text": "В начале учебного года,<n> когда все впервые\nзамеряли<n> свои результаты...",
             "name": "Монолог"
         },
         {
-            "text": "Okaaay! 2,400 meters! I'm gonna make\nit all the\nway!",
+            "text": "Та-а-ак! Две тысячи четыреста метров!<n> Я добегу\nдо самого конца!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Wow, usually new students try for 1,000\nmeters...\nI could never do 2,400.",
+            "text": "Ого, новички обычно берут тысячу метров...<n> Я\nбы две четыреста не осилила.",
             "name": "Classmate A"
         },
         {
-            "text": "Right? And on top of that...",
+            "text": "Ага. И к тому же...",
             "name": "Classmate B"
         },
         {
-            "text": "There's three of them.",
+            "text": "Их тут сразу трое.",
             "name": "Classmate B"
         },
         {
             "text": "Guess that's Академия Тайсен for you!",
-            "name": "Classmate A"
+            "name": "Classmate A",
+            "color_text_info_list": [
+                "академия Трейсен"
+            ]
         },
         {
-            "text": "On your marks, get set... GO!",
+            "text": "На старт, внимание... МАРШ!",
             "name": "Instructor"
         },
         {
-            "text": "At the signal, the three racers take off\nall at once.",
+            "text": "По сигналу все три бегуньи<n> одновременно\nсрываются с места.",
             "name": "Монолог"
         },
         {
@@ -212,11 +231,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "(Okay, I'm gonna overtake Biwa\nHayahide at the\nfinal stretch! It'll push\nmy stamina right to the\nlimit...)",
+            "text": "(Ладно, обгоню Биву Хаяхиде<n> на финишной\nпрямой! Это выжмет<n> из меня все силы...)",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "(But the others'll be at their limit too! I'll\nwow\nthem with an amazing final dash!\nHeheh!)",
+            "text": "(Но остальные тоже будут на пределе!<n> Я их\nудивлю своим финишным рывком!<n> Хе-хе!)",
             "name": "Уиннинг Тикит"
         },
         {
@@ -224,11 +243,11 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Huff... huff...</i> This... is it—huh?!",
+            "text": "<i>Ха... ха...</i> Вот... сейчас — а?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "As if she knew all along that Winning\nTicket\nwould sprint forward at that\nmoment, Biwa\nHayahide suddenly\nincreases her own speed.",
+            "text": "Будто заранее зная, что Уиннинг Тикет<n> рванёт\nименно в этот момент, Бива Хаяхиде<n> внезапно\nсама<n> набирает скорость.",
             "name": "Монолог"
         },
         {
@@ -252,7 +271,7 @@
             "name": "Монолог"
         },
         {
-            "text": "(I don't wanna lose! I really, really don't\nwanna\nlose!)",
+            "text": "(Не хочу проигрывать!<n>Ни за что не хочу!)",
             "name": "Уиннинг Тикит"
         },
         {
@@ -260,7 +279,7 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Huff... huff...</i> Wow... You guys are\nAMAZING!",
+            "text": "",
             "name": "Уиннинг Тикит"
         },
         {
@@ -268,7 +287,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hehe... Well, thank you.",
+            "text": "Хе-хе... Что ж, спасибо.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -280,7 +299,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "That was an awesome sprint at the end! I\nthought\n<i>I</i> was a good sprinter, but I\ncouldn't keep up at\nall!",
+            "text": "Какой обалденный рывок на финише!<n> Я думала,\nчто <i>сама</i> хорошо ускоряюсь,<n> но совсем за тобой\nне поспевала!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -288,7 +307,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "WAAAH! I'm so fired up! To think I've\ngot such\namazing classmates!",
+            "text": "ВА-А-А! Как же я загорелась!<n> И это мои\nодноклассницы — вот это да!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -300,7 +319,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Huh? Weird?! Who, me?",
+            "text": "А? Чудная?! Кто, я?",
             "name": "Уиннинг Тикит"
         },
         {
@@ -308,11 +327,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I was impressed myself by your\ndetermination.\nYour vigor during the\nrace was unparalleled.",
+            "text": "Твоя решимость меня тоже впечатлила.<n> По силе\nдуха тебе в этом забеге<n> не было равных.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Unpara... parachute?",
+            "text": "По силе... слуха?",
             "name": "Уиннинг Тикит"
         },
         {
@@ -320,35 +339,38 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Heh heh! Yeah!",
+            "text": "Хе-хе! Ага!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "And then, I'm not sure exactly how or\nwhen, but I\nstarted getting along with\nTaishin too!",
-            "name": "Уиннинг Тикит"
+            "text": "А потом — не помню точно,<n> как и когда, — мы и\nс Тайшин<n> подружились!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Тайшин"
+            ]
         },
         {
             "text": "Huh?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Taishin, too, was quite taken by your\npassion\nduring scrimmages and practice\nraces. Didn't you\nnotice?",
+            "text": "Тайшин тоже очень впечатлило твоё рвение<n> на\nтренировках и пробных забегах.<n> Ты разве не\nзаметила?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "What?! Really? Why didn't you say so,\nTaishin?!",
+            "text": "Что?! Правда? Почему же ты молчала,<n>Тайшин?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Shut up, dummy!",
+            "text": "Замолчи, дурёха!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Wha?! Why'd she get mad at me?",
+            "text": "А?! Почему она на меня злится?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Though dusk is falling on our little\ncorner of the\nshopping street, their\ncheerful chatter shows no\nsign of ending.",
+            "text": "На нашу улочку уже опускаются сумерки,<n> но их\nвесёлая болтовня<n> и не думает стихать.",
             "name": "Монолог"
         },
         {

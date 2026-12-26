@@ -2,23 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "With the protection of the deities of the\nnorth,\nMatikanefukukitaru makes her\nmark on the\nSapporo Kinen.",
+            "text": "Под защитой северных божеств<n>Матиканэфукукитар\nу оставляет свой след<n>на Sapporo Kinen.",
             "name": "Монолог"
         },
         {
-            "text": "Afterward, we go out on a fun\nsightseeing tour of\nSapporo.",
+            "text": "После этого мы отправляемся на<n>весёлую\nэкскурсию по Саппоро.",
             "name": "Монолог"
         },
         {
-            "text": "When we pass by the Sapporo Clock\nTower,\nMatikanefukukitaru notices that\nthe needle is\npointing south towards the\nNakayama\nRacecourse.",
+            "text": "Когда мы проходим мимо часовой<n> башни Саппоро,\nМатиканэфукукитару<n> замечает, что стрелка\nуказывает на юг,<n> в сторону ипподрома Накаяма.",
             "name": "Монолог"
         },
         {
-            "text": "Believing this to be a sign from above,\nshe\nchooses to run in the Arima Kinen.",
-            "name": "Монолог"
+            "text": "Поверив, что это знак свыше, она<n>решает\nбежать на Arima Kinen.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Arima Kinen"
+            ]
         },
         {
-            "text": "She stokes her passion, determined to\nearn her\nspot on her own merits, unlike\nwhat happened\nwith the Takarazuka\nKinen.",
+            "text": "Она разжигает свою страсть, полная<n>решимости\nзаслужить это место<n>собственными заслугами, в\nотличие от<n>того, как это произошло на\nTakarazuka<n>Kinen.",
             "name": "Монолог"
         }
     ]

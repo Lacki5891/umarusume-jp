@@ -2,36 +2,36 @@
     "no_wrap": false,
     "text_block_list": [
         {
-            "name": "Mejiro McQueen",
-            "text": "<i>Pant... pant...</i>\nI need... to train more!"
+            "name": "Мэджиро МакКуин",
+            "text": "<i>Тяжело дышит...</i> Мне нужно...<n>тренироваться ещё\nусерднее!"
         },
         {
             "name": "Monologue",
-            "text": "Checking in with Mejiro McQueen, I see that she is pushing herself\nespecially hard today."
+            "text": "Наблюдая за Мэджиро МакКуин, я замечаю,<n>\nчто<n>сегодня она тренируется\nособенно<n>самоотверженно."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I cannot afford to let myself disgrace the Mejiro name any further."
+            "name": "Мэджиро МакКуин",
+            "text": "Я больше не могу позволить себе позорить<n>доброе\nимя семьи Мэджиро."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "\"Do I find it hard to channel strength into my legs?\" I don't think so!"
+            "name": "Мэджиро МакКуин",
+            "text": "«Мне трудно вкладывать силу в ноги?»<n>Ничего\nподобного!"
         },
         {
             "name": "Monologue",
-            "text": "She appears to be incredibly flustered by something, and it is\ncertainly affecting her running ability."
+            "text": "Похоже, её что-то очень сильно выбило из<n>\nколеи, и это явно сказывается на её беге."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Wh-what's this? My entire body is..."
+            "name": "Мэджиро МакКуин",
+            "text": "Ч-что происходит?.. Всё моё тело..."
         },
         {
-            "name": "Mejiro McQueen",
+            "name": "Мэджиро МакКуин",
             "text": "Ah!"
         },
         {
             "name": "Monologue",
-            "text": "Her body wobbles a bit before crumbling to the ground.",
+            "text": "Её тело слегка пошатывается, после чего<n>\nона<n>падает на землю.",
             "choice_data_list": [
                 "McQueen! Are you all right?",
                 "McQueen! Are you all right?"
@@ -39,30 +39,30 @@
         },
         {
             "name": "Monologue",
-            "text": "After an examination at the Academy infirmary, it appears she is\nsuffering from a mild case of anemia."
+            "text": "После осмотра в медпункте Академии<n>выясняется,\nчто у неё лёгкая анемия."
         },
         {
             "name": "Monologue",
-            "text": "The root cause appears to be a lack of nutritional intake. Is she\nactually eating properly?"
+            "text": "Главная причина — недостаток питательных<n>\nвеществ. Неужели она действительно<n> нормально\nпитается?"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "McQueen! I heard you collapsed! Are you all—",
+            "text": "МакКуин! Я слышала, ты потеряла сознание! С<n>\nтобой всё—",
             "choice_data_list": [
                 "Shh."
             ]
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Oh, uh... Sorry!"
+            "text": "Ой... Извините!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Um, hello. I'm Mejiro Ryan."
+            "text": "Эм... Здравствуйте. Я Мэджиро Райан."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Are you McQueen's trainer?",
+            "text": "Вы тренер МакКуин?",
             "choice_data_list": [
                 "Not yet officially, no.",
                 "Not yet officially, no."
@@ -70,23 +70,23 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "I see... but you still went out of your way to help her, right? Thank\nyou."
+            "text": "Понятно... Но вы всё равно помогли ей.<n>Спасибо\nвам."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Do you know why she ended up collapsing out there?"
+            "text": "Вы знаете, почему она вдруг потеряла<n>сознание?"
         },
         {
             "name": "Monologue",
-            "text": "I tell Mejiro Ryan everything I heard from the infirmary staff."
+            "text": "Я пересказываю Мэджиро Райан всё, что<n>узнал от\nсотрудников медпункта."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Anemia caused by a lack of nutrients... I see."
+            "text": "Анемия из-за недостатка питательных<n>веществ...\nПонятно."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "I thought something was off leading up to her tryout race. I really\nshould've spoken to her...",
+            "text": "Я чувствовала, что перед отборочным<n> забегом с\nней что-то не так. Надо<n> было поговорить с\nней...",
             "choice_data_list": [
                 "Sounds like you were keeping an eye on her.",
                 "Sounds like you were keeping an eye on her."
@@ -94,62 +94,62 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Yeah. But I wasn't able to do anything for her..."
+            "text": "Да. Но я так и не смогла ей помочь..."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "You've probably figured it out already, but I'm also a member of the\nMejiro family. We're not siblings, but..."
+            "text": "Наверное, вы уже догадались, но я тоже<n>\nпринадлежу к семье Мэджиро. Мы не<n> сёстры,\nно..."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "McQueen and I grew up on the estate together."
+            "text": "Мы с МакКуин выросли вместе в поместье."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "She's always taken her future objectives real seriously; to the point\nwhere I think she pushes herself way too hard sometimes."
+            "text": "Она всегда относилась к своим целям<n>\nочень<n>серьёзно. Настолько, что иногда, как<n>\nмне<n>кажется, слишком сильно себя изматывает."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "I wish she'd realize she's perfect just the way she is."
+            "text": "Мне бы хотелось, чтобы она поняла: она<n>\nпрекрасна такой, какая есть."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Oh, shoot! I need to go!"
+            "text": "Ой, нет! Мне уже пора!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Sorry for barging in. Please excuse me!"
+            "text": "Простите, что ворвалась. До свидания!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "And, um... please take care of McQueen!"
+            "text": "И... пожалуйста, позаботьтесь о МакКуин!"
         },
         {
             "name": "Monologue",
-            "text": "Entrusting me with her family, Mejiro Ryan hurries off."
+            "text": "Доверив мне заботу о своей родственнице,<n>\nМэджиро Райан поспешно уходит."
         },
         {
             "name": "Monologue",
-            "text": "Shortly after, Mejiro McQueen wakes up."
+            "text": "Вскоре после этого Мэджиро МакКуин<n>приходит в\nсознание."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "So that's what happened... Losing consciousness in the middle of\ntraining..."
+            "name": "Мэджиро МакКуин",
+            "text": "Вот, значит, что произошло... Потерять<n>сознание\nпрямо во время тренировки..."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I'm very sorry for causing you so much trouble, Trainer."
+            "name": "Мэджиро МакКуин",
+            "text": "Мне очень жаль, что я доставила вам<n>столько\nхлопот, тренер."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I'm feeling right as rain now! I should get back to traini—"
+            "name": "Мэджиро МакКуин",
+            "text": "Теперь я чувствую себя прекрасно! Нужно<n>скорее\nвернуться к тренировкам—"
         },
         {
             "name": "Monologue",
             "text": "<i>Gurgle...</i>"
         },
         {
-            "name": "Mejiro McQueen",
+            "name": "Мэджиро МакКуин",
             "text": "Eek!",
             "choice_data_list": [
                 "Are you eating properly?",
@@ -157,87 +157,87 @@
             ]
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "O-of course I am! A Mejiro always has her day planned out perfectly,\nand that includes the consumption of three nutritious meals!"
+            "name": "Мэджиро МакКуин",
+            "text": "К-конечно! Представительница семьи<n> Мэджиро\nвсегда идеально планирует<n> свой день, включая\nтри полноценные<n> питательные трапезы!"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Though with the tryouts, I may have decreased the amount I ate\nduring those meals..."
+            "name": "Мэджиро МакКуин",
+            "text": "Хотя перед отбором я, возможно, немного<n>\nуменьшила порции..."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "My collapse had nothing to do with my eating habits! I simply haven't\nbeen training hard enough!",
+            "name": "Мэджиро МакКуин",
+            "text": "Мой обморок никак не связан с питанием!<n> Просто\nя тренировалась недостаточно<n> усердно!",
             "choice_data_list": [
                 "Can you show me your dietary plan?",
                 "Can you show me your dietary plan?"
             ]
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "What? Um, I suppose that's fine..."
+            "name": "Мэджиро МакКуин",
+            "text": "Что? Эм... Думаю, можно..."
         },
         {
             "name": "Monologue",
-            "text": "McQueen passes over her dietary notes."
+            "text": "МакКуин передаёт мне свои записи о<n>питании."
         },
         {
             "name": "Monologue",
-            "text": "If she is indeed following this plan, then she's only getting the bare\nminimum in required nutrition. This could be why she's having strength\nissues."
+            "text": "Если она действительно придерживается<n> этого\nплана, то получает лишь самый<n> минимум\nнеобходимых веществ. Возможно,<n> именно поэтому\nей не хватает сил."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Well? As I said, this should be plenty good enough.",
+            "name": "Мэджиро МакКуин",
+            "text": "Ну? Как я и говорила, этого вполне<n>достаточно.",
             "choice_data_list": [
                 "I think it may be a bit too restrictive.",
                 "I think it may be a bit too restrictive."
             ]
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Wh-what? Really?"
+            "name": "Мэджиро МакКуин",
+            "text": "П-правда?"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I suppose I shouldn't feel the need to hide anything from you, given\nhow much you've been looking out for me..."
+            "name": "Мэджиро МакКуин",
+            "text": "Полагаю, мне не стоит ничего от вас<n>скрывать,\nучитывая, как сильно вы<n> обо мне заботитесь..."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Very well. The truth of the matter is that I have a good reason for\nfollowing this plan.",
+            "name": "Мэджиро МакКуин",
+            "text": "Хорошо. На самом деле у меня есть веская<n>\nпричина придерживаться такого питания.",
             "choice_data_list": [
                 "And that would be?"
             ]
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "It's just that... You see..."
+            "name": "Мэджиро МакКуин",
+            "text": "Просто... Видите ли..."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I have a tendency to gain weight easily."
+            "name": "Мэджиро МакКуин",
+            "text": "Я очень легко набираю вес."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "It can even happen just by following a normal dietary plan."
+            "name": "Мэджиро МакКуин",
+            "text": "Это может случиться даже при обычном<n>режиме\nпитания."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I couldn't possibly allow anyone to see a flabby Mejiro belly at the\ntryouts!"
+            "name": "Мэджиро МакКуин",
+            "text": "Я ни за что не могла допустить, чтобы на<n>отборе\nкто-нибудь увидел дряблый<n>животик\n<n>представительницы семьи Мэджиро!"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "So that's why I thought it best to limit myself..."
+            "name": "Мэджиро МакКуин",
+            "text": "Поэтому я решила ограничить себя..."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "But in the end, I had my priorities backwards."
+            "name": "Мэджиро МакКуин",
+            "text": "Но в итоге оказалось, что я расставила<n>\nприоритеты неправильно."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "It seems I have some reflection to do. I apologize again for all the\ntrouble I've caused you today."
+            "name": "Мэджиро МакКуин",
+            "text": "Похоже, мне стоит серьёзно задуматься над<n>своим\nповедением. Ещё раз прошу прощения за<n>все\nнеприятности, которые я вам сегодня<n>доставила."
         },
         {
             "name": "Monologue",
-            "text": "With those words, Mejiro McQueen makes her way to the doors of the\ninfirmary."
+            "text": "С этими словами Мэджиро МакКуин<n>направляется к\nвыходу из медпункта."
         }
     ]
 }

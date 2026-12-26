@@ -2,87 +2,88 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "And, on the day of the Traithlonー"
+            "text": "And, on the day of the Traithlonー",
+            "name": "Монолог"
         },
         {
             "name": "Мэдзиро Райан",
-            "text": "Finally the real deal! Tannhauser-chan seems to be fine too!"
+            "text": "Вот и оно! Таннхаузер, ты в порядке?"
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "Yes. I'm sorry for the inconvenience～. Thanks to you, I'm fine!"
+            "text": "Да. Извините, что я выбыла из строя на<n>какое-то\nвремя, но, к счастью, теперь я<n>полностью здорова и\nготова к бою!"
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "I'll do it today! Ei, Ei, Mun!!"
+            "text": "Сегодня я настроена серьёзно! Эй, эй,<n>мун!"
         },
         {
-            "name": "Mejiro Bright",
-            "text": "Fufu, that's a wonderful spirit～. But \nplease be careful about nosebleeds."
+            "name": "Мэджиро Брайт",
+            "text": "Хе-хе, вот это настрой! Но мы же не<n>хотим, чтобы\nу тебя пошла кровь из<n>носа, хорошо?"
         },
         {
             "name": "Матиканэтангейзер",
-            "text": "Oops… that's right. Inhale― exhale― inhale―."
+            "text": "О... да, я забыла. <i>Вдох...<n>Выдох...</i>"
         },
         {
             "name": "Мэдзиро Райан",
-            "text": "…Spe-chan, are you okay?"
+            "text": "...Спе, ты в порядке?"
         },
         {
             "name": "Спешл Уик",
-            "text": "Ummm! I'm so nervous…! From now on, what should I do…!"
+            "text": "У-у-ух, я-я-я супер нервничаю! Как я<n>вообще должна\nвыходить туда в таком<n>состоянии?!"
         },
         {
-            "name": "Mejiro Bright",
-            "text": "If you feel restless, why don't you try image training? How about \nthe image of all-you-can-eat with winning prize meal ticket～."
+            "name": "Мэджиро Брайт",
+            "text": "Если тебе трудно успокоиться, как<n>насчёт того,\nчтобы попробовать<n>визуализацию? Например, ты могла\nбы<n>представить, как выигрываешь главный<n>приз и\nполучаешь доступ к шведскому<n>столу!"
         },
         {
             "name": "Спешл Уик",
-            "text": "All-you-can-eat buffet!! Um… seafood cocktail and roast beef…!"
+            "text": "Ах да! Шведский стол! Посмотрим, там<n>есть...\nкоктейль из морепродуктов,<n>ростбиф..."
         },
         {
             "name": "Спешл Уик",
             "text": "Ah! German potatoes made with various potatoes \nseemed to be beautiful too! And aquapazzaー"
         },
         {
-            "name": "Mejiro Bright",
-            "text": "Fufu, you seem to have calmed down～. Everyone, let's \ndo aóur best to aim for the meal ticket! Today we \nwill definitely win the championship～!"
+            "name": "Мэджиро Брайт",
+            "text": "Хе-хе, кажется, это сработало.<n>Девочки, давайте\nубедимся, что мы<n>получим этот шведский стол!\nМы здесь,<n>чтобы победить!"
         },
         {
             "name": "Т.М. Опера О",
-            "text": "Ah, when you imagine crowded viewing seats, you can knit your \nchest with joy! Is everybody ready?"
+            "text": "О, я переполнена восторгом, когда<n>представляю,\nкак эта аудитория<n>заполнена зрителями! Все готовы?"
         },
         {
             "name": "Мэйсё Дото",
-            "text": "Um, um, probably… No! Woah, I always forget something, \nand I will check it again once more…!"
+            "text": "У-у-ух, у-у-ух... Н-н-наверное... Нет! Я<n>всегда\nчто-то забываю. Я-я просто<n>проверю ещё разок!"
         },
         {
             "name": "Адмайр Вега",
-            "text": "I think we can go to the site by ourselves. I'm going ahead."
+            "text": "Мы все встречаемся на месте<n>проведения, верно?\nЯ выдвигаюсь."
         },
         {
-            "name": "Narita Top Road",
-            "text": "Ah… Ayabe-san!"
+            "name": "Нарита Топ Роуд",
+            "text": "Ах, Аябэ!"
         },
         {
-            "name": "Narita Top Road",
-            "text": "Umm! Thank you for participating in the tournament! \nI'm glad to be a member of this team!"
-        },
-        {
-            "name": "Адмайр Вега",
-            "text": "…You got time to be immersed in emotions? \nThe real thing is from now on."
-        },
-        {
-            "name": "Narita Top Road",
-            "text": "Yes! I'll do my utmost best! I'll be sure to run \nwithout being embarrassed as a team member!"
+            "name": "Нарита Топ Роуд",
+            "text": "Эм, спасибо, что участвуешь в<n>триатлоне вместе\nсо мной. Я очень рада,<n>что попала в такую\nзамечательную<n>команду."
         },
         {
             "name": "Адмайр Вега",
-            "text": "Sigh… You really are serious. You don't \nhave to shoulder that responsibility."
+            "text": "Самое ли время для этих<n>сентиментальностей?\nМы ещё даже не<n>соревновались."
         },
         {
-            "name": "Narita Top Road",
-            "text": "I don't think it's a responsibility. I want to do a run that will \ngive Ayabe-san and the others a boost!"
+            "name": "Нарита Топ Роуд",
+            "text": "Я знаю! Я выложусь на все сто! Я<n>обещаю,\nчто не подведу тебя!"
+        },
+        {
+            "name": "Адмайр Вега",
+            "text": "<i>Вздох...</i> Ты слишком серьезно к<n>этому относишься.\nЭто ведь не твоя<n>обязанность побеждать."
+        },
+        {
+            "name": "Нарита Топ Роуд",
+            "text": "Дело не в обязанности. Я хочу, чтобы<n>мой бег\nзаставил вас всех гордиться<n>мной."
         },
         {
             "name": "Адмайр Вега",
@@ -90,35 +91,35 @@
         },
         {
             "name": "Т.М. Опера О",
-            "text": "Hey! Ayabe-san, Top Road-san! We're heading \nto the site! See you later!"
+            "text": "Эй! Аябэ, Топ Роуд! Мы тоже<n>выдвигаемся.\nУвидимся там!"
         },
         {
-            "name": "Narita Top Road",
-            "text": "Yes! Let's do our best!"
+            "name": "Нарита Топ Роуд",
+            "text": "Хорошо! Давайте выиграем!"
         },
         {
-            "name": "Event Commentator",
+            "name": "Комментатор",
             "text": "ーIn this shining and warm prosperous spring, under the clear \nweather, the day of the “Tracen Academy Team Opposition Triathlon \nTournament” has finally arrived!"
         },
         {
-            "name": "Event Commentator",
-            "text": "The tournament will be contested by 8 teams with a total of 32 \nparticipants. It seems that the contestants are currently in the \nwaiting area in the school."
+            "name": "Комментатор",
+            "text": "Сегодня соревнуются восемь команд, в<n>общей\nсложности тридцать две<n>спортсменки. Наши участницы\nв данный<n>момент готовы и ожидают на территории<n>академии."
         },
         {
             "name": "Китасан Блэк",
-            "text": "Wow～! The number of visitors is increasing! \nThis enthusiasm… makes your heart pound!"
+            "text": "Вау! Так много зрителей! От всего<n>этого волнения\nмоё сердце так и<n>колотится!"
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "There are a lot of TV cameras! Father said even at the company, \nhe will support me while watching the relay."
+            "text": "И много телевизионных камер! Мой отец<n>сказал,\nчто будет смотреть из своего<n>офиса!"
         },
         {
             "name": "Умамусумэ A",
-            "text": "Hey, the members of team !! What is this, all the \nstories about aiming for the special prize!?"
+            "text": "Ого, состав команды Бакусин просто<n>безумный!\nОни что, собираются<n>выложиться по полной ради\nспециального<n>приза или типа того?!"
         },
         {
             "name": "Умамусумэ B",
-            "text": "Wow… some girls don't seem to have any experience \nat all. It's okay to participate in a commemorative \nevent, but it's just a hunch～."
+            "text": "Уф, но у них в команде есть совсем<n>новички.\nКонечно, здорово, что они<n>хотят принять участие,\nно пусть лучше<n>не путаются под ногами."
         },
         {
             "name": "Китасан Блэк",
@@ -126,11 +127,11 @@
         },
         {
             "name": "Голд Шип",
-            "text": "Kekeke… I'm looking forward to seeing this buzz \nturn into an auspicious scent! Right!"
+            "text": "Кех-хе-хе... Как же захватывающе<n>думать, что вся\nих болтовня превратится<n>в горькие крики агонии!\nПравда?!"
         },
         {
             "name": "Сакура Бакушин-О",
-            "text": "Yes!! Everyone will be surprised to see \nme overcome my stamina problem!"
+            "text": "Вполне! Когда зрители станут<n>свидетелями того,\nкак я разрушаю<n>пределы выносливости, они ахнут\nот<n>изумления!"
         },
         {
             "name": "Both",
@@ -142,19 +143,19 @@
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "Kita-chan, we can surely play a good game. You see, even in joint \npractice, you could put up a fight against your senior opponent."
+            "text": "Кита, я знаю, что мы сможем постоять<n>за себя.\nТолько подумай — мы дали<n>хороший бой нашим старшим\nна совместной<n>тренировке, не так ли?"
         },
         {
             "name": "Китасан Блэк",
-            "text": "Ah…! You're right, we can win!"
+            "text": "Ах да... Мы даже победили!"
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "There's nothing we can't beat. So let's be proud!"
+            "text": "Мы доказали, что у нас есть шанс. Так<n>что давай\nдержать головы высоко<n>поднятыми!"
         },
         {
             "name": "Китасан Блэк",
-            "text": "Yes! Proud, with all your might! Let's show them how we run!"
+            "text": "Ага! Давайте будем уверены в себе и<n>выложимся\nпо полной! Мы покажем им, на<n>что способны!"
         }
     ]
 }

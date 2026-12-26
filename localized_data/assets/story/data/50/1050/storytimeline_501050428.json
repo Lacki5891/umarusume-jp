@@ -14,12 +14,15 @@
             "name": "Монолог"
         },
         {
-            "text": "But the Twinkle Series is not over yet,\nand they'll\nhave as many chances as they\nwant to race\ntogether again.",
+            "text": "Но серия «Твинкл» ещё не окончена.<n> Шансов\nснова побежать вместе<n> будет сколько угодно.",
             "name": "Монолог"
         },
         {
-            "text": "The BNW trio promises to once again\nface off at\nthe autumn Tenno Sho.",
-            "name": "Монолог"
+            "text": "Трио BNW обещает вновь<n> встретиться на осеннем\nТэнно Сё.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "осеннем Тэнно Сё"
+            ]
         }
     ]
 }

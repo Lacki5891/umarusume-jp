@@ -3,38 +3,44 @@
     "text_block_list": [
         {
             "text": "It's finally Уиннинг Тикит's turn to make\nher\ndebut!",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "дебютный забег"
+            ]
         },
         {
-            "text": "Aaaaagh! M-my time is here, Trainer!",
+            "text": "А-а-а! Т-тренер, вот и мой выход!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Th-the nerves are making my heart\npound like\ncrazy! I'm feeling kinda itchy\nall over too!",
+            "text": "О-от волнения сердце<n> так и колотится! А ещё\nвсё тело<n> почему-то чешется!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Am I gonna be okay?! I hope I can still\nrun!",
+            "text": "Со мной всё будет нормально?!<n> Надеюсь, я\nвообще смогу бежать!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "You'll do fine, Ticket!"
             ]
         },
         {
-            "text": "Whoa! You're really sure! That's\nreassuring,\nTrainer!",
+            "text": "Ого! Ты прямо не сомневаешься!<n> Сразу спокойнее\nстало, тренер!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But I guess I do feel a little braver now. I\ncan do\nit! I'm gonna be fine!",
+            "text": "И правда, я будто стала чуть смелее.<n> Я\nсправлюсь! Всё будет хорошо!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "If I let a little thing like a debut scare\nme, I'll\nnever make it to the Derby!",
+            "text": "Если я испугаюсь даже дебютного забега,<n> до\nДерби мне точно не добраться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All riiight! I'm gonna give it all I\ngot—FOR THE\nDERBY!",
-            "name": "Уиннинг Тикит"
+            "text": "Та-а-ак! Выложусь на полную —<n>РАДИ ДЕРБИ!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "ДЕРБИ"
+            ]
         }
     ]
 }

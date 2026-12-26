@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "On the way back to the academy with\nSilence\nSuzuka...",
+            "text": "По пути обратно в академию с<n>Сайленс\nСузукой...",
             "name": "Монолог"
         },
         {
@@ -10,41 +10,41 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It feels like she's been looking over my\nway a lot...",
+            "text": "Такое чувство, будто она всё\nвремя<n>поглядывает в мою сторону...",
             "name": "Монолог",
             "choice_data_list": [
                 "Is everything all right?"
             ]
         },
         {
-            "text": "Um, Trainer. Can you stop by the\ntrainer's office?",
+            "text": "Эм, Тренер. Ты не мог бы зайти в<n>тренерскую?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Yeah, we can stop on the way."
             ]
         },
         {
-            "text": "Oh... Um... I meant, like... just you, by\nyourself...",
+            "text": "Ой... Эм... Я имела в виду...<n>чтобы ты зашёл\nодин...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'll... catch up with you afterwards. If you\ndon't\nmind.",
+            "text": "А я... догоню тебя чуть позже.<n>Если ты не\nпротив.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I head to the trainer's office and wait for\nher, just\nas she asked.",
+            "text": "Я иду в тренерскую и жду её там,<n>как она и\nпросила.",
             "name": "Монолог"
         },
         {
-            "text": "Just a second. Don't turn around yet.",
+            "text": "Секундочку. Пока не оборачивайся.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Okay, you can look.",
+            "text": "Хорошо, теперь можешь смотреть.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I turn around to find...",
+            "text": "Я поворачиваюсь и вижу...",
             "name": "Монолог"
         },
         {
@@ -56,19 +56,19 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I managed to get this one all by myself.",
+            "text": "Мне удалось достать его совершенно<n>самостоятел\nьно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's the same snowy landscape that I love\nso much.",
+            "text": "В нём точно такой же заснеженный<n>пейзаж,\nкоторый мне так дорог.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And when you hit this switch, it lights up\nand the\nsnow swirls around. It's really\npretty...",
+            "text": "А если щёлкнуть этим<n>переключателем,\nзагорается подсветка и<n>кружится снег. Это так\nкрасиво...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It looks just like the place where I grew\nup.",
+            "text": "Он точь-в-точь как места, где я<n>выросла.",
             "name": "Сайленс Судзука"
         },
         {
@@ -76,7 +76,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "What do you think?",
+            "text": "Что думаешь?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I'm really happy. Thank you.",
@@ -85,7 +85,7 @@
             ]
         },
         {
-            "text": "What do you think?",
+            "text": "Что думаешь?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I'm really happy. Thank you.",
@@ -94,11 +94,11 @@
             ]
         },
         {
-            "text": "I'm so relieved...",
+            "text": "Какое облегчение...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's like... an actual weight has been\nlifted off my\nshoulders.",
+            "text": "Словно... тяжёлый груз упал с моих<n>плеч.",
             "name": "Сайленс Судзука"
         },
         {
@@ -110,7 +110,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I could break into a run right this instant.",
+            "text": "Мне прямо сейчас хочется сорваться<n>на бег.",
             "name": "Сайленс Судзука"
         },
         {
@@ -118,30 +118,33 @@
             "name": "Монолог"
         },
         {
-            "text": "Yes! That's right.",
+            "text": "Я непременно поставлю эту частичку<n>зимнего\nпейзажа на самое видное место у<n>себя в комнате.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's so peaceful with the snow piled up\n\neverywhere. It feels like you've been\nsucked into\na new world.",
+            "text": "Да! Именно так.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Running there feels amazing... like you\ncould go\nanywhere.",
+            "text": "Там так спокойно, когда всё вокруг<n> усыпано\nсугробами. Кажется, будто<n> попадаешь в\nсовершенно новый мир.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And just keep running forever... You\nbegin to wish\nthe scenery would never\nend.",
+            "text": "Бегать там — потрясающее<n>чувство... будто\nможешь умчаться куда<n>угодно.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I'd like to see it one day."
             ]
         },
         {
-            "text": "Definitely. I'm sure the scenery would\nlook even\nmore beautiful with you by my\nside.",
-            "name": "Сайленс Судзука"
+            "text": "И бежать так вечно... Начинаешь<n>мечтать,\nчтобы этот пейзаж никогда не<n>кончался.",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Хотелось бы мне когда-нибудь увидеть это."
+            ]
         },
         {
-            "text": "Yes, of course.",
+            "text": "Обязательно. Уверена, рядом с<n>тобой этот\nпейзаж покажется ещё<n>прекраснее.",
             "name": "Сайленс Судзука"
         },
         {
@@ -149,11 +152,11 @@
             "name": "Монолог"
         },
         {
-            "text": "The snow globe lights up as powdered\nflakes\ndance around the two snowmen\ninside.",
+            "text": "Да, конечно.",
             "name": "Монолог"
         },
         {
-            "text": "Isn't it pretty?",
+            "text": "<i>Щёлк...</i>",
             "name": "Сайленс Судзука"
         },
         {
@@ -161,18 +164,18 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "One of the little snowmen tips over\nsuddenly and\nends up leaning against\nthe other.",
+            "text": "Правда красиво?",
             "name": "Монолог"
         },
         {
-            "text": "It fell over.",
+            "text": "Ой...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I'm sorry. And you worked so hard to get it."
             ]
         },
         {
-            "text": "Um, why don't we trade snow globes?",
+            "text": "Один из маленьких снеговиков<n>внезапно\nзаваливается набок и<n>прислоняется ко второму.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Are you sure?"
@@ -180,18 +183,25 @@
         },
         {
             "text": "I'm sure.",
-            "name": "Сайленс Судзука"
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Мне жаль. Ты ведь так старалась достать его."
+            ]
         },
         {
-            "text": "Besides, I like this one. The little\nsnowman isn't\nlonely with his friend so\nclose.",
-            "name": "Сайленс Судзука"
+            "text": "Эм, давай обменяемся шарами?",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Ты уверена?",
+                "Ты уверена?"
+            ]
         },
         {
             "text": "Afterwards, Сайленс Судзука and I trade\nsnow\nglobes.",
             "name": "Монолог"
         },
         {
-            "text": "She seems very content as she returns\nhome with\nthe globe, the snowmen\nnestled close together.",
+            "text": "К тому же мне этот нравится.<n> Маленькому\nснеговичку совсем не одиноко<n> рядом со своим\nдругом.",
             "name": "Монолог"
         },
         {
@@ -199,7 +209,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I'll be sure to display the small piece of\nwinter\nscenery in a prominent position in\nmy room.",
+            "text": "Она выглядит абсолютно<n>умиротворённой,\nвозвращаясь домой с<n>шаром, где снеговики уютно\nприжались<n>друг к другу.",
             "name": "Монолог"
         }
     ]

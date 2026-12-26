@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "You did it!",
+            "text": "У тебя получилось!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Thank you, Trainer.",
+            "text": "Спасибо, Тренер.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm sure this will put a smile on Spe's\nface.",
+            "text": "Уверена, это заставит Спе<n>улыбнуться.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Happy to help."
             ]
         },
         {
-            "text": "Hehe, I can't wait to show her.",
+            "text": "Хе-хе, не терпится ей показать.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "That went pretty well!",
+            "text": "Всё прошло довольно успешно!",
             "name": "Монолог"
         }
     ]

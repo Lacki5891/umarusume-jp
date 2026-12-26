@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "This is simply incredible! The winner of\nthe first\nrace in the Classic Triple Crown\nseries is...",
+            "text": "Невероятно! Победительницей первого<n> забега\nклассической Тройной короны<n> становится...",
             "name": "Комментатор"
         },
         {
@@ -14,7 +14,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "(I... didn't lose. I didn't lose, and yet...)",
+            "text": "(Я... не проиграла. Не проиграла, и всё же...)",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -22,14 +22,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "(Urk!)"
+            "text": "(Urk!)",
+            "name": "Монолог"
         },
         {
-            "text": "(I still feel so overwhelmed by the\nintensity in her\nvoice!)",
+            "text": "(Сила её голоса всё ещё<n> подавляет меня!)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "<i>Gasp... Wheeze...</i> Ngah! I'll win the next\none...\neven if it kills me!",
+            "text": "<i>Ах... Ха-ах...</i> Нга! В следующий раз<n> выиграю...\nхоть умру на трассе!",
             "name": "Нарита Таисин"
         },
         {
@@ -37,11 +38,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Don't think I've forgotten you, Ticket. I'll\nbeat\nyou too.",
+            "text": "И про тебя я не забыла, Тикет. Тебя<n> тоже\nобойду.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You two are so amazing...",
+            "text": "Какие же вы обе невероятные...",
             "name": "Уиннинг Тикит"
         },
         {
@@ -49,27 +50,27 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Buuut! Didja forget? The next race up's\nthe\nDerby!",
+            "text": "Но-о-о! Не забыли? Следующий забег<n> — дерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Which means <i>I'll</i> be winning! Becoming\nthe Derby\nChampion is my dream...",
+            "text": "Значит, победа будет за <i>мной!</i> Стать чемпионкой<n>\nдерби — моя мечта...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "And no one's getting in the way of it!",
+            "text": "И никто не встанет у неё на пути!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "DEEERRRBBBYYY! RAAAAAGH!",
+            "text": "ДЕ-Е-ЕРБИ-И-И! РА-А-А!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Tch... What's she getting all fired up for\nafter\nlosing?",
+            "text": "Тц... Чего так разошлась после<n> поражения?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Not that I can really talk...",
+            "text": "Хотя кто бы говорил...",
             "name": "Нарита Таисин"
         },
         {
@@ -77,53 +78,57 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Despite her noteworthy victory, Biwa\nHayahide\nlooks troubled.",
+            "text": "Несмотря на выдающуюся победу, Бива Хаяхиде<n>\nвыглядит встревоженной.",
             "choice_data_list": [
                 "Is something wrong?"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "Oh, no. Everything's fine.",
+            "text": "А, нет. Всё хорошо.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm not scared about anything!",
+            "text": "Я ничего не боюсь!",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Scared? Who said anything about being scared?"
             ]
         },
         {
-            "text": "Uh... Not me! Because I'm not! We're\nprogressing\njust fine!",
+            "text": "Эм... Не я! Потому что не боюсь!<n> Всё идёт как\nнадо!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "However... we overlooked something,\nwhich is\nwhy I made that miscalculation\nabout Taishin...",
+            "text": "Но... мы кое-что упустили.<n> Отсюда и ошибка в\nрасчётах насчёт<n> Тайшин...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "(What did we overlook?)"
             ]
         },
         {
-            "text": "Ticket is tenacious and persists at full\nspeed until\nthe very end... And the\nferocity of Taishin's\npursuit is\nunparalleled.",
+            "text": "Тикет упорно держит предельную<n> скорость до\nсамого конца...<n> А ярости погони Тайшин<n> нет\nравных.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Both of them are first-class competitors\nin their\nown right. They're incredible.",
+            "text": "Каждая из них по-своему первоклассная<n>\nсоперница. Невероятные.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm sure Бива Хаяхидэ has analyzed her\n\nopponents thoroughly, so I'm puzzled as\nto why\nshe's still so apprehensive."
+            "text": "I'm sure Бива Хаяхидэ has analyzed her\n\nopponents thoroughly, so I'm puzzled as\nto why\nshe's still so apprehensive.",
+            "name": "Монолог"
         },
         {
-            "text": "We don't have much time left until the\nDerby. If\nwe're going to make revisions\nto our calculations,\nwe need to hurry.",
+            "text": "До дерби осталось мало времени.<n> Если хотим\nвнести поправки<n> в расчёты, нужно спешить.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "The next stop on our journey together is\nthe\nsecond race of the Classic Triple\nCrown tour—the\nJapanese Derby."
+            "text": "Следующая остановка на нашем пути —<n> второй\nзабег классической Тройной<n> короны, Японское\nдерби.",
+            "name": "Монолог"
         },
         {
-            "text": "But hearing such urgency in her voice\nmakes me\nworry that something in her is\nbeginning to crack."
+            "text": "Но эта торопливость в её голосе<n> тревожит.\nКажется, что-то в ней начинает<n> надламываться.",
+            "name": "Монолог"
         }
     ]
 }

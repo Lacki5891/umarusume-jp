@@ -3,18 +3,22 @@
     "text_block_list": [
         {
             "text": "Сайленс Судзука trains diligently for the\nYayoi Sho,\nwhich has been added to her\nschedule as\npreparation for the Satsuki\nSho.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Satsuki Sho",
+                "Yayoi Sho"
+            ]
+        },
+        {
+            "text": "В это время она приглашает меня на<n>прогулку\nна гору, куда часто<n>наведывается.",
             "name": "Монолог"
         },
         {
-            "text": "During this time, she invites me on a hike\nup a\nmountain she often visits.",
+            "text": "Подъём оказывается крутым и<n>изнурительным, но\nна вершине нас<n>встречает грандиозный бескрайний\nвид.",
             "name": "Монолог"
         },
         {
-            "text": "The climb is steep and trying, but what\nawaits us\nat the top is a grand and vast\nview.",
-            "name": "Монолог"
-        },
-        {
-            "text": "We take in the stunning scenery that\nSilence\nSuzuka so loves. Our bond grows\nstronger as we\nenjoy the view together.",
+            "text": "Мы любуемся потрясающим пейзажем,<n> который так\nлюбит Сайленс Сузука. Наша<n> связь крепнет, пока\nмы вместе<n> наслаждаемся видом.",
             "name": "Монолог"
         }
     ]

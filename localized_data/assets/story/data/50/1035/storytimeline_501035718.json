@@ -6,22 +6,22 @@
             "name": "Монолог"
         },
         {
-            "text": "Hey, Trainer! Good morning! Thanks for\nthe day\noff yesterday!",
+            "text": "Привет, тренер! Доброе утро! Спасибо<n> за\nвчерашний выходной!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Did you rest well?"
             ]
         },
         {
-            "text": "Yeah, all good! My body and spirit are\nat <i>full</i>\ncharge!",
+            "text": "Ага, всё отлично! И тело, и дух заряжены<n>\n<i>полностью!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm ready to work hard and train, train,\ntrain!",
+            "text": "Я готова стараться и тренироваться,\nтренироваться,<n> тренироваться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It looks like Ticket was able to get both\n\nphysically and mentally refreshed.",
+            "text": "Похоже, Тикет удалось<n> отдохнуть и телом, и\nдушой.",
             "name": "Монолог"
         }
     ]

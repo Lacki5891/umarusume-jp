@@ -6,34 +6,34 @@
             "name": "Монолог"
         },
         {
-            "text": "...Yet she asks to meet on Valentine's\nDay.",
+            "text": "...И всё же она попросила о<n>встрече в День\nсвятого Валентина.",
             "name": "Монолог"
         },
         {
-            "text": "Happy Valentine's Day, Trainer...",
+            "text": "С Днём святого Валентина, Тренер...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Here... I would like you to have this.",
+            "text": "Вот... Я хочу подарить это тебе.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Thank you."
             ]
         },
         {
-            "text": "You're quite welcome... This chocolate is\nquite\npopular, you know. There's a\nsix-month wait for\norders.",
+            "text": "Пожалуйста... Этот шоколад очень<n>популярен,\nзнаешь ли. Заказы расписаны<n>на полгода вперёд.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'd like for you to try it...",
+            "text": "Мне хотелось бы, чтобы ты его<n>попробовал...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "For some reason, there's no enthusiasm\nin Mejiro\nMcQueen's voice. I wonder\nwhat's the matter.",
+            "text": "Почему-то в голосе Мэджиро МакКуин<n>нет\nпрежнего задора. Интересно, в чём<n>же дело.",
             "name": "Монолог"
         },
         {
-            "text": "Chocolate... Sugar... It dawns on me.",
+            "text": "Шоколад... Сахар... До меня<n>доходит.",
             "name": "Монолог",
             "choice_data_list": [
                 "Do you want to share it?"
@@ -44,79 +44,90 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "N-no, that's quite all right! Don't mind\nme!",
+            "text": "Н-нет, всё в порядке! Не обращай<n>на меня\nвнимания!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I admit, I am a <i>little</i> curious, but...",
+            "text": "Признаю, мне <i>чуточку</i><n>любопытно, но...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm refraining from treats until I win the\nspring\nTenno Sho!",
+            "text": "Я воздерживаюсь от сладостей, пока<n>не одержу\nпобеду в spring Tenno Sho!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Naturally, she's trying to ensure that\nshe's in top\nshape for the upcoming race.",
+            "text": "Само собой, она старается подойти<n>к\nпредстоящему забегу на пике формы.",
             "name": "Монолог",
             "choice_data_list": [
                 "Sorry..."
             ]
         },
         {
-            "text": "Wh-wh-why are you apologizing?",
+            "text": "З-з-за что ты извиняешься?!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Please, there's no need to worry about\nme. Enjoy\nit to your heart's content!",
+            "text": "Пожалуйста, не стоит обо мне<n>беспокоиться.\nНаслаждайся от всей души!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm refraining from treats until I win the\nspring\nTenno Sho!",
+            "text": "Я решаю съесть шоколад дома, хотя<n>бы ради\nтого, чтобы избежать тоскливого<n>взгляда Мэджиро\nМакКуин.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Naturally, she's trying to ensure that\nshe's in top\nshape for the upcoming race.",
+            "text": "Я воздерживаюсь от сладостей, пока<n>не одержу\nпобеду в spring Tenno Sho!",
             "name": "Монолог",
             "choice_data_list": [
                 "If you have just one piece per day, it shouldn't\nbe a problem."
             ]
         },
         {
-            "text": "Do you think so? Well, if it's only one\npiece, then\nsurely...",
-            "name": "Мэдзиро МакКуин"
+            "text": "Само собой, она старается подойти<n>к\nпредстоящему забегу на пике формы.",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Если съедать всего по кусочку в день, проблем не будет.",
+                "Если съедать всего по кусочку в день, проблем не будет."
+            ]
         },
         {
-            "text": "...Wait just a minute! Why are you\nspoiling me like\nthis?!",
+            "text": "Ты так считаешь? Ну, если всего по<n>одному\nкусочку, тогда наверняка...",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Because I get the feeling you love sweets."
             ]
         },
         {
-            "text": "Ah! I-it's like you can see straight into\nmy soul!",
+            "text": "...Погоди-ка минутку! Зачем ты мне<n>так\nпотакаешь?!",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Потому что мне кажется, ты обожаешь сладости."
+            ]
+        },
+        {
+            "text": "Ах! Т-ты будто видишь меня<n>насквозь!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Very well, then! I admit defeat!",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "If you insist, I suppose I could chalk it up\nto peer\npressure.",
+            "text": "Что ж, хорошо! Признаю поражение!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "More like \"choc\" it up. Get it?"
             ]
         },
         {
-            "text": "Well aren't you funny.",
-            "name": "Мэдзиро МакКуин"
+            "text": "Раз ты настаиваешь, полагаю, я<n>могу списать\nвсё на твоё давление.",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Скорее на «шоко-давление». Поняла шутку?",
+                "Скорее на «шоко-давление». Поняла шутку?"
+            ]
         },
         {
             "text": "I decide to eat the chocolates at home,\nif only to\navoid Мэдзиро МакКуин's\nlonging gaze.",
             "name": "Монолог"
         },
         {
-            "text": "In all seriousness, I really have heard\nwonderful\nthings about this chocolate. I\ncan't wait to try\nit! ♪",
+            "text": "А если серьёзно, я и вправду<n>слышала об этом\nшоколаде только<n>восторженные отзывы. Не терпится\nего<n>попробовать! ♪",
             "name": "Мэдзиро МакКуин"
         }
     ]

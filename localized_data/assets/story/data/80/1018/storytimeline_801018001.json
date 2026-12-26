@@ -2,19 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, as I'm walking by the training\ntrack, a\nconversation between two\nUmamusume in the\ndistance catches my\nattention.",
+            "text": "Однажды, когда я проходил мимо<n>тренировочной\nдорожки, моё внимание<n>привлёк разговор двух Ум\nвдалеке.",
             "name": "Монолог"
         },
         {
-            "text": "That's enough. Training any more would\nbe\npointless.",
+            "text": "Хватит. Дальше тренироваться<n>бессмысленно.",
             "name": "Эйр Грув"
         },
         {
-            "text": "No, it wouldn't! Why would you say\nthat?! If I\ndon't train more, I'll—",
+            "text": "Вовсе нет! Почему ты так<n>говоришь?! Если я не\nбуду тренироваться<n>усерднее, я...",
             "name": "Умамусумэ А"
         },
         {
-            "text": "You would continue pushing yourself,\neven if it\nmeans injuring your leg?",
+            "text": "Ты собираешься и дальше изнурять<n>себя, даже\nесли это приведёт к травме<n>ноги?",
             "name": "Эйр Грув"
         },
         {
@@ -22,11 +22,11 @@
             "name": "Умамусумэ А"
         },
         {
-            "text": "Cast aside the panic you're feeling\ntoward your\nupcoming debut and have\nyour leg properly\nexamined.",
+            "text": "Отбрось панику перед скорым<n>дебютом и сходи\nнормально проверь ногу.",
             "name": "Эйр Грув"
         },
         {
-            "text": "You can think about training after that.\nIf you\nneed advice then, I would be glad\nto provide\nsome.",
+            "text": "О тренировках подумаешь уже после<n>этого. Если\nтогда тебе понадобится<n>совет, я с радостью помогу.",
             "name": "Эйр Грув"
         },
         {
@@ -41,7 +41,7 @@
             ]
         },
         {
-            "text": "Hmph. It is my given duty as the Empress\nto lead\nthe others. I'm not here to put on\na show.",
+            "text": "Хм. Мой прямой долг как<n>Императрицы — вести\nза собой остальных.<n>Я здесь не для показухи.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "Are you always so tough on them?",
@@ -49,7 +49,7 @@
             ]
         },
         {
-            "text": "Hmph. It is my given duty as the Empress\nto lead\nthe others. I'm not here to put on\na show.",
+            "text": "Хм. Мой прямой долг как<n>Императрицы — вести\nза собой остальных.<n>Я здесь не для показухи.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "Are you always so tough on them?",
@@ -57,35 +57,35 @@
             ]
         },
         {
-            "text": "...I shall answer this only once so that it\nmay\nbenefit the racer you've partnered\nwith. The\nanswer is, \"No.\"",
+            "text": "...Отвечу лишь раз, исключительно<n>ради пользы\nтвоей подопечной Умы. Ответ<n>— «нет».",
             "name": "Эйр Грув"
         },
         {
-            "text": "Each Umamusume has dreams she will\nnever give\nup on... and aspects of herself\nshe won't\ncompromise on.",
+            "text": "У каждой Умы есть мечты, от<n>которых она\nникогда не отступится... и<n>принципы, в которых не\nпойдёт на<n>компромисс.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Observing these two points carefully is\nthe first\nstep to guiding them.",
+            "text": "Чутко подмечать эти две вещи —<n>первый шаг к\nтому, чтобы направлять их.",
             "name": "Эйр Грув"
         },
         {
-            "text": "One must be flexible and adapt. I\nwouldn't be the\nEmpress otherwise.",
+            "text": "Нужно проявлять гибкость и<n>подстраиваться.\nИначе какая из меня<n>Императрица.",
             "name": "Эйр Грув"
         },
         {
-            "text": "You fool. Do you know who you're\ntalking to?",
+            "text": "Разговор окончен. Тебе лучше<n>вернуться к\nсобственным обязанностям.",
             "name": "Эйр Грув"
         },
         {
-            "text": "As the Empress, how do you think I\nwould be able\nto guide others if I didn't\ndevote my earnest\nattention to each\nindividual?",
+            "text": "Дурак. Ты хоть понимаешь, с кем<n>говоришь?",
             "name": "Эйр Грув"
         },
         {
-            "text": "We're done here. You'd best return to\nyour own\ntasks.",
+            "text": "Как, по-твоему, я могла бы<n>руководить другими\nв качестве<n>Императрицы, если бы не\nуделяла<n>искреннее внимание каждой из них?",
             "name": "Эйр Грув"
         },
         {
-            "text": "I won't stand for such insolence next\ntime. Watch\nyourself and consider the\nperson you're speaking\nto before you\nopen your mouth.",
+            "text": "В следующий раз я подобной<n>дерзости не\nпотерплю. Следи за собой и<n>думай, к кому\nобращаешься, прежде чем<n>открывать рот.",
             "name": "Эйр Грув"
         }
     ]

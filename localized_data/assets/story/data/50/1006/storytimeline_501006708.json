@@ -3,15 +3,15 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "We won, Trainer. I think... that was a great race."
+            "text": "Мы победили, Тренер. Думаю... это<n>был\nвеликолепный забег."
         },
         {
             "name": "Oguri Cap",
-            "text": "I had a lot of fun, and I'm certain the folks back \nhome would be proud."
+            "text": "Я получила море удовольствия и<n>уверена, что\nземляки мной бы гордились."
         },
         {
             "name": "Oguri Cap",
-            "text": "...All that intense running has left me abnormally \nhungry, though.",
+            "text": "...Правда, после такого<n>напряжённого бега у\nменя разыгрался<n>просто нечеловеческий аппетит.",
             "choice_data_list": [
                 "Dinner's on me today!",
                 "Dinner's on me today!",
@@ -20,7 +20,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...All that intense running has left me abnormally \nhungry, though.",
+            "text": "...Правда, после такого<n>напряжённого бега у\nменя разыгрался<n>просто нечеловеческий аппетит.",
             "choice_data_list": [
                 "Dinner's on me today!",
                 "Dinner's on me today!",
@@ -29,27 +29,27 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Do you mean it? In that case, I think I'll have \nsukiyaki, sushi, and a massive serving of carrots. \nAnd then after that..."
+            "text": "Ты серьёзно? В таком случае я съем<n> сукияки,\nсуши и громадную тарелку<n> моркови. А после\nэтого..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Whoa. Just thinking about it makes me hungrier... \nand dizzy."
+            "text": "Ого. От одних только мыслей мне<n>захотелось\nесть ещё сильнее... голова<n>кругом идёт."
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh no. I think I'm going to collapse... Trainer, let's \ngo eat right this instant!"
+            "text": "Ой-ой. Кажется, я сейчас упаду в<n> голодный\nобморок... Тренер, пойдём есть<n> прямо сию\nсекунду!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Of course. I give it my all in every race."
+            "text": "Разумеется. В каждом забеге я<n>выкладываюсь на\nвсе сто."
         },
         {
             "name": "Oguri Cap",
-            "text": "Winning wouldn't be any fun if I wasn't serious."
+            "text": "Победа не приносила бы никакой<n>радости, если\nбы я не относилась к делу<n>со всей серьёзностью."
         },
         {
             "name": "Oguri Cap",
-            "text": "Once my stomach's full, it's back to training. Let's \ngo!"
+            "text": "Как только набью желудок — сразу<n>назад к\nтренировкам. Пойдём!"
         }
     ],
     "title": "Victory!"

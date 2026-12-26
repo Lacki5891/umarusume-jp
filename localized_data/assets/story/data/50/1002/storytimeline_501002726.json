@@ -2,44 +2,44 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, while out and about with\nSilence\nSuzuka...",
+            "text": "Как-то раз во время прогулки с<n>Сайленс\nСузукой...",
             "name": "Монолог"
         },
         {
-            "text": "Oh! Are those...",
+            "text": "Ой! Это случайно не...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Something caught your eye?"
             ]
         },
         {
-            "text": "Those plushies... Spe was talking about\nthem the\nother day.",
+            "text": "Эти плюшевые игрушки... Спе на<n>днях как раз\nговорила о них.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She points toward a claw machine filled\nwith\nUmamusume plushies.",
+            "text": "Она указывает на игровой автомат с<n>плюшевыми\nУмамусумэ.",
             "name": "Монолог"
         },
         {
-            "text": "She said they've been really popular\nrecently.\nSome of her friends have them\ntoo.",
+            "text": "Она рассказывала, что в последнее<n>время они\nстали очень популярными. У<n>некоторых её подруг\nтакие тоже есть.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I bet she'd like one...",
+            "text": "Думаю, она бы обрадовалась такой...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I could try to get one if you'd like."
             ]
         },
         {
-            "text": "You don't have to! I was just thinking out\nloud...",
+            "text": "Не стоит! Я просто размышляла<n>вслух...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Don't worry. I've got this."
             ]
         },
         {
-            "text": "Well, if you insist...",
+            "text": "Ну, раз ты настаиваешь...",
             "name": "Сайленс Судзука"
         },
         {
@@ -47,7 +47,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I can't afford to fail!",
+            "text": "Я не имею права оплошать!",
             "name": "Монолог"
         }
     ]

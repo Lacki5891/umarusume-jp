@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "On the way back from the race...",
+            "text": "По пути обратно с забега...",
             "name": "Монолог"
         },
         {
@@ -10,18 +10,18 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh, I beg your pardon. That was rude of\nme...",
+            "text": "Ох, прошу прощения. Это было грубо<n>с моей\nстороны...",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Are you tired?"
             ]
         },
         {
-            "text": "I'm fine. This is nothing I can't handle.",
+            "text": "Я в порядке. Это не то, с чем я не<n>смогу\nсправиться.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "It is just one more barrier I must\novercome... if I'm\nto make it to the top.",
+            "text": "Это просто ещё один барьер,<n>который я должна\nпреодолеть... если я<n>хочу добраться до вершины.",
             "name": "Грасс Вандер"
         },
         {

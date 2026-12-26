@@ -6,18 +6,18 @@
             "name": "Монолог"
         },
         {
-            "text": "Every part of my body is killing me!\nUnbelievable!\nHow's this even possible?!",
+            "text": "У меня буквально всё тело<n>раскалывается! Уму\nнепостижимо! Да как<n>такое вообще возможно?!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Where does it hurt?"
             ]
         },
         {
-            "text": "Aghhh... Here. Wait, no, the other\nSIIIDE!",
+            "text": "А-а-агх... Вот тут. Погоди, нет, с<n>другой\nСТОРОНЫ-Ы-Ы!",
             "name": "Голд Шип"
         },
         {
-            "text": "I can't handle it anymore! I'd rather just\ntear off\nthe scab and be done with it!",
+            "text": "Я больше не могу терпеть! Лучше я<n>просто\nсдеру эту болячку, и дело с<n>концом!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "It's all right. I'm here for you.",
@@ -25,7 +25,7 @@
             ]
         },
         {
-            "text": "I can't handle it anymore! I'd rather just\ntear off\nthe scab and be done with it!",
+            "text": "Я больше не могу терпеть! Лучше я<n>просто\nсдеру эту болячку, и дело с<n>концом!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "It's all right. I'm here for you.",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "text": "Ngh... Can you buy me ice cream, then?",
+            "text": "Нгх... Тогда купишь мне мороженое?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Of course!"
@@ -44,30 +44,30 @@
             "name": "Голд Шип"
         },
         {
-            "text": "In that case, I'll also need some manga\nand video\ngames to pass the time while I\nrecover... Oh,\nand—",
+            "text": "В таком случае мне ещё понадобятся<n>манга и\nвидеоигры, чтобы скоротать<n>время на больничном...\nО, а ещё...",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Get some rest."
             ]
         },
         {
-            "text": "Sure, but only if I don't get bored! Who\nknows\nwhat antics I'll get into if I do!",
+            "text": "Ладно, но только если мне не будет<n>скучно! А\nне то кто знает, какие<n>проказы придут мне в голову\nот безделья!",
             "name": "Голд Шип"
         },
         {
-            "text": "Show the pain who's boss?",
+            "text": "Немного отдохнув, Голд Шип<n>полностью\nвосстанавливается, а вот мой<n>кошелёк приходится\nотправлять в<n>реанимацию.",
             "name": "Голд Шип"
         },
         {
-            "text": "Oh, that sounds fun! Okay, let's do this!",
+            "text": "Показать боли, кто тут босс?",
             "name": "Голд Шип"
         },
         {
-            "text": "Let me just focus on my target and...\nHiyaaah!",
+            "text": "О, звучит забавно! Ладушки,<n>погнали!",
             "name": "Голд Шип"
         },
         {
-            "text": "Aw, yeah! I sent that pain packin'!",
+            "text": "Сейчас только прицелюсь как<n>следует и... Кия-\nа-а!",
             "name": "Голд Шип"
         },
         {
@@ -75,34 +75,41 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Dagnabbit! It ricocheted off the wall and\nhit me\nback twice as hard! Make it stop,\nmake it stooop!",
+            "text": "АЙ-АЙ-А-А-АЙ!",
             "name": "Голд Шип"
         },
         {
-            "text": "Welp, the pain is gone, but that doesn't\nmean I'm\ngood as new.",
+            "text": "Проклятье! Она срикошетила от<n>стены и врезала\nмне вдвое больнее!<n>Останови это, останови-и-и!",
             "name": "Голд Шип"
         },
         {
-            "text": "But no point griping! We have to come\nup with a\nsafer training regimen. Not just\nfor my sake, but\nfor the sake of my\nintergalactic fans!",
+            "text": "Голд Шип несколько минут корчится<n>от боли, а\nзатем обмякает, как<n>тряпичная кукла.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "\"We\"?"
             ]
         },
         {
-            "text": "Yeah, of course you're helping! How else\nare my\nfans going to sleep at night if we\ndon't let them\nknow all hands are on\ndeck?",
+            "text": "Ну, боль-то ушла, но это ещё не<n>значит, что я\nкак новенькая.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Well, should we start revamping your training,\nthen?"
             ]
         },
         {
-            "text": "You know it! I already have a slogan\nready! It's\ngonna be, \"Safety first! Safe\ntraining that's safer\nthan safe!\"",
-            "name": "Голд Шип"
+            "text": "Но ныть без толку! Мы должны<n>придумать более\nбезопасный план<n>тренировок. Не только ради меня,\nно и<n>ради моих межгалактических фанатов!",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "«Мы»?",
+                "«Мы»?"
+            ]
         },
         {
-            "text": "Huh, that sounds tacky. There's gotta be\n\nsomething better...",
-            "name": "Голд Шип"
+            "text": "Ну да, ты естественно помогаешь!<n>Как иначе\nмоим фанатам спать по ночам,<n>если мы не дадим им\nзнать, что за дело<n>взялись все силы?",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "Что ж, тогда начнём перекраивать твои тренировки?"
+            ]
         },
         {
             "text": "After some trial and error, we manage to\nput\ntogether a new training regimen for\nГолд Шип.",

@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, while I'm walking around the\ncampus...",
+            "text": "Однажды, когда я гулял по кампусу...",
             "name": "Монолог"
         },
         {
-            "text": "Dang it! I can't... reach!",
+            "text": "Черт! Я не могу... достать!",
             "name": "Нарита Таисин"
         },
         {
@@ -14,14 +14,14 @@
             "name": "Монолог"
         },
         {
-            "text": "What are you looking at? Don't you\nhave better\nthings to do than stare at\npeople like a weirdo?",
+            "text": "На что уставился? Тебе заняться больше<n>нечем,\nкроме как пялиться на людей как<n>какой-то чудик?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Need a hand?"
             ]
         },
         {
-            "text": "Huh? Are you mocking me or\nsomething? I got\nthis, so just leave me\nalone.",
+            "text": "А? Ты издеваешься надо мной или типа<n>того? Я\nсама справлюсь, так что просто<n>оставь меня в\nпокое.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "At least let me cheer you on!",
@@ -29,7 +29,7 @@
             ]
         },
         {
-            "text": "Huh? Are you mocking me or\nsomething? I got\nthis, so just leave me\nalone.",
+            "text": "А? Ты издеваешься надо мной или типа<n>того? Я\nсама справлюсь, так что просто<n>оставь меня в\nпокое.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "At least let me cheer you on!",
@@ -37,19 +37,19 @@
             ]
         },
         {
-            "text": "Shut up! I don't need any of that!",
+            "text": "Заткнись! Не нужно мне всё это!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "She shuts down every offer I make, so I\nresort to\nsecretly watching over her to\nmake sure she\ndoesn't injure herself.",
+            "text": "Она отвергает все мои предложения,<n>поэтому мне\nостается лишь тайно наблюдать за<n>ней, чтобы\nубедиться, что она не<n>покалечится.",
             "name": "Монолог"
         },
         {
-            "text": "I'm going to get this thing no matter\nwhat!",
+            "text": "Я достану эту штуку во что бы то ни<n>стало!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Thanks to her unparalleled stamina,\nNarita\nTaishin continues to jump at the\nflyer for what\nseems like forever until at\nlast...",
+            "text": "Благодаря своей непревзойденной<n>выносливости\nНарита Тайшин продолжала<n>прыгать за листовкой\nцелую, казалось бы,<n>вечность, пока наконец...",
             "name": "Монолог"
         },
         {
@@ -57,42 +57,45 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Hehe, victory at last. Am I good, or\nwhat?",
+            "text": "Хе-хе, наконец-то победа. Я хороша, или<n>как?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You're so annoying! I never asked you\nfor help,\ndid I?",
+            "text": "Это еще раз доказывает, что можно достичь<n>любой\nцели, если никогда не сдаваться.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "But..."
             ]
         },
         {
-            "text": "Ugh! Whatever! Fine!",
+            "text": "Ты так бесишь! Я не просила тебя о<n>помощи, ведь\nтак?",
+            "name": "Нарита Таисин",
+            "choice_data_list": [
+                "Но..."
+            ]
+        },
+        {
+            "text": "Угх! Неважно! Ладно!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I don't have the energy to deal with you.\nIf you\nwant to help, then hurry up and\ndo something!",
-            "name": "Нарита Таисин"
-        },
-        {
-            "text": "Together, we look for things to stand on\nso we\ncan pull down the branches and\nreach the flyer.",
+            "text": "У меня нет сил с тобой спорить. Если<n>хочешь\nпомочь, тогда поторопись и сделай<n>что-нибудь!",
             "name": "Монолог"
         },
         {
-            "text": "All right, I should be able to get it now...\nHup!",
+            "text": "Вместе мы ищем, на что можно встать,<n>чтобы\nдотянуться до веток и достать<n>листовку.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Thanks to her powerful legs, we're\nfinally able to\nget the flyer down!",
+            "text": "Ладно, теперь я должна дотянуться... Хоп!",
             "name": "Монолог"
         },
         {
-            "text": "Ugh. That was too much work for what\nit's worth...\nBut...",
+            "text": "Благодаря ее сильным ногам нам наконец-то\n<n>удается достать листовку!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You were more helpful than I thought\nyou'd be. I\nwas sure you'd be useless.",
+            "text": "Угх. Слишком много мороки ради такого...<n>Но...",
             "name": "Нарита Таисин"
         },
         {
@@ -100,7 +103,7 @@
             "name": "Монолог"
         },
         {
-            "text": "This just goes to show that you can reach\nany\ngoal as long as you never give up.",
+            "text": "Я могу многому научиться, наблюдая за тем,<n>как\nНарита Тайшин использует свое тело,<n>особенно\nсилу своих ног.",
             "name": "Монолог"
         }
     ]

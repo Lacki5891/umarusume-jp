@@ -1,173 +1,173 @@
 {
-  "no_wrap": true,
-  "text_block_list": [
-    {
-      "name": "Symboli Rudolf",
-      "text": "In the interest of promoting amity between the\nacademy's various committees, it has been\nsuggested that we hold a competitive relay race."
-    },
-    {
-      "name": "Symboli Rudolf",
-      "text": "What's unique about this relay is that the batons\ncarried by the runners will be replaced with items\nrelated to each committee."
-    },
-    {
-      "name": "Zenno Rob Roy",
-      "text": "Umm... So, for example, you mean the library\ncommittee members might run with a book?"
-    },
-    {
-      "name": "Symboli Rudolf",
-      "text": "That's right. What about the other committees?\nDo you have any ideas about what you could use\nfor a baton?"
-    },
-    {
-      "name": "Super Creek",
-      "text": "I suppose the health committee could use a\nthermometer."
-    },
-    {
-      "name": "Нишино Флауэр",
-      "text": "Maybe the groundskeeping committee could use\na dust cloth? Oh, but a broom would work nicely\ntoo!"
-    },
-    {
-      "name": "Ikuno Dictus",
-      "text": "Hm, then perhaps a laptop would be suitable for\nthe general affairs committee."
-    },
-    {
-      "name": "Нишино Флауэр",
-      "text": "What?! A-are you sure about that? Wouldn't it be\nreally bad if you dropped it?"
-    },
-    {
-      "name": "Ikuno Dictus",
-      "text": "I envisioned that a mishap like that could occur,\nso I plan to use a model that can withstand drops\nfrom heights of up to ten meters."
-    },
-    {
-      "name": "Нишино Флауэр",
-      "text": "W-wow! I didn't know there were laptops that\ndurable!"
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "The disciplinary committee will use a bamboo\nsword! A pure, honorable sword that will subdue\nany who dare to disturb the peace."
-    },
-    {
-      "name": "Symboli Rudolf",
-      "text": "However, I worry that sprinting around while\nbrandishing a sword could itself be easily\nmisconstrued as an act that disturbs the peace..."
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "Wha?! ...Geez, if that's the case, then what else\ncan we use for the baton?"
-    },
-    {
-      "name": "Super Creek",
-      "text": "Now, now, let's not worry. We can all think of\nsomething together!"
-    },
-    {
-      "name": "Monologue",
-      "text": "While passing through the central plaza, I spot\nSymboli Rudolf and others discussing potential\nbaton candidates."
-    },
-    {
-      "name": "Super Creek",
-      "text": "What kind of work does the disciplinary \ncommittee usually do?"
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "We keep a watchful eye on Golshi to make sure\nshe doesn't do anything weird!"
-    },
-    {
-      "name": "Symboli Rudolf",
-      "text": "The gratitude I harbor for your service cannot be\nexpressed in words."
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "We also greet students when they arrive in the\nmorning, warn them about violating the dress\ncode, and patrol the academy in case anyone\nbreaks curfew!"
-    },
-    {
-      "name": "Super Creek",
-      "text": "That all sounds very important, but I'm not sure\nany of those duties involve anything especially\nbaton-like."
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "Oh, we also make any student who breaks\nacademy rules write up an apology statement!"
-    },
-    {
-      "name": "Ikuno Dictus",
-      "text": "What if the disciplinary committee members carry\nan apology statement as they run?"
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "Whoa, whoa! Wouldn't that make it seem like <i>we</i>\ndid something bad?!"
-    },
-    {
-      "name": "Zenno Rob Roy",
-      "text": "How about if we write \"THIS ISN'T AN APOLOGY\nSTATEMENT\" in really big letters?"
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "That's just gonna make it look even more \nsuspicious! It'll seem like we're making excuses!"
-    },
-    {
-      "name": "Symboli Rudolf",
-      "text": "Hmm... I think we need some fresh ideas. In which\ncase..."
-    },
-    {
-      "name": "Symboli Rudolf",
-      "text": "What about you? What do you think would serve\nas a suitable baton to symbolize the disciplinary\ncommittee?",
-      "choice_data_list": [
-        "What if you have Gold Ship run alongside\nthem?",
-        "Let's use their \"conviction\" to discipline as the\nbaton!"
-      ]
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "We wouldn't even have something to hold! And\nwho knows if Golshi would actually show up!"
-    },
-    {
-      "name": "Zenno Rob Roy",
-      "text": "Yes, it <i>is</i> Golshi we're talking about..."
-    },
-    {
-      "name": "Symboli Rudolf",
-      "text": "Hehe, she's certainly not one to be tied down by\nobligations."
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "She always does something completely different\nfrom what we expect!"
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "It'd be great if we all put our heads together and\ncome up with a way to stop her from doing that!"
-    },
-    {
-      "name": "Zenno Rob Roy",
-      "text": "That could very well be an insurmountable task..."
-    },
-    {
-      "name": "Нишино Флауэр",
-      "text": "Conviction?"
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "Ooooh! I see what you're getting at! Our members\nall have that same conviction lying deep in our\nhearts!"
-    },
-    {
-      "name": "Нишино Флауэр",
-      "text": "But will onlookers be able to tell whether you've\npassed that to the next runner?"
-    },
-    {
-      "name": "Super Creek",
-      "text": "We could write \"conviction\" on some cardboard\nand use that as the baton!"
-    },
-    {
-      "name": "Bamboo Memory",
-      "text": "Wait a second! Plain old cardboard doesn't\nconvey the conviction of the disciplinary\ncommittee!"
-    },
-    {
-      "name": "Super Creek",
-      "text": "Hmm... If cardboard's no good, what about washi\npaper?"
-    },
-    {
-      "name": "Monologue",
-      "text": "And so, the discussion about how to convert the\nconcept of \"conviction\" into a baton continues."
-    },
-    {
-      "name": "Monologue",
-      "text": "The topic of how to curb Gold Ship's behavior\ngradually shifts to the forefront of the discussion,\nand the baton issue is left by the wayside."
-    }
-  ]
+    "no_wrap": true,
+    "text_block_list": [
+        {
+            "name": "Симболи Рудольф",
+            "text": "Чтобы укрепить дружбу между различными<n>комитетами\nакадемии, было предложено<n>провести эстафету."
+        },
+        {
+            "name": "Симболи Рудольф",
+            "text": "Особенность этой эстафеты в том, что<n>вместо\nобычной палочки участники<n> будут передавать\nпредметы, связанные с их<n>комитетом."
+        },
+        {
+            "name": "Зенно Роб Рой",
+            "text": "Эм... Например, члены библиотечного<n>комитета\nмогут бежать с книгой?"
+        },
+        {
+            "name": "Симболи Рудольф",
+            "text": "Именно. А что насчёт остальных комитетов?<n>Какие\nпредметы могли бы стать их<n>эстафетной палочкой?"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Думаю, комитет здравоохранения мог\nбы<n>использовать термометр."
+        },
+        {
+            "name": "Нишино Флауэр",
+            "text": "Может, комитет по благоустройству<n>территории\nвозьмёт тряпку для уборки?<n> Хотя и метла тоже\nотлично подойдёт!"
+        },
+        {
+            "name": "Ikuno Dictus",
+            "text": "Хм... Тогда для административного<n>комитета вполне\nподошёл бы ноутбук."
+        },
+        {
+            "name": "Нишино Флауэр",
+            "text": "Что?! Ты серьёзно? А если его уронить?"
+        },
+        {
+            "name": "Ikuno Dictus",
+            "text": "Я предусмотрела такую возможность,<n>поэтому\nвыбрала бы модель, выдерживающую<n>падение с высоты\nдо десяти метров."
+        },
+        {
+            "name": "Нишино Флауэр",
+            "text": "Вау! Я и не знала, что бывают настолько<n>прочные\nноутбуки!"
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Дисциплинарный комитет возьмёт бамбуковый<n>меч!\nБлагородный клинок, который усмирит<n>любого, кто\nосмелится нарушить порядок!"
+        },
+        {
+            "name": "Симболи Рудольф",
+            "text": "Однако меня беспокоит, что бег с мечом в<n>руках\nсам по себе могут принять<n> за нарушение\nобщественного порядка..."
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Чего?! ...Эх, если так, тогда что нам<n>вообще\nиспользовать вместо палочки?"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Ну-ну, не переживай. Если подумаем<n>вместе,\nобязательно что-нибудь придумаем!"
+        },
+        {
+            "name": "Monologue",
+            "text": "Проходя через центральную площадь, я<n>замечаю\nСимволи Рудольф и остальных,<n>обсуждающих\nвозможные варианты<n>эстафетной палочки."
+        },
+        {
+            "name": "Super Creek",
+            "text": "А чем обычно занимается дисциплинарный<n>комитет?"
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Мы внимательно следим за Голд Шип, чтобы<n>она не\nвытворяла ничего странного!"
+        },
+        {
+            "name": "Симболи Рудольф",
+            "text": "Мою благодарность за эту службу<n>невозможно\nвыразить словами."
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Ещё мы приветствуем учеников по утрам,<n>следим за\nсоблюдением формы и патрулируем<n>академию, чтобы\nникто не нарушал<n>комендантский час!"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Это очень важные обязанности, но ни одна из<n>них\nне напоминает эстафетную палочку."
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "А ещё мы заставляем всех нарушителей<n>правил\nписать объяснительные!"
+        },
+        {
+            "name": "Ikuno Dictus",
+            "text": "Тогда, может быть, представители<n>дисциплинарного\nкомитета будут бежать,<n> передавая объяснительную\nзаписку?"
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Эй-эй! Тогда все подумают, будто это мы<n>что-то\nнатворили!"
+        },
+        {
+            "name": "Зенно Роб Рой",
+            "text": "А если огромными буквами написать: «ЭТО\nНЕ<n>ОБЪЯСНИТЕЛЬНАЯ»?"
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Так будет выглядеть ещё подозрительнее!<n>Будто мы\nзаранее оправдываемся!"
+        },
+        {
+            "name": "Симболи Рудольф",
+            "text": "Хм... Думаю, нам нужен свежий взгляд. В<n>таком\nслучае..."
+        },
+        {
+            "name": "Симболи Рудольф",
+            "text": "А что предложишь ты? Какой предмет лучше<n>всего\nсимволизировал бы дисциплинарный<n>комитет?",
+            "choice_data_list": [
+                "What if you have Gold Ship run alongside\nthem?",
+                "Let's use their \"conviction\" to discipline as the\nbaton!"
+            ]
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Но тогда нам вообще нечего будет держать!<n>Да и\nкто знает, явится ли Голд Шип вообще!"
+        },
+        {
+            "name": "Зенно Роб Рой",
+            "text": "Да уж... Всё-таки речь идёт о Голд Шип..."
+        },
+        {
+            "name": "Симболи Рудольф",
+            "text": "Хе-хе. Её действительно невозможно<n>заставить\nследовать чьим-либо ожиданиям."
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Она постоянно вытворяет совершенно не то,<n>чего мы\nждём!"
+        },
+        {
+            "name": "Бамбо Мэмори",
+            "text": "Вот бы всем вместе придумать способ<n>наконец-то её\nостановить!"
+        },
+        {
+            "name": "Зенно Роб Рой",
+            "text": "Боюсь, это может оказаться\nневыполнимой<n>задачей..."
+        },
+        {
+            "name": "Нишино Флауэр",
+            "text": "Conviction?"
+        },
+        {
+            "name": "Нишино Флауэр",
+            "text": "О-о! Теперь я понял! Именно такая<n>решимость живёт\nв сердцах всех членов<n> нашего комитета!"
+        },
+        {
+            "name": "Нишино Флауэр",
+            "text": "Но смогут ли зрители понять, что вы<n>передали её\nследующему участнику?"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Можно написать слово «Решимость» на<n>картоне и\nиспользовать его вместо<n> палочки!"
+        },
+        {
+            "name": "Супер Крик",
+            "text": "Постой! Обычный картон совсем не передаёт<n>дух\nдисциплинарного комитета!"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Хм... Если картон не подходит, тогда как<n>насчёт\nтрадиционной бумаги васи?"
+        },
+        {
+            "name": "Monologue",
+            "text": "Так обсуждение того, как превратить<n>понятие\n«решимость» в эстафетную<n> палочку, продолжается."
+        },
+        {
+            "name": "Monologue",
+            "text": "Постепенно разговор полностью<n>переключается на\nто, как обуздать<n> поведение Голд Шип, а вопрос с\nэстафетной<n>палочкой так и остаётся нерешённым."
+        }
+    ]
 }

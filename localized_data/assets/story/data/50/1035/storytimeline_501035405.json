@@ -6,7 +6,7 @@
             "name": "Монолог"
         },
         {
-            "text": "She remembers that her dream was to\ndeliver the\nbest races to the audience by\nwinning each and\nevery one.",
+            "text": "Она вспоминает, что мечтала раз за<n> разом\nпобеждать и этим дарить зрителям<n> самые\nзахватывающие забеги.",
             "name": "Монолог"
         },
         {
@@ -14,12 +14,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Through the race, her two rivals\nrecognize that\nthe passionate Winning\nTicket they once knew\nhas finally\nreturned.",
+            "text": "Во время забега обе соперницы<n> понимают:\nпрежняя, пылающая страстью<n> Уиннинг Тикет\nнаконец<n> вернулась.",
             "name": "Монолог"
         },
         {
-            "text": "With that settled, the BNW trio will\nmeet again at\nthe most important race at\nthe end of the year,\nthe Arima Kinen.",
-            "name": "Монолог"
+            "text": "Теперь троица BNW снова<n> встретится на главном\nзабеге в<n> конце года — Арима Кинэн.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Арима Кинэн"
+            ]
         }
     ]
 }

@@ -2,86 +2,91 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's the day of the Japanese Derby."
+            "text": "Наступает день Японского дерби.",
+            "name": "Монолог"
         },
         {
-            "text": "The anticipation from the stands for the\n\nshowdown between the three members\nof BNW is\nso strong, it's practically\npalpable from the\nwaiting room."
+            "text": "Ожидание поединка трёх участниц<n> BNW на\nтрибунах так<n> велико, что чувствуется даже<n> в\nкомнате ожидания.",
+            "name": "Монолог"
         },
         {
-            "text": "Everyone used to freak out about the\n\"top two\"\nbut now it's all about BNW...",
+            "text": "Раньше все носились с «двумя фаворитками»,<n> а\nтеперь только BNW и обсуждают...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "People are finally taking you seriously."
             ]
         },
         {
-            "text": "Pfft. Are they? The Triple Crown is three\nraces,\nand the Satsuki Sho's the only one\ndone.",
+            "text": "Пф-ф. Правда? Тройная корона — три<n> забега.\nПока закончился только Сацуки<n> Сё.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "They may be singing about me now, but\npublic\nopinion can change in the blink of\nan eye.",
+            "text": "Сейчас меня расхваливают.<n> Но мнение публики\nвмиг<n> меняется.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "If I get ahead of myself, there's no way\nI'm going\nto win against her.",
+            "text": "Зазнаюсь — ни за что<n> её не одолею.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "There's no doubt who Нарита Таисин is\ntalking\nabout."
+            "text": "There's no doubt who Нарита Таисин is\ntalking\nabout.",
+            "name": "Монолог"
         },
         {
-            "text": "Уиннинг Тикит—the one who's been\nutterly\nobsessed with becoming a Derby\nchampion."
+            "text": "Уиннинг Тикит—the one who's been\nutterly\nobsessed with becoming a Derby\nchampion.",
+            "name": "Монолог"
         },
         {
-            "text": "My goal hasn't changed. I'm gonna win\nand show\nthe world what I'm made of.",
+            "text": "Моя цель не изменилась. Выиграть<n> и показать\nмиру, на что способна.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Until then, I can't let my guard down.",
+            "text": "До тех пор расслабляться нельзя.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Well, here I go.",
+            "text": "Ну, я пошла.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Hello, Taishin.",
+            "text": "Привет, Тайшин.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hayahide. Where is she?",
+            "text": "Хаяхиде. А она где?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Not here yet. I think she's planning to\nstay in the\nwaiting room until right\nbefore the start of the\nrace.",
+            "text": "Ещё не пришла. Кажется, собирается<n> оставаться\nв комнате<n> ожидания до самого старта.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Have you noticed how for these past few\ndays\nshe...",
+            "text": "Заметила, что в последние дни<n> она...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hasn't been talking to us? Yeah. She's\nprobably\ndoing that to stay focused.",
+            "text": "С нами не разговаривает? Ага.<n> Наверное,\nстарается не отвлекаться.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Heh. You really do pay attention to\neverything.",
+            "text": "Хех. Ты и правда всё<n> замечаешь.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "It's just easy to notice when someone as\nunhinged\nas her suddenly goes dead\nquiet.",
+            "text": "Трудно не заметить, когда такая<n> неугомонная\nвдруг намертво<n> замолкает.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But it doesn't matter. I'm going to win.",
+            "text": "Но неважно. Я выиграю.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I could say the same to you.",
+            "text": "Могу сказать тебе то же самое.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Thus begins the Classic Triple Crown's\nsecond\nrace, the Japanese Derby—and\nthe showdown\nbetween the top three!"
+            "text": "Начинается второй забег классической<n> Тройной\nкороны, Японское<n> дерби. Поединок трёх\nсильнейших!",
+            "name": "Монолог"
         }
     ]
 }

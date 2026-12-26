@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Phew... This is great! If I can keep this\nup—",
+            "text": "Фух... Прекрасно! Если так пойдёт и<n> дальше...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -14,15 +14,15 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "You looked <i>amazing</i> in today's race!",
+            "text": "Сегодня на трассе ты была <i>потрясающей!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I was chasing after you as hard as I\ncould, but I\ncouldn't even get close!",
+            "text": "Я гналась за тобой изо всех сил,<n> но даже\nприблизиться не смогла!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Gosh! You're just way too... good...\n<i>Sniffle...</i>",
+            "text": "Ну что такое! Ты просто слишком... хороша...<n>\n<i>Хнык...</i>",
             "name": "Уиннинг Тикит"
         },
         {
@@ -30,11 +30,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I might've lost this time, but I'll get you\nnext time!\nWaaah!",
+            "text": "Сейчас я проиграла, но в следующий раз тебя<n>\nобойду! Уа-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hehe. I'll have to try my hardest not to\nlose, then.\nLet's both keep doing our\nbest.",
+            "text": "Хе-хе. Тогда мне придётся изо всех сил<n>\nстараться не проиграть. Будем обе работать<n>\nдальше.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -42,14 +42,14 @@
             "name": "Монолог"
         },
         {
-            "text": "Well? How did I do today?",
+            "text": "Ну что? Как я сегодня выступила?",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "You were great!"
             ]
         },
         {
-            "text": "I agree. I feel so much stronger after\nsummer—",
+            "text": "Согласна. После лета чувствую себя гораздо<n>\nсильнее...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -60,29 +60,29 @@
             ]
         },
         {
-            "text": "N-nothing. I'm fine. Absolutely\neverything is all\nright.",
+            "text": "Н-ничего. Всё хорошо.<n> Абсолютно всё в порядке.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm just so happy...",
+            "text": "Просто я так счастлива...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Happy?"
             ]
         },
         {
-            "text": "Yes. I wanted to win this race so badly,\nand my\nlegs didn't let me down.",
+            "text": "Да. Мне так хотелось выиграть этот<n> забег, и\nноги меня не подвели.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "It was nothing like how they failed me\nbefore, just\nwhen I needed to run a little\nfaster...",
+            "text": "Совсем не как тогда, когда они<n> отказали,\nстоило понадобиться бежать чуть<n> быстрее...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "That's wonderful."
             ]
         },
         {
-            "text": "Yeah. That's all...",
+            "text": "Да. Вот и всё...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -90,26 +90,26 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I wonder if I can catch up to her now...",
+            "text": "Как думаете, теперь я смогу её догнать?..",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "I'm sure you are."
             ]
         },
         {
-            "text": "Hm... You're right.",
+            "text": "Хм... Вы правы.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "That's exactly why we've been working\nso hard on\nmy winning equation.",
+            "text": "Именно ради этого мы столько<n> трудились над\nуравнением победы.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "So I can finally beat Brian.",
+            "text": "Чтобы я наконец победила Брайан.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "There are two more months until the\nArima Kinen.\nOnly a short while remains\nuntil it's time for the\nlong-awaited\nsibling showdown.",
+            "text": "До Арима Кинэн осталось<n> два месяца. Совсем\nнемного<n> до долгожданного поединка<n> сестёр.",
             "name": "Монолог"
         }
     ]

@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Trainer! Get this!",
+            "text": "Тренер! Слушай!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "When I lost my last race, I was sooo\nfrustrated!",
+            "text": "После поражения в прошлом забеге мне было<n>\nта-а-ак обидно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But this time I'm <i>definitely</i> gonna get\nfirst! I'll win\nand be sooo happy!",
+            "text": "Но теперь я <i>обязательно</i> приду первой!<n> Выиграю\nи буду та-а-ак счастлива!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Yeah, you can do it, Уиннинг Тикит!"
@@ -21,11 +21,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Thaaaank youuuu! That encouragement\nis\noverflowing me with POWEEER!",
+            "text": "Спаси-и-ибо! От такой поддержки<n> меня\nпереполняет СИЛА!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm gonna run all I've got, and more! I'll\nbe\nstronger than ever!",
+            "text": "Побегу изо всех сил — и даже сильнее! Стану<n>\nсильнее, чем когда-либо!",
             "name": "Уиннинг Тикит"
         }
     ]

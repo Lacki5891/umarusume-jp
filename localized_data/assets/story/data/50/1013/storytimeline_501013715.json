@@ -6,22 +6,22 @@
             "name": "Монолог"
         },
         {
-            "text": "Trainer, I need to continue building up\nmy\nstrength. Please, will you extend\ntoday's training\nsession?",
+            "text": "Тренер, мне нужно продолжать<n>развивать силу.\nПожалуйста, продли<n>сегодняшнюю тренировку.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Did something happen?"
             ]
         },
         {
-            "text": "...On my way back, I happened upon\nRyan, who\nsaid she was on her way to\nbegin training.",
+            "text": "…По пути обратно я встретила<n>Райан, и та\nсказала, что как раз идёт<n>тренироваться.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I cannot allow myself to rest knowing\nshe's out\nthere putting in more work.",
+            "text": "Я не могу позволить себе отдыхать,<n>зная, что\nона продолжает упорно<n>трудиться.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "My aim is to always maintain a\nmagnificent lead. I\ncannot afford to fall\nbehind.",
+            "text": "Моя цель — всегда сохранять<n>великолепное\nлидерство. Я не могу<n>позволить себе отставать.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Well, let's chase after that goal, then!",
@@ -29,34 +29,37 @@
             ]
         },
         {
-            "text": "Thank you so much! I'm glad you\nunderstand how\nI feel.",
+            "text": "Огромное спасибо! Я рада, что ты<n>понимаешь\nмои чувства.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Keep a steady eye on me. I won't try to\ndo the\nimpossible, but I will try to do my\nbest.",
+            "text": "Не спускай с меня глаз. Я не стану<n>пытаться\nсделать невозможное, но<n>приложу все усилия.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "One might say I'm overworking myself,\nbut it\nwould be more of a waste to\nignore this current\nsurge of energy!",
+            "text": "В разумных пределах мы с Мэджиро<n>МакКуин\nпродолжили сегодняшнюю<n>тренировку.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "There's no need to rush things."
             ]
         },
         {
-            "text": "Rush things? That's not...",
+            "text": "Кто-то скажет, что я<n>перетруждаюсь, но было\nбы ещё большей<n>расточительностью проигнорировать\nэтот<n>прилив сил!",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Не нужно торопить события."
+            ]
+        },
+        {
+            "text": "Торопить события? Вовсе нет…",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "No, perhaps I have lost a bit of my\ncomposure.",
+            "text": "Хотя… возможно, я и правда немного<n>потеряла\nсамообладание.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I would further lose the path forward if I\ncannot\npractice self-discipline. Dignity is\none of the core\ntenets of the Mejiro\nfamily.",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "Within reasonable limits, Mejiro\nMcQueen and I\ncontinue with our\ntraining for the day.",
+            "text": "Я лишь собьюсь с пути, если не<n>проявлю\nсамодисциплину. Достоинство —<n>один из главных\nзаветов семьи Мэджиро.",
             "name": "Монолог"
         },
         {

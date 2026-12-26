@@ -3,11 +3,11 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "Unusually determined, Oguri Cap asks to extend \ntoday's training session."
+            "text": "С непривычной пылкостью Огури Кап<n>просит\nпродлить сегодняшнюю тренировку."
         },
         {
             "name": "Oguri Cap",
-            "text": "I need to work as hard as everyone else in the \nacademy put together... No, even more than that!",
+            "text": "Я должна выкладываться сильнее,<n>чем все\nостальные в академии вместе<n>взятые... Нет, даже\nещё усерднее!",
             "choice_data_list": [
                 "Where's this coming from?",
                 "Where's this coming from?"
@@ -15,15 +15,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...Everyone here runs all the time. Even at this \nhour, they're all still running."
+            "text": "...Здесь все бегают буквально<n>круглые сутки.\nДаже в этот поздний час<n>они всё ещё на дорожке."
         },
         {
             "name": "Oguri Cap",
-            "text": "Unless I get on their level, I probably won't make \nit in the central races."
+            "text": "Если я не выйду на их уровень, то<n>вряд ли\nсмогу закрепиться в центральных<n>забегах."
         },
         {
             "name": "Oguri Cap",
-            "text": "What I'm doing now isn't gonna cut it. If I wanna \nwin, I have no choice but to train even harder.",
+            "text": "Того, что я делаю сейчас, явно<n>недостаточно.\nЕсли я хочу побеждать, у<n>меня нет иного выбора,\nкроме как<n>тренироваться ещё упорнее.",
             "choice_data_list": [
                 "That's the spirit!",
                 "Everyone moves at their own pace.",
@@ -32,7 +32,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "What I'm doing now isn't gonna cut it. If I wanna \nwin, I have no choice but to train even harder.",
+            "text": "Того, что я делаю сейчас, явно<n>недостаточно.\nЕсли я хочу побеждать, у<n>меня нет иного выбора,\nкроме как<n>тренироваться ещё упорнее.",
             "choice_data_list": [
                 "That's the spirit!",
                 "Everyone moves at their own pace.",
@@ -41,33 +41,33 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Really?! So that means...",
+            "text": "Правда?! Значит, это будет...",
             "choice_data_list": [
                 "Extra training!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "I see. Perfect. I'll give it everything I've got."
+            "text": "Поняла. Замечательно. Я отдам все<n>силы без\nостатка."
         },
         {
             "name": "Monologue",
-            "text": "As promised, Oguri Cap gets down to business \nand completes a lengthy training session."
+            "text": "Как и обещала, Огури Кап<n>решительно берётся\nза дело и проводит<n>долгую и упорную тренировку."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Am I focusing too hard on other people's \nprogress?",
+            "text": "...Я слишком сильно оглядываюсь на<n>чужие\nуспехи?",
             "choice_data_list": [
                 "You should do things your way."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah... You're right. Okay, let's wind things down \nfor today."
+            "text": "Да... Ты прав. Хорошо, давай на<n>сегодня\nзакругляться."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap seems to have grasped my point, at \nleast in her own way. I see her periodically \nnodding to herself as she walks away."
+            "text": "Огури Кап, кажется, уловила мою<n> мысль, пусть и\nпо-своему. Уходя, она то<n> и дело задумчиво\nкивает сама себе."
         }
     ],
     "title": "Extra Training"

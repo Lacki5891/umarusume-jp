@@ -10,30 +10,30 @@
             "name": "Монолог"
         },
         {
-            "text": "Hey, Trainer! Look at the ground!",
+            "text": "Эй, Тренер! Под ноги глянь!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Hm?"
             ]
         },
         {
-            "text": "There's a paper airplane at my feet, so I\npick it up\nand unfold it.",
+            "text": "У моих ног лежит бумажный<n>самолётик. Я\nподнимаю его и<n>разворачиваю.",
             "name": "Монолог"
         },
         {
-            "text": "A series of lines crisscross over the\npaper, and\nscrawled in the middle are\nthe words \"Go, go,\nGolshi!\"",
+            "text": "Лист исчерчен линиями сгибов, а<n>посредине\nнацарапано: «Вперёд, вперёд,<n>Голши!»",
             "name": "Монолог"
         },
         {
-            "text": "That's gotta be fan mail, right?!",
+            "text": "Это ведь письмо от фаната, да?!",
             "name": "Голд Шип"
         },
         {
-            "text": "I can't believe it! I just folded it up along\nthe\nlines, and this puppy took off like a\njet!",
+            "text": "С ума сойти! Я просто сложила его<n>по линиям,\nи эта крошка взмыла ввысь<n>как ракета!",
             "name": "Голд Шип"
         },
         {
-            "text": "Hahaha! How awesome is that?!",
+            "text": "Ха-ха-ха! Ну разве не круто?!",
             "name": "Голд Шип"
         },
         {
@@ -45,15 +45,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Is that a twinkle I see in your eyes? You\nraring to\ngo? Well, I'm right there with\nya!",
+            "text": "Что это там за искра у тебя в<n>глазах? Рвёшься\nв бой? Ну так я с тобой<n>заодно!",
             "name": "Голд Шип"
         },
         {
-            "text": "Hang on, I'll fold us a paper airplane big\nenough\nto ride, and we can hop on and\nmake straight for\nthe clouds!",
+            "text": "Погоди-ка, сейчас я сложу бумажный<n>самолёт\nразмером с нас, мы запрыгнем на<n>него и рванём\nпрямиком к облакам!",
             "name": "Голд Шип"
         },
         {
-            "text": "...I think I'll pass.",
+            "text": "...Пожалуй, я пас.",
             "name": "Монолог"
         }
     ]

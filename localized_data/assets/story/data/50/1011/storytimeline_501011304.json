@@ -6,27 +6,27 @@
             "name": "Монолог"
         },
         {
-            "text": "The crowd is electric. They all appear to\nbe\nsinging her praises.",
+            "text": "Толпа наэлектризована. Кажется,<n>все они поют\nей дифирамбы.",
             "name": "Монолог"
         },
         {
-            "text": "But in reality...",
+            "text": "Но в реальности...",
             "name": "Монолог"
         },
         {
-            "text": "Wooow... Hey, Dad, was that the new\n\"beast\"\nlookalike everyone's been\ntalking about?",
-            "name": "Child in the Stands"
+            "text": "Ва-а-ау... Эй, пап, это был тот<n>самый новый\nдвойник «зверя», о котором<n>все говорят?",
+            "name": "Ребёнок на трибунах"
         },
         {
             "text": "Ah, yes. That kind of performance\nreminds me of\nМарузенски when she was\nin her junior year.",
             "name": "Seasoned Fan"
         },
         {
-            "text": "I'll never forget how the crowd roared\nwhen she\nset that record.",
+            "text": "Никогда не забуду, как ревела<n>толпа, когда\nона установила тот рекорд.",
             "name": "Seasoned Fan"
         },
         {
-            "text": "Now <i>that's</i> what I call a race! Tomorrow's\narticle\nwill practically write itself!",
+            "text": "Вот <i>это</i> я понимаю забег!<n>Завтрашняя\nстатья напишет себя сама!",
             "name": "Репортёр A"
         },
         {
@@ -38,11 +38,11 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I should have expected this. In my head,\nI knew it\nwas coming.",
+            "text": "Я должна была этого ожидать. В<n>глубине души я\nзнала, что так и будет.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But now that it's actually happening...",
+            "text": "Но теперь, когда это действительно<n>происходит.\n..",
             "name": "Грасс Вандер"
         },
         {
@@ -53,7 +53,7 @@
             ]
         },
         {
-            "text": "Oh... pardon me. Everything is fine,\nTrainer.",
+            "text": "Ох... прошу прощения. Всё в<n>порядке, тренер.",
             "name": "Грасс Вандер"
         },
         {
@@ -65,7 +65,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I explored every possible avenue in my\n\npreparations and held nothing back in\nmy pursuit\nof victory.",
+            "text": "Я изучила все возможные пути в<n>своих\nприготовлениях и не сдерживала<n>себя в погоне за\nпобедой.",
             "name": "Грасс Вандер"
         },
         {
@@ -73,19 +73,19 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I won't stand for it.",
+            "text": "Я этого не потерплю.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Following in her footsteps will only keep\nme\nbeneath her shadow.",
+            "text": "Следование по её стопам лишь<n>удержит меня в\nеё тени.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "In which case, I have but one option.",
+            "text": "В таком случае, у меня есть только<n>один\nвариант.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I must face her directly.",
+            "text": "Я должна встретиться с ней<n>напрямую.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "A race against Марузенски!"
@@ -96,22 +96,28 @@
             "name": "Монолог"
         },
         {
-            "text": "Determination. That is what I swore to\nuphold.",
+            "text": "Решимость. Вот что я поклялась<n>поддерживать.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'd be fortunate to so much as scratch\nthe surface\nof her abilities, so we'll have\nto pull out all the\nstops.",
+            "text": "Мне бы повезло, если бы я хотя бы<n> коснулась\nповерхности её способностей,<n> так что нам\nпридётся выложиться на<n> полную катушку.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "That means remaining as diligent as\npossible\nthroughout the Classics.",
-            "name": "Грасс Вандер"
+            "text": "А это значит оставаться как можно<n> более\nусердной на протяжении всех<n> Классических\nзабегов.",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Классических"
+            ]
         },
         {
-            "text": "The Japanese Derby in particular is\n\nnon-negotiable, as it will determine the\nface of\nmy generation.",
+            "text": "В частности, Japanese Derby не<n>обсуждается,\nтак как он определит лицо<n>моего поколения.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Sounds like it's our next objective, then!"
+            ],
+            "color_text_info_list": [
+                "Japanese Derby"
             ]
         },
         {
@@ -119,12 +125,15 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Where there's a will, there's a way. No\nmatter how\ngrand she may be... I <i>will</i>\nsurpass her!",
+            "text": "Где есть желание, там есть и<n>способ. Неважно,\nнасколько великой она<n>может быть... Я\n<i>превзойду</i> её!",
             "name": "Грасс Вандер"
         },
         {
             "text": "And so, the Derby has become our first\ngoal in\npreparing for a showdown with\nМарузенски!",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Derby"
+            ]
         }
     ]
 }

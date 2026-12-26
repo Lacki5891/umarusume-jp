@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, as I'm walking down a\ntree-lined\nstreet...",
+            "text": "Однажды, когда я шел по усаженной<n>деревьями\nулице...",
             "name": "Монолог"
         },
         {
@@ -13,92 +13,92 @@
             ]
         },
         {
-            "text": "Wha?! You dodged my bite attack?!",
-            "name": "Шинко Винди",
+            "text": "Чего?! Ты уклонился от моего куся?!",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "That's dangerous, Windy!"
             ]
         },
         {
-            "text": "Bleh! You're not the boss of me! I'm not\ngonna\nlisten to anything anyone says,\nand I won't lose to\nanyone either!",
-            "name": "Шинко Винди",
+            "text": "Бе-э-э! Ты мне не указ! Я не<n>собираюсь никого\nслушать, и<n>проигрывать никому тоже не<n>собираюсь!",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "But if you do that to the wrong person,\nsomething bad might ha―"
             ]
         },
         {
-            "text": "Aha! I hear the approaching footsteps of\nmy next\nprey! Hehe! This one will be my\nbest catch yet!",
-            "name": "Шинко Винди"
+            "text": "Ага! Я слышу приближающиеся шаги моей<n>следующей\nдобычи! Хе-хе! Это будет мой<n>лучший улов!",
+            "name": "Шинко Уинди"
         },
         {
             "text": "Now! GRAWR!",
-            "name": "Шинко Винди"
+            "name": "Шинко Уинди"
         },
         {
             "text": "EEEEEEK?!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Hehehe! I WIN! YOU LOSE! Fear me,\nweakling!\nI'mma bite'cha real good!",
-            "name": "Шинко Винди"
+            "text": "Хе-хе-хе! Я ПОБЕДИЛА! ТЫ ПРОИГРАЛА!<n>Бойся меня,\nслабачка! Я тебя<n>хорошенько покусаю!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Oooh! You're gonna give me even more\nof the\ngood stuff?! You don't skimp on\nthe fan service at\nall! Bite me more! Bite\nme moooore!",
+            "text": "Ооо! Ты дашь мне еще больше этой<n> прелести?! Ты\nсовершенно не скупишься<n> на фансервис! Кусай\nменя еще! Кусай<n> меня еще-е-е-е!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...What? Why is she happy? Is she\nimmune to my\nbites or something?",
-            "name": "Шинко Винди",
+            "text": "...Чего? Почему она радуется? У нее<n>что,\nиммунитет к моим укусам?",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "What did I tell you?",
                 "Guess this means you lost, huh?"
             ]
         },
         {
-            "text": "...What? Why is she happy? Is she\nimmune to my\nbites or something?",
-            "name": "Шинко Винди",
+            "text": "...Чего? Почему она радуется? У нее<n>что,\nиммунитет к моим укусам?",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "What did I tell you?",
                 "Guess this means you lost, huh?"
             ]
         },
         {
-            "text": "Grrr... So this is what you mean by\nsomething bad\nmight happen.",
-            "name": "Шинко Винди"
+            "text": "Гррр... Так вот что ты имел в виду,<n>когда\nговорил, что может случиться<n>что-то плохое.",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Then I'll just choose who I bite next!",
-            "name": "Шинко Винди",
+            "text": "Тогда я просто буду выбирать, кого<n>кусать\nследующим!",
+            "name": "Шинко Уинди",
             "choice_data_list": [
                 "That's not my point at all!"
             ]
         },
         {
-            "text": "Ooooh... The bad girl Umas are on\nanother level...",
+            "text": "Оооо... Плохие девочки-Ума просто на<n>другом\nуровне...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "I'll never admit defeat! NEVER! I feel\n<i>zero</i> regret\nabout this, you hear? I'm not\ngonna lose to\nanyone! Never! Never!",
-            "name": "Шинко Винди"
+            "text": "Шинко Винди абсолютно ничему не<n>научилась из\nсегодняшних событий.",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Grawr! Graaawr! GRAAAAAAWR!",
-            "name": "Шинко Винди"
+            "text": "Я никогда не признаю поражение!<n>НИКОГДА! Я <i>ни\nкапли</i> не жалею об этом,<n>слышишь? Я никому не\nпроиграю!<n>Никогда! Никогда!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "Oh. My. Gosh. She's! SO! CUUUUUTE!",
+            "text": "Грааавр! Грааааавр! ГРААААААВР!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "She fainted! Yes! I did it! I won!",
-            "name": "Шинко Винди"
+            "text": "О. Боже. Мой. Она! ТАКАЯ!<n>МИЛАААААШКА!",
+            "name": "Шинко Уинди"
         },
         {
-            "text": "I hear later that Шинко Винди went on a\nbiting\nspree after that... and got an\nearful from her dorm\nleader, Hishi\nAmazon.",
+            "text": "I hear later that Шинко Уинди went on a\nbiting\nspree after that... and got an\nearful from her dorm\nleader, Hishi\nAmazon.",
             "name": "Монолог"
         },
         {
-            "text": "Шинко Винди learns absolutely nothing\nfrom\ntoday's events.",
+            "text": "Шинко Уинди learns absolutely nothing\nfrom\ntoday's events.",
             "name": "Монолог"
         }
     ]

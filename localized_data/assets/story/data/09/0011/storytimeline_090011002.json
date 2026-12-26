@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Сакура Бакушин-О",
-            "text": "Good morning! Fresh day from a cheerful greeting! \nCome on, everybody smile! Good morning!!"
+            "text": "Доброе утро! Прекрасный день<n>начинается с теплого\nприветствия!<n>Присоединяйтесь ко мне сейчас же,\nвсе —<n>доброе утро!"
         },
         {
             "name": "Сакура Бакушин-О",
@@ -11,7 +11,7 @@
         },
         {
             "name": "Сакура Бакушин-О",
-            "text": "Teammate, Big, Big, Big, Recruitment! If \nyou are interested, please let us know!"
+            "text": "И я бы хотела, чтобы ко мне<n>присоединились\nтоварищи по команде!<n>Пожалуйста, пожалуйста,\nпожалуйста,<n>дайте мне знать, если вам интересно!"
         },
         {
             "name": "Both",
@@ -19,19 +19,19 @@
         },
         {
             "name": "Сакура Бакушин-О",
-            "text": "Yes, Good morning! It's nice to be full of energy!"
+            "text": "И вам тоже доброе утро! Какая<n>потрясающая энергия\nдля начала дня!"
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "Bakushin O-san is also going to participate in the Triathlon. \nWith that voice, she will get 4 people immediately."
+            "text": "Значит, Бакусин-О участвует в<n>триатлоне. Держу\nпари, её команда<n>заполнится в мгновение ока после\nтакого<n>объявления."
         },
         {
             "name": "Китасан Блэк",
-            "text": "Right! Alright, we should also invite someone from the class…!"
+            "text": "Ага! Так, нам тоже пора начинать набор!"
         },
         {
             "name": "Умамусумэ A",
-            "text": "Ah… I'm sorry. I think it's a little… Swimming \nand cycling are not really my thing…"
+            "text": "Ах, простите... Не думаю, что смогу...<n>Я всё\nравно не очень хороша в плавании<n>или езде на велосипеде, так что..."
         },
         {
             "name": "Китасан Блэк",
@@ -39,11 +39,11 @@
         },
         {
             "name": "Умамусумэ B",
-            "text": "I can't even do a run. Don't the two of you understand? The \nseniors will also appear in the tournament?"
+            "text": "Да, но в данный момент у нас нет ни<n>единого\nшанса. Разве ты не знаешь, с<n>кем мы соревнуемся?\nСтаршеклассницы<n>тоже участвуют."
         },
         {
             "name": "Умамусумэ B",
-            "text": "We can't beat seniors who have a lot of experience \nand practice. Even if you participate, you will \nonly become the tournament cannon fodder…"
+            "text": "За их плечами больше лет опыта и<n>тренировок. Мы\nтолько превратим<n>соревнование в скучный разгром."
         },
         {
             "name": "Китасан Блэк",
@@ -51,35 +51,35 @@
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "You won't know until you try. Because there is no fixed result."
+            "text": "Мы не узнаем, пока не попробуем. Не то<n>чтобы\nрезультаты уже предрешены."
         },
         {
             "name": "Умамусумэ A",
-            "text": "Surely you 2 might be able to fight well. We \nwon't, but we'll support you! Good luck!"
+            "text": "Правда, у вас двоих, возможно,<n>действительно есть\nшанс! Мы пропустим<n>это соревнование, но будем\nболеть за<n>вас! Удачи!"
         },
         {
             "name": "Мэйсё Дото",
-            "text": "It looks like Narita Top Road-san is over there～. Everyone, will \nyou participate in the tournament called Triathlon～."
+            "text": "С-смотрите, это Нарита Топ Роуд.<n>О-о-она говорит\nо триатлоне."
         },
         {
             "name": "Т.М. Опера О",
-            "text": "Oops, we have to hurry! I want her to join my team."
+            "text": "В таком случае, мы должны поспешить! Я<n>бы хотела,\nчтобы она присоединилась к<n>моей команде."
         },
         {
             "name": "Сатоно Даймонд",
-            "text": "…It looks like Opera O-san wants to \nscout Top Road-san to her team."
+            "text": "...Похоже, Опера О собирается<n>завербовать\nТоп Роуд в свою команду."
         },
         {
             "name": "Китасан Блэк",
-            "text": "Scout…! Th-That's amazing…!"
+            "text": "Ее вербуют? Вау!"
         },
         {
             "name": "Китасан Блэк",
-            "text": "It means that she is capable enough to expect \nit. …Strong Seniors come out as a team…"
+            "text": "Она настолько хороша, что все<n><i>сами</i>\nприходят к ней с<n>предложениями. Понятно, так вот\nкак<n>старшие собирают команды..."
         },
         {
             "name": "Китасан Блэк",
-            "text": "…I, to compete with seniors, it was completely \nout of my head… Ehehe, it slipped my mind…"
+            "text": "...Я совсем забыла, что мы будем<n>соревноваться\nс ними. Хе-хе, должно<n>быть, я слишком увлеклась..."
         },
         {
             "name": "Сатоно Даймонд",
@@ -87,75 +87,75 @@
         },
         {
             "name": "Умамусумэ C",
-            "text": "Hey, Top Road, you're going to be in the Triathlon, \nright? Who are you participating with? It's not a problem \nfor you no matter what team you are in!"
+            "text": "Эй, Топ Роуд, ты ведь участвуешь в<n>триатлоне, да?\nКто в твоей команде?<n>Хотя это неважно, пока в ней\nесть ты!"
         },
         {
             "name": "Умамусумэ D",
-            "text": "If it's Top Road, she can aim for the championship! \nI'm looking forward to the tournament."
+            "text": "Думаю, у вас есть реальный шанс на<n>победу!\nНе могу дождаться, чтобы<n>увидеть, как ты соревнуешься!"
         },
         {
-            "name": "Narita Top Road",
+            "name": "Нарита Топ Роуд",
             "text": "Umm… I haven't decided yet whether or not to participate. \nWell, for me it might be to muchー"
         },
         {
             "name": "Т.М. Опера О",
-            "text": "Excuse me. Top Road-san, got a minute? Are you hesitating about \nwhether or not to participate in the Triathlon itself?"
+            "text": "Разрешите пройти. Прошу прощения, Топ<n>Роуд.\nТы все ещё сомневаешься, стоит ли<n>тебе участвовать?"
         },
         {
-            "name": "Narita Top Road",
-            "text": "Ah, yes! That's right!"
-        },
-        {
-            "name": "Т.М. Опера О",
-            "text": "Ah, how could that happen! Can't you hear it? The cheers of the \ncrowd surrounding you! A rhythm song for you who long for glory!"
+            "name": "Нарита Топ Роуд",
+            "text": "Да, я всё ещё думаю об этом!"
         },
         {
             "name": "Т.М. Опера О",
-            "text": "The stage of the commemorative event, requires your brilliance. \nWill you turn back on those expectations?"
+            "text": "Ах, какая трагедия! Неужели ты не<n>слышишь этого?\nАплодисментов зрителей!<n>Возгласов, призывающих\nтебя искать<n>славы!"
+        },
+        {
+            "name": "Т.М. Опера О",
+            "text": "Толпа умоляет увидеть твоё<n>ослепительное\nвыступление на юбилейной<n>сцене. Неужели\nты намереваешься<n>разочаровать их?"
         },
         {
             "name": "Т.М. Опера О",
             "text": "ーBut, I know. You're not a heartless person. Therefore, I invite \nyou to take my hand to the banquet!"
         },
         {
-            "name": "Narita Top Road",
-            "text": "…… Opera O-chan, are you inviting me to join your team?"
+            "name": "Нарита Топ Роуд",
+            "text": "Ты...\n...приглашаешь меня в свою<n>команду?"
         },
         {
             "name": "Т.М. Опера О",
-            "text": "That's right! You are worthy of a character who colors the \noverlord legend. I was fully prepared to call out to you!"
+            "text": "Именно! Ты достойна того, чтобы<n>появиться\nв легенде о Владыке. Я<n>долго ждала, чтобы\nсделать это<n>судьбоносное приглашение!"
         },
         {
-            "name": "Narita Top Road",
-            "text": "Overlord legend… I see."
+            "name": "Нарита Топ Роуд",
+            "text": "Правда? ...Понятно."
         },
         {
-            "name": "Narita Top Road",
-            "text": "Fufu, I'm honored! Please let me join your team Opera O-chan! I \nwill do my utmost best to meet everyone's expectations!"
+            "name": "Нарита Топ Роуд",
+            "text": "Хе-хе. Тогда я согласна! Пожалуйста,<n>позволь мне\nприсоединиться к твоей<n>команде! Я сделаю всё\nвозможное, чтобы<n>оправдать всеобщие ожидания!"
         },
         {
             "name": "Т.М. Опера О",
-            "text": "Thank you! Let's enliven the feast of the fierce hero together! \nWith this, me, Top Road-san, and Doto… Only one teammate left."
+            "text": "Фантастика! Вместе мы, самые яростные<n>из героев,\nоживим это шоу! Теперь,<n>когда у нас есть я, Топ\nРоуд и Дото,<n>нам нужен только один участник."
         },
         {
             "name": "Мэйсё Дото",
-            "text": "Ha, Eh… Ehhhhh～!? Wow, I was a team meber too～!?"
+            "text": "Ч-что-о-о?! Т-ты хочешь сказать, чтобы я<n>тоже\nбыла частью команды?!"
         },
         {
             "name": "Адмайр Вега",
-            "text": "I will have to refuse. …I told you already, I'm not interested."
+            "text": "Я пас. Я уже говорила тебе, что мне<n>\nэто не интересно."
         },
         {
             "name": "Адмайр Вега",
-            "text": "Opera O is at your team, right? She refused \nto solicit from me, though."
+            "text": "Разве ты не в команде Оперы О? Мне<n>казалось,\nя уже отклонила её<n>приглашение."
         },
         {
-            "name": "Narita Top Road",
+            "name": "Нарита Топ Роуд",
             "text": "Yes, so I heard. So Opera O-chan tried \nto register Ayabe-san's nameー"
         },
         {
-            "name": "Narita Top Road",
-            "text": "So I stopped her and I came to solicit. After all, \nit's not good to ignore Ayabe-san's will!"
+            "name": "Нарита Топ Роуд",
+            "text": "Поэтому я остановила её и пришла<n>спросить тебя\nлично! Было бы<n>неправильно действовать у тебя\nза<n>спиной."
         },
         {
             "name": "Адмайр Вега",
@@ -163,43 +163,43 @@
         },
         {
             "name": "Адмайр Вега",
-            "text": "Opera O must have gotten you involved. \nEven so… you're a good person."
+            "text": "Она и тебя в это втянула, я полагаю.<n>Знаешь...\nтебе следовало бы постоять за<n>себя."
         },
         {
-            "name": "Narita Top Road",
-            "text": "The opportunity was an invitation from Opera \nO-chan, but I decided of my own will!"
+            "name": "Нарита Топ Роуд",
+            "text": "Опера О дала мне последний толчок,<n>который был\nмне нужен, чтобы принять<n>участие, но я приняла\nрешение сама!"
         },
         {
-            "name": "Narita Top Road",
+            "name": "Нарита Топ Роуд",
             "text": "Opera O-chan said it. They want me to participate, \nso I should be on the podiumー"
         },
         {
-            "name": "Narita Top Road",
-            "text": "Yeah, that's right is what I thought! Meeting their expectations \nmakes me happy. Therefore, I want to respond to those feelings."
+            "name": "Нарита Топ Роуд",
+            "text": "И я подумала — а ведь она права! Это<n>честь, когда\nлюди болеют за меня,<n>поэтому я не хочу их\nподводить!"
         },
         {
-            "name": "Narita Top Road",
-            "text": "Besides, she recognized my power and spoke to me."
+            "name": "Нарита Топ Роуд",
+            "text": "Думаю, она тоже видит во мне какой-то<n>навык, и\nименно поэтому она пришла<n>пригласить конкретно\nменя."
         },
         {
-            "name": "Narita Top Road",
-            "text": "Even though Opera O-chan's words are so unique \nthat it's a little hard to understand!"
+            "name": "Нарита Топ Роуд",
+            "text": "Или, по крайней мере, я так думаю. Из-за того<n>, как она\nразговаривает, порой<n>трудно её понять!"
         },
         {
             "name": "Адмайр Вега",
-            "text": "…You really are…"
+            "text": "...Ты серьёзно..."
         },
         {
             "name": "Адмайр Вега",
             "text": "ーI understand. I will participate."
         },
         {
-            "name": "Narita Top Road",
-            "text": "Really!? Thank you, Ayabe-san!"
+            "name": "Нарита Топ Роуд",
+            "text": "Правда?! Спасибо тебе, Аябэ!"
         },
         {
             "name": "Адмайр Вега",
-            "text": "At this rate, I'll definitely be dragged around \nup by Opera O… This is too serious…"
+            "text": "Если я не вмешаюсь, Опера О обовьёт<n>тебя вокруг\nсвоего мизинца. Ты слишком<n>наивна для своего же\nблага."
         }
     ]
 }

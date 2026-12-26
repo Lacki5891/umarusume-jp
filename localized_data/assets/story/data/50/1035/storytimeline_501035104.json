@@ -6,11 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "All right! I gotta work hard so I can get\neveryone\nfired up at my next race!",
+            "text": "Та-а-ак! Нужно постараться, чтобы на<n> следующем\nзабеге всех зажечь!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The plan for today is to run together\nwith another\nracer.",
+            "text": "Сегодня по плану — совместная пробежка<n> с\nдругой участницей.",
             "name": "Монолог"
         },
         {
@@ -22,7 +22,7 @@
             "name": "Умамусумэ А"
         },
         {
-            "text": "Wow, they sure can run!",
+            "text": "Ого, вот это бегают!",
             "name": "Passerby A"
         },
         {
@@ -30,42 +30,45 @@
             "name": "Passerby B"
         },
         {
-            "text": "It seems Ticket has gathered more\nspectators\nthan one would expect to see\nat practice.",
+            "text": "Похоже, Тикет собрала вокруг<n> больше зрителей,\nчем обычно бывает на<n> тренировках.",
             "name": "Монолог"
         },
         {
-            "text": "Thanks for the support, everyone!",
+            "text": "Спасибо за поддержку, ребята!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Heh heh! I didn't think we'd get this\nmuch\nattention all the way out here at\ncamp!",
+            "text": "Хе-хе! Не думала, что даже здесь, на<n> сборах,\nна нас столько народу<n> посмотрит!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I wonder if these people watched the\nDerby and\nhad a blast cheering us on\nthere too...",
+            "text": "Может, они и Дерби смотрели и<n> там тоже изо\nвсех сил за нас<n> болели...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Just imagining it gets me really fired up!\nI'm\nburning hot!",
+            "text": "Только представлю — и прямо вся загораюсь!<n> Аж\nжарко!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I might've reached my dream of racing in\nthe\nDerby, but I'm not stopping there!",
+            "text": "Я, может, и осуществила мечту выступить на<n>\nДерби, но останавливаться не собираюсь!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I've gotta run more and more races that\ninspire\npeople!",
+            "text": "Нужно ещё больше забегов, которые<n> вдохновят\nлюдей!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Then let's keep practicing with all our might!"
             ]
         },
         {
-            "text": "Yeah! Our Twinkle Series is just getting\nstarted!",
-            "name": "Уиннинг Тикит"
+            "text": "Ага! Наша серия «Твинкл» только<n>начинается!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "серия «Твинкл»"
+            ]
         },
         {
-            "text": "Trainer, let's go hard today and do some\nsuper\ntough drills!",
+            "text": "Тренер, давай сегодня позанимаемся как следует\n— устроим<n> суперсложную тренировку!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Okay, then how about a hundred beach sprints?",
@@ -73,15 +76,15 @@
             ]
         },
         {
-            "text": "Whoooaa! A hundred beach sprints?\nThat's\ncraaaaazy!",
+            "text": "Ух ты! Сто спринтов по пляжу?<n>Вот это да-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But when you say it with that much\npassion, I can\ntell you're not kidding! I\ncan't back down from\nthis!",
+            "text": "Но ты так горячо это говоришь,<n> что сразу\nпонятно: не шутишь! Тут<n> я отступить не могу!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "YEAAAAAH! Let's gooooo! GO, ME!",
+            "text": "ДА-А-А! Вперё-ё-ёд! Я СМОГУ!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -89,19 +92,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Long-distance swimming?! That sounds\nlike...\nSUPER scary!",
+            "text": "Так летние сборы Тикет продолжаются на<n> полной\nмощности.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But you've got a point—if I can pull it\noff, I feel\nlike I won't be turning over just\none new leaf—it'll\nbe a whole tree!",
+            "text": "Заплыв на длинную дистанцию?!<n> Звучит...\nСУПЕРстрашно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All RIIIGHT! I'm gonna swim full steam\nahead!",
+            "text": "Но мысль верная: если справлюсь,<n> это будет не\nпросто новая страница моей<n> жизни — целая новая\nкнига!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "This'll take real <i>guts</i> !",
+            "text": "ТА-А-АК! Поплыву на всех<n>парах!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -109,11 +112,11 @@
             "name": "Монолог"
         },
         {
-            "text": "And so, Ticket's summer camp continues\nat full\nblast.",
+            "text": "<i>Плюх!</i>",
             "name": "Монолог"
         },
         {
-            "text": "And so, Ticket's summer camp continues\nat full\nblast.",
+            "text": "Так летние сборы Тикет продолжаются на<n> полной\nмощности.",
             "name": "Монолог"
         }
     ]

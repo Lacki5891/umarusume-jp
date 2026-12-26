@@ -2,16 +2,20 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Now, we'll choose some Support Cards\nto\nassist you and your trainee during her\n\nCareer!",
+            "text": "Теперь мы выберем Карты поддержки, чтобы<n>помочь вам\nи вашей воспитаннице во время<n>прохождения её Карьеры!",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Each card comes with various benefits,\n\nsuch as the Support Card character\n\nappearing in your playthrough and\n\nproviding skills for your trainee to\n\nacquire.",
+            "text": "Каждая карта дает различные преимущества:<n>например,\nперсонаж Карты поддержки будет<n>появляться в вашей игре\nи предлагать навыки,<n>которые ваша Ума\nсможет изучить.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "With that said, you can't choose a\n\nSupport Card depicting the same\n\nUmamusume that you selected to train.\n\nPlease keep that in mind!",
-            "name": "Тазуна Хаякава"
+            "text": "При этом вы не можете выбрать Карту<n>поддержки с\nизображением той же самой<n>Умамусумэ, которую вы выбрали\nдля тренировки.<n>Пожалуйста, помните об этом!",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "той же самой Умамусумэ, которую вы выбрали для тренировки",
+                "вы не можете выбрать Карту поддержки с изображением"
+            ]
         }
     ]
 }

@@ -1,220 +1,220 @@
 {
-  "no_wrap": true,
-  "text_block_list": [
-    {
-      "name": "Tamamo Cross",
-      "text": "Dis is a real pickle... What am I s'pposed to do\nnow?!"
-    },
-    {
-      "name": "Monologue",
-      "text": "One day while stopping by the arcade, I come\nacross Tamamo Cross with an apparent\nconundrum on her hands.",
-      "choice_data_list": [
-        "Are you okay?"
-      ]
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Huh?! Oh, sorry, but I'm in some trouble here!\nCouldja help me out for a sec?"
-    },
-    {
-      "name": "Monologue",
-      "text": "<i>Clink, jingle, clatter!</i>"
-    },
-    {
-      "name": "Mihono Bourbon",
-      "text": "Status—immense gains. There is no indication that\nthe release of medals will cease. Number of\nacquired medals is increasing substantially."
-    },
-    {
-      "name": "Monologue",
-      "text": "A phenomenal number of medals is overflowing\nfrom the medal game in front of Mihono Bourbon.\nThey've spilled out onto the floor and the outflow\nshows no signs of stopping."
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Not good at all, Bourbon! The machine's gotta be\nbroken!"
-    },
-    {
-      "name": "Mihono Bourbon",
-      "text": "Hello, Tamamo. Please allow me to refute your\nconjecture. Similar incidents have occurred\npreviously."
-    },
-    {
-      "name": "Mihono Bourbon",
-      "text": "I can confirm two preexisting instances of such an\nevent, and thus conclude that this machine is\noperating as normal."
-    },
-    {
-      "name": "Monologue",
-      "text": "<i>Clink, jingle, clatter!</i>"
-    },
-    {
-      "name": "Mihono Bourbon",
-      "text": "Status—immense gains. Rise in heart rate \nidentified. Detecting signs of elation."
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Argh! We gotta stop dis! Imma go call da staff!\nStay here 'n keep an eye on her, Trainer!"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Agh?!",
-      "choice_data_list": [
-        "What is it, Tamamo?!",
-        "What is it, Tamamo?!"
-      ]
-    },
-    {
-      "name": "Kawakami Princess",
-      "text": "Ohohoho! Beating a racing game is a simple\nmatter for one fit to be a princess!"
-    },
-    {
-      "name": "Haru Urara",
-      "text": "You're amazing, Kawakami!"
-    },
-    {
-      "name": "Kawakami Princess",
-      "text": "I'll leave the competition in a cloud of dust! Out\nof the way! TUUURRRN!"
-    },
-    {
-      "name": "Monologue",
-      "text": "<i>Snap!</i>"
-    },
-    {
-      "name": "Kawakami Princess",
-      "text": "Oh? The steering wheel came off..."
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Kawakami! Ya can't go handlin' the wheel with\nthat much force!"
-    },
-    {
-      "name": "Haru Urara",
-      "text": "Look! There's a big red X flashing on my screen!\nIt's so pretty!"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "That means yer goin' the wrong way, Urara!"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "D-dis is real bad! I can't deal with all these\nproblems at once!"
-    },
-    {
-      "name": "Super Creek",
-      "text": "Is there something wrong, Tamtam?"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Creek? Great timin'!\nTrainer! Us three gotta curb this situation!",
-      "choice_data_list": [
-        "Okay, I'll deal with Bourbon!",
-        "Okay, I'll deal with Bourbon!",
-        "Okay, I'll deal with Kawakami and Urara!",
-        "Okay, I'll deal with Kawakami and Urara!"
-      ]
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Creek? Great timin'!\nTrainer! Us three gotta curb this situation!",
-      "choice_data_list": [
-        "Okay, I'll deal with Bourbon!",
-        "Okay, I'll deal with Bourbon!",
-        "Okay, I'll deal with Kawakami and Urara!",
-        "Okay, I'll deal with Kawakami and Urara!"
-      ]
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Roger! I'll come with!\nCreek, take on Kawakami 'n Urara!"
-    },
-    {
-      "name": "Super Creek",
-      "text": "Okie-dokie. Good luck, you two!"
-    },
-    {
-      "name": "Monologue",
-      "text": "Tamamo Cross and I go and find a staff member,\nwho then fixes the malfunctioning medal game."
-    },
-    {
-      "name": "Mihono Bourbon",
-      "text": "Thank you very much. I apologize for causing you\ninconvenience."
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Ey, don't worry about it. I'm just glad the \nmachine's workin' okay now."
-    },
-    {
-      "name": "Mihono Bourbon",
-      "text": "You have my gratitude. Recommencing \nOperation: Medal Game."
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "What?! Hey, wait!"
-    },
-    {
-      "name": "Monologue",
-      "text": "...We end up having to call the staff over again."
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Got it! I'll come with ya! Creek, you handle\nBourbon!"
-    },
-    {
-      "name": "Super Creek",
-      "text": "Okie-dokie. Good luck, you two!"
-    },
-    {
-      "name": "Haru Urara",
-      "text": "Tamamo! Trainer! I really owe you guys! Thanks to\nyou two, I made it over the finish line!"
-    },
-    {
-      "name": "Kawakami Princess",
-      "text": "I beat the game too! After I loosened up and\nreleased that tension, my cornering became truly\nelegant!"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Dat's real nice to hear. Just seein' your smiles is\nall the reward I need."
-    },
-    {
-      "name": "Kawakami Princess",
-      "text": "One more time, Urara! Let's aim for some real\nspeed!"
-    },
-    {
-      "name": "Kawakami & Urara",
-      "text": "Burn rubber!"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "And now they're forgettin' to accelerate?!"
-    },
-    {
-      "name": "Super Creek",
-      "text": "Tamtam, Trainer, that was great!"
-    },
-    {
-      "name": "Super Creek",
-      "text": "Tamtam, Trainer, that was great!"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Ya really saved my hide back there, Creek. And\nTrainer, I'm sure glad you dropped by when ya\ndid. I owe ya both big time."
-    },
-    {
-      "name": "Super Creek",
-      "text": "Oh, don't mention it! I was just on my way home\nafter checking out the baby goods section. ♪"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Baby goods?!"
-    },
-    {
-      "name": "Super Creek",
-      "text": "My family's home is actually a day care center, so\nI really like browsing through the baby section. ♪"
-    },
-    {
-      "name": "Super Creek",
-      "text": "They even had some clothes that would suit <i>you,</i>\nTamtam. ♪ Oh, I know! Let's go back and take a\nlook together!"
-    },
-    {
-      "name": "Tamamo Cross",
-      "text": "Somebody HELP MEEEE!"
-    }
-  ]
+    "no_wrap": true,
+    "text_block_list": [
+        {
+            "name": "Tamamo Cross",
+            "text": "Вот же влипла... И чё мне теперь делать?!"
+        },
+        {
+            "name": "Monologue",
+            "text": "Однажды, заглянув в игровой центр, я<n>замечаю\nТамамо Кросс, которая, похоже,<n>столкнулась с\nсерьёзной проблемой.",
+            "choice_data_list": [
+                "Are you okay?"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "А?! Ой, прости, у меня тут беда! Поможешь<n>на\nминутку?"
+        },
+        {
+            "name": "Monologue",
+            "text": "*Дзинь! Бряк! Дзынь!*"
+        },
+        {
+            "name": "Михоно Бурбон",
+            "text": "Статус: огромный выигрыш. Признаков<n>прекращения\nвыдачи жетонов не обнаружено.<n>Количество\nполученных жетонов стремительно<n>увеличивается."
+        },
+        {
+            "name": "Monologue",
+            "text": "Из автомата перед Михоно Бурбон<n>нескончаемым\nпотоком сыплются жетоны. Они<n>уже разлетелись по\nвсему полу, но поток даже<n>не думает\nостанавливаться."
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Так дело не пойдёт, Бурбон! Автомат точно\n<n>сломался!"
+        },
+        {
+            "name": "Михоно Бурбон",
+            "text": "Здравствуй, Тамамо. Позволь<n>опровергнуть\nданную гипотезу. Подобные<n>случаи уже происходили\nранее."
+        },
+        {
+            "name": "Михоно Бурбон",
+            "text": "Подтверждаю наличие двух аналогичных<n>инцидентов\nв прошлом. Следовательно,<n>машина функционирует в\nштатном режиме."
+        },
+        {
+            "name": "Monologue",
+            "text": "*Дзинь! Бряк! Дзынь!*"
+        },
+        {
+            "name": "Михоно Бурбон",
+            "text": "Статус: огромный выигрыш. Зафиксировано<n>учащение\nсердечного ритма. Обнаружены<n>признаки радости."
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ай! Надо срочно это остановить! Я побегу за\n<n>сотрудниками! Тренер, присмотри пока за<n>ней!"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Agh?!",
+            "choice_data_list": [
+                "What is it, Tamamo?!",
+                "What is it, Tamamo?!"
+            ]
+        },
+        {
+            "name": "Принцесс Каваками",
+            "text": "О-хо-хо-хо! Пройти гоночную игру — сущий<n>пустяк\nдля настоящей принцессы!"
+        },
+        {
+            "name": "Haru Urara",
+            "text": "Ты такая крутая, Каваками!"
+        },
+        {
+            "name": "Принцесс Каваками",
+            "text": "Я оставлю всех далеко позади! С дороги!<n>\nПОВОРОООТ!"
+        },
+        {
+            "name": "Monologue",
+            "text": "<i>Snap!</i>"
+        },
+        {
+            "name": "Принцесс Каваками",
+            "text": "Ой? Руль отвалился..."
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Каваками! Да нельзя ж так руль дёргать!"
+        },
+        {
+            "name": "Haru Urara",
+            "text": "Смотрите! У меня на экране мигает большой\n<n>красный крестик! Такой красивый!"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Это значит, что ты едешь не туда, Урара!"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ой-ёй... Да как же мне со всем этим сразу\n<n>разобраться?!"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Что случилось, Тамтам?"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Крик? Как вовремя! Тренер! Мы втроём<n>должны\nразобраться с этим!",
+            "choice_data_list": [
+                "Okay, I'll deal with Bourbon!",
+                "Okay, I'll deal with Bourbon!",
+                "Okay, I'll deal with Kawakami and Urara!",
+                "Okay, I'll deal with Kawakami and Urara!"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Крик? Как вовремя! Тренер! Мы втроём<n>должны\nразобраться с этим!",
+            "choice_data_list": [
+                "Okay, I'll deal with Bourbon!",
+                "Okay, I'll deal with Bourbon!",
+                "Okay, I'll deal with Kawakami and Urara!",
+                "Okay, I'll deal with Kawakami and Urara!"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Поняла! Я с тобой! Крик, займись Каваками и\n<n>Урарой!"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Хорошо. Удачи вам!"
+        },
+        {
+            "name": "Monologue",
+            "text": "Мы с Тамамо Кросс нашли сотрудника,<n>который\nбыстро устранил неисправность<n>автомата с\nжетонами."
+        },
+        {
+            "name": "Михоно Бурбон",
+            "text": "Большое спасибо. Приношу извинения за<n>\nдоставленные неудобства."
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Да ладно тебе. Главное, что автомат<n>теперь снова\nработает как надо."
+        },
+        {
+            "name": "Михоно Бурбон",
+            "text": "Выражаю благодарность. Возобновляю<n>операцию:\nигра с жетонами."
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Чего?! Эй, стой!"
+        },
+        {
+            "name": "Monologue",
+            "text": "...В итоге нам снова пришлось звать<n>сотрудника."
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Лады, я с вами! Крик, Бурбон на тебе!"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Хорошо. Удачи вам!"
+        },
+        {
+            "name": "Haru Urara",
+            "text": "Тамамо! Тренер! Огромное вам спасибо!<n>Благодаря\nвам я наконец-то добралась до<n>финиша!"
+        },
+        {
+            "name": "Хару Урара",
+            "text": "И я тоже прошла игру! Когда я<n>расслабилась и\nперестала так напрягаться,<n>мои повороты стали\nпо-настоящему изящными!"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Вот и славно. Видеть ваши улыбки — уже<n>лучшая\nнаграда."
+        },
+        {
+            "name": "Тамамо Кросс",
+            "text": "Ещё раз, Урара! Теперь давай покажем<n>настоящую\nскорость!"
+        },
+        {
+            "name": "Принцесс Каваками",
+            "text": "Burn rubber!"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Да вы теперь вообще забыли про газ?!"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Тамтам, Тренер, вы были просто молодцы!"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Тамтам, Тренер, вы были просто молодцы!"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Крик, ты меня тогда здорово выручила. И<n>тебе\nтоже спасибо, Тренер. Хорошо, что ты<n>оказался\nрядом. Я вам обоим очень обязана."
+        },
+        {
+            "name": "Super Creek",
+            "text": "Да не стоит. Я как раз возвращалась домой<n>после\nтого, как заглянула в отдел детских<n>товаров. ♪"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Baby goods?!"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Дело в том, что у моей семьи свой детский<n>сад,\nпоэтому мне очень нравится гулять по<n>отделам с\nтоварами для малышей. ♪"
+        },
+        {
+            "name": "Super Creek",
+            "text": "Там даже была одежда, которая отлично<n>подошла бы\nтебе, Тамтам. ♪ О, точно! Давай<n>вернёмся и\nпосмотрим вместе!"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "КТО-НИБУДЬ, СПАСИТЕ МЕНЯ-А-А-А!!!"
+        }
+    ]
 }

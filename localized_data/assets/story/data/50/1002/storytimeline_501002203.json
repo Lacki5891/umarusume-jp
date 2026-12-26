@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Inhale... exhale...</i>",
+            "text": "<i>Вдох... выдох...</i>",
             "name": "Сайленс Судзука"
         },
         {
@@ -10,26 +10,26 @@
             "name": "Монолог"
         },
         {
-            "text": "Winning this race is my ticket to\ncompeting in\neven faster ones.",
+            "text": "Победа в этом забеге — мой билет к<n>участию в\nещё более скоростных<n>состязаниях.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "How are you feeling?"
             ]
         },
         {
-            "text": "I can hardly contain my excitement.",
+            "text": "Я едва сдерживаю волнение.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "All I can think about is how far I'll be\nable to go in\nthis race today.",
+            "text": "Все мои мысли лишь о том, как<n>далеко я смогу\nзайти в сегодняшнем<n>забеге.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And on top of that...",
+            "text": "И вдобавок к этому...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I have a feeling I'm going to see\nsomething\nspecial this time.",
+            "text": "У меня такое чувство, что на этот<n>раз я увижу\nнечто особенное.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Get to the front and take it all in!"

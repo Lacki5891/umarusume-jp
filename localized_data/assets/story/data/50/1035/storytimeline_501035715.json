@@ -2,30 +2,30 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "After training...",
+            "text": "После тренировки...",
             "name": "Монолог",
             "choice_data_list": [
                 "Good job today."
             ]
         },
         {
-            "text": "Thank you! You too, Trainer!",
+            "text": "Спасибо! И тебе, тренер!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hm? Wait a sec... I went all out today,\nbut...",
+            "text": "Хм? Погоди-ка... Сегодня я выложилась по\nполной,<n> но...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I don't really feel tired at all!",
+            "text": "Почти совсем не устала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I guess I'm in peak condition right now!\nThat\nmeans I can do more training!",
+            "text": "Наверное, я сейчас в самой лучшей форме!<n>\nЗначит, можно ещё потренироваться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm gonna do some solo practice, okay?",
+            "text": "Я пойду позанимаюсь сама, ладно?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Good idea! I'll join you!",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "text": "I'm gonna do some solo practice, okay?",
+            "text": "Я пойду позанимаюсь сама, ладно?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Good idea! I'll join you!",
@@ -41,19 +41,19 @@
             ]
         },
         {
-            "text": "Woooo! Here we gooo!",
+            "text": "Ура-а-а! Вперё-ё-ёд!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "To the training track at full speed!\nReady, set,\nBLAST OFF!",
+            "text": "На полной скорости к дорожке! На<n> старт,\nвнимание, ВЗЛЁТ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Huh?! Oh... I didn't even think of that!",
+            "text": "Я отправляюсь следом за Уиннинг Тикет на<n>\nдополнительную тренировку.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "If I save my energy, I can be at even\nfuller power\nlater! Thanks, Trainer! I'd\nnever have noticed!",
+            "text": "А?! Ой... Об этом я и не подумала!",
             "name": "Уиннинг Тикит"
         },
         {

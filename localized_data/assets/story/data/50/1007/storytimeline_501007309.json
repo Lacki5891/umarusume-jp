@@ -2,31 +2,31 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I beat you, you beat me not! I beat you,\nyou beat\nme not!",
+            "text": "Я тебя уделала, а ты меня нет! Я<n>тебя\nуделала, а ты меня нет!",
             "name": "Голд Шип"
         },
         {
-            "text": "I BEAT YOU! Hah! How do ya like that? I\nwon!",
+            "text": "Я ТЕБЯ УДЕЛАЛА! Ха! Ну как тебе<n>такое? Я\nпобедила!",
             "name": "Голд Шип"
         },
         {
-            "text": "I can't believe I lost to a weirdo like you!\nUghhh,\nthis <i>sucks.</i>",
+            "text": "Поверить не могу, что продула<n>такой чудилке,\nкак ты! Тьфу, это<n><i>отстой.</i>",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Oh? You mad, bro? Wanna go again?\n'Cause I'm\ndown.",
+            "text": "Опа? Бомбит, подруга? Хочешь ещё<n>разок? Я\nтолько за!",
             "name": "Голд Шип"
         },
         {
-            "text": "You are literally the worst! This is <i>not</i>\nover!",
+            "text": "Ты просто невыносима! Это ещё<n><i>не</i> конец!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Next time, I'm gonna take you on in one\nof those\nbig races, and you're gonna be\ntoast.",
+            "text": "В следующий раз я брошу тебе вызов<n>в каком-\nнибудь крупном забеге, и тебе<n>крышка!",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Oho! One of the big 'uns, huh? Sure,\nyou're on!",
+            "text": "О-хо! В крупном, говоришь? Да без<n>б, я в деле!",
             "name": "Голд Шип"
         },
         {
@@ -34,34 +34,34 @@
             "name": "Монолог"
         },
         {
-            "text": "And before I forget, here.",
+            "text": "И пока я не забыла, на.",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Huh? What's this?",
+            "text": "А? Это ещё что?",
             "name": "Голд Шип"
         },
         {
-            "text": "Like I know. Someone just told me to\ngive it to\nyou. Later.",
+            "text": "Без понятия. Мне просто велели<n>передать это\nтебе. Бывай.",
             "name": "Тосэн Джордан"
         },
         {
-            "text": "Well then, let's have a look-see.",
+            "text": "Ну-ка, давай поглядим, что тут у<n>нас.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Is that another clue?"
             ]
         },
         {
-            "text": "Yeah. This one says \"QUA.\"",
+            "text": "Ага. Тут написано «QUA».",
             "name": "Голд Шип"
         },
         {
-            "text": "The paper Flash gave me had \"UM,\" and\nnow I've\ngot \"QUA.\" It's all clear now...",
+            "text": "На бумажке от Флэш было «UM», а<n>теперь у меня\nесть «QUA». Теперь-то мне<n>всё ясно...",
             "name": "Голд Шип"
         },
         {
-            "text": "Clear that I've got no clue what this\nmeans, that\nis!",
+            "text": "Ясно, что я ни черта не врубаюсь,<n>что это\nзначит!",
             "name": "Голд Шип"
         },
         {
@@ -69,14 +69,14 @@
             "name": "Монолог"
         },
         {
-            "text": "It must mean someone is orchestrating\nthis and\ngiving them the information.",
+            "text": "Значит, за всем этим кто-то стоит<n>и снабжает\nих сведениями.",
             "name": "Монолог",
             "choice_data_list": [
                 "(But who could it be?)"
             ]
         },
         {
-            "text": "Who's the mastermind behind this\n\"Eden\" Gold\nShip is pursuing, and what\nis their agenda? I can't\nhelp but be\nintrigued.",
+            "text": "Кто же этот тайный кукловод,<n>стоящий за\nпоисками «Эдема», и какие<n>цели он преследует? Я не\nмогу не<n>задаваться этим вопросом.",
             "name": "Монолог"
         }
     ]

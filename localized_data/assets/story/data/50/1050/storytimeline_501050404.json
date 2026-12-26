@@ -6,11 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "She realizes that the young, redheaded\nplayer on\nTV was the one who\nconfronted her before the\nSatsuki Sho.",
+            "text": "Она узнаёт в рыжеволосой баскетболистке<n> ту\nдевушку, которая<n> заговорила с ней перед Сацуки\nСё.",
             "name": "Монолог"
         },
         {
-            "text": "The girl tells of how she received the\ncourage to\nnever give up from a certain\nperson—someone\nwho is stronger than\nanyone she knows.",
+            "text": "Девушка рассказывает: смелость<n> не сдаваться ей\nдала одна спортсменка,<n> сильнее которой она<n>\nникого не знает.",
             "name": "Монолог"
         },
         {
@@ -18,12 +18,15 @@
             "name": "Монолог"
         },
         {
-            "text": "All this time, I never lose faith in Narita\nTaishin\nand wait for her return every\nday—until I finally\nget the chance to\ngive her some heartfelt\nencouragement.",
+            "text": "Всё это время я не теряю веры<n> в Тайшин и\nкаждый день<n> жду её. Наконец мне удаётся<n>\nискренне её подбодрить.",
             "name": "Монолог"
         },
         {
-            "text": "She rediscovers her will to keep fighting\nand vows\nto make a comeback at the\nNikkei Sho.",
-            "name": "Монолог"
+            "text": "В ней вновь пробуждается желание<n> бороться. Она\nобещает вернуться на<n> Никкэй Сё.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Никкэй Сё"
+            ]
         }
     ]
 }

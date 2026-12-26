@@ -2,16 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "There are plans to hold many more races\n\nfrom here on, so be sure to participate\nas\nmuch as you can!",
+            "text": "В будущем планируется проводить ещё много забегов,\nтак что обязательно участвуйте в них как можно чаще!",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "After completing a Career playthrough,\n\ncompete in races. Use the rewards you\n\ngain through racing to power up your\n\nTrainee Umamusume and Support Cards.",
+            "text": "После завершения Карьеры соревнуйтесь в забегах.\nИспользуйте награды, полученные за забеги, чтобы усиливать\nУмамусумэ и Карты поддержки.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Be sure to remember that Career\n\nplaythroughs and racing are integral to\n\nmaking your trainees stronger.",
-            "name": "Тазуна Хаякава"
+            "text": "Обязательно помните, что прохождение Карьеры и\nучастие в забегах неотделимы от процесса усиления\nваших Ум.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "прохождение Карьеры и участие в забегах неотделимы от процесса усиления ваших Ум"
+            ]
         }
     ]
 }

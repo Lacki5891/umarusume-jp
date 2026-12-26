@@ -6,12 +6,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Feeling pressured by Taishin's display,\nTicket tells\nherself that she needs to\nwork harder.",
+            "text": "Успех Тайшин тревожит Тикет. Она<n> убеждает\nсебя, что нужно стараться<n> ещё больше.",
             "name": "Монолог"
         },
         {
-            "text": "And so, she sets her sights on the\nTakarazuka\nKinen, the race to conclude\nthe first half of the\nTwinkle Series.",
-            "name": "Монолог"
+            "text": "Так её следующей целью становится<n> Такарадзука\nКинэн — забег, завершающий<n> первую половину\nгода в серии «Твинкл».",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Такарадзука Кинэн"
+            ]
         }
     ]
 }

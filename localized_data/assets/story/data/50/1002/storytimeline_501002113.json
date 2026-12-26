@@ -6,11 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "But, paying no mind to the popularity\nshe's\ngained since then, she trains today\nlooking as\ncalm as ever.",
+            "text": "Но, не обращая ни малейшего<n> внимания на\nобрушившуюся популярность,<n> сегодня на\nтренировке она выглядит<n> спокойной как всегда.",
             "name": "Монолог"
         },
         {
-            "text": "Phew... I've finished cooling down.",
+            "text": "Фух... Я закончила заминку.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "That should do it for today then."
@@ -21,62 +21,68 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You're looking good, Suzuka.",
+            "text": "Неплохо выглядишь, Сузука.",
             "name": "Эйр Грув"
         },
         {
             "text": "Oh! Эйр Грув. Are you training right\nnow too?",
-            "name": "Сайленс Судзука"
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "Эйр Грув"
+            ]
         },
         {
             "text": "It's Эйр Грув, the \"Empress.\" She's the\nvery\nparadigm of a proud and dignified\nracer.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Императрица"
+            ]
         },
         {
-            "text": "Yes, I'm training. But more importantly...",
+            "text": "Да, я тренируюсь. Но куда важнее...",
             "name": "Эйр Грув"
         },
         {
-            "text": "I watched your debut the other day. It\nwas quite\nthe display.",
+            "text": "На днях я смотрела твой дебют. Это<n>было\nвесьма впечатляющее зрелище.",
             "name": "Эйр Грув"
         },
         {
-            "text": "You looked completely at ease on the\ntrack. I\ndon't think I've ever seen you run\nlike that. It was\nalmost a little scary.",
+            "text": "Ты держалась на дорожке совершенно<n>непринуждён\nно. Не припомню, чтобы<n>видела тебя бегущей в\nтакой манере. Это<n>даже слегка пугало.",
             "name": "Эйр Грув"
         },
         {
-            "text": "At the same time, I think running\nunrestrained like\nthat suits you best.",
+            "text": "В то же время, думаю, такой<n>безудержный бег\nподходит тебе лучше<n>всего.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Thank you. I've realized that I don't have\nto think\nso much when I'm running.",
+            "text": "Спасибо. Я поняла, что мне не<n>нужно слишком\nмного размышлять во время<n>бега.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I just need to keep running forward...\nuntil I've\nreached the place where I want\nto go.",
+            "text": "Мне просто нужно продолжать<n>мчаться вперёд...\nпока я не достигну<n>того места, куда стремлюсь.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Heh. You're a special one, aren't you?",
+            "text": "Хех. А ты особенная, не так ли?",
             "name": "Эйр Грув"
         },
         {
-            "text": "However, you should know, the Twinkle\nSeries\nisn't quite that simple. You've got\na difficult road\nahead.",
+            "text": "Однако учти: Twinkle Series<n>устроена не так\nпросто. Впереди тебя<n>ждёт тернистый путь.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Every single one of your opponents will\ndo\nanything that it takes to win. Don't\nforget that.",
+            "text": "Каждая из твоих соперниц пойдёт на<n>всё ради\nпобеды. Не забывай об этом.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Trainer. Her success depends on your\nefforts as\nwell. I hope you won't waste\nher talents.",
+            "text": "Тренер. Её успех зависит и от<n>твоих усилий.\nНадеюсь, ты не растратишь<n>её талант впустую.",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "Not a chance."
             ]
         },
         {
-            "text": "Hmph. Not a bad response. Well then,\nI'll take my\nleave.",
+            "text": "Хм. Достойный ответ. Что ж, тогда<n>я пойду.",
             "name": "Эйр Грув"
         },
         {
@@ -84,7 +90,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She's right. It's up to me to lead Silence\nSuzuka to\nsuccess in the Twinkle Series.\nI'll make sure that\nhappens!",
+            "text": "Она права. Привести Сайленс Сузуку<n>к успеху в\nTwinkle Series — моя прямая<n>обязанность. И я\nпозабочусь об этом!",
             "name": "Монолог"
         },
         {
@@ -92,7 +98,7 @@
             "name": "Монолог"
         },
         {
-            "text": "...This looks tasty.",
+            "text": "...Выглядит аппетитно.",
             "name": "Сайленс Судзука"
         },
         {
@@ -100,7 +106,7 @@
             "name": "Умамусумэ А"
         },
         {
-            "text": "She's kinda aloof though. I get nervous\ntrying to\nstrike up a conversation with\nher...",
+            "text": "Она выглядит такой неприступной.<n>Мне даже\nнеловко пытаться с ней<n>заговорить...",
             "name": "Умамусумэ Б"
         },
         {
@@ -108,11 +114,11 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Oh, Spe. What's up?",
+            "text": "О, Спе. Что такое?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I've got some big news for you!",
+            "text": "У меня для тебя грандиозные<n>новости!",
             "name": "Спешл Уик"
         },
         {
@@ -120,15 +126,15 @@
             "name": "Монолог"
         },
         {
-            "text": "So, today I was walking through the\nshopping\ndistrict, and guess what I saw\nplaying on a TV? It\nwas your debut race!",
+            "text": "Так вот, сегодня я гуляла по<n>торговому\nкварталу, и угадай, что<n>крутили по телевизору?\nТвой дебютный<n>забег!",
             "name": "Спешл Уик"
         },
         {
-            "text": "You're always amazing, of course, but\nduring an\nactual race, you just...",
+            "text": "Ты, конечно, всегда великолепна,<n>но во время\nнастоящего забега ты<n>просто...",
             "name": "Спешл Уик"
         },
         {
-            "text": "Sparkle! Seriously, I was completely\nfloored!",
+            "text": "Сверкаешь! Серьёзно, я была просто<n>потрясена!",
             "name": "Спешл Уик"
         },
         {
@@ -136,31 +142,31 @@
             "name": "Монолог"
         },
         {
-            "text": "Hehe. Oh, Spe...",
+            "text": "Хе-хе. Ох, Спе...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You're gonna be on TV a lot more, now\nthat\nyou've started the Twinkle Series,\nright? I can't\nwait!",
+            "text": "Теперь, когда ты начала выступать<n>в Twinkle\nSeries, тебя будут показывать<n>по телевизору\nнамного чаще, да? Скорей<n>бы!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Oh! That reminds me! I bought these\nstrawberry\nmochi while I was there in the\nshopping district! ♪",
+            "text": "О! Чуть не забыла! Я купила вот<n> эти клубничные\nмоти, пока была в<n> торговом квартале! ♪",
             "name": "Спешл Уик"
         },
         {
-            "text": "Wanna eat 'em together later?",
+            "text": "Хочешь съесть их вместе позже?",
             "name": "Спешл Уик"
         },
         {
-            "text": "Sounds good. Hehe.",
+            "text": "С удовольствием. Хе-хе.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Huh? D-did I say something funny?",
+            "text": "А? Я-я сказала что-то смешное?",
             "name": "Спешл Уик"
         },
         {
-            "text": "Hehe, no, no. You're just always so full\nof energy,\nSpe.",
+            "text": "Хе-хе, нет-нет. Просто ты всегда<n>настолько\nполна энергии, Спе.",
             "name": "Сайленс Судзука"
         },
         {
@@ -168,7 +174,7 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "I like that about you. Can we have the\nstrawberry\nmochi once I finish eating?",
+            "text": "Мне это нравится в тебе. Съедим<n>клубничные\nмоти, когда я закончу<n>ужинать?",
             "name": "Сайленс Судзука"
         },
         {
@@ -176,7 +182,7 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "They continue chatting together for a\ntime.",
+            "text": "Они продолжают оживлённо болтать<n>ещё\nнекоторое время.",
             "name": "Монолог"
         },
         {
@@ -184,11 +190,11 @@
             "name": "Умамусумэ А"
         },
         {
-            "text": "Right? It's like she's got both great and\nterrible\ncommunication skills at the same\ntime...",
+            "text": "Правда? У неё словно одновременно<n>и\nвеликолепные, и ужасные навыки<n>общения...",
             "name": "Умамусумэ Б"
         },
         {
-            "text": "Little do they know how much attention\nis\ncurrently focused on them.",
+            "text": "Они и не подозревают, сколько<n>внимания сейчас\nприковано к ним обеим.",
             "name": "Монолог"
         }
     ]

@@ -2,25 +2,25 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Nooo! That one fell into a sea of lava!",
+            "text": "Не-е-ет! Та бедняжка рухнула в<n>море лавы!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "I didn't know the stakes were that high!"
             ]
         },
         {
-            "text": "Did you see her face? So stoic, up until\nthe very\nend...",
+            "text": "Ты видел её лицо? Такое<n>стоическое, до самого\nконца...",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Well, it is a plushie..."
             ]
         },
         {
-            "text": "Hehe... The rest of us survivors will just\nhave to\nendure and live on...",
+            "text": "Хе-хе... Нам, оставшимся в живых,<n>остаётся\nлишь крепиться и жить дальше...",
             "name": "Голд Шип"
         },
         {
-            "text": "Well, that was disappointing.",
+            "text": "Что ж, обидно вышло.",
             "name": "Монолог"
         }
     ]

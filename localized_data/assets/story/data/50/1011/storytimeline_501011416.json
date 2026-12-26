@@ -10,8 +10,12 @@
             "name": "Монолог"
         },
         {
-            "text": "But she needs to build up experience in\nthe\nClassics first to make it a reality. The\nJapanese\nDerby becomes our next goal.",
-            "name": "Монолог"
+            "text": "Но сначала ей нужно набраться<n>опыта в\nКлассических забегах, чтобы<n>воплотить это в\nреальность. Нашей<n>следующей целью становится\nJapanese<n>Derby.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Классических",
+                "Japanese Derby"
+            ]
         }
     ]
 }

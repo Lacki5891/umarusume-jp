@@ -6,15 +6,18 @@
             "name": "Монолог"
         },
         {
-            "text": "Coming to regret her heavy reliance on\nluck, she\nhopes to make amends with her\nfans.",
+            "text": "Начав сожалеть о своей чрезмерной<n> зависимости\nот удачи, она надеется<n> загладить вину перед\nсвоими фанатами.",
             "name": "Монолог"
         },
         {
-            "text": "We decide to enter the Takarazuka\nKinen next, a\nrace where the entrants\nare invited to participate\nbased on fan\nvotes.",
-            "name": "Монолог"
+            "text": "Мы решаем в следующий раз принять<n>участие в\nTakarazuka Kinen — забеге,<n>участники которого\nприглашаются на<n>основе голосования болельщиков.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Takarazuka Kinen"
+            ]
         },
         {
-            "text": "Believing no one wants her to compete,\n\nMatikanefukukitaru wallows in sadness.",
+            "text": "Полагая, что никто не хочет видеть<n>её\nучастие, Матиканэфукукитару утопает<n>в печали.",
             "name": "Монолог"
         }
     ]

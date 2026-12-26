@@ -2,41 +2,44 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, I stop by a cafe to take a\nbreak, and\njust when I take a seat...",
+            "text": "Однажды днём я зашёл в кафе передохнуть, и<n>как\nраз в тот момент, когда я сел...",
             "name": "Монолог"
         },
         {
-            "text": "Hey, you there! Quick question. If you\nwere going\nfor a drive, would you rather\ngo to the beach or\nvisit a new town?",
+            "text": "Эй, ты! Быстрый вопрос. Если бы ты<n>собирался\nпрокатиться на машине, куда бы ты<n>предпочёл\nпоехать: на пляж или в новый<n>город?",
             "name": "Марузенски"
         },
         {
-            "text": "Hey, you there! Quick question. If you\nwere going\nfor a drive, would you rather\ngo to the beach or\nvisit a new town?",
+            "text": "Эй, ты! Быстрый вопрос. Если бы ты<n>собирался\nпрокатиться на машине, куда бы ты<n>предпочёл\nпоехать: на пляж или в новый<n>город?",
             "name": "Марузенски"
         },
         {
-            "text": "We're all going for a drive soon, but we\ncan't\ndecide where to!",
+            "text": "Мы все скоро едем кататься, но никак не<n>можем\nрешить куда!",
             "name": "Марузенски"
         },
         {
-            "text": "I mean, putting on some classic tunes\nand getting\nreal misty-eyed while driving\nby the beach sounds\ngroovy and all...",
+            "text": "В смысле, включить классические хиты и<n> пустить\nслезу, проезжая мимо пляжа — это<n> звучит\nкруто...",
             "name": "Марузенски",
             "choice_data_list": [
                 "(...Groovy?)"
             ]
         },
         {
-            "text": "But the excitement of exploring a new\nplace is\nalso totally bodacious!",
+            "text": "Но азарт от исследования нового места — это<n>\nтоже просто улёт!",
             "name": "Марузенски",
             "choice_data_list": [
                 "(B-bodacious?!)"
             ]
         },
         {
-            "text": "We could grab Italian food for lunch,\nthen boogie\non down to the disco at\nnight! I'm sure that'll\nbreathe some fresh\nair into everyone!",
-            "name": "Марузенски"
+            "text": "Мы могли бы перекусить итальянской едой на<n>\nобед, а вечером зажечь на дискотеке!<n> Уверена,\nэто глотком свежего воздуха<n> пойдёт на пользу\nвсем!",
+            "name": "Марузенски",
+            "choice_data_list": [
+                "(З-зажечь?!)"
+            ]
         },
         {
-            "text": "Oh, hang on! I was supposed to be\ngetting your\ninput! My bad! That was\ntotes bogus of me! So\nwhere should we\ngo?",
+            "text": "Ой, постой! Я же должна была узнать твоё<n>\nмнение! Мой косяк! Как это с моей стороны<n> было\nглупо! Так куда нам податься?",
             "name": "Марузенски"
         },
         {
@@ -48,32 +51,33 @@
             ]
         },
         {
-            "text": "Yeah, the beach's totally bomb-diggity!",
+            "text": "Ага, пляж — это просто бомба!",
             "name": "Марузенски"
         },
         {
-            "text": "The roads are wider out there, and it\nfeels\namazing cruising in my car at full\nspeed! ♪",
+            "text": "Там дороги шире, и это такое потрясающее<n>\nчувство — мчаться на машине на полной<n>\nскорости! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "A new town, huh? Groovy!",
+            "text": "Точняк! Значит, пляж! Спасибо! Ты меня<n>просто\nспас! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "Can't have a road trip without some\nexcitement!\nWe can cruise on some new\nroutes too! ♪",
+            "text": "В новый город, значит? Клёво!",
             "name": "Марузенски"
         },
         {
-            "text": "Booyah! I'm gonna give that shot! Thanks\nfor\nhelping me make up my mind! ♪",
+            "text": "Никакой поездки без приключений! Можно<n> будет\nещё и по новым маршрутам проехать! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "Right on! The beach it is! Thanks! You're\na\nlifesaver! ♪",
+            "text": "Йес! Обязательно попробую! Спасибо, что<n>помог\nопределиться! ♪",
             "name": "Марузенски"
         },
         {
             "text": "Марузенски chugs the nata de coco\ndrink on the\ntable and leaves, bidding\nme farewell with a crisp\n\"Catch ya on the\nflipside.\"",
             "name": "Монолог"
-        }
+        },
+        {}
     ]
 }

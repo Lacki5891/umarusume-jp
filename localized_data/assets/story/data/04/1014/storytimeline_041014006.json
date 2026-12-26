@@ -2,23 +2,23 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's the weekend, so I head over to the\nmall for some shopping...",
+            "text": "Настали выходные, так что я решил<n>выйти<n>в торговый\nцентр за покупками...",
             "name": "Монолог"
         },
         {
-            "text": "That's not right, not right at all! It needs to\nbe more like, \"Earth!\nWind! Sun!\"",
+            "text": "Это совсем не то, ну ни капельки! Оно<n>должно\nбыть<n>что-то вроде: \"Земля!\n<n>Ветер! Солнце!\"",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "A familiar voice reverberates throughout\nthe mall. I start walking\ntowards the\ndirection it's coming from.",
+            "text": "Знакомый голос слышен около одной из<n>лавок<n> в\nторговом центре. Я<n>направляюсь туда,\nоткуда<n> он\nи<n>доносится.",
             "name": "Монолог"
         },
         {
-            "text": "I told you—I want lighter shoes that can\nturn on a dime, like,\nka-woosh!",
+            "text": "Говорю же вам - мне нужна обувь<n>полегче, чтобы я\nмогла<n>развернуться в<n>один миг и умчать, типа,\n\nвжу-у-ух!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "K-ka-woosh? Well then... how about this\npair of shoes?",
+            "text": "В-вжух? Ну, хм... как насчет<n>этой<n>пары обуви?",
             "name": "Store Clerk"
         },
         {
@@ -26,7 +26,7 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Ugh, how should I put it? <i>Sigh...</i> If only\nTrainer were around at times\nlike these—",
+            "text": "Угх, Как бы сказать-то? <i>Вздох...</i><n>Если бы\nтолько<n>Тренер был рядом в<n>такие\nмоменты—",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "You called?"
@@ -37,177 +37,177 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "It seems like El's out shoe shopping, but\ncan't find the right words to\ndescribe her\ndream shoe to the store clerk.",
+            "text": "Похоже, Эль пришла за покупкой новой<n>обуви,\nно<n>никак не может подобрать<n>слов, чтобы\nописать\nпродавцу идеальную<n>пару<n>для нее.",
             "name": "Монолог",
             "choice_data_list": [
                 "So you're looking for a pair of shoes that suits\nyou?"
             ]
         },
         {
-            "text": "Bueno! Right, but I can't put it into words.\nMy head gets all jumbled\nand mixed up.",
+            "text": "Bueno! Верно, но никак не могу<n>объяснить какую именно\nхочу.<n>Все<n>мысли в голове путаются и\nсмешиваются.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "But Trainer, you know what kind of shoe I\nwant, right? I mean, you're\nmy trainer,\nafter all!",
+            "text": "Но Тренер, ты-то знаешь, какую обувь я<n>хочу,<n>верно?\nЯ имею в виду, ты же\nмой<n>тренер,<n>в конце концов!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Which means you'll explain to the store\nclerk for me, right? C'mon,\nwe're <i>the</i>\ndynamic duo!",
+            "text": "А это значит, что ты объяснишь<n>это<n>продавцу за\nменя, верно? Ну<n>давай,\nмы же <i>непобедимый</i><n>д\nуэт!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "I'll give it a try."
             ]
         },
         {
-            "text": "Gracias! I'm gracious! I'm grateful! I'm\njubilant, even! I've got nothin'\nto fear when\nTrainer's here!",
+            "text": "Gracias! Я счастлива! Я благодарна!<n>Даже<n>ликую!\nНечего бояться,\nкогда<n>мой<n>Тренер здесь!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "The shoes I want are as light as wind, turn\non a dime, and feel like the\nwarm embrace\nof the earth... They're shoes full of passion!",
+            "text": "Обувь, которую я хочу, должна быть<n>легкой как ветер,\nмгновенно<n>менять<n>направление и ощущаться как\nтеплые\n<n>объятия<n>земли... Обувь, полная<n>страсти!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Going off of El's description, I consult the\nclerk to see if they have\nany\nbright-colored shoes with good grip,\ncushioning, and\nbreathability.",
+            "text": "Судя по описанию Эль, я спрашиваю<n>у<n>продавца, есть\nли у них\nкакая-<n>нибудь<n>яркая, красочная пара\nобуви с<n>хорошим сцеплением,<n>амортизацией и\n\n<n>воздухопроницаемостью.",
             "name": "Монолог"
         },
         {
-            "text": "Nice goin', Trainer! These shoes fit my\ntastes to the T!",
+            "text": "Хорошо идет, Тренер! Эта обувь идеально<n>подходит<n>для\nменя!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I knew it—our hearts are connected.\nUnbreakable bonds! Unwavering\ntrust!\nMutual understanding!",
+            "text": "Я знала это — наши сердца<n>связаны.<n>Нерушимая\nсвязь!<n>Безоговорочное\nдоверие!<n>Абсолютное<n>взаим\nопонимание!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "That was like one of the team plays Mama\nand I used to come up\nwith... Right, this\none time I went present shopping with\nMama—",
+            "text": "Это прямо как одна из тех комбинаций,<n>которые мы<n>с\nмамой раньше\n<n>придумывали... Точно, в тот день\nмы<n><n>ходили выбирать<n>подарок—",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Ahhh, I almost forgot! Trainer! There's one\nmore place I wanna check\nout!",
+            "text": "О-о-о, чуть не забыла! Тренер! Есть еще<n>одно место\nв<n>которое я бы хотела\n<n>сходить!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "And so, El proceeds to bring me into a\nfast-food joint.",
+            "text": "И вот Эль повела меня в<n>закусочную<n>быстрого питания.",
             "name": "Монолог"
         },
         {
-            "text": "Mmm, so many juicy smells... Wow, they all\nlook so good!",
+            "text": "М-м-м, так много вкусных и сочных<n>запахов... Вау, они\nвсе<n>выглядят так<n>хорошо!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "You want me to help you order this time?"
             ]
         },
         {
-            "text": "Hehe, not this time! Trainer, you just wait\nhere for me!",
+            "text": "Хе-хе, не в этот раз! Тренер, подожди<n>меня<n>здесь\nминутку!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "With that, El queues up to have her order\ntaken.",
+            "text": "С этими словами Эль встает в очередь,<n>чтобы на\nкассе<n>взяли ее заказ.",
             "name": "Монолог"
         },
         {
-            "text": "Behold—my triumphant return!",
+            "text": "Узри — мое триумфальное возвращение!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "El fills the table with all of the food she's\njust bought. But...",
+            "text": "Эль выкладывает всю еду, которую она<n>только\nчто<n>купила. Но...",
             "name": "Монолог"
         },
         {
-            "text": "Is that crimson flame blood or batter?! No,\nthe fry itself is ablaze!",
+            "text": "Это багровое пламя -  кровь или кляр?!<n>Нет,<n>сама\nкартошка пылает!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Spice is life! And the essence of life is\nboiling red blood! Red,\nhot—spicy! Here's\nyour serving of El's special fries!",
+            "text": "Острота -  это жизнь! И сама суть жизни<n>- <n>кипящая\nалая кровь! Красная,\n<n>горячая и жгучая! Вот\nи<n>порция<n>фирменной картошки от Эль!",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "I think I heard you say something scary there..."
             ]
         },
         {
-            "text": "Heh-heh. Trainer, aren't you curious?\nSurely you're curious to the true\nnature of\nthese red fries!",
+            "text": "Хе-хе. Тренер, а тебе не<n>любопытно?<n>Уверена, ты\nсгораешь от<n>любопытства\nнасчет истинной<n>природы<n\n>этой краснющей картошки-фри!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Then let me indulge your curiosity!\nBehold, for this is the secret sauce\nof my\nkin!",
+            "text": "Тогда позволь же мне утолить твое<n>любопытство!<n>Узри,\nперед тобой<n>секретный соус\nмоей<n>родни!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "They finally sent me a bottle yesterday, so\nI used up the whole bottle\non this\nfood—down to the last drop!",
+            "text": "Вчера они наконец-то отправили мне<n>бутылочку, так\nчто<n>я использовала ее<n>всю\nпрямо на эту\nпрекрасную еду<n>, всю<n>бутылочку до последней\nкапельки!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Don't worry, it tastes great! Papa's good\nwith spicy food, but even he\njumps out of\nhis chair when he gets a lick of this sauce.",
+            "text": "Не волнуйся ты так, вкус у него<n>невероятный! Папа мой\nладит<n>с острой<n>едой, но даже он из\n\nштанов<n>выпрыгивает,<n>когда пробует\nкапельку<n>соуса.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Now, Trainer! Don't be shy!",
+            "text": "Ну же, Тренер! Не стесняйся ты так!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I might never recover if I eat this now.\nMaybe I should politely turn El\ndown—",
+            "text": "Я никогда не приду в норму, если съем<n>даже\nкусочек.<n>Может, я должен вежливо<n>отказаться\nот\nпредложения Эль—",
             "name": "Монолог"
         },
         {
-            "text": "Ehehe, you're the first person I've ever let\ntry this sauce.",
+            "text": "Хе-хе, ты самый первый, кому я когда-<n>либо\nпозволяла<n>попробовать этот соус.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Mama always told me, \"Only use this sauce\nwhen you're eating with\nfamily.\"",
+            "text": "Мама мне всегда говорила: \"Используй<n>этот соус только\nтогда,<n>когда ешь с\n<n>семьей.\"",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "\"It's too dangerous for those without the\ntolerance to handle it.\"",
+            "text": "\"Он слишком опасен для тех, кто не<n>привык к острому -\n<n>им его не<n>выдержать.\"",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "Y-you mean..."
             ]
         },
         {
-            "text": "Sí! I can only serve this sauce to those I've\nopened my heart up to!\nThat's how\nprecious it is!",
+            "text": "Sí! Я угощаю этим соусом только<n>тех,<n>кому открыла\nсвое сердце!\nВот<n>настолько он<n>ценен!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "And Trainer, you're special!",
+            "text": "И Тренер, ты особенный для меня!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "After all, you're my partner! We're tight as\nfamily, so of course you\ncan try it!",
+            "text": "В конце концов, ты мой напарник! Мы с<n>тобой близки\nкак<n>семья, так что, само<n>собой,\nты можешь\nпопробовать его!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Ehehe. This sauce is full of my love.\nConsider this thanks for your hard\nwork in\ntraining me.",
+            "text": "Хе-хе. Этот соус полон моей<n>любви.<n>Считай это\nблагодарностью за<n>твою усердную\nработу и<n>не\nменее<n>усердные тренировки.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Let's divide this between the two of us and\nmake this a feast to\nremember! C'mon\nTrainer, don't be shy now...",
+            "text": "Давай вместе все это уплетём<n>и<n>устроим самый лучший\n\nпир! Ну<n>же,<n>Тренер, не стесняйся...",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "...Let's eat!"
             ]
         },
         {
-            "text": "Yes, let's dig in! Haha, the food won't be\ngoin' anywhere, so feel free\nto savor the\nflavor!",
+            "text": "Вот так, давай налетай! Ха-ха, еда<n>никуда не\nубежит<n>, так что смакуй<n>каждый\nкусочек!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "So... how is it? Are the flames of passion\nwelling up within your body\nyet?",
+            "text": "Ну так что... как оно? Пламя самой<n>горячей\nстрасти<n>уже наполняет твое\n<n>тело?",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I steel myself for a fiery impact, but it\nreally isn't that bad. The spicy\nseasoning is\nactually quite pleas—",
+            "text": "Я собираю всю свою смелость перед<n>наступающей\nостротой, но все<n>оказывается<n>не так уж и плохо.\nОстрая\n<n>приправа в соусе довольно<n>приятн—",
             "name": "Монолог"
         },
         {
-            "text": "Haha! I see it was so tasty that you're\njumping for joy! I'm happy you\nlike it, I\nreally am!",
+            "text": "Ха-ха! Вижу, было настолько вкусно, что<n>ты\nпрыгаешь<n>от радости! Я рада, что<n>тебе\nпонравилось,\nправда,<n>очень рада!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "If you want, you can have my portion too!\nEat as much as you want!\nThis is my gift to\nyou!",
+            "text": "Если хочешь, можешь взять и мою<n>порцию!<n>Кушай\nсколько захочешь!\nЭто<n>мой подарок для<n>тебя!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I can't feel my tongue anymore, but I do\nfeel some sort of power\nsurging through\nmy body... I think.",
+            "text": "...Я больше не чувствую свой язык, но<n>зато\nчувствую<n>какую-то силу, которая\n<n>бурлит в\nмоем<n>теле... Наверное.",
             "name": "Монолог"
         }
     ]

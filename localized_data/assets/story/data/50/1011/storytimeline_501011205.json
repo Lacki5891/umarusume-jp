@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The Takarazuka Kinen is finally here.",
+            "text": "Наконец настал день Takarazuka<n>Kinen.",
             "name": "Монолог"
         },
         {
-            "text": "It seems a great many people have\nturned out to\nroot for me today.",
+            "text": "Кажется, сегодня за меня пришло<n>поболеть\nогромное количество людей.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And that reporter who often writes\nabout me is\namong them.",
+            "text": "И тот репортёр, который часто<n>пишет обо мне,\nтоже среди них.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Go show them the new you!"
             ]
         },
         {
-            "text": "Yes, I am prepared.",
+            "text": "Да, я готова.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "My determination and steadfast\nprogress... I'll\nshow them all what I can\ndo!",
+            "text": "Моя решимость и неуклонный<n>прогресс... Я\nпокажу им всем, на что я<n>способна!",
             "name": "Грасс Вандер"
         },
         {
@@ -29,11 +29,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Urgh... I'm so, so nervous!",
+            "text": "Урх... Я так, так нервничаю!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Spe. Let's have a good race today.",
+            "text": "Спе. Давай сегодня проведём<n>хороший забег.",
             "name": "Грасс Вандер"
         },
         {
@@ -41,43 +41,43 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "I-I'm so glad I ran into you before the\nrace!",
+            "text": "Я-я так рада, что столкнулась с<n>тобой перед\nзабегом!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Oh, wow... Spe, you're stiff as a board.",
+            "text": "Ох, вау... Спе, ты прямая как<n>доска.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Remember, only those recognized and\nelected by\nthe fans are able to run in the\nTakarazuka Kinen.",
+            "text": "Помни, в Takarazuka Kinen могут<n>участвовать\nтолько те, кого признали и<n>выбрали фанаты.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Plenty of people have come here to\nsupport you\ntoday, so why not take\npride in that?",
+            "text": "Так много людей пришли сюда<n> сегодня поддержать\nтебя, так почему бы<n> не гордиться этим?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ha ha... Yeah, I do really appreciate\ntheir\nsupport.",
+            "text": "Ха-ха... Да, я очень ценю их<n>поддержку.",
             "name": "Спешл Уик"
         },
         {
-            "text": "But, with you and the others here, I feel\nlike I'm\nso, so out of my league.",
+            "text": "Но, находясь здесь с тобой и<n>остальными, я\nчувствую себя так, словно<n>играю совершенно не в\nсвоей лиге.",
             "name": "Спешл Уик"
         },
         {
-            "text": "Oh, it's that time already! We have to\ngo!",
+            "text": "Ох, уже пора! Нам нужно идти!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Yes. Let's both go out there and give it\nour all.",
+            "text": "Да. Давай обе выйдем туда и<n>выложимся по\nполной.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "You can accomplish anything if you put\nyour mind\nto it. But you'll accomplish\nnothing if you don't\ntry.",
+            "text": "Ты можешь достичь чего угодно,<n>если только\nзахочешь. Но ты ничего не<n>добьёшься, если не\nпопытаешься.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "My path is set!",
+            "text": "Мой путь определён!",
             "name": "Грасс Вандер"
         }
     ]

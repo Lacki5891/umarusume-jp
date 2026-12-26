@@ -2,11 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "To prepare for her debut race, Silence\nSuzuka\npartakes in scrimmages at the\nacademy, where\nshe astounds onlookers\nwith her runaway style.",
-            "name": "Монолог"
+            "text": "Готовясь к своему дебютному<n>забегу, Сайленс\nСузука участвует в<n>тренировочных спаррингах в\nакадемии,<n>поражая зрителей своим стилем бега.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Сайленс Сузука",
+                "бега"
+            ]
         },
         {
-            "text": "However, she remains unmoved by the\nattention,\nand is only focused on seeing\nthe scenery from\nthe lead of a race.",
+            "text": "Однако она остаётся равнодушна ко<n> всеобщему\nвниманию и сосредоточена<n> лишь на том, чтобы\nвидеть пейзаж<n> с позиции лидера забега.",
             "name": "Монолог"
         },
         {

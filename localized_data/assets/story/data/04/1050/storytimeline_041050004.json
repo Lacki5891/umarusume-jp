@@ -2,28 +2,28 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Hey, did you hear? You know, about the\nscrimmage this weekend.",
+            "text": "Слышали? Ну, про тренировочный<n> забег в эти\nвыходные.",
             "name": "New Trainer A"
         },
         {
             "text": "Right, the one Нарита Таисин's going to\nrace in. \"Another chance to\nsee what she's\nreally made of,\" was it?",
-            "name": "Skilled Trainer A"
+            "name": "Опытный тренер А"
         },
         {
             "text": "Everyone at the academy knows about the\nscrimmage thanks to\nУиннинг Тикит and\nher days-long spree of shouting all around\n\ncampus.",
             "name": "Монолог"
         },
         {
-            "text": "But the reactions to the big news are\nmixed.",
+            "text": "Но новость встречают<n>по-разному.",
             "name": "Монолог"
         },
         {
             "text": "Бива Хаяхидэ is precise, and Winning\nTicket runs like a rocket. And\nit isn't just\nthem... The other racers have been training\njust as hard.",
-            "name": "Veteran Trainer A"
+            "name": "Бывалый тренер А"
         },
         {
-            "text": "There's no way Taishin's winning this. I just\nhope she doesn't overdo it\nand get hurt.",
-            "name": "Veteran Trainer A"
+            "text": "Тайшин тут не выиграть. Хоть бы не<n> надорвалась\nи не получила травму.",
+            "name": "Бывалый тренер А"
         },
         {
             "text": "...",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "text": "I try approaching the glum-looking racer.",
+            "text": "Я подхожу к мрачной Уме.",
             "name": "Монолог"
         },
         {
@@ -44,22 +44,22 @@
             ]
         },
         {
-            "text": "Who asked you?",
+            "text": "Тебя спросить забыли.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "She looks grim, but I still remember that\nvideo—her fiery sprint down\nthe\nhomestretch.",
+            "text": "Вид у неё суровый, но я помню ту запись.<n> Помню\nеё огненный рывок на финишной<n> прямой.",
             "name": "Монолог",
             "choice_data_list": [
                 "You don't need to get caught up in the fight for\nposition."
             ]
         },
         {
-            "text": "Excuse me? Who do you think you're\ntalking to?",
+            "text": "Ты сейчас с кем<n>разговариваешь?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You mean I'm already a disgrace? So I\nshould just lose without making\na damn\nfuss?!",
+            "text": "То есть я уже позорище? И должна<n> просто молча\nпродуть, чтоб не<n> отсвечивать?!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Wait! I mean, if you don't fight, you can win!"
@@ -73,7 +73,7 @@
             ]
         },
         {
-            "text": "That's insane... If I let the big runners like\nHayahide get ahead, I'll\nnever catch up!",
+            "text": "С ума сошёл... Если такие крупные, как\nХаяхиде,<n> уйдут вперёд, я их уже не догоню!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "With your breakaway speed, you can overtake\nanyone!"
@@ -84,15 +84,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I don't get it... What are <i>you</i> getting all\nbothered for?",
+            "text": "Не понимаю... <i>Тебе-то</i> чего так не<n>терпится?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm not sure if she really got my advice.",
+            "text": "Не знаю, услышала ли она мой совет.",
             "name": "Монолог"
         },
         {
-            "text": "But it's too late now—the gates are\nopening!",
+            "text": "Но теперь уже поздно: стартовые боксы<n>\nоткрываются!",
             "name": "Монолог"
         },
         {
@@ -101,7 +101,7 @@
         },
         {
             "text": "Wow... Бива Хаяхидэ's off in excellent\nform. She's got a nice\nposition in the front.",
-            "name": "Skilled Trainer A"
+            "name": "Опытный тренер А"
         },
         {
             "text": "Уиннинг Тикит too. Must be in a good\nmood 'cause she knows so\nmany of the\nracers! I can't wait to see her in the last\nstretch!",
@@ -109,7 +109,7 @@
         },
         {
             "text": "Huh? Нарита Таисин's way in back... I\nwonder if she tripped up her\nstart.",
-            "name": "Veteran Trainer A",
+            "name": "Бывалый тренер А",
             "choice_data_list": [
                 "...!"
             ]
@@ -119,7 +119,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "(Crap, I can't take this. The front's getting\nblocked off... It's like a\nwall.)",
+            "text": "(Чёрт, не могу так. Впереди всё перекрывают...<n>\nБудто стена вырастает.)",
             "name": "Нарита Таисин"
         },
         {
@@ -127,27 +127,27 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "\"You don't need to get caught up in the\nfight for position.\"",
+            "text": "«Не ввязывайся в борьбу<n>за позицию».",
             "name": "Монолог"
         },
         {
-            "text": "\"Take it slow in the beginning.\"",
+            "text": "«Не спеши в начале».",
             "name": "Монолог"
         },
         {
-            "text": "\"Wait! I mean, if you don't fight, you can\nwin!\"",
+            "text": "«Постой! Я о том, что без этой борьбы ты\nсможешь<n> победить!»",
             "name": "Монолог"
         },
         {
-            "text": "\"Wait! I mean, if you don't fight, you can\nwin!\"",
+            "text": "«Постой! Я о том, что без этой борьбы ты\nсможешь<n> победить!»",
             "name": "Монолог"
         },
         {
-            "text": "\"With your breakaway speed, you can\novertake anyone!\"",
+            "text": "«С твоим рывком ты обгонишь<n>кого угодно!»",
             "name": "Монолог"
         },
         {
-            "text": "\"With your breakaway speed, you can\novertake anyone!\"",
+            "text": "«С твоим рывком ты обгонишь<n>кого угодно!»",
             "name": "Монолог"
         },
         {
@@ -155,11 +155,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Here it is, the last corner! Ah, Winning\nTicket's coming up fast!",
+            "text": "Вот он, последний поворот! А, Уиннинг Тикет<n>\nстремительно приближается!",
             "name": "New Trainer A"
         },
         {
-            "text": "RAAAAAGH! FULL SPEED AHEEEAD!",
+            "text": "РА-А-А! ПОЛНЫЙ ВПЕРЁ-Ё-ЁД!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -168,11 +168,11 @@
         },
         {
             "text": "It's Бива Хаяхидэ and Уиннинг Тикит!\nWill it come down to a fight\nbetween\nthose two powerhouses?!",
-            "name": "Skilled Trainer A"
+            "name": "Опытный тренер А"
         },
         {
-            "text": "Wait! From the outside!",
-            "name": "Veteran Trainer A"
+            "text": "Постойте! С внешней стороны!",
+            "name": "Бывалый тренер А"
         },
         {
             "text": "Haaaaargh!",
@@ -180,10 +180,10 @@
         },
         {
             "text": "Нарита Таисин?! Look at that burst of\nspeed!",
-            "name": "Veteran Trainer A"
+            "name": "Бывалый тренер А"
         },
         {
-            "text": "(This is it—don't lose focus! Keep your\neyes on me! Watch me do\nthis!)",
+            "text": "(Вот он, момент! Не отвлекайся! Смотрите<n> на\nменя! Смотрите, что я могу!)",
             "name": "Нарита Таисин"
         },
         {
@@ -195,7 +195,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "She's even more focused than in the\nvideo... Like a blade forged from\nall her\nwillpower and perseverance, she cuts\nstraight to the front.",
+            "text": "Она ещё сосредоточеннее, чем на<n> записи...\nСловно клинок, выкованный из<n> упорства и силы\nволи, она рассекает<n> группу и выходит вперёд.",
             "name": "Монолог"
         },
         {
@@ -203,31 +203,31 @@
             "name": "Монолог"
         },
         {
-            "text": "It's more than enough to make her full\npotential known—a truly\nstunning race.",
+            "text": "Такой забег не оставляет сомнений в её<n>\nпотенциале. Поистине потрясающее выступление.",
             "name": "Монолог"
         },
         {
-            "text": "Well, looks like I still have some studying\nto do. How could I misjudge\na racer like\nher?",
-            "name": "Veteran Trainer A"
+            "text": "Что ж, похоже, мне ещё учиться и учиться.<n> Как\nя могла так ошибиться в этой<n> Уме?",
+            "name": "Бывалый тренер А"
         },
         {
-            "text": "Aaaaagh! I looost!",
+            "text": "А-а-а! Я проигра-а-ала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Knock it off. I can't deal with your painful\nwhining so soon after a\nrace.",
+            "text": "Хватит. Я сразу после забега<n> твой вой не\nвыдержу.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But, but, but! I went all out! I really\nthought I was gonna be all like,\n\"Yay, I\nwon,\" like always!",
+            "text": "Но, но, но! Я же выложилась полностью!<n> Думала,\nсейчас как обычно закричу:<n> «Ура, я победила!»",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But... I just couldn't keep up with you! I'm\nstill burning with\nexcitement!",
+            "text": "А за тобой... никак не поспевала! До сих<n> пор\nвся горю от восторга!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's why! We should definitely, no,\n<i>ABSOLUTELY</i> race again with\neverything\nwe've got!",
+            "text": "Поэтому! Мы должны обязательно, нет,<n>\n<i>НЕПРЕМЕННО</i> ещё раз побежать изо<n> всех сил!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -235,11 +235,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Haha. No thanks, I can't take anymore of\nyour screaming, dummy.",
+            "text": "Ха-ха. Нет уж, ещё порцию твоих воплей<n> я не\nвынесу, дурёха.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I believe we've communicated our reasons\nfor wanting to help well\nenough.",
+            "text": "Полагаю, теперь понятно,<n> почему мы хотели\nпомочь.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -247,15 +247,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "None of us can afford to lose our most\npowerful rivals here. We're in\nthis\ntogether.",
+            "text": "Никто из нас не может позволить себе потерять<n>\nтакую сильную соперницу. Мы все в<n> одной лодке.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Enough with the touchy-feely talk.",
+            "text": "Хватит уже этих нежностей.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "The commotion dies down, and Narita\nTaishin hesitantly walks over to\nme.",
+            "text": "Шум стихает. Нарита Тайшин<n> нерешительно\nподходит ко мне.",
             "name": "Монолог"
         },
         {
@@ -263,14 +263,14 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "So, Ticket put words in your mouth the\nother day, but uh... If you\n<i>really,</i> um,\ny'know... You can say it now.",
+            "text": "Тут Тикет за тебя всё решила на<n> днях, но...\nЕсли ты <i>правда</i>, ну...<n> понимаешь... Сейчас\nможешь сказать.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "That I'm \"sho touuuched\"?"
             ]
         },
         {
-            "text": "NO, you idiot! I'll kick your ass! I mean,\nwhether you want to...",
+            "text": "НЕТ, придурок! Сейчас врежу! Я про<n> то, хочешь\nли ты...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Yes! I want to scout you!"

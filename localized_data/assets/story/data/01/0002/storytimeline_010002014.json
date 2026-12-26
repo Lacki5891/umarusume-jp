@@ -2,15 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Skills are of great importance to win\n\nraces. Using the skill menu does not\n\nexpend a turn, so be sure to learn as\nmany\nas you can!",
-            "name": "Тазуна Хаякава"
+            "text": "Навыки имеют огромное значение для победы<n>\nв забегах. Использование меню навыков не<n>\nтратит ход, так что обязательно учите как<n>\nможно больше!",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "Навыки имеют огромное значение для победы в забегах"
+            ]
         },
         {
-            "text": "I concur. Hoarding your skill points is a\n\ntragic waste of potential!",
+            "text": "Согласна! Копить очки навыков — это<n>\nтрагическая растрата потенциала!",
             "name": "Директор Акикава"
         },
         {
-            "text": "Of course! You should select skills that\n\nbest match your trainee's abilities and\nthe\nraces she plans to run in!",
+            "text": "Именно! Вам следует выбирать навыки, которые<n>\nлучше всего подходят способностям вашей Умы<n>\nи забегам, в которых она планирует участвовать!",
             "name": "Директор Акикава"
         }
     ]

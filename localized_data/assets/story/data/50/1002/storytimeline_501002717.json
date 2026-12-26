@@ -6,7 +6,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I'm sorry. I suppose I should rest for the\nday.",
+            "text": "Прости. Полагаю, сегодня мне стоит<n>отдохнуть.",
             "name": "Сайленс Судзука"
         },
         {
@@ -22,7 +22,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I don't know why, but it's so pleasant\nhere.",
+            "text": "Не знаю почему, но здесь так<n>приятно.",
             "name": "Сайленс Судзука"
         },
         {
@@ -30,15 +30,15 @@
             "name": "Монолог"
         },
         {
-            "text": "The air feels nice.",
+            "text": "Воздух такой приятный.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The way the grass sways across the\nplains... It's\nlike a large, green ocean.",
+            "text": "То, как колышется трава на<n>равнинах... Это\nсловно огромный зелёный<n>океан.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe! It makes me want to run...",
+            "text": "Хе-хе! Так и хочется побежать...",
             "name": "Сайленс Судзука"
         },
         {
@@ -50,19 +50,19 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The sky... Why is it so close?",
+            "text": "Небо... Почему оно так близко?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Am... am I flying?!",
+            "text": "Я... я лечу?!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "No. I'm running in the air!",
+            "text": "Нет. Я бегу прямо по воздуху!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe, this is amazing. All right, I'm\naiming for the\nsun...",
+            "text": "Хе-хе, потрясающе. Так, беру курс<n>прямо на\nсолнце...",
             "name": "Сайленс Судзука"
         },
         {
@@ -74,54 +74,34 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Huh? Where'd the sun go?",
+            "text": "А? Куда делось солнце?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Was it a... dream?",
+            "text": "Это был... сон?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "A dream? Tell me about it."
             ]
         },
         {
-            "text": "Um... Well, there was field of grass that\nwent on\nas far as the eye could see.",
+            "text": "Эм... Ну, там было травянистое<n>поле,\nпростирающееся до самого<n>горизонта.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "So, I started running and then, all of a\nsudden, I\nfound myself running in\nmid-air...",
+            "text": "И вот я побежала, а потом внезапно<n>обнаружила,\nчто бегу прямо по воздуху...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Actually... forget I said anything. Hehe.",
+            "text": "Впрочем... забудь, что я сказала.<n>Хе-хе.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Am I... running through the sky?!",
+            "text": "Отлично восстановившая силы<n>Сайленс Сузука\nсияет воодушевлением.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe. Amazing! It's like I could reach\nout and\ntouch the stars!",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "<i>Screeee...</i>",
-            "name": "Монолог"
-        },
-        {
-            "text": "What was that sound? I feel like I've\nheard it\nbefore.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "<i>BANG! Crackle, crackle, crackle...</i>",
-            "name": "Монолог"
-        },
-        {
-            "text": "What?! Fireworks?! No way!",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "So beautiful... But, oh no!",
+            "text": "Я... бегу по небу?!",
             "name": "Сайленс Судзука"
         },
         {
@@ -129,7 +109,27 @@
             "name": "Монолог"
         },
         {
-            "text": "They're going to hit me!",
+            "text": "<i>Сви-и-ист...</i>",
+            "name": "Сайленс Судзука"
+        },
+        {
+            "text": "Что это за звук? Кажется, я уже<n>слышала его\nраньше.",
+            "name": "Монолог"
+        },
+        {
+            "text": "<i>БАМ! Треск, треск, треск...</i>",
+            "name": "Сайленс Судзука"
+        },
+        {
+            "text": "Что?! Фейерверк?! Да ладно!",
+            "name": "Сайленс Судзука"
+        },
+        {
+            "text": "<i>Screeee...</i>",
+            "name": "Монолог"
+        },
+        {
+            "text": "<i>Сви-и-ист...</i>",
             "name": "Сайленс Судзука"
         },
         {
@@ -137,18 +137,21 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "H-huh? Where am I?",
+            "text": "...!",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Did you have a nightmare?"
             ]
         },
         {
-            "text": "Oh... Yes. At first it was a very nice\ndream, but\nthen suddenly...",
-            "name": "Сайленс Судзука"
+            "text": "А-а? Где я?",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Приснился кошмар?"
+            ]
         },
         {
-            "text": "Ugh... I can still hear the fireworks\npopping in my\nhead.",
+            "text": "Ох... Да. Сначала это был такой<n>приятный сон,\nно затем внезапно...",
             "name": "Сайленс Судзука"
         },
         {

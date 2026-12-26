@@ -6,11 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Trainer, we have an emergency on our\nhands!",
+            "text": "Тренер, у нас тут чрезвычайная<n>ситуация!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The sky is so jam-packed full of stars\nthat some of\nthe constellations fell right\nout of it.",
+            "text": "Небо так плотно забито звёздами,<n>что\nнекоторые созвездия выпали прямо из<n>него.",
             "name": "Матиканэфукукитару"
         },
         {
@@ -21,109 +21,122 @@
             ]
         },
         {
-            "text": "Just kidding, hehe. These are\nzodiac-themed\nchocolates, made with\nextra thought and care!",
+            "text": "Просто шучу, хе-хе. Это шоколадки<n>в тематике\nзнаков зодиака, сделанные с<n>особой мыслью и\nзаботой!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Today's Valentine's Day, after all. It's\nonly natural\nfor someone who enjoys\nfortune-telling to take\nany and all\ncelebrations seriously.",
+            "text": "В конце концов, сегодня День<n> святого\nВалентина. Вполне естественно,<n> что тот, кто\nувлекается гаданиями,<n> воспринимает любые\nпраздники всерьёз.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Are you giving all of those chocolates to me?"
             ]
         },
         {
-            "text": "Of course not! You just eat the one that\n\ncorresponds with your zodiac. That's\nwhat makes\nit extra special.",
+            "text": "Конечно нет! Ты ешь только ту,\nчто<n>соответствует твоему знаку зодиака.<n>Именно\nэто и делает её такой особенной.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So, which one is yours? What's your birth\nmonth\nagain?",
+            "text": "Так какая из них твоя? В каком<n>месяце ты\nродился, напомни?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I look for the chocolate that corresponds\nwith my\nzodiac... but I notice one of the\nchocolates is\nmuch, much bigger than all\nthe others. What's\nthat about?",
+            "text": "Я ищу шоколадку, соответствующую<n> моему знаку\nзодиака... но замечаю, что<n> одна из шоколадок\nнамного, намного<n> больше всех остальных. К чему\nбы это?",
             "name": "Монолог"
         },
         {
-            "text": "What's that you're looking at? Hmm,\nthat one is...",
+            "text": "На что это ты там смотришь? Хм-м,<n>это...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Gyahhhhh! My Leo and Scorpio\nchocolates have\nmelted into one\nanother!",
+            "text": "Гя-а-а-а-а! Мои шоколадки Льва и<n>Скорпиона\nсплавились воедино!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "<i>Sigh.</i> I knew I shouldn't have winged it.\nI'm a total\nnovice when it comes to\nmaking sweets.",
+            "text": "<i>Вздох.</i> Я знала, что не<n>стоило\nимпровизировать. Я полный<n>новичок, когда дело\nдоходит до<n>приготовления сладостей.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "So what star sign is it now?"
             ]
         },
         {
-            "text": "What do you mean? It's Leo and Scorpio\nstuck\ntog—oh, I see! It's a manticore!",
+            "text": "В смысле? Это Лев и Скорпион,<n>слипшиеся вмес—\nо, я поняла! Это<n>мантикора!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The lion-scorpion hybrid from Persian\nmythology!\nWe've given birth to a new\nstar sign!",
+            "text": "Гибрид льва и скорпиона из<n>персидской\nмифологии! Мы породили новый<n>знак зодиака!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Go on, try one. I'm sure even Zeus would\nbe\nshocked by how good these taste!",
+            "text": "Давай, попробуй кусочек. Я<n>уверена, даже Зевс\nбыл бы потрясён тем,<n>насколько они вкусные!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So, which one is yours? What's your birth\nmonth\nagain?",
+            "text": "Мы едим шоколад вместе под<n>непрерывные\nкомментарии Фукукитару.<n>Выходит весьма забавный\nДень святого<n>Валентина.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You can go first."
             ]
         },
         {
-            "text": "Are you sure? Well, I'm a Gemini, so...",
-            "name": "Матиканэфукукитару"
+            "text": "Так какая из них твоя? В каком<n>месяце ты\nродился, напомни?",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "Ты можешь начать первой."
+            ]
         },
         {
-            "text": "My Gemini chocolate is twice the size of\nthe\nothers to account for both Castor\nand Pollux.",
+            "text": "Ты уверен? Что ж, я Близнецы, так<n>что...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "It's huge..."
             ]
         },
         {
-            "text": "Right? Actually, I want you to do me a\nfavor...",
-            "name": "Матиканэфукукитару"
+            "text": "Моя шоколадка Близнецов в два раза<n>больше\nостальных, чтобы учесть и<n>Кастора, и Поллукса.",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "Она огромная...",
+                "Она огромная..."
+            ]
         },
         {
-            "text": "Can you share it with me? Sharing is\ncaring, after\nall.",
+            "text": "Правда? Вообще-то, я хочу<n>попросить тебя об\nодолжении...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Sure."
             ]
         },
         {
-            "text": "We split the chocolate in two. For some\nreason,\ndoing so seems to make it taste\neven sweeter...",
-            "name": "Монолог"
+            "text": "Не мог бы ты разделить её со мной?<n>В конце\nконцов, делиться — значит<n>заботиться.",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Конечно."
+            ]
         },
         {
-            "text": "Yum! I prefer it this way! Way better\nthan the\nnerve-racking act of just giving\nsomeone a gift.",
+            "text": "Мы делим шоколадку пополам. По<n>какой-то\nпричине от этого она кажется<n>ещё слаще...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Sweet and simple, right? We get to\nshare our\nthoughts too. So, how was the\nchocolate?",
+            "text": "Вкуснотища! Мне так нравится<n>больше! Намного\nлучше, чем этот<n>волнительный процесс простого\nвручения<n>подарка кому-то.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "It was delicious."
             ]
         },
         {
-            "text": "Hehe, glad to hear it. Happy Valentine's\nDay,\nTrainer.",
-            "name": "Матиканэфукукитару"
+            "text": "Просто и мило, правда? К тому же,<n>мы можем\nподелиться своими мыслями. Ну<n>как тебе шоколад?",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "Было вкусно."
+            ]
         },
         {
-            "text": "We eat the chocolates together,\naccompanied by\nFukukitaru's steady\ncommentary. It makes for\nquite the\namusing Valentine's Day.",
+            "text": "Хе-хе, рада это слышать. С Днём<n>святого\nВалентина, тренер.",
             "name": "Монолог"
         },
         {
-            "text": "My plan was to make you happy, but I'm\nfeeling\npretty tickled myself as well.",
+            "text": "В моих планах было осчастливить<n>тебя, но я и\nсама чувствую себя весьма<n>польщённой.",
             "name": "Матиканэфукукитару"
         }
     ]

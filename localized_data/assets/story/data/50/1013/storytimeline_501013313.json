@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Pant, pant...</i> I let first place slip away.\nBut...",
+            "text": "<i>Хах, хах...</i> Я упустила<n>первое место.\nНо...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Good job, McQueen!",
+            "text": "Отличная работа, МакКуин!",
             "name": "Наблюдатель A"
         },
         {
-            "text": "That's McQueen for ya! She's done it\nagain!",
+            "text": "Это же МакКуин! Она снова сделала<n>это!",
             "name": "Spectator B"
         },
         {
@@ -18,15 +18,15 @@
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "I lost again, huh... Guess I was always\njust—",
+            "text": "Снова проиграла, да?.. Похоже, я<n>всегда была\nлишь...",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "You're a real fighter, Ryan!",
+            "text": "Ты настоящий боец, Райан!",
             "name": "Spectator C"
         },
         {
-            "text": "<i>Sniffle...</i> You stuck it out to the very\nend! You\nwere so awesome, Ryan!",
+            "text": "<i>Хлюп...</i> Ты держалась до<n>самого конца!\nТы была такой классной,<n>Райан!",
             "name": "Spectator D"
         },
         {
@@ -34,11 +34,11 @@
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "You Mejiros are really somethin' else!\nWay to go,\nyou two!",
+            "text": "Вы, Мэджиро, просто невероятные!<n>Так держать,\nвы обе!",
             "name": "Spectator E"
         },
         {
-            "text": "Thanks for the incredible race, you two!\nI'll never,\never forget it!",
+            "text": "Спасибо за невероятный забег,<n>девочки! Я\nникогда, никогда его не<n>забуду!",
             "name": "Spectator F"
         },
         {
@@ -46,15 +46,15 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Th-they're talking about me too?",
+            "text": "О-они и обо мне тоже говорят?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "They are, Ryan! You exhibited your\npower to the\nvery end!",
+            "text": "Да, Райан! Ты демонстрировала свою<n>силу до\nсамого конца!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "They've all been enchanted by your\ndisplay of\nstrength! By how you never\nsurrendered, never\nturned from the\nchallenge ahead!",
+            "text": "Они все были очарованы твоей<n>силой! Тем, что\nты не сдавалась и не<n>отступала перед трудностями!",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -62,15 +62,15 @@
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "I-it's... it's like they know me better than\nI know\nmyself.",
+            "text": "К-кажется... они знают меня лучше,<n>чем я сама.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Which must mean... I really am strong.",
+            "text": "А значит... я и правда сильная.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "...Yeah! You're right! Thanks so much for\ncheering\nme on, folks!",
+            "text": "...Да! Ты права! Огромное спасибо<n>за\nподдержку, друзья!",
             "name": "Мэдзиро Райан"
         },
         {
@@ -78,37 +78,37 @@
             "name": "Монолог"
         },
         {
-            "text": "Now, although the Takarazuka Kinen has\ncome to\na close...",
+            "text": "Теперь, хотя Takarazuka Kinen и<n>подошёл к\nконцу...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Competing with Ryan has allowed me to\nsee my\nnext goal.",
+            "text": "Соперничество с Райан помогло мне<n>увидеть мою\nследующую цель.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Let's hear it!"
             ]
         },
         {
-            "text": "My next objective shall be the autumn\nTenno\nSho, following my win in the\nspring—the Twin\nTenno Sho.",
+            "text": "Моей следующей целью станет autumn<n>Tenno Sho\nвслед за моей победой весной —<n>Twin Tenno Sho.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "It is a feat yet to be achieved by anyone\nin the\nMejiro family.",
+            "text": "Это достижение, которого ещё<n>никому в семье\nМэджиро не удавалось<n>достичь.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Now that Grandmother has entrusted me\nwith the\ntask...",
+            "text": "Теперь, когда Бабушка доверила мне<n>эту\nзадачу...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I want to show her, and everyone else in\nmy\nfamily, a new path forward.",
+            "text": "Я хочу показать ей и всей нашей<n>семье новый\nпуть вперёд.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Let's make it happen!"
             ]
         },
         {
-            "text": "...Yes, without fail!",
+            "text": "...Да, непременно!",
             "name": "Мэдзиро МакКуин"
         },
         {

@@ -2,27 +2,27 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "――Blue skies... White clouds... And blowing beside them, the \nwinds of youth!",
+            "text": "Огромное голубое небо, пушистые белые<n>облака... Лето\nмоей юности!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Here we go! Summer training camp! It's traaaining tiiiiime! \nAnd, <i>and!</i> Once we're done with that――",
+            "text": "Летний тренировочный лагерь! Я буду<n>тренироваться как\nБЕЗУМНАЯ! А потом, а<n>ПОТОМ...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Hey, apparently they're doing a festival tonight! \nOnce we're done training, let's go together! Nn~ It's gonna be so \nfun~♪",
-            "name": "Peppy Umamusume"
+            "text": "Эй, я слышала, сегодня вечером<n>фестиваль! Давай\nзаглянем туда после<n>тренировки. Будет так весело! ♪",
+            "name": "Бойкая Умамусумэ"
         },
         {
-            "text": "...Since when was this a \"together\" thing...?",
-            "name": "Tired-Looking Umamusume"
+            "text": "И кто сказал, что я пойду с тобой?",
+            "name": "Язвительная Умамусумэ"
         },
         {
-            "text": ".........Mmm~, thanks for the food. \nSeeing that day 1 is the best way to start summer training...",
+            "text": "...Ммнмсгх, вот это улов. Идеальное<n>начало лагеря.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "――No, no, wait! I need to get ready for training!",
+            "text": "Стоп, нет! Мне нужно готовиться к<n>тренировке!",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "Need to talk it off again?",
@@ -30,38 +30,39 @@
             ]
         },
         {
-            "text": "Thanks for worrying about me, but... I'll be fine! \nI'm going to go get ready, okay?",
+            "text": "Ценю заботу, но нет, всё хорошо! Пойду<n>разминаться!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...I got a bad feeling about that uncharacteristic reply. \nI noticed it в тренировке, too――"
+            "text": "...I got a bad feeling about that uncharacteristic reply. \nI noticed it в тренировке, too――",
+            "name": ""
         },
         {
-            "text": "Whew... Trainer-san! \nI'm done with the sand sprints, just as... \n...",
+            "text": "Фух... Эй, Тренер! Я только что<n>закончила все круги\nтуда-сюда по пля...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Whoa! <i>Isn't that there the pair of Umamusume-chans who people</i> \n<i>think are connected by fate even though the two themselves are</i> \n<i>awkward around each other building up their mutual bond!?</i>",
+            "text": "Ах! Те две Умамусумэ вон там — это та<n>самая пара\nсоперниц, о которой все<n>говорят! Те двое, что на\nэкране кажутся<n>смертельными врагами, а в\nреальной<n>жизни между ними зарождается\nневероятно<n>милая неловкая дружба!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Woohohoho, they're lining up for concessions together, how \nnice... Wait, ah! The black-haired Umamusume-chan tripped――",
+            "text": "Фва-ха-ха, а теперь они вместе смотрят<n>магазинчики...\nО нет! Маленькая<n>черноволосая только что\nпоскользнулась!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...But what's this! With truly cyborg-like reflexes, the other girl \ncatches her hand and holds on tiiight...<i>!?</i> ...And they get in line \nwhile<i> holding haaaaands!?</i>",
+            "text": "Но не-е-ет! Вторая ловит её за руку с<n>точностью\nкиборга! И-и ни одна из них<n>не отпускает руку! Они\nтак и пойдут<n>дальше... о боже мой! А-а-а?!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...Hngh!!! ...HHHHnnngghhgghh!!!!",
+            "text": "Ннннмсдлк... Хррннаксдладжах!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": ".....Pweehhh.... Somehow managed to hold on... \nAlmost gave up the ghost there...",
+            "text": "...Фух. Чуть не потеряла самообладание.<n>Клянусь, на\nсекунду мне показалось, что<n>душа покидает моё тело.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "All right! Trainer-san! \nTime for our next bit of training!",
+            "text": "Так о чём это я! Пойдёмте, Тренер!<n>Вернёмся к\nтренировке!",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "Want to take a fangirl break?",
@@ -69,44 +70,46 @@
             ]
         },
         {
-            "text": "Huh?! ...Nonononononoo! I'm all good!! \nLet's go train! Okay?!",
+            "text": "А?! Н-нет, нет, нет, ни за что! Я в<n>порядке! Давайте\nпродолжать<n>выкладываться на тренировке! Сейчас же!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...Maybe she's trying to get training done as fast as she can so \nshe can get to fangirling at the festival.",
+            "text": "И тут до меня доходит. Фестиваль!<n>Наверное, она\nпытается закончить<n>тренировку пораньше, чтобы\nпойти<n>пофанатеть.",
             "choice_data_list": [
                 "<size=41>Let's go to the festival once we're done.</size>"
-            ]
+            ],
+            "name": ""
         },
         {
-            "text": "......! Oooooooooh~? \nThe festival, I like the sound of that! Yes, let's go indeed!",
+            "text": "Ах! А-а-а-ах! С удовольствием! Не могу<n>дождаться!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Now, what stall should we hit up first!? \nWhat do you want to do, Trainer-sa――?",
+            "text": "Итак, к каким ларькам подойдём первыми?<n>Я согласна на\nвсё, что вы...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Senpai~! Check it out, you've gotta try this shaved ice! \nThe color and taste are both, like, totally crazy!",
-            "name": "Kouhai Umamusume"
+            "text": "Э-э-эй! Ты обязательно должна<n>попробовать этот\nколотый лёд! Он такой<n>красивый, и там такие\nбезумные вкусы!",
+            "name": "Младшеклассница"
         },
         {
-            "text": "Hehe! Your tongue's looking, like, totally crazy too, ya know? \nLook, it's all blue from the syrup.",
-            "name": "Senpai Umamusume"
+            "text": "Аха-ха! Видела бы ты свой язык! Он стал<n>ярко-синим.",
+            "name": "Старшеклассница"
         },
         {
             "text": "...Sssssssssssssssssssssssss.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "N-Now, what stall should we hit up first!? \nWhat do you want to do, Trainer-san?",
+            "text": "Т-так как я и говорила, куда пойдём?!<n>Что вы хотите\nпосмотреть?",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Normally, she'd be talking up a storm with stars in her eyes... \nSomething was definitely going on here. I ought to ask her \nabout it."
+            "text": "Агнес Диджитал, которую я знаю, стояла<n>бы там и\n«уважительно» таращилась<n>несколько минут. Тут\nопределённо что-то<n>не так, поэтому я отвожу её в\nсторону,<n>чтобы узнать, всё ли в порядке.",
+            "name": ""
         },
         {
-            "text": "...Hmm? The beach? \nIs the thing you wanted to do over here, Trainer-san?",
+            "text": "А? Пляж? Я думала, вы хотели посмотреть<n>фестиваль.",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "Something wrong, Digital?",
@@ -114,7 +117,7 @@
             ]
         },
         {
-            "text": "...Eh? N-no, not... really?",
+            "text": "Я? Я в порядке. Почему вы спрашиваете?",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "<size=28>You're holding back from what you want to do, aren't you?</size>",
@@ -122,87 +125,90 @@
             ]
         },
         {
-            "text": "What!? No, I'm not! \nAfter all, what I want to do――",
+            "text": "Чего? Ничего я не избегаю! Я просто<n>хотела, эм...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Is tag along for whatever <i>you</i> want do, Trainer-san! \n...That's what!",
+            "text": "Я хотела попробовать поделать то, чего<n>хотите вы! Вот\nи всё.",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "But why...?"
             ]
         },
         {
-            "text": "I mean... You're always playing along with me and my fangirling. \nYou're an incredibly good listener.",
+            "text": "Не знаю... Вы всегда слушаете мою<n>болтовню и\nпозволяете таскать вас куда<n>угодно.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "And thanks to that my fangirling's gotten funner than ever. Even \nI can tell, I've been acting giddy all the time lately.",
+            "text": "Когда вы рядом и поддерживаете мои<n>увлечения, каждый\nдень становится<n>намного ярче — будто я живу в\nкакой-то<n>фанатской сказке!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "It's to the point where I can't go back to fangirling without you, \nTrainer-san...!",
+            "text": "Не представляю, что бы я без вас<n>делала. Не думаю,\nчто смогла бы снова<n>фанатеть в одиночку!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Basically, you're important to me too, Trainer-san. \nYou're my irreplacable partner――",
+            "text": "Так вот, я хочу сказать... вы мой<n>напарник.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Nay! You are my comrade in arms!!",
+            "text": "Мой отаку-сообщник!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Many Umamusume are driven to run, every day, with feelings in \ntheir hearts more passionate than ever imagined. This is the time \nknown as the Great Umamusume-chan Pweciousness Era.",
+            "text": "Вокруг так много Умамусумэ, которые<n>каждый день бегут\nсо страстью в сердце.<n>Это их эпоха — расцвет забегов\nУмамусумэ<n>происходит ПРЯМО СЕЙЧАС.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "To the left and to the right, in front and behind, everywhere you \nlook, Umamusume-chans are shining bright! There's no telling \nwhen the pweciousness will kill you. Truly―― this is a battlefield.",
+            "text": "Куда ни посмотрю, повсюду прекрасные,<n>ослепительные\nУмы! Я могу умереть от<n>моэ в любую секунду, но я\nне отступлю.<n>Любовь — это война.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "We take to this battlefield together. When we're struck by an \nexplosion of the feels, we lean on each others' shoulders... \nAnd when it comes time, we share in our joys.",
+            "text": "Я стану их сильнейшим солдатом. Потому<n>что знаю: даже\nкогда сердце будет<n>готово разорваться, вы\nприкроете мне<n>спину. Радость фанатства\nпринадлежит<n>нам обоим.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "That's what it means to be ―― a comrade in arms.",
+            "text": "Мы напарники — и в горе, и в радости.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "But wait. I'm always the one getting supported, aren't I? \nCan you really call that \"leaning on each other\"? More like you're \ngiving me a piggyback ride, isn't it?",
+            "text": "Но когда я задумалась об этом, то<n>поняла: а когда я\nприкрывала вашу<n>спину? Когда я поддерживала\nвас?<n>Никогда — всё это время вы просто<n>тащили\nменя на себе!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "So I've decided! Whatever you want to do, Trainer-san, whatever \nyour wish... This time, Digitan's going to be the one to grant it!",
+            "text": "И меня это не устраивает! Я решила, что<n>буду\nразделять ваши интересы и помогать<n>вам идти к\nвашей мечте!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Don't be shy, ask me anything! \nI'll put everything I've got into helping you!",
+            "text": "Так что вперёд, выкладывайте! Я<n>поддержу вас на все\nсто процентов!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "I was grateful for the thought, but... \nI don't want her to stop doing what she loves for my sake."
+            "text": "Хоть мне и льстит это... я не хочу,<n>чтобы это шло в\nущерб увлечениям самой<n>Диджитал.",
+            "name": ""
         },
         {
-            "text": "The girl moving forward with an incredible love for Umamusume \nin her heart. That was the girl I wanted to support. That's why I \nscouted her."
+            "text": "В конце концов, именно её бесконечная<n>страсть к\nУмамусумэ вдохновила меня<n>взять её под своё крыло.",
+            "name": ""
         },
         {
-            "text": "If she was asking me what my wish was――",
+            "text": "Думаю, моя мечта, наверное, в том...",
             "choice_data_list": [
                 "I want to see you full of life.",
                 "I want to see you full of life."
-            ]
+            ],
+            "name": ""
         },
         {
-            "text": "...Hweh? Me, full of life? \nFull of life――",
+            "text": "...Что? Постойте, мою улыбку? С чего бы<n>вам...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Are you feeling it!? The Umamusume-chan's dazzling, \nunrelenting passion?! When they're full of life and happy, \nDigitan's happyyyyyyyyy!",
+            "text": "Вы это чувствуете?! Страсть, исходящую<n>от всех этих\nпрекрасных Умамусумэ?! От<n>их улыбок моё сердце\nпросто<n>переполняется радостью!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "So how I feel about my faves... is like how you feel... about me...?",
+            "text": "Вы... вы видите меня так же, как я вижу<n>своих оши?",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "I guess so.",
@@ -210,45 +216,45 @@
             ]
         },
         {
-            "text": "Eh? Not even the wallflower, but me, the wall? No, uh... Why? \n...I kind of... can't believe what I'm hearing here, but...",
+            "text": "А? Такую скромную тихоню, как я? Я<n>не... понимаю. Мне\nтрудно это осознать,<n>но...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "I-I'm happy... \n...More than that, I'm honored.",
+            "text": "Я-я рада... Для меня это честь.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...Wait, more than <i>that</i>, I'm embarassed! \nIt's like, when the artist you're collabing with reviews your part \nof the doujin, know what I mean!?",
+            "text": "...И зачем нужно было делать всё таким<n>неловким?!\nЗнаете, это как получить<n>ужасно душевный\nкомментарий на<n>совместный фанфик от другого\n<n>фан-художника...",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "<size=42>Well, maybe not if you put it like that...</size>"
             ]
         },
         {
-            "text": "What I want to say isssss~~! Basicallllllyyyyy~~....!!",
+            "text": "Хррннгх! Проехали!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...I'm gonna fangirl! No more holding back! \nI'm gonna be as full of life as I possibly can!",
+            "text": "...Я не буду прятать своё фанатство! Я<n>продолжу\nбоготворить своих оши! И буду<n>делать это с самой\nширокой улыбкой,<n>какую вы только видели!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Now let's hurry up and sign up for something where we can take \nin Umamusume-chans in all their brilliance! Anything like that \naround here!?",
+            "text": "А раз с этим разобрались, поспешим<n>найти Умамусумэ,\nза которых можно<n>поболеть из тени! Есть идеи, где\nискать?",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "<size=39>Maybe bon dancing, or a test of courage?</size>"
             ]
         },
         {
-            "text": "Oho! I knew you'd have great ideas, Trainer-san! \nThey could unite their hearts in the bon dance! Or get so scared \nby the test of courage they can't help but hold hands!",
+            "text": "О-о-о! Отличная мысль, Тренер! Умы,<n>танцующие плечом\nк плечу... или<n>испугавшиеся и случайно взявшиеся\nза<n>р-руки!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Kuuuuuuh! Just thinking about it's making my heart go \n<i>GAHGAHGAHGAHGAHGAAAH</i>! This is no time to dilly-dally!",
+            "text": "Ааасджкх — о нет, я уже вся завелась,<n>просто\nпредствлнгсджкладаарргх! Что мы<n>тут стоим?!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "We're off to the next battlefield! My partner, Trainer-san!",
+            "text": "Нас ждёт великое фанатство, Напарник! И<n>я прикрою\nтвою спину!",
             "name": "Агнес Диджитал"
         }
     ]

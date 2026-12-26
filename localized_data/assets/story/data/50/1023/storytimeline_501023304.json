@@ -2,51 +2,53 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Trainer! I'm back.",
+            "text": "Тренер! Я вернулась.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Nice work out there!"
             ]
         },
         {
-            "text": "Haha, thank you. It was a really fantastic\nrace.",
+            "text": "Ха-ха, спасибо. Забег был по-настоящему<n>\nзамечательный.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Maybe it's because no one wanted to\nmess up in\nsuch a big event, but the\nother runners used\nslightly different\nstrategies than they had in the\npast.",
+            "text": "Может, никто не хотел<n> ошибиться на таком\nважном<n> старте, но соперницы немного<n> изменили\nпривычную тактику.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We'll need to factor that into our\nstrategy going\nforward. Let's talk about\nit on our way home.\nStarting with what\nhappened at the gate...",
+            "text": "В дальнейшем это нужно учесть.<n> Обсудим по\nдороге домой?<n> Начнём с того, что произошло у<n>\nстартовых боксов...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We discuss different adjustments to\ninclude in her\ncalculations all the way\nback to the academy."
+            "text": "Всю дорогу до академии мы<n> обсуждаем, какие\nпоправки внести<n> в её расчёты.",
+            "name": "Монолог"
         },
         {
-            "text": "Oh, we're back already. That was fast.",
+            "text": "О, уже вернулись. Быстро.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But since we've come up with so many\nideas, I'd\nlike to give some of them a try.",
+            "text": "Мы придумали столько всего, что<n> хочется\nкое-что проверить на практике.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Fortunately, we still have some time\nuntil curfew.",
+            "text": "К счастью, до комендантского часа ещё<n> есть\nвремя.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Okay, but let's try to keep it short."
             ]
         },
         {
-            "text": "Hehe, all right. Thanks for helping with\nthis.",
+            "text": "Хе-хе, хорошо. Спасибо, что<n> помогаете.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Бива Хаяхидэ and I start heading\ntoward the\ntraining course, when..."
+            "text": "Бива Хаяхидэ and I start heading\ntoward the\ntraining course, when...",
+            "name": "Монолог"
         },
         {
-            "text": "Hm? Isn't that...",
+            "text": "М-м? Разве это не...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -58,23 +60,26 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Taishin! Are you okay?!",
+            "text": "Тайшин! Ты в порядке?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Tch... I'm fine. I can keep going.",
+            "text": "Тц... В порядке. Могу продолжать.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You saw Hayahide's race. She was\namazing. I want\nto win harder than ever,\nbut...",
+            "text": "Ты видела забег Хаяхиде. Она была<n> невероятна.\nМне теперь ещё сильнее хочется победить,<n> но...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "All I've been hearing about is how great\nshe is or\nhow she's unbeatable. It's <i>so</i>\nannoying!",
-            "name": "Нарита Таисин"
+            "text": "Только и слышу, какая она<n> потрясающая, какая\nнепобедимая. <i>Так</i><n> бесит!",
+            "name": "Нарита Таисин",
+            "color_text_info_list": [
+                "★★★"
+            ]
         },
         {
-            "text": "They're all just saying that because\nthey've never\nseen <i>me</i> run!",
+            "text": "Они так говорят лишь потому, что не<n> видели,\nкак бегаю <i>я!</i>",
             "name": "Нарита Таисин"
         },
         {
@@ -82,7 +87,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Wait! Taishiiin!",
+            "text": "Погоди! Тайши-и-ин!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -90,7 +95,7 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Well, I'm not gonna lose to <i>either</i> of\nyou!",
+            "text": "А я не собираюсь проигрывать <i>ни одной</i> из<n> вас!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -98,33 +103,34 @@
             "name": "The Two"
         },
         {
-            "text": "Whenever one of them pulls ahead, the\nother\nimmediately pushes forward.\nNeither of them\nrelents as their race\ncontinues."
+            "text": "Стоит одной вырваться вперёд, как<n> другая тут\nже бросается вдогонку.<n> Они продолжают забег,\nне уступая ни<n> на шаг.",
+            "name": "Монолог"
         },
         {
-            "text": "They both run so amazingly...",
+            "text": "Как же они обе бегают...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Ticket is tenacious and persists at full\nspeed until\nthe very end... And the\nferocity of Taishin's\npursuit is\nunparalleled.",
+            "text": "Тикет упорно держит предельную<n> скорость до\nсамого конца...<n> А ярости погони Тайшин<n> нет\nравных.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Both of them are first-class competitors\nin their\nown right. They're incredible.",
+            "text": "Каждая из них по-своему первоклассная<n>\nсоперница. Невероятные.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Sorry, I know I was the one who asked to\ncome\nout here, but...",
+            "text": "Простите, сама попросила сюда<n> прийти, но...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Can we try out our calculations another\ntime? If\nthey see me now, well...",
+            "text": "Можем проверить расчёты в другой раз?<n> Если они\nсейчас меня увидят...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "I get it. No problem."
             ]
         },
         {
-            "text": "Thank you... You've been nothing but\n\naccommodating today.",
+            "text": "Спасибо... Сегодня вы во всём<n> идёте мне\nнавстречу.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -135,51 +141,59 @@
             ]
         },
         {
-            "text": "I wanted to discuss my future plans...",
+            "text": "Хотела обсудить дальнейшие планы...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I believe I should take on the Classic\nTriple Crown\ntour as the next step of my\njourney.",
+            "text": "Думаю, следующим шагом на моём пути<n> должна\nстать классическая Тройная<n> корона.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "(The Classic Triple Crown tour...)"
             ]
         },
         {
-            "text": "It consists of the Satsuki Sho, the\nJapanese\nDerby, and the Kikuka Sho."
+            "text": "В неё входят Сацуки Сё,<n> Японское дерби и Кикка\nСё.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Сацуки Сё",
+                "Японское дерби",
+                "Кикка Сё"
+            ]
         },
         {
-            "text": "And, just like the Japanese Derby, each\none can\nonly be challenged once in a\nracer's life."
+            "text": "Как и на Японском дерби, в каждом из этих<n>\nзабегов можно участвовать лишь<n> однажды в\nжизни.",
+            "name": "Монолог"
         },
         {
-            "text": "I want to perfect my winning equation so\nI can be\nthe greatest of my generation.",
+            "text": "Я хочу усовершенствовать уравнение победы<n> и\nстать лучшей в своём поколении.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Barring that, I at least want to be an\nUmamusume\nlike none other. Otherwise,\nthere's no way I can\never hope to\ncompete with Brian.",
+            "text": "Или хотя бы совершенно особенной<n> умамусумэ.\nИначе мне не стоит<n> и надеяться на\nсоперничество<n> с Брайан.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "And in order to reach that goal, I'll\ninevitably\nneed to confront Ticket and\nTaishin head-on.",
+            "text": "На пути к этой цели мне неизбежно<n> придётся\nвстретиться лицом к лицу с<n> Тикет и Тайшин.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Do I have your support in this endeavor?",
+            "text": "Вы поддержите меня в этом?",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Of course you do!"
             ]
         },
         {
-            "text": "Hehe! Thank you. I knew I could count\non you.",
+            "text": "Хе-хе! Спасибо. Знала, что могу на вас<n>\nположиться.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm going to become the greatest\nUmamusume of\nall time. One that\nneither Ticket nor Taishin nor\nanyone\nelse can beat.",
+            "text": "Я стану величайшей умамусумэ<n> всех времён. Той,\nкого не смогут<n> победить ни Тикет, ни Тайшин,\nни<n> кто-либо ещё.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Бива Хаяхидэ's words cement her\ndecision to\nenter the Satsuki Sho, the\nfirst race of the Classic\nTriple Crown\ntour."
+            "text": "Бива Хаяхидэ's words cement her\ndecision to\nenter the Satsuki Sho, the\nfirst race of the Classic\nTriple Crown\ntour.",
+            "name": "Монолог"
         }
     ]
 }

@@ -2,27 +2,27 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "There's a special memory that Mejiro\nMcQueen\ntreasures.",
+            "text": "У Мэджиро МакКуин есть одно<n>особенное,\nдорогое её сердцу<n>воспоминание.",
             "name": "Монолог"
         },
         {
-            "text": "Wow! The history of the Mejiro family is\nso\nwonderful!",
-            "name": "Young McQueen"
+            "text": "Ух ты! История семьи Мэджиро так<n>удивительна!",
+            "name": "Юная МакКуин"
         },
         {
-            "text": "To think you and Grandfather started it\nall...",
-            "name": "Young McQueen"
+            "text": "Подумать только, вы с дедушкой<n>начали всё\nэто...",
+            "name": "Юная МакКуин"
         },
         {
-            "text": "Hehe. Someday I'll support the family\ntoo!",
-            "name": "Young McQueen"
+            "text": "Хи-хи. Когда-нибудь и я стану<n>опорой для\nнашей семьи!",
+            "name": "Юная МакКуин"
         },
         {
-            "text": "Because I'm going to win the Tenno Sho!",
-            "name": "Young McQueen"
+            "text": "Ведь я непременно одержу победу в<n>Tenno Sho!",
+            "name": "Юная МакКуин"
         },
         {
-            "text": "McQueen's grandmother, the pillar of\nthe Mejiro\nfamily, smiles affectionately.",
+            "text": "Бабушка МакКуин, главная опора<n>семьи Мэджиро,\nласково улыбается.",
             "name": "Монолог"
         },
         {
@@ -30,7 +30,7 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "My breath control seems to have\nimproved.",
+            "text": "Кажется, мой контроль дыхания<n>улучшился.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -41,35 +41,38 @@
             ]
         },
         {
-            "text": "You think so too? Thank goodness.",
+            "text": "Ты тоже так думаешь? Какое<n>облегчение.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I owe it to your unending patience as\nyou work\nwith me, Trainer.",
+            "text": "Я обязана этим твоему бесконечному<n>терпению\nна наших тренировках, Тренер.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I must maintain this form until the Tenno\nSho.",
+            "text": "Я должна сохранить эту форму до<n>Tenno Sho.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "After training, I decide to see Mejiro\nMcQueen\nback to her dorm.",
+            "text": "После тренировки я решаю проводить<n>Мэджиро\nМакКуин до общежития.",
             "name": "Монолог"
         },
         {
-            "text": "On the way there...",
+            "text": "По пути туда...",
             "name": "Монолог"
         },
         {
-            "text": "Gasp, a wild McQueen appears!",
+            "text": "Опа, дикая МакКуин появилась!",
             "name": "Голд Шип"
         },
         {
             "text": "(It's Голд Шип... If there's anyone here\nwe should\nbe calling wild, it'd be her.\nYou never know what\nshe's going to do\nnext.)",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Голд Шип"
+            ]
         },
         {
-            "text": "Ta-da, it's Golgol's home delivery\nservice! Take\nthis!",
+            "text": "Та-дам, доставка на дом от Гол-<n>Гол! Держи!",
             "name": "Голд Шип"
         },
         {
@@ -77,65 +80,65 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Oh, this is... a letter from Grandmother?",
+            "text": "Ох, это... письмо от бабушки?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Hmm, yes, I see...",
+            "text": "Хм, да, понятно...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "My, she and Grandfather? Hehe, they're\nas happy\na couple as ever.",
+            "text": "Надо же, она и дедушка? Хи-хи, они<n>всё так же\nсчастливы вместе, как и<n>всегда.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "What did she write?"
             ]
         },
         {
-            "text": "Ah, yes. Why don't we take a stroll and\nI'll tell\nyou about it?",
+            "text": "А, точно. Не хочешь немного<n>прогуляться? Я\nвсё тебе расскажу.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "There is a large pond in the gardens of\nthe Mejiro\nfamily estate.",
+            "text": "В саду поместья семьи Мэджиро есть<n>большой\nпруд.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I would often walk around its perimeter\nlike this.",
+            "text": "Я часто вот так прогуливалась<n>вокруг него.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "It sounds like you have treasured memories of\nthat time."
             ]
         },
         {
-            "text": "...I certainly do.",
+            "text": "...Так и есть.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Every single member of my family is an\n\nirreplaceable part of me, and everything\nI've\ndone with them is a precious\nmemory.",
+            "text": "Каждый член моей семьи —<n>незаменимая часть\nменя, и всё, что мы<n>пережили вместе, стало\nдрагоценными<n>воспоминаниями.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "And that's why...",
+            "text": "И именно поэтому...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I want to win the Tenno Sho, a race the\nMejiro\nfamily holds dear.",
+            "text": "Я хочу победить в Tenno Sho —<n>забеге, столь\nдорогом для семьи Мэджиро.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "(The history of the proud Mejiro\nfamily...)",
+            "text": "(История гордой семьи Мэджиро...)",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "(Everyone who had a hand in writing that\nhistory,\nstarting with Grandmother and\nGrandfather...)",
+            "text": "(Все, кто приложил руку к созданию<n>этой\nистории, начиная с бабушки и<n>дедушки...)",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "(I want to show them all...)",
+            "text": "(Я хочу показать им всем...)",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "(Victory in the Tenno Sho!)",
+            "text": "(Победу в Tenno Sho!)",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -143,7 +146,7 @@
             "name": "Монолог"
         },
         {
-            "text": "The most important race of her life is\nfast\napproaching.",
+            "text": "Важнейший забег в её жизни<n>стремительно\nприближается.",
             "name": "Монолог"
         },
         {
@@ -159,19 +162,19 @@
             "name": "Мэдзиро Добер"
         },
         {
-            "text": "You're late. It's almost curfew. I was\nworried\nsomething had happened.",
+            "text": "Ты поздно. Скоро отбой. Я<n>волновалась, не\nслучилось ли чего.",
             "name": "Мэдзиро Добер"
         },
         {
-            "text": "Sorry about that. I just had this thing I\nneeded to\nfinish.",
+            "text": "Прости. Мне просто нужно было<n>закончить одно\nдело.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "When the real thing comes, I wanna be\nsure I'm\nready...",
+            "text": "Когда настанет решающий момент, я<n>хочу быть\nуверена, что готова...",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "For the spring Tenno Sho.",
+            "text": "К spring Tenno Sho.",
             "name": "Мэдзиро Райан"
         }
     ]

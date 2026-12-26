@@ -10,11 +10,11 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "So I placed second, huh...",
+            "text": "Значит, второе место...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I gave it everything I had, but when it\ncomes to\ncompeting on a straight track...",
+            "text": "Я выложилась на полную, но когда<n>дело доходит\nдо борьбы на прямой<n>дистанции...",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -22,47 +22,47 @@
             "name": "Монолог"
         },
         {
-            "text": "With this being such a long-term plan,\nour focus\nis centered on basic fitness\ntraining.",
+            "text": "Поскольку этот план рассчитан на<n>долгий срок,\nнаше основное внимание<n>сосредоточено на базовой\nфизической<n>подготовке.",
             "name": "Монолог"
         },
         {
-            "text": "...Say, is that the Mejiro prodigy? I heard\nshe's\ngot a lot of talent, but...",
-            "name": "Skilled Trainer A"
+            "text": "...Послушай, это та самая<n>одарённая из\nМэджиро? Я слышал, у неё<n>огромный талант, но...",
+            "name": "Опытный тренер A"
         },
         {
-            "text": "Honestly, I'm not convinced. Her\nreactions were\nbad, and she didn't\nhandle the race so well.",
-            "name": "Skilled Trainer A"
+            "text": "Честно говоря, меня это не<n>убедило. Реакция у\nнеё была запоздалой,<n>да и с ходом забега она\nсправилась не<n>лучшим образом.",
+            "name": "Опытный тренер A"
         },
         {
-            "text": "Oh, her? I think she's still on a basic\ntraining\nroutine.",
-            "name": "Skilled Trainer B"
+            "text": "А, она? По-моему, она всё ещё<n>занимается по\nбазовой тренировочной<n>программе.",
+            "name": "Опытный тренер B"
         },
         {
-            "text": "Huh? Basic training?",
-            "name": "Skilled Trainer A"
+            "text": "Что? По базовой программе?",
+            "name": "Опытный тренер A"
         },
         {
-            "text": "That's probably why she couldn't react\nwhen she\nneeded to.",
-            "name": "Skilled Trainer B"
+            "text": "Видимо, поэтому она и не смогла<n>среагировать\nвовремя, когда это<n>потребовалось.",
+            "name": "Опытный тренер B"
         },
         {
-            "text": "Postponing the kind of hands-on training\nneeded\nto win, huh? That takes a lot of\nconfidence.",
-            "name": "Skilled Trainer A"
+            "text": "Откладывать практические<n>тренировки,\nнеобходимые для победы? Для<n>такого нужна\nнедюжинная уверенность в<n>себе.",
+            "name": "Опытный тренер A"
         },
         {
-            "text": "Probably. But at this rate, she won't be\nprepared\nfor next year's Classics.",
-            "name": "Skilled Trainer B"
+            "text": "Пожалуй. Но такими темпами она не<n>успеет\nподготовиться к Classics<n>следующего года.",
+            "name": "Опытный тренер B"
         },
         {
-            "text": "I couldn't do that to my racers. All of\nmine have\ntheir hearts set to compete.",
-            "name": "Skilled Trainer B"
+            "text": "Я бы не смог так поступить со<n>своими\nподопечными Умами. Все они всей<n>душой рвутся к\nпобедам.",
+            "name": "Опытный тренер B"
         },
         {
-            "text": "They have a point. The current regimen\nI've set\nignores the challenges she'll face\nin the short\nterm.",
+            "text": "В их словах есть доля правды.<n>Составленная\nмной программа не<n>учитывает трудностей, с которыми\nей<n>придётся столкнуться в ближайшем<n>будущем.",
             "name": "Монолог"
         },
         {
-            "text": "However, her innate abilities will help\npull her\nthrough in the end. I'm sure she\nunderstands this\nas well.",
+            "text": "Однако её природные способности в<n>конечном\nсчёте помогут ей справиться со<n>всем. Я уверен, что\nона тоже это<n>понимает.",
             "name": "Монолог"
         },
         {
@@ -70,14 +70,14 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Trainer! Hellooo! Is something the\nmatter? You\nwere staring off into space.",
+            "text": "Тренер! Ау-у! Что-то случилось? Ты<n>словно в\nоблаках витал.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Sorry. It's nothing."
             ]
         },
         {
-            "text": "Is that so?",
+            "text": "Вот как?",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -85,11 +85,11 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The next day, after training, Mejiro\nMcQueen\nsays she has something to talk\nto me about.",
+            "text": "На следующий день после тренировки<n>Мэджиро\nМакКуин говорит, что хочет кое<n>о чём со мной\nпоговорить.",
             "name": "Монолог"
         },
         {
-            "text": "Um, Trainer... Could you take a look at\nthis?",
+            "text": "Эм, Тренер... Не мог бы ты<n>взглянуть на это?",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -97,26 +97,29 @@
             "name": "Монолог"
         },
         {
-            "text": "It's a new training regimen I thought of.",
+            "text": "Это новый план тренировок, который<n>я\nпридумала.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I know that long-term strength\ndevelopment is\nimportant, but I thought\nmaybe we should\nconsider how to win\nthe junior-year races as well.",
-            "name": "Мэдзиро МакКуин"
+            "text": "Я понимаю, что развитие<n>выносливости на\nдолгосрочную<n>перспективу важно, но я подумала:\nбыть<n>может, нам стоит учесть и то, как<n>побеждать\nв забегах юниорского года.",
+            "name": "Мэдзиро МакКуин",
+            "color_text_info_list": [
+                "юниорского года"
+            ]
         },
         {
-            "text": "She seems somewhat unsure of herself.\nHmm, I\nwonder...",
+            "text": "Она выглядит несколько неуверенной<n>в себе.\nХм, интересно...",
             "name": "Монолог",
             "choice_data_list": [
                 "Did someone say something to you?"
             ]
         },
         {
-            "text": "...! N-no, that's not...",
+            "text": "...! Н-нет, это не...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "A-anyway, please give some thought to\nthe\ntraining regimen!",
+            "text": "В-в общем, пожалуйста, подумай над<n>моим\nпланом тренировок!",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -128,27 +131,30 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...Hm? That you, McQueen?",
+            "text": "...Хм? МакКуин, это ты?",
             "name": "Мэдзиро Райан"
         },
         {
             "text": "Oh... Ryan...",
-            "name": "Мэдзиро МакКуин"
+            "name": "Мэдзиро МакКуин",
+            "color_text_info_list": [
+                "Райан"
+            ]
         },
         {
-            "text": "Why the long face?",
+            "text": "Чего нос повесила?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Oh right, you were in the scrimmage\nyesterday...\nIs it something about that?",
+            "text": "А, точно, ты ведь вчера<n>участвовала в\nтренировочном забеге...<n>Дело в нём?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "To tell you the truth... Well...",
+            "text": "По правде говоря... Ну...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "My trainer seems to be enduring\ncriticism on my\naccount.",
+            "text": "Кажется, мой тренер подвергается<n>критике из-\nза меня.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -156,27 +162,27 @@
             "name": "Монолог"
         },
         {
-            "text": "...Ohh, I get it. So that's why you asked\nto change\nyour training regimen.",
+            "text": "...А-а, понятно. Так вот почему ты<n>попросила\nизменить план тренировок.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "But is that really what you and your\ntrainer want?",
+            "text": "Но разве это то, чего на самом<n>деле хотите вы\nс тренером?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "What do you mean?",
+            "text": "Что ты имеешь в виду?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "You promised each other to give it your\nall for\nthe Tenno Sho, right?",
+            "text": "Вы ведь пообещали друг другу<n>выложиться на\nполную ради Tenno Sho,<n>верно?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "I figured you'd wanna keep that promise.",
+            "text": "Я думала, ты хочешь сдержать это<n>обещание.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Both you and your trainer.",
+            "text": "И ты, и твой тренер.",
             "name": "Мэдзиро Райан"
         },
         {
@@ -188,14 +194,14 @@
             "name": "Монолог"
         },
         {
-            "text": "But that shouldn't be her concern.",
+            "text": "Но она не должна беспокоиться об<n>этом.",
             "name": "Монолог",
             "choice_data_list": [
                 "I can't be the reason she's holding herself back!"
             ]
         },
         {
-            "text": "The next day, I decide to talk with\nMejiro\nMcQueen again.",
+            "text": "На следующий день я решаю снова<n>поговорить с\nМэджиро МакКуин.",
             "name": "Монолог"
         },
         {
@@ -203,41 +209,41 @@
             "name": "Монолог"
         },
         {
-            "text": "Trainer, I am so sorry!",
+            "text": "Тренер, мне так жаль!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Please disregard the training regimen I\nput forth\nyesterday!",
+            "text": "Пожалуйста, забудь о плане<n>тренировок,\nкоторый я предложила вчера!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "That was, well... It was not an act of\nsincerity.",
+            "text": "Это было... ну, это было не совсем<n>искренне с\nмоей стороны.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I thought that might be the case."
             ]
         },
         {
-            "text": "S-so you noticed?",
+            "text": "Т-ты заметил?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "In truth, I'm fine with the current\nregimen.",
+            "text": "По правде сказать, меня полностью<n>устраивает\nнынешняя программа.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "After all, the two of us promised we'd\naim for the\nTenno Sho together!",
+            "text": "В конце концов, мы ведь пообещали,<n>что вместе\nбудем стремиться к Tenno Sho!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Then there's no need to doubt ourselves."
             ]
         },
         {
-            "text": "Yes! I shall continue to devote my\nefforts to\nwinning the Tenno Sho!",
+            "text": "Да! Я продолжу отдавать все свои<n>силы ради\nпобеды на Tenno Sho!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "No matter what other people say, we\nshouldn't\nchange our goal. Mejiro\nMcQueen and I renew\nour promise to\neach other.",
+            "text": "Что бы ни говорили окружающие, нам<n>не следует\nменять нашу цель. Мы с<n>Мэджиро МакКуин снова\nподтверждаем<n>данное друг другу обещание.",
             "name": "Монолог"
         }
     ]

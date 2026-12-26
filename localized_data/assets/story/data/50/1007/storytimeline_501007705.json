@@ -2,44 +2,44 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "On our way back to the academy, Gold\nShip pulls\nme onto a bus, saying there's\na place she wants to\ngo.",
+            "text": "По пути в академию Голд Шип<n>затаскивает меня\nв автобус, заявив, что<n>ей непременно нужно кое-\nкуда съездить.",
             "name": "Монолог"
         },
         {
-            "text": "Ahh... The musty smell, the soft give of\nthe seat,\nthe gentle sway of the bus... I\njust can't get\nenough.",
+            "text": "Ах-х... Этот пыльный запах, мягкие<n>сиденья,\nплавное покачивание<n>автобуса... Обожаю, просто сил\nнет.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "So where are we headed?"
             ]
         },
         {
-            "text": "Headed? We're already here.",
+            "text": "Едем? Да мы уже приехали.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "...?"
             ]
         },
         {
-            "text": "The bus is our destination. C'mon, keep\nup.",
+            "text": "Автобус и есть наш пункт<n>назначения. Давай,\nшевели извилинами.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Are you serious?!"
             ]
         },
         {
-            "text": "Yeah! You can see everything worth\nseeing in this\nworld on a bus!",
+            "text": "А то! Из окна автобуса можно<n>разглядеть всё,\nчто только достойно<n>внимания в этом мире!",
             "name": "Голд Шип"
         },
         {
-            "text": "Look! That telephone pole is fighting off\nan ivy\ninfestation! Hold strong, oh\nvaliant pole!",
+            "text": "Гляди! Тот телефонный столб<n>отбивается от\nнашествия плюща! Держись,<n>о доблестный столб!",
             "name": "Голд Шип"
         },
         {
-            "text": "Huh, that dog over there's staring right\nat us. I\nwonder if it's trying to relay a\nmessage in Morse\ncode via nose\ntwitches!",
+            "text": "Хм, вон та собака пялится прямо на<n>нас.\nИнтересно, она пытается передать<n>азбукой Морзе\nсообщение, подёргивая<n>носом?",
             "name": "Голд Шип"
         },
         {
-            "text": "F-E-E-D-M-E... Sorry, pup, I don't have\nany\nsnacks on me!",
+            "text": "П-О-К-О-Р-М-И... Прости, пёсель, у<n>меня с\nсобой вкусняшек нет!",
             "name": "Голд Шип"
         },
         {
@@ -47,19 +47,19 @@
             "name": "Монолог"
         },
         {
-            "text": "All right! I'm bored of this! Let's get off!",
+            "text": "Так, всё! Мне надоело! Выходим!",
             "name": "Голд Шип"
         },
         {
-            "text": "...Seems I spoke too soon.",
+            "text": "...Похоже, я поторопился с<n>выводами.",
             "name": "Монолог"
         },
         {
-            "text": "Time to prance, dance, and fly our way\nback\nhome, Trainer!",
+            "text": "Пора нам вприпрыжку, с танцами и<n>песнями\nлететь до дома, Тренер!",
             "name": "Голд Шип"
         },
         {
-            "text": "Tracen Academy is quite a ways from\nhere...",
+            "text": "До академии Трейсен отсюда путь<n>неблизкий...",
             "name": "Монолог",
             "choice_data_list": [
                 "Bear with it and walk the distance.",
@@ -71,7 +71,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Now, let's see... Where are we?",
+            "text": "Так-так, поглядим... Где это мы?",
             "name": "Голд Шип"
         },
         {
@@ -79,49 +79,52 @@
             "name": "Голд Шип"
         },
         {
-            "text": "That's not so bad! On deer-back, that'll\nonly take\nfifteen minutes, give or take.",
+            "text": "Не так уж и плохо! Верхом на олене<n>это займёт\nот силы минут пятнадцать.",
             "name": "Голд Шип"
         },
         {
-            "text": "Sit tight while I go wrangle us some\ndeer!",
+            "text": "Посиди смирно, я мигом сгоняю<n>заарканить\nпарочку оленей!",
             "name": "Голд Шип"
         },
         {
-            "text": "But if I sit still any longer, I'm gonna turn\ninto a\ngiant clam!",
+            "text": "Мне стоит титанических усилий<n>удержать её от\nпохода на ближайшую<n>гору. В конце концов мы\nдобираемся до<n>академии — без всяких оленей.",
             "name": "Голд Шип"
         },
         {
-            "text": "Besides, changing buses when we don't\nknow\nwhere we are is some top-level\njutsu―",
+            "text": "Но если я посижу на месте ещё хоть<n>секунду, я\nпревращусь в гигантского<n>моллюска!",
             "name": "Голд Шип"
         },
         {
-            "text": "Suddenly, she notices something and\nfreezes.",
+            "text": "К тому же пересаживаться на<n>незнакомые\nавтобусы у чёрта на куличках<n>— это дзюцу высшего\nранга...",
             "name": "Монолог"
         },
         {
-            "text": "Hold on a sec. I know this route... We're\non the\nloop headed for Tracen\nAcademy!",
+            "text": "Внезапно она что-то замечает и<n>замирает.",
             "name": "Голд Шип"
         },
         {
-            "text": "There's nothing but sprawling fields and\nrural\nroads outside the windows. The\nacademy isn't on\nthe list of stops either.",
+            "text": "Стопэ. Я знаю этот маршрут... Это<n>же\nкольцевой, он идёт прямо к академии<n>Трейсен!",
             "name": "Монолог",
             "choice_data_list": [
                 "Really?"
             ]
         },
         {
-            "text": "Yeah. I got bored the other day and\nmemorized\nthe routes for all the buses\n'round here.",
+            "text": "За окном нет ничего, кроме<n>бескрайних полей и\nпросёлочных дорог. В<n>списке остановок академия\nтоже не<n>значится.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "E-every single one?!"
             ]
         },
         {
-            "text": "Whoa! Check out that crow! Is it\nawesome or\nwhat?! Okay, I'm gonna\nbecome a bird!",
-            "name": "Голд Шип"
+            "text": "Ага. Мне на днях было скучно, и я<n>вызубрила\nмаршруты всех окрестных<n>автобусов.",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "Д-до единого?!"
+            ]
         },
         {
-            "text": "From now until we get back to the\nacademy, I'm\ngonna be a shoebill stork!\nDon't try to stop me!",
+            "text": "Ого! Зацени ворону! Крутая, скажи<n>же?! Всё, я\nрешила стать птицей!",
             "name": "Голд Шип"
         },
         {
@@ -129,7 +132,7 @@
             "name": "Голд Шип"
         },
         {
-            "text": "She starts flapping and squawking,\nmaking it\nimpossible to confirm whether\nshe really does\nknow the bus route.",
+            "text": "...",
             "name": "Монолог"
         },
         {
@@ -140,15 +143,18 @@
             ]
         },
         {
-            "text": "<i>Arf! Grr arf! Awoo!</i>",
-            "name": "Голд Шип"
+            "text": "Однако спустя полчаса мы<n>подъезжаем к\nакадемии Трейсен точь-в-<n>точь как предсказывала\nГолд Шип.",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "Ты и впрямь выучила все маршруты..."
+            ]
         },
         {
-            "text": "It takes every ounce of strength I have\nto stop her\nfrom going up the nearest\nmountain. We make it\nback to the\nacademy eventually, sans deer.",
+            "text": "<i>Тяв! Гр-р, гав! Ау-у-у!</i>",
             "name": "Монолог"
         },
         {
-            "text": "...Rrright. Anyways, I'm glad we made it\nback safe\nand sound.",
+            "text": "...Н-да. Как бы то ни было,<n>хорошо, что мы\nдобрались в целости и<n>сохранности.",
             "name": "Монолог"
         }
     ]

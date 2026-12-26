@@ -2,8 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The much anticipated Japanese Derby is\nhere,\nand the entire audience is focused\non the\nlong-awaited showdown between\nthe BNW trio.",
-            "name": "Монолог"
+            "text": "Наступает долгожданное Японское<n> дерби. Все\nвзгляды прикованы<n> к предстоящему поединку<n> трио\nBNW.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "BNW"
+            ]
         },
         {
             "text": "Prior to the race, Бива Хаяхидэ senses\n\nsomething peculiar about Winning\nTicket, just\nlike with Нарита Таисин at\nthe Satsuki Sho.",

@@ -6,19 +6,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Thank you so much for today. That was\njust the\nbreak I needed.",
+            "text": "Огромное тебе спасибо за<n> сегодняшний день. Это\nбыл именно тот<n> перерыв, который мне был нужен.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh, what's this? Look over there...",
+            "text": "О, что это? Посмотри туда...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Dear me... How will I ever cross?",
+            "text": "Боже мой... Как же мне перейти?",
             "name": "Old Lady"
         },
         {
-            "text": "An elderly woman with a big suitcase is\nstanding\nnext to a crosswalk.",
+            "text": "Пожилая женщина с большим<n>чемоданом стоит\nвозле пешеходного<n>перехода.",
             "name": "Монолог"
         },
         {
@@ -29,23 +29,23 @@
             ]
         },
         {
-            "text": "Yes, of course. Excuse me, ma'am.",
+            "text": "Да, конечно. Прошу прощения, мэм.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Thank you ever so much for your help,\nmy dear. I\nhope it wasn't too much\ntrouble.",
+            "text": "Большое тебе спасибо за помощь,<n>моя дорогая.\nНадеюсь, это не доставило<n>тебе особых хлопот.",
             "name": "Old Lady"
         },
         {
-            "text": "No, no, think nothing of it.",
+            "text": "Нет, нет, не стоит благодарности.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "My, how polite you are... I'm glad to see\nthere are\nstill Umamusume like you\nupholding the Yamato\nNadeshiko ideals.",
+            "text": "Боже, какая ты вежливая... Я рада<n>видеть, что\nвсё ещё есть такие девушки-<n>пони, как ты,\nподдерживающие идеалы<n>Ямато Надэсико.",
             "name": "Old Lady"
         },
         {
-            "text": "Hehe. Thank you for the compliment.",
+            "text": "Хе-хе. Спасибо за комплимент.",
             "name": "Грасс Вандер"
         },
         {
@@ -56,11 +56,11 @@
             ]
         },
         {
-            "text": "Oh, you both flatter me too much... But\nthank\nyou, either way.",
+            "text": "Ох, вы оба слишком мне льстите...<n>Но спасибо,\nв любом случае.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "You know, when I first arrived here in\nJapan, I felt\nlike such a fish out of water.",
+            "text": "Знаешь, когда я впервые приехала<n>сюда, в\nЯпонию, я чувствовала себя не в<n>своей тарелке.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Because of the language barrier?",
@@ -68,65 +68,68 @@
             ]
         },
         {
-            "text": "Yes. It was really difficult to work out\nnuances\nand keep up with the way\npeople speak.",
+            "text": "Да. Было действительно сложно<n>улавливать\nнюансы и поспевать за тем,<n>как говорят люди.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And I often tripped over my words,\nmaking it\ndifficult for others to\nunderstand me.",
+            "text": "И я часто спотыкалась на словах,<n>из-за чего\nдругим было трудно меня<n>понять.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Really? How did you sound back then?"
             ]
         },
         {
-            "text": "Hmm, well... all right. It's a bit\nembarrassing, but...",
+            "text": "Хмм, ну... ладно. Это немного<n>неловко, но...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "\"Good speaking, very hard. Long ago, I\npractice\nmany, then I come to school.\"",
+            "text": "«Хорошо говорить, очень трудно.<n>Давно я\nпрактиковать много, потом я<n>приходить в школа».",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hehe. How's that for an example? I\nwon't be\ndoing that again.",
+            "text": "Хе-хе. Как тебе такой пример?<n>Больше я так\nделать не буду.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Either way, I don't think I've come far\nenough to\nbe called a true Yamato\nNadeshiko just yet.",
+            "text": "В любом случае, я не думаю, что<n> продвинулась\nдостаточно далеко, чтобы<n> меня можно было\nназвать настоящей Ямато<n> Надэсико.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Not so much. My mother was well versed\nin\nJapanese culture, and I often had\nJapanese food\nwhile in the United\nStates.",
+            "text": "Этот разговор открыл мне такую<n>сторону Грасс\nВандер, о которой я и не<n>подозревал.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Although... There was one food that\ngave me\nquite the surprise.",
+            "text": "Не совсем. Моя мама хорошо<n>разбиралась в\nяпонской культуре, и я<n>часто ела японскую еду,\nнаходясь в<n>Соединённых Штатах.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "What was it?"
             ]
         },
         {
-            "text": "Authentic wasabi.",
+            "text": "Хотя... Была одна еда, которая<n>меня сильно\nудивила.",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Что это было?"
+            ]
+        },
+        {
+            "text": "Настоящий васаби.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I had heard it was nothing like what we\nhad at\nhome, but nothing could have\nprepared me for\nthat tingling fire in my\nnose.",
+            "text": "Я слышала, что это не имеет ничего<n>общего с\nтем, что мы ели дома, но ничто<n>не могло\nподготовить меня к этому<n>жгучему огню в носу.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hehe. I've come to enjoy it now, but it\nwasn't\neasy.",
+            "text": "Хе-хе. Сейчас мне это нравится, но<n>это было\nнелегко.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Either way, I don't think I've come far\nenough to\nbe called a true Yamato\nNadeshiko just yet.",
-            "name": "Грасс Вандер"
-        },
-        {
-            "text": "This conversation has shown me a side of\nGrass\nWonder that I never knew about.",
+            "text": "В любом случае, я не думаю, что<n> продвинулась\nдостаточно далеко, чтобы<n> меня можно было\nназвать настоящей Ямато<n> Надэсико.",
             "name": "Монолог"
         },
         {
-            "text": "This conversation has shown me a side of\nGrass\nWonder that I never knew about.",
+            "text": "Этот разговор открыл мне такую<n>сторону Грасс\nВандер, о которой я и не<n>подозревал.",
             "name": "Монолог"
         }
     ]

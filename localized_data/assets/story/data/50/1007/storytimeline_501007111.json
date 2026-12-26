@@ -3,22 +3,25 @@
     "text_block_list": [
         {
             "text": "Голд Шип: The Ultimate Unsinkable\nBattleship\n(Epilogue)",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Абсолютный непотопляемый линкор"
+            ]
+        },
+        {
+            "text": "<i>Ш-ш-шух... Ш-ш-шух...</i>",
             "name": "Монолог"
         },
         {
-            "text": "<i>Fsshhh... Fsshhh...</i>",
+            "text": "Волны ритмично разбиваются о берег<n>под\nалеющим небом...",
             "name": "Монолог"
         },
         {
-            "text": "The waves crash rhythmically on the\nbeach\nbeneath a reddening sky...",
+            "text": "Я смотрю в сторону, чувствуя покой<n>и\nумиротворение.",
             "name": "Монолог"
         },
         {
-            "text": "I look to my side, feeling relaxed and\ncontent.",
-            "name": "Монолог"
-        },
-        {
-            "text": "The Twinkle Series is over! Congrats to\nall! Now,\ntime to let loose and wreak\nhavoc on the marine\necosystem!",
+            "text": "Серия Twinkle Series окончена!<n>Поздравляю\nвсех! А теперь пора<n>оторваться на полную и\nустроить хаос в<n>морской экосистеме!",
             "name": "Голд Шип"
         },
         {
@@ -29,7 +32,7 @@
             ]
         },
         {
-            "text": "I mentally retrace my steps, while\nlistening to the\nsound of the waves.",
+            "text": "Я мысленно прокручиваю события<n>назад под\nубаюкивающий шум волн.",
             "name": "Монолог"
         },
         {
@@ -37,37 +40,37 @@
             "name": "Монолог"
         },
         {
-            "text": "I went to find her to congratulate her\nand was met\nwith a scene of chaos.",
+            "text": "Я отправился на её поиски, чтобы<n>поздравить,\nно вместо этого наткнулся<n>на полный кавардак.",
             "name": "Монолог"
         },
         {
-            "text": "Loot! Where's the <i>loot?!</i>",
+            "text": "Добыча! Где <i>добыча?!</i>",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What loot?"
             ]
         },
         {
-            "text": "Hey there, ATM―I mean, Trainer!",
+            "text": "Здорово, банкомат... э-э, то есть<n>Тренер!",
             "name": "Голд Шип"
         },
         {
-            "text": "All right, listen up. The adventurer\nblood in my\nveins awoke from its secret\nhibernation without\nwarning!",
+            "text": "Так, слушай сюда. Бунтарская кровь<n>искателя\nприключений в моих жилах<n>внезапно пробудилась от\nтайной спячки!",
             "name": "Голд Шип"
         },
         {
-            "text": "If I don't get my hands on some loot\nsoon, every\nliving thing'll start looking\nlike an ATM to me!",
+            "text": "Если я скоренько не захапаю какую-<n>нибудь\nдобычу, всё живое вокруг начнёт<n>казаться мне\nбанкоматами!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "That would be bad."
             ]
         },
         {
-            "text": "Right?! That's why I have to embark on\nmy\njourney, now!",
+            "text": "Вот именно! Поэтому я должна<n>немедленно\nотправиться в странствие!",
             "name": "Голд Шип"
         },
         {
-            "text": "You're coming too, right?! Hurry and get\nyour\nstuff! We leave in sixty seconds!",
+            "text": "Ты ведь тоже со мной, да?! Быстро<n>хватай\nманатки! Выдвигаемся через<n>шестьдесят секунд!",
             "name": "Голд Шип"
         },
         {
@@ -75,46 +78,46 @@
             "name": "Монолог"
         },
         {
-            "text": "Check out that fish! I've never seen\ncoloration\nlike that before. It might be\nan undiscovered\nspecies! Quick, grab it!",
+            "text": "Зацени эту рыбу! Никогда не видела<n>такой\nрасцветки. Может, это ещё не<n>открытый наукой вид!\nБыстро хватай её!",
             "name": "Голд Шип"
         },
         {
-            "text": "Whoa! That's one weird-looking stag\nbeetle! It'll\nbe worth a fortune if it's a\nrare one! Careful with it\nnow!",
+            "text": "Ого! Какой странный жук-олень!<n>Если он\nредкий, то будет стоить целое<n>состояние!\nПоосторожнее с ним!",
             "name": "Голд Шип"
         },
         {
-            "text": "Dang, that hermit crab's <i>massive!</i> I bet\nit's a\nmutant, for sure! Don't let it get\naway!",
+            "text": "",
             "name": "Голд Шип"
         },
         {
-            "text": "I'm not entirely sure how much time\npasses...",
+            "text": "Я не до конца понимаю, сколько<n>времени\nпрошло...",
             "name": "Монолог"
         },
         {
-            "text": "But the next thing I know, we're on the\nbeach.",
+            "text": "Но когда я опомнился, мы уже были<n>на пляже.",
             "name": "Монолог"
         },
         {
-            "text": "We've been to tons of beaches together,\nhuh?",
+            "text": "Мы ведь на куче пляжей вместе<n>побывали, а?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "We sure have..."
             ]
         },
         {
-            "text": "We were born of the sea and, in the\nend, it is our\ndestiny to return to it...",
+            "text": "Мы вышли из моря, и в конце концов<n>нам\nсуждено к нему вернуться...",
             "name": "Голд Шип"
         },
         {
-            "text": "Though, I don't have a clue why we're\nhere now...",
+            "text": "Хотя я без понятия, почему мы<n>оказались здесь\nпрямо сейчас...",
             "name": "Голд Шип"
         },
         {
-            "text": "I belatedly remember why I was looking\nfor her in\nthe first place.",
+            "text": "Я с опозданием вспоминаю, зачем<n>вообще искал\nеё с самого начала.",
             "name": "Монолог"
         },
         {
-            "text": "There's still something important I have\nto tell\nher.",
+            "text": "Мне всё ещё нужно сказать ей кое-<n>что важное.",
             "name": "Монолог",
             "choice_data_list": [
                 "Congrats, Голд Шип."
@@ -125,7 +128,7 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Where'd that come from? What are you,\nSudden\nSalutations Sam?",
+            "text": "Это с чего вдруг? Ты что, Мистер<n>Внезапное\nПоздравление?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "I wanted to congratulate you because you've\nworked so hard."
@@ -140,14 +143,14 @@
             "name": "Монолог"
         },
         {
-            "text": "...Wait, for realsies? That must mean I'm\nreally\nawesome, huh?",
+            "text": "...Погоди, реально? Получается, я<n>просто\nнереально крута, а?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Indeed you are."
             ]
         },
         {
-            "text": "Aw, c'mon. You can do better than that.\nUse your\ndiaphragm.",
+            "text": "Да ладно тебе. Ты можешь и лучше.<n>Подключай\nдиафрагму!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What are you saying?"
@@ -158,15 +161,15 @@
             "name": "Голд Шип"
         },
         {
-            "text": "You gotta say it like you mean it! C'mon,\nget in\nthat celebratory mood and get\nhyped!",
+            "text": "Надо говорить от всей души! Ну<n>давай, врубай\nпраздничный настрой и<n>зажигай!",
             "name": "Голд Шип"
         },
         {
-            "text": "If you're gonna praise me, yell it loud\nenough to\nhurt the moon's ears!\nCONGRATS! Like that!",
+            "text": "Если уж хвалишь меня, ори так<n>громко, чтобы у\nЛуны уши заложило!<n>ПОЗДРАВЛЯЮ! Вот так!",
             "name": "Голд Шип"
         },
         {
-            "text": "CONGRATS, CONGRATS, CONGRATS!\nAw yeah!\nTime to terrorize the fish\npopulation!",
+            "text": "ПОЗДРАВЛЯЮ, ПОЗДРАВЛЯЮ,<n>ПОЗДРАВЛЯЮ! О да!\nПора закошмарить<n>местную рыбную популяцию!",
             "name": "Голд Шип"
         },
         {
@@ -174,22 +177,22 @@
             "name": "Монолог"
         },
         {
-            "text": "Yes! I got one!",
+            "text": "Есть! Попался!",
             "name": "Голд Шип"
         },
         {
-            "text": "She brings her fresh catch ashore, and\nwe eat it\ntogether.",
+            "text": "Она вытаскивает свежий улов на<n>берег, и мы\nвместе его съедаем.",
             "name": "Монолог"
         },
         {
-            "text": "Phew, I'm stuffed. That sea bream was\n<i>tasty.</i>",
+            "text": "Фух, объелась. Этот карась был<n>просто\n<i>пальчики оближешь.</i>",
             "name": "Голд Шип",
             "choice_data_list": [
                 "It sure was."
             ]
         },
         {
-            "text": "Right? It was delicious in both fresh\nsashimi form\nand grilled skewer form.",
+            "text": "Скажи же? Он был великолепен и как<n>свежее\nсашими, и в виде шашлычка на<n>шпажке.",
             "name": "Голд Шип"
         },
         {
@@ -197,7 +200,7 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Back when we first met, you would\ntotally freak\nout over getting thrown\ninto a burlap sack and\ncarried off.",
+            "text": "А ведь когда мы только<n>познакомились, ты бы\nвпал в дикую<n>панику, если бы тебя засунули в\nмешок<n>из мешковины и утащили.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Now that you mention it..."
@@ -208,31 +211,31 @@
             "name": "Монолог"
         },
         {
-            "text": "You should give yourself a pat on the\nback. It's\nnot just anyone that can jive\nwith my biorhythm.",
+            "text": "Можешь погладить себя по головке.<n>Далеко не\nкаждый способен попасть в<n>ритм с моими биоритмами.",
             "name": "Голд Шип"
         },
         {
-            "text": "Anyway, phew! This night sure is\nsomething, huh?",
+            "text": "Ну и ну, фух! Ночка выдалась что<n>надо, а?",
             "name": "Голд Шип"
         },
         {
-            "text": "<i>Fsshhh... Fsshhh...</i>",
+            "text": "<i>Ш-ш-шух... Ш-ш-шух...</i>",
             "name": "Монолог"
         },
         {
-            "text": "Think the sea fireflies will be out soon?",
+            "text": "Как думаешь, морские светлячки<n>скоро появятся?",
             "name": "Голд Шип"
         },
         {
-            "text": "<i>Fsshhh... Fsshhh...</i>",
+            "text": "<i>Ш-ш-шух... Ш-ш-шух...</i>",
             "name": "Монолог"
         },
         {
-            "text": "I wonder if I can find any constellations\nin the\nsky...",
+            "text": "Интересно, удастся ли мне<n>разглядеть какие-\nнибудь созвездия на<n>небе...",
             "name": "Голд Шип"
         },
         {
-            "text": "Maybe it's just how tired I am, but the\nsound of\nthe waves is so soothing. My\neyelids grow heavier\nand heavier...",
+            "text": "Быть может, сказывается<n>накопившаяся\nусталость, но шум волн<n>звучит так умиротворяюще.\nВеки<n>становятся всё тяжелее и тяжелее...",
             "name": "Монолог"
         },
         {
@@ -240,19 +243,19 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Welp... Out cold, huh?",
+            "text": "Ну вот... Отключился, да?",
             "name": "Голд Шип"
         },
         {
-            "text": "Oh! What better way to show my\naffection than\nto write \"gold\" on your\nforehead? All righty...",
+            "text": "О! Разве есть лучший способ<n>выразить свою\nпривязанность, чем<n>написать «золото» у тебя на\nлбу? Та-а-<n>ак...",
             "name": "Голд Шип"
         },
         {
-            "text": "You might not realize it, but the fact\nthat you can\nkeep up with me makes you\na beast in your own\nright.",
+            "text": "Ты, может, и не осознаёшь, но тот<n>факт, что\nты поспеваешь за мной, уже<n>делает тебя настоящим\nмонстром.",
             "name": "Голд Шип"
         },
         {
-            "text": "Done! My handwriting isn't half bad, if I\ndo say so!\nBahaha! Now that's awesome!",
+            "text": "Готово! А почерк у меня очень даже<n>ничего,\nскромно замечу! Ха-ха-ха! Вот<n>это красота!",
             "name": "Голд Шип"
         },
         {
@@ -260,11 +263,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Bahaha! This is priceless!",
+            "text": "Ха-ха-ха! Это просто умора!",
             "name": "Голд Шип"
         },
         {
-            "text": "I don't find out it was because I have the\nword\n\"gold\" emblazoned on my forehead\nuntil much,\nmuch later.",
+            "text": "И лишь много, много позже я узнаю,<n>что\nпричиной тому было красующееся у<n>меня на лбу слово\n«золото».",
             "name": "Монолог"
         }
     ]

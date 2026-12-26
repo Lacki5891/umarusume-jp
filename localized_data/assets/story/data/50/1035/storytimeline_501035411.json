@@ -6,11 +6,14 @@
             "name": "Монолог"
         },
         {
-            "text": "Today, they compete in the Satsuki Sho,\nthe first\nrace of the Classic Triple Crown\ntour.",
-            "name": "Монолог"
+            "text": "Сегодня они участвуют в Сацуки Сё —<n> первом\nэтапе Классической Тройной<n> короны.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Классической"
+            ]
         },
         {
-            "text": "Each of them has their own strong\nmotivation to\nwin, so this is bound to be\nan exciting race!",
+            "text": "У каждой своя веская причина<n> стремиться к\nпобеде. Забег обещает быть<n> захватывающим!",
             "name": "Монолог"
         }
     ]

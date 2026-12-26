@@ -2,19 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Huff... huff...</i> Dammit!",
+            "text": "<i>Ха... ха...</i> Чёрт!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Nooooo! I looooost!",
+            "text": "Не-е-ет! Я проигра-а-ала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I might've lost, but... but...",
+            "text": "Пусть проиграла, но... но...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm not giving up! I'm gonna get\nstronger!",
+            "text": "Не сдамся! Стану<n> сильнее!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -22,35 +22,35 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I wanted to win so badly—I ran my heart\nout! But\nTaishin and Hayahide ran their\nhearts out too!",
+            "text": "Я так хотела победить, бежала от всей<n> души! Но\nТайшин и Хаяхиде тоже вкладывали<n> всю душу!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "After all that, I still lost, and that hurts!\nBut it's\n<i>because</i> it hurts that I'll train to\nget even faster!",
+            "text": "И всё равно я проиграла. Это больно!<n> Но <i>именно\nпотому,</i> что больно, буду тренироваться,<n> чтобы\nстать быстрее!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'll put everything I have into it, even\nthis pain I\nfeel! I'm going run even\nfasteeeer!",
+            "text": "Вложу в это всё, что есть.<n> Даже эту боль!\nПобегу ещё<n> быстрее!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Raaaaah! The Kikuka Sho will be miiiiine!",
+            "text": "Ра-а-а! Кикка Сё будет мо-о-ой!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "(Ticket... She lost the race of her\ndreams, but\nshe's already working\ntoward her next goal.)",
+            "text": "(Тикет... Проиграла забег<n> своей мечты, а уже\nидёт к<n> следующей цели.)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "(Her presence is overwhelming...)",
+            "text": "(Её присутствие подавляет...)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ticket and Taishin have grown\ntremendously since\nfully realizing their\nabilities...",
+            "text": "Тикет и Тайшин невероятно<n> выросли, раскрыв\nсвои<n> способности...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I must recalculate my strategy right\naway!",
+            "text": "Нужно немедленно пересчитать<n> стратегию!",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -65,13 +65,15 @@
             ]
         },
         {
-            "text": "Sure, she didn't win, but she still made it\non the\nscoreboard. That's an\nachievement in and of\nitself."
+            "text": "Да, она не выиграла. Но всё же<n> попала в\nпризовые места,<n> и это уже достижение.",
+            "name": "Монолог"
         },
         {
             "text": "Besides...",
             "choice_data_list": [
                 "The Classics aren't over!"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
             "text": "...!",
@@ -82,28 +84,30 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I refuse to let anyone say things are over\nfor me\njust 'cause I lost here.",
+            "text": "Не позволю никому сказать, что со мной\nпокончено<n> лишь из-за этого поражения.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Not when I still have the Kikuka Sho to\nwin!",
+            "text": "Пока ещё можно выиграть Кикка<n> Сё!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Yeah! That's the spirit!"
             ]
         },
         {
-            "text": "The finale of the Triple Crown tour, the\nKikuka\nSho, awaits us next."
+            "text": "Дальше нас ждёт заключительный забег<n> Тройной\nкороны — Кикка Сё.",
+            "name": "Монолог"
         },
         {
-            "text": "She reaffirms her dedication to keep\npushing on,\nso she can seize the next\ncrown."
+            "text": "Она вновь решает идти вперёд,<n> чтобы завоевать\nследующую<n> корону.",
+            "name": "Монолог"
         },
         {
-            "text": "I have to win.",
+            "text": "Я должна победить.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "As long as I win, then one day...",
+            "text": "Буду побеждать — и однажды...",
             "name": "Нарита Таисин"
         }
     ]

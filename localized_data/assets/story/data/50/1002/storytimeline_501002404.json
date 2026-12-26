@@ -6,15 +6,18 @@
             "name": "Монолог"
         },
         {
-            "text": "But until then, she spends her days\ntraining in\npreparation for her next\nrace—the Mainichi Okan.",
-            "name": "Монолог"
+            "text": "Но до тех пор она проводит дни в<n>тренировках\nперед следующим забегом —<n>Mainichi Okan.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Mainichi Okan"
+            ]
         },
         {
             "text": "Эль Кондор Паса and Грасс Вандер\neagerly wait\nfor their chance to race\nagainst Сайленс Судзука.",
             "name": "Монолог"
         },
         {
-            "text": "They issue their challenge and promise\nto meet\nher at the starting gates of the\nMainichi Okan.",
+            "text": "Они бросают свой вызов и обещают<n>встретиться\nу стартовых ворот Mainichi<n>Okan.",
             "name": "Монолог"
         }
     ]

@@ -2,24 +2,27 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "For a trainer without an Umamusume, the best course of action is \nto familiarize oneself with them in the meantime.",
+            "text": "У тренера без подопечных одна работа —<n>знакомиться с\nновыми ученицами.",
             "choice_data_list": [
                 "<size=37>(Time to give it my all observing today, too!)</size>"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "Huff, huff, huff, huff...!",
+            "text": "Хах, хах...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "When I arrived at the training grounds, I saw Агнес Диджитал \nrunning on the dirt track."
+            "text": "When I arrived at the training grounds, I saw Агнес Диджитал \nrunning on the dirt track.",
+            "name": "Монолог"
         },
         {
-            "text": "She pushed against the dirt with impressive strength, despite \nher small size. \nIn a mere flash, she was already rushing down the final straight.",
+            "text": "Она невысокая, но крепкая, и ноги у<n>неё, похоже,\nочень сильные. В мгновение<n>ока она проносится по\nфинишной прямой и<n>пересекает черту.",
             "choice_data_list": [
                 "<size=29>(She looks pretty used to it... Has she already debuted?)</size>",
                 "<size=29>(She looks pretty used to it... Has she already debuted?)</size>"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
             "text": "Whew...",
@@ -30,51 +33,55 @@
             "name": "Instructor"
         },
         {
-            "text": "Huh...!? \nThe... Selection Race...?",
+            "text": "Хвах?! Отборочные? Уже?",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "That's kind of... Er... \nSorry, I need some time to think about it...",
+            "text": "Но я, эм... Это как-то... Можно мне ещё<n>немного\nвремени подумать?",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "A-Anyway, I'm off to the turf track now...!",
+            "text": "Я, эм, пойду потихоньку на травяной<n>трек...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Ah... right, see you later! Don't push yourself too hard, all right?",
+            "text": "А! Ну, если настаиваешь. Только не<n>переусердствуй!",
             "name": "Instructor"
         },
         {
-            "text": "Training that hard on turf <i>and</i> dirt tracks every day? That's twice \nas much work as the other girls. ...It's really impressive.",
+            "text": "Подумать только, она так упорно<n>тренируется каждый\nбожий день... а<n>потом разворачивается и делает то\nже<n>самое на другом треке. Она трудится<n>вдвое\nбольше остальных.",
             "name": "Instructor"
         },
         {
-            "text": "This time, she took off onto the turf. I was taken aback by how \nnimbly she ran. Even though I was so sure that she'd specialized \nin running on dirt――"
+            "text": "Когда Агнес Диджитал начинает бег по<n>газону, меня\nпоражает, насколько легки<n>её шаги. Я-то думал,\nона<n>специализируется на грунте!",
+            "name": "Монолог"
         },
         {
-            "text": "I took her time with a stopwatch, just out of curiousity, and \nwhen I saw her time, my eyes went wide."
+            "text": "Я достаю секундомер, чтобы засечь её<n>время, и у меня\nотвисает челюсть.",
+            "name": "Монолог"
         },
         {
-            "text": "She was a great runner on dirt <i>and</i> turf. But from what I \noverheard, she hadn't even run in the Selection Race, much less \ndebuted.",
+            "text": "Она хороша и на газоне, и на грунте, но<n>до сих пор\nдаже не участвовала в<n>отборе, не говоря уже о\nдебюте?",
             "choice_data_list": [
                 "(Maybe there's some kind of issue.)",
                 "(Maybe there's some kind of issue.)"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "I wanted to know what was going on, so I made my way down to \nthe track to hear it from her."
+            "text": "Любопытство берёт верх, и я подхожу<n>спросить её\nнапрямую.",
+            "name": "Монолог"
         },
         {
-            "text": "Hoo-whee~.... \nAs always, the track after Umamusume-chans finish running is \njust <i>THE BEST!</i>",
+            "text": "Фвехе-хе... Бежать по той же земле, на<n>которую только\nчто ступали мои оши, —<n>это просто волшебно!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "If I keep this up, I'll have the best seat in the house no matter \n<i>what</i> kind of race it is! \nMufufu, there's my virtuous deed for the day!",
+            "text": "Если я просто пойду по следам их<n>шиповок, то буду\nготова последовать за<n>ними на любой трек!\nМвехе-хе, я пойду<n>за ними хоть на край света...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Oh, but that was cutting it pretty close... Almost went and signed \nup for the Selection Race. I'd never be able to live that down~.",
+            "text": "Ах, но нужно быть осторожной и не<n>высовываться. Не\nзнаю, что бы я делала,<n>если бы случайно\nсогласилась<n>участвовать в отборочных.",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "You wouldn't?",
@@ -82,30 +89,30 @@
             ]
         },
         {
-            "text": "I wouldn't. I'm still mad at myself for almost making such a \npuffed-rice-brained decisio――",
+            "text": "В смысле, я бы себе никогда не простила<n>такой\nновичковой ошибки...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "――Wait, <i>HUH!?</i> What...!? \n<i>Whom</i>...!?",
+            "text": "П-ПОГОДИТЕ! Кто это сказал? Вы?!",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "It's me again."
             ]
         },
         {
-            "text": "Oh, it's just you. The Umamusume-chan fan from the other day. \nHello, hello~.",
+            "text": "А, вы тот тренер, который фанател так<n>же жёстко, как\nи я. Вот мы и снова<n>встретились.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "So, how've you been? You been doing those virtuous deeds?",
+            "text": "Ну и как успехи? Госпожа Удача<n>вознаграждает ваши\nстарания?",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "I'm still out here living my worshipful life. Saying grace to my \nfaves. Giving thanks for the bounty of their <i>moe</i>. Sometimes I get \nso emotional I just start to cry――",
+            "text": "Я вот усердно коплю хорошую карму,<n>знаете ли. Молюсь\nу своего алтаря с<n>мерчем, благодарю небеса за\nежедневную<n>дозу моэ, рыдаю взахлёб над айдолами...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "――Wait, not now!! \nDid you. Hear that first bit...!?",
+            "text": "Н-но что важнее! Вы ведь, эм, случайно<n>не слышали,\nкак я тут бормотала, а?!",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "YЭпизод",
@@ -113,36 +120,38 @@
             ]
         },
         {
-            "text": "Ah. Knew it. So you heard me...",
+            "text": "Ах... Понятно. Вот оно как.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "It shouldn't be too hard to explain, if you can bear with me going \ndelulu about my faves...",
+            "text": "Что ж, причина, по которой я избегаю<n>отбора, на самом\nделе довольно проста.<n>Просто представьте на\nсекунду своих<n>любимых Умамусумэ.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "I just can't choose between turf and dirt. \nSure, part of the problem comes from my 50-50 skillset, but――",
+            "text": "Они специализируются либо на газоне,<n>либо на грунте,\nверно? А у меня нет<n>чёткой специализации, и мои\nоши есть и<n>там, и там.",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "The real issue's that picking one means abandoning the other. \nI reeeeaaa――lly don't want to have to do that...",
+            "text": "Это самое тяжёлое... Я не могу выбрать<n>одно, не\nпредав другое. И я правда,<n>пра-а-авда этого не\nхочу...",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "Right..."
             ]
         },
         {
-            "text": "When it comes to Central races, the higher the grade, the more \nlikely it'll be on turf. So the majority of Umamusume forgo dirt to \nget better at running on turf."
+            "text": "Престижные забеги на центральных<n>ипподромах в основном\nпроходят на<n>газоне, особенно на высоком уровне.",
+            "name": "Монолог"
         },
         {
-            "text": "Most Umamusume would just say \"it is what it is\", but she――",
+            "text": "Многие Умы неизбежно уходят с<n>грунта, так что я\nпонимаю, о чём<n>говорит Агнес Диджитал.",
             "choice_data_list": [
                 "You're real passionate about this.",
                 "You're really passionate about this."
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "Yes, but of course! My love for Umamusume-chan knows not \nturf nor dirt! For all they are all my faves, and pwecious all the \nsame!",
+            "text": "Ну разумеется! Я обожаю смотреть оба<n>стиля! Я люблю\nгазонных Ум и грунтовых<n>Ум! Я люблю каждую\nУмамусумэ,<n>когда-либо выходившую на старт!",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "Wait, what?"
@@ -153,22 +162,22 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "No, yeah. That's the thing of it! \nThey're all so pwecious I just can't choose!!",
+            "text": "Знаете, эм... Непросто быть фанаткой,<n>ладно?! У меня\nслишком много любимиц,<n>чтобы смотреть только один\nтип трека!",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "Pwecious........?"
             ]
         },
         {
-            "text": "Yes, exactly! Surely a karmic veteran like you would understand! \nThey're all pwecious!! BUT...!!",
+            "text": "Естественно! Я думала, вы такой же<n>отбитый фанат, как\nи я! Я хочу смотреть<n>и то, и другое! Я просто\nобязана, но...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "If I go for <i>turf</i>, I can't go see Umamusume-chans on <i>dirt!</i> \nIf I go for <i>dirt</i>, I can't go see Umamusume-chans on <i>turf!</i>",
+            "text": "Если я буду бегать по газону, я не<n>смогу видеть\nгрунтовых Ум вблизи! А<n>если буду бегать по грунту —\nне увижу<n>газонных!",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Ghaahhh, how is this even a thing? All because of this, I've said \nno to every scouting, every Selection Race!!!",
+            "text": "Ааааахдк, ну разве это справедливо?! Я<n>не могу найти\nвыход, поэтому отклоняю<n>все предложения скаутов и\nприглашения<n>на отбор, чтобы потянуть время.",
             "name": "Агнес Диджитал"
         },
         {
@@ -176,31 +185,36 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "...Somehow, I get the feeling we're having two very different \nconversations here."
+            "text": "Хм... Не могу отделаться от чувства,<n>что она смотрит\nна всё скорее как<n>фанатка, чем как Ума.",
+            "name": "Монолог"
         },
         {
             "text": "You understand this pain, don't you!? \n<i>Don't you</i>, Umamusume-chan-loving Тренер?",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "She was kind of talking up a storm, so I got her to stop for a \nsecond so I could figure things out..."
+            "text": "Я пытаюсь успокоить Агнес Диджитал, а<n>затем оцениваю\nситуацию.",
+            "name": "Монолог"
         },
         {
-            "text": "She didn't want to give up on either dirt or turf Umamusume \n――her \"faves\". \nBut if she wanted to debut, she'd have to pick one or the other."
+            "text": "Она хочет следить за своими любимыми<n>«оши», но дебют\nв качестве Умы<n>ограничит перечень забегов, в\nкоторых она<n>сможет участвовать.",
+            "name": "Монолог"
         },
         {
-            "text": "But she couldn't make that choice, and ended up refusing \neveryone who tried to scout her... That's the gist of it."
+            "text": "Она не может выбрать между грунтом и<n>газоном, поэтому\nуходит от ответа,<n>отвергая предложения тренеров.",
+            "name": "Монолог"
         },
         {
-            "text": "Ha... If it was more obvious which tracks I'm better at, that'd \nmake things a whole lot easier to figure out...",
+            "text": "Вздох... Будь у меня явная<n>специализация, смириться с\nнеизбежным<n>было бы куда проще...",
             "name": "Агнес Диджитал"
         },
         {
-            "text": "She didn't have a good reason to choose one or the other. \nSo maybe it'd be better to actually do something instead of \njust thinking about it. Maybe――",
+            "text": "Она уже так долго ходит по кругу в<n>своих мыслях.\nНаверное, ей сейчас<n>просто нужен взгляд со стороны.",
             "choice_data_list": [
                 "How about we ask them?",
                 "How about we ask them?"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
             "text": "...Huh? Them...?",
@@ -210,7 +224,8 @@
             "text": "Looking down at the track, it just so happened that Т.М. Опера О, \nOverlord of Turf, and Смарт Фалкон, the Ruler of Dirt, were there.",
             "choice_data_list": [
                 "Let's go ask those two!"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
             "text": ".....Bwuh?",
@@ -221,11 +236,11 @@
             "name": "Агнес Диджитал"
         },
         {
-            "text": "Ah, are the two of you... \n...Perhaps admirers of mine?",
+            "text": "О, какие пылкие взоры! Неужто вы пришли<n>повидать меня?",
             "name": "T. M. Opera O"
         },
         {
-            "text": "Very well then. If you want a photoshoot, a deep cut, an \ninterview, I shall give it all to you!",
+            "text": "Приветствую вас обоих! Я всегда рада<n>попозировать для\nфото, ответить на<n>вопросы, дать интервью — что\nугодно<n>ради обожающих меня поклонников!",
             "name": "T. M. Opera O",
             "choice_data_list": [
                 "Why is it that you run on turf?",
@@ -233,15 +248,15 @@
             ]
         },
         {
-            "text": "Oh, quite the thinker, that question. But the answer is simple! \nYou see―― I merely stand where the spotlight shines brightest \nupon me!",
+            "text": "О, весьма необычный вопрос. Но ответ<n>прост. Видите ли\n— я лишь избрала<n>сцену, достойную того,\nчтобы<n>подчеркнуть моё великолепие!",
             "name": "T. M. Opera O"
         },
         {
-            "text": "Hmm? You're... Digital-chan, right? \nThanks so much for coming to my concert last time~!",
+            "text": "А? Я тебя знаю... Ты же Диджитал!<n>Спасибо, что болела\nза меня на прошлом<n>выступлении!",
             "name": "Смарт Фалкон"
         },
         {
-            "text": "I can't believe you came to see me on the track, too♪ \nYou really wanted to see little old Falco that much?",
+            "text": "Мне так лестно видеть тебя здесь, на<n>треке! ♪ Должно\nбыть, ты и правда<n>большая фанатка!",
             "name": "Смарт Фалкон",
             "choice_data_list": [
                 "<size=41>We wanted to know why you run on dirt.</size>",
@@ -249,18 +264,20 @@
             ]
         },
         {
-            "text": "Hm? You want to know why I run on dirt? Hmm~... \nBecause \"if only Falco can do it, she's got to do her best!\" ☆",
+            "text": "А? Почему я выбрала грунт вместо<n>газона? Хм... Ну...\nЯ пообещала себе<n>быть лучшей версией себя и делать\nто,<n>что под силу только мне! ☆",
             "name": "Смарт Фалкон"
         },
         {
-            "text": "Those are the answers we got from the two of them. \nThey didn't put it the same way, but they meant the same thing. \nThey ran on the tracks that made them shine the brightest."
+            "text": "Хоть они выразились по-разному, суть<n>обоих ответов\nодна. Они выбрали тот<n>стиль, в котором их таланты\nраскроются<n>лучше всего.",
+            "name": "Монолог"
         },
         {
             "text": "So, when it comes to Агнес Диджитал――",
             "choice_data_list": [
                 "So what do you think now?",
                 "So what do you think now?"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
             "text": ".............",
@@ -277,14 +294,15 @@
             ]
         },
         {
-            "text": "『――and Confucius replied, the virtue of the superior as wind \nupon the grass.』",
+            "text": "...Как трава склоняется перед ветром,<n>так и удача\nблаговолит добродетельным...",
             "name": "Агнес Диджитал",
             "choice_data_list": [
                 "........what?"
             ]
         },
         {
-            "text": "And with those last words, she passed right out. \nThis was another shape of her love for Umamusume...maybe?"
+            "text": "На этой загадочной фразе она падает в<n>обморок... Я\nтолько что вживую увидел,<n>как человек падает без\nчувств от<n>восторга?",
+            "name": "Монолог"
         }
     ]
 }

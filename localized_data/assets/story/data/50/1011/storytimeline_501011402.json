@@ -2,16 +2,19 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Before the Japanese Derby, the\nparticipating\nUmamusume gather for a\npress conference to talk\nabout their\nthoughts leading up to the race.",
+            "text": "Перед Japanese Derby участвующие<n> Умы\nсобираются на<n> пресс-конференцию, чтобы\nподелиться <n> своими мыслями в преддверии\nзабега.",
             "name": "Монолог"
         },
         {
-            "text": "Though the other participants are\nbrimming with\nexcitement and nerves,\nGrass Wonder alone gives\ncalm,\ncollected responses.",
+            "text": "В то время как другие участницы<n>полны\nволнения и нервозности, одна лишь<n>Грасс Вандер\nдаёт спокойные, собранные<n>ответы.",
             "name": "Монолог"
         },
         {
             "text": "Эль Кондор Паса sees through Grass\nWonder's\npolite facade, and comes by\nafter the interviews\nto challenge her.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Эль Кондор Паса"
+            ]
         },
         {
             "text": "Грасс Вандер's fighting spirit burns\nquietly as we\nfurther prepare for the\nJapanese Derby.",

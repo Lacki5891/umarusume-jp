@@ -2,57 +2,57 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "With the autumn Tenno Sho in the\nbooks, Mejiro\nMcQueen and I decide to\nhave a holiday party.",
+            "text": "Когда autumn Tenno Sho остался<n>позади, мы с\nМэджиро МакКуин решили<n>устроить праздничную\nвечеринку.",
             "name": "Монолог"
         },
         {
-            "text": "Having purchased cake, groceries, and a\nvariety\nof other things, I make my way\nback.",
+            "text": "Купив торт, продукты и множество<n>других\nугощений, я возвращаюсь назад.",
             "name": "Монолог"
         },
         {
-            "text": "...Ah, Trainer. Welcome back.",
+            "text": "...Ах, Тренер. С возвращением.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Thanks."
             ]
         },
         {
-            "text": "Hehe... Judging from your demeanor,\nyou haven't\nyet noticed.",
+            "text": "Хи-хи... Судя по твоему виду, ты<n>ещё ничего\nне заметил.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Huh? Noticed what?"
             ]
         },
         {
-            "text": "You see, I added a decoration while you\nwere\nabsent.",
+            "text": "Видишь ли, пока тебя не было, я<n>добавила кое-\nкакое украшение.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Well? Can you find it?",
+            "text": "Ну как? Сможешь найти?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I look around the room.",
+            "text": "Я осматриваю комнату.",
             "name": "Монолог"
         },
         {
-            "text": "There's a small, wrapped cookie sitting\non the\ndesk! What's more, it's shaped\nlike the plaque of\nthe Tenno Sho!",
+            "text": "На столе лежит маленькое печенье в<n>обёртке! И\nболее того, оно выполнено в<n>форме наградного щита\nTenno Sho!",
             "name": "Монолог"
         },
         {
-            "text": "You seem to have spotted it!",
+            "text": "Кажется, ты его заметил!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I used a mold to make it into the shape\nof a\nshield. I know it isn't much.",
+            "text": "Я использовала формочку, чтобы<n>придать ему\nформу щита. Знаю, это сущая<n>мелочь.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "But it's my way of showing thanks for\nleading me\ntoward my victories in the\nTwin Tenno Sho.",
+            "text": "Но так я хотела выразить<n>благодарность за то,\nчто ты привёл меня<n>к победам в Twin Tenno Sho.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Please savor and enjoy this token of my\nesteem.",
+            "text": "Пожалуйста, отведай этот скромный<n>знак моего\nуважения.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -67,7 +67,7 @@
             ]
         },
         {
-            "text": "What's that?! Let me try.",
+            "text": "Что?! Дай-ка я попробую.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -75,11 +75,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Urgh... You're right. This is definitely\nburnt...",
+            "text": "Уф... Ты прав. Оно определённо<n>подгорело...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Sigh...</i> I tried so hard to make you\nhappy.",
+            "text": "<i>Вздох...</i> А я ведь так<n>старалась\nпорадовать тебя.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I <i>am</i> happy!"
@@ -90,11 +90,11 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...Oh, I see. After all, the emotions I felt\nas I made\nthis for you were genuine.",
+            "text": "...Ох, понимаю. В конце концов,<n>чувства, с\nкоторыми я готовила его для<n>тебя, были искренними.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "As long as I was able to convey my\nfeelings, that\nis enough for me.",
+            "text": "И если мне удалось передать свои<n>чувства, то\nдля меня этого вполне<n>достаточно.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -105,53 +105,62 @@
             ]
         },
         {
-            "text": "Oh my, really?!",
+            "text": "Я решаю попробовать домашнее<n>печенье в форме\nщита от Мэджиро МакКуин.",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Очень вкусно!"
+            ]
+        },
+        {
+            "text": "О боже, правда?!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Thank goodness... I put my heart into\nmaking it,\nand now I know it was all\nworth the effort.",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "It's a relief to see the smile on your face.",
+            "text": "Слава богу... Я вложила в него всю<n>душу, и\nтеперь знаю, что все старания<n>были не напрасны.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "A relief?"
             ]
         },
         {
-            "text": "Indeed. You know how much effort I've\nbeen\nputting toward my goal all this\ntime, yes?",
+            "text": "Какое облегчение — видеть улыбку<n>на твоём\nлице.",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Облегчение?"
+            ]
+        },
+        {
+            "text": "Да. Ты ведь знаешь, сколько сил я<n>отдавала\nсвоей цели всё это время,<n>верно?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "After all that work, I successfully\nachieved my\ngoal, but...",
+            "text": "Пройдя через все эти труды, я<n>успешно\nдостигла своей цели, но...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Perhaps as a consequence of my\nsingle-minded\nfocus, I feel that I've\nneglected a part of my\npersonal life.",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "So, when I saw your smile just now, it\ngave me a\nsense of relief. I can celebrate\nwithout restraint.",
+            "text": "Возможно, из-за такой безоглядной<n>целеустремлё\nнности я чувствую, что<n>упустила часть обычной\nжизни.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Let's have lots of fun!"
             ]
         },
         {
-            "text": "Yes... absolutely!",
+            "text": "Поэтому, когда я только что<n>увидела твою\nулыбку, ко мне пришло<n>облегчение. Теперь я могу\nпраздновать<n>от чистого сердца.",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Давай повеселимся на славу!"
+            ]
+        },
+        {
+            "text": "Да... непременно!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Since that's settled, why don't we get\nour glasses\nand have a toast?",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "After that, we cut loose and enjoy our\nholiday\nparty until curfew.",
+            "text": "Раз так, почему бы нам не<n>наполнить бокалы и\nне поднять тост?",
             "name": "Монолог"
         },
         {
-            "text": "We enjoy the rest of our holiday party,\ntaking\nthings easier than usual.",
+            "text": "После этого мы забываем обо всех<n>заботах и\nнаслаждаемся вечеринкой до<n>самого комендантского\nчаса.",
             "name": "Монолог"
         }
     ]

@@ -13,26 +13,26 @@
             ]
         },
         {
-            "text": "I can't master this technique... I've been\ntrying so\nhard, but I just can't nail the\nshadow clone jutsu!",
+            "text": "Я никак не могу овладеть этой<n>техникой... Я\nтак старалась, но теневое<n>клонирование мне просто\nне даётся!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Shadow clones? Where did I hear that before?"
             ]
         },
         {
-            "text": "Oh right, she did say something about\nshadow\nclones when she won the ticket\nfor a hot spring\nvacation in that raffle.",
+            "text": "Ах да, она говорила что-то про<n>теневых\nклонов, когда выиграла в<n>лотерее путёвку на\nгорячие источники.",
             "name": "Монолог"
         },
         {
-            "text": "It was supposed to be epic! The plan was\nto have\ntwice the fun with my shadow\nclone, but alas!",
+            "text": "Всё должно было быть грандиозно!<n>План состоял\nв том, чтобы оторваться<n>вдвое веселее вместе с\nмоим теневым<n>клоном, но увы!",
             "name": "Голд Шип"
         },
         {
-            "text": "I just can't do it! And the ticket expires\nreal soon!",
+            "text": "Ничего не выходит! А срок действия<n>путёвки\nистекает уже совсем скоро!",
             "name": "Голд Шип"
         },
         {
-            "text": "There's no time to waste! I'm going on\nvacation,\nand you're coming with me!",
+            "text": "Нельзя терять ни секунды! Я еду на<n>отдых, а\nты едешь со мной!",
             "name": "Голд Шип"
         },
         {
@@ -40,7 +40,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Things are going pretty well on the train\nride to\nthe inn. At least, until I turn to\nmy side.",
+            "text": "Поездка на поезде до гостиницы<n>проходит на\nудивление спокойно. По<n>крайней мере до тех пор,\nпока я не<n>поворачиваю голову.",
             "name": "Монолог"
         },
         {
@@ -51,59 +51,59 @@
             ]
         },
         {
-            "text": "She doesn't answer any of my messages,\nso I get\noff the train at the next stop and\ncall her.\nThankfully, she picks up.",
+            "text": "На мои сообщения она не отвечает,<n>поэтому на\nследующей остановке я схожу<n>с поезда и звоню ей. К\nсчастью, она<n>берёт трубку.",
             "name": "Монолог"
         },
         {
-            "text": "\"Hey, Trainer. It's about time you\ncalled.\"",
+            "text": "«О, Тренер. Давно пора было<n>позвонить».",
             "name": "Голд Шип"
         },
         {
-            "text": "\"Walk 500 paces south from the station,\nthen go\n700 paces east. I'll see you\nthere. Later.\"",
+            "text": "«Пройди 500 шагов на юг от<n>станции, затем 700\nшагов на восток.<n>Встретимся там. До связи».",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Huh?"
             ]
         },
         {
-            "text": "The line goes dead. I try calling her back\nagain\nand again, but it won't go\nthrough...",
+            "text": "В трубке раздаются гудки. Я<n>пытаюсь\nперезвонить ей снова и снова,<n>но звонок не\nпроходит...",
             "name": "Монолог"
         },
         {
-            "text": "The instant I reach the spot she\nindicated, my\nphone suddenly rings out\nof nowhere.",
+            "text": "Как только я добираюсь до<n>указанного места,\nмой телефон внезапно<n>звонит.",
             "name": "Монолог"
         },
         {
-            "text": "\"Sup. Now go 700 paces north and\n1,200 paces\nwest. See you there. Later.\"",
+            "text": "«Здорово. А теперь сделай 700<n>шагов на север\nи 1200 шагов на запад.<n>Увидимся там. До связи».",
             "name": "Голд Шип"
         },
         {
-            "text": "She hangs up on me again.",
+            "text": "Она снова бросает трубку.",
             "name": "Монолог"
         },
         {
-            "text": "Once more, I follow her directions right\nto...",
+            "text": "Я снова следую её указаниям прямо<n>к...",
             "name": "Монолог",
             "choice_data_list": [
                 "(The inn?!)"
             ]
         },
         {
-            "text": "You've done well to make it this far,\ntraveler.\nYour journey must have been\ndifficult.",
+            "text": "Ты славно потрудился, чтобы<n>добраться сюда,\nпутник. Должно быть,<n>путь твой был тернист.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Голд Шип?!"
             ]
         },
         {
-            "text": "Many monsters roam these parts. The\nperil is\ngrave, so please rest here for the\nnight.",
+            "text": "В этих землях рыщет множество<n>чудовищ.\nОпасность велика, так что<n>прошу тебя, останься на\nночь здесь.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "...What?"
             ]
         },
         {
-            "text": "Get inside. Quick, before you become a\nmonster's\ndinner.",
+            "text": "Заходи внутрь. Живее, пока ты не<n>стал ужином\nдля монстров.",
             "name": "Голд Шип"
         },
         {
@@ -111,34 +111,34 @@
             "name": "Монолог"
         },
         {
-            "text": "You must be famished from your long\njourney.\nFear not—a meal has already\nbeen prepared.",
+            "text": "Должно быть, ты изголодался в<n>дальних\nстранствиях. Не бойся — трапеза<n>уже готова.",
             "name": "Голд Шип"
         },
         {
-            "text": "Her fantasy innkeeper act doesn't drop\neven after\nwe're inside. I get the feeling\nshe won't stop even\nif I don't play along,\nso I humor her.",
+            "text": "Она продолжает отыгрывать<n>фэнтезийную\nтрактирщицу даже внутри.<n>Кажется, она не\nуспокоится, даже если я<n>откажусь подыгрывать, так\nчто я решаю<n>не спорить.",
             "name": "Монолог"
         },
         {
-            "text": "Here we have vegetable tempura,\nvegetable miso\nsoup, and steamed\nvegetables. Everything was\nharvested in\nthe nearby mountains.",
+            "text": "Перед тобой овощная темпура,<n>овощной мисо-суп\nи тушёные овощи. Всё<n>собрано в окрестных горах.",
             "name": "Голд Шип"
         },
         {
-            "text": "Next, we have vegetable sashimi,\nflame-roasted\nvegetables, soy sauce\nsimmered vegetables, and,\nfor the\nadventurous, live vegetables straight\nfrom\nthe earth.",
+            "text": "Далее у нас овощное сашими, овощи<n>на открытом\nогне, томлёные овощи в<n>соевом соусе и для самых\nсмелых — сырые<n>овощи прямо с грядки.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "(It's nothing but vegetables!)"
             ]
         },
         {
-            "text": "Feel free to take a dip in the hot spring\nwhen\nyou're done.",
+            "text": "Как закончишь, можешь окунуться в<n>горячий\nисточник.",
             "name": "Голд Шип"
         },
         {
-            "text": "After eating my veggie-packed dinner, I\nmake my\nway to the hot spring.",
+            "text": "Поужинав овощным пиршеством, я<n>отправляюсь к\nгорячему источнику.",
             "name": "Монолог"
         },
         {
-            "text": "I sit down in the massive bath. But then,\nout of\nnowhere...",
+            "text": "Я погружаюсь в просторную<n>купальню. Но тут,\nсловно из ниоткуда...",
             "name": "Монолог"
         },
         {
@@ -146,11 +146,11 @@
             "name": "Монолог"
         },
         {
-            "text": "A cry like no animal I've ever heard\nechoes\nthrough the night!",
+            "text": "Крик неведомого зверя разносится<n>эхом в ночи!",
             "name": "Монолог"
         },
         {
-            "text": "My pulse hasn't even had the time to\nsettle down\nwhen I'm hit with another\nshock.",
+            "text": "Мой пульс ещё не успевает прийти в<n>норму, как\nменя настигает новый шок.",
             "name": "Монолог"
         },
         {
@@ -158,34 +158,34 @@
             "name": "Монолог"
         },
         {
-            "text": "The air trembles with the violent noise!\nTerrified, I\njump out of the bath as\nquickly as I can.",
+            "text": "Воздух содрогается от<n>оглушительного грохота!\nВ ужасе я пулей<n>выскакиваю из купальни.",
             "name": "Монолог"
         },
         {
-            "text": "That was a close call.",
+            "text": "Едва пронесло.",
             "name": "Голд Шип"
         },
         {
-            "text": "But fear not. The kraw bird has gone\nyonder.",
+            "text": "Но не бойся. Птица кар-ра улетела<n>восвояси.",
             "name": "Голд Шип",
             "choice_data_list": [
                 "(That was a bird?!)"
             ]
         },
         {
-            "text": "You'll be safe inside the inn. Please,\nrelax to your\nheart's content.",
+            "text": "Внутри гостиницы ты в<n>безопасности. Прошу,\nотдыхай сколько<n>душе угодно.",
             "name": "Голд Шип"
         },
         {
-            "text": "I shall also retire for the night. Have a\ngood rest.",
+            "text": "Я тоже отойду ко сну. Доброго тебе<n>отдыха.",
             "name": "Голд Шип"
         },
         {
-            "text": "Soaking in the hot spring...",
+            "text": "Нежась в горячем источнике...",
             "name": "Монолог"
         },
         {
-            "text": "I'm back in my room now, but I've still\ngot no idea\nwhat's going on.",
+            "text": "Теперь я вернулся в свою комнату,<n>но по-\nпрежнему не имею ни малейшего<n>понятия, что\nпроисходит.",
             "name": "Монолог"
         },
         {
@@ -201,34 +201,34 @@
             "name": "Монолог"
         },
         {
-            "text": "Hey, Trainer! Let's kick things off with\nsome super\nstretches!",
+            "text": "О, Тренер! Начнём денёк с<n>суперрастяжки!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "We're back at the academy?!"
             ]
         },
         {
-            "text": "What're you talking about?",
+            "text": "О чём ты вообще?",
             "name": "Голд Шип"
         },
         {
-            "text": "We never left in the first place, so how\ncan we be\n\"back\"? Quit messing around.",
+            "text": "Мы вообще никуда не уезжали, как<n>мы могли\n«вернуться»? Хватит дурака<n>валять.",
             "name": "Голд Шип"
         },
         {
-            "text": "What's going on?",
+            "text": "Что происходит?",
             "name": "Монолог"
         },
         {
-            "text": "Was all of that just a dream?",
+            "text": "Неужели всё это было просто сном?",
             "name": "Монолог"
         },
         {
-            "text": "However, when I check my inbox a few\ndays\nlater...",
+            "text": "Однако несколько дней спустя,<n>проверяя\nвходящие сообщения...",
             "name": "Монолог"
         },
         {
-            "text": "There's an email from an unknown\nsender that\nreads, \"Thank you for\nvisiting our inn.\"",
+            "text": "Я нахожу письмо от неизвестного<n>отправителя с\nтекстом: «Благодарим вас<n>за посещение нашей\nгостиницы».",
             "name": "Монолог"
         }
     ]

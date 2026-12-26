@@ -15,7 +15,10 @@
         },
         {
             "text": "Can we rebuild Бива Хаяхидэ's winning\nequation\nin time for the Derby, where\nthe three of them\nwill meet once more?",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "дерби"
+            ]
         }
     ]
 }

@@ -6,11 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "\"A special one-on-one feature on the\nprivate life\nof one of the most popular\nUmamusume today...\"",
+            "text": "«Специальный репортаж один на один<n>о личной\nжизни одной из самых<n>популярных Ум\nсовременности...»",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I don't know if I'm really interesting\nenough for a\nfeature...",
+            "text": "Не знаю, достаточно ли я<n>интересная для целой\nстатьи...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Are you worried?"
@@ -21,7 +21,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It seems like they picked me after\nmultiple\nrequests from my fans. But...",
+            "text": "Похоже, меня выбрали после<n>многочисленных\nпросьб моих фанатов.<n>Но...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I'm happy to help if I can."
@@ -32,7 +32,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "That should ease my mind a fair bit. I'm\nnot\nconfident that I'll be able to respond\nwell, so...",
+            "text": "Мне от этого станет намного<n>спокойнее. Я не\nуверена, что смогу<n>красиво отвечать на вопросы,\nтак что...",
             "name": "Сайленс Судзука"
         },
         {
@@ -40,32 +40,32 @@
             "name": "Монолог"
         },
         {
-            "text": "Okay. Let's begin.",
+            "text": "Хорошо. Давай начнём.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Do you have any hobbies?"
             ]
         },
         {
-            "text": "Hobbies? Well, um...",
+            "text": "Хобби? Ну, эм...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Running... I suppose.",
+            "text": "Бег... наверное.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Do you have any special skills?"
             ]
         },
         {
-            "text": "Skills? ...Running.",
+            "text": "Таланты? ...Бег.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "...How do you spend your time off?"
             ]
         },
         {
-            "text": "Well... On my days off, I like to go\nrunning...",
+            "text": "Ну... В свои выходные я люблю<n>бегать...",
             "name": "Сайленс Судзука"
         },
         {
@@ -76,11 +76,11 @@
             ]
         },
         {
-            "text": "Wh-what should I do?",
+            "text": "Ч-что же мне делать?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Just what on earth do my fans want to\nknow\nabout me?",
+            "text": "Что же фанаты вообще хотят обо мне<n>узнать?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "They want to get to know the real Suzuka.",
@@ -88,35 +88,35 @@
             ]
         },
         {
-            "text": "The real me...",
+            "text": "Настоящую меня...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "So that means... the answers I gave you\njust now\nare okay the way they are?",
+            "text": "Значит... мои ответы, которые я<n>дала только\nчто, вполне подходят?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "There's no question that Silence\nSuzuka's fans are\nenchanted by her\nrunning.",
+            "text": "Нет никаких сомнений в том, что<n>фанаты\nСайленс Сузуки очарованы её<n>бегом.",
             "name": "Монолог"
         },
         {
-            "text": "So I assure her that they're bound to be\ndelighted\nto hear her honest answers.",
+            "text": "Поэтому я уверяю её, что они<n>непременно\nобрадуются её искренним<n>ответам.",
             "name": "Монолог"
         },
         {
-            "text": "You think so?",
+            "text": "Ты правда так думаешь?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "If they really want to know the real me...",
+            "text": "Если они действительно хотят<n>узнать настоящую\nменя...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Then I'm sure it will be fine. I'll try to\nanswer with\nconfidence.",
+            "text": "Тогда я уверена, что всё будет в<n>порядке. Я\nпостараюсь отвечать уверенно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She concludes that she can approach\nthis and\nfuture press encounters with\nuncomplicated\nsincerity.",
+            "text": "Она решает, что может подходить к<n>этому и\nпоследующим интервью с простой<n>и открытой\nискренностью.",
             "name": "Монолог"
         },
         {
@@ -124,7 +124,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I explain to her how, even if her answer\nis the\nsame, changing the way she says it\nwill give a\ndifferent impression.",
+            "text": "<i>Как</i> я отвечаю?",
             "name": "Монолог"
         },
         {
@@ -132,34 +132,38 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Instead of just saying I like running, I\nshould\nmention something like how I like\nsearching for\nbeautiful scenery as I run.",
+            "text": "О... То есть...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "As for special skills... I can say I'm good\nat running\nlong distances.",
+            "text": "Вместо того чтобы просто сказать,<n>что я люблю\nбегать, мне стоит<n>упомянуть, как мне нравится\nискать<n>красивые пейзажи во время бега.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And on my days off, I like searching for\nnew\nplaces to go running...",
+            "text": "А насчёт особых навыков... можно<n>сказать, что\nмне хорошо даётся бег на<n>длинные дистанции.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I-is that close to what you mean?",
+            "text": "И в свои выходные я люблю<n>открывать новые\nместа для пробежек...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "That's much better!"
             ]
         },
         {
-            "text": "Really? Thank goodness. Interviews\nreally are\ndifficult, aren't they?",
-            "name": "Сайленс Судзука"
+            "text": "Э-это похоже на то, о чём ты<n>говорил?",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Вот так гораздо лучше!",
+                "Вот так гораздо лучше!"
+            ]
         },
         {
-            "text": "A few days later, I learn that Silence\nSuzuka's\ninterview was well received for\nits insight into how\nmuch she loves\nrunning.",
+            "text": "Правда? Слава богу. Давать<n>интервью и впрямь\nнепросто, да?",
             "name": "Монолог"
         },
         {
-            "text": "A few days later, I learn that Silence\nSuzuka's\ninterview was well received for\nits insight into how\nshe's always thinking\nabout running.",
+            "text": "Несколько дней спустя я узнаю, что<n> интервью\nСайленс Сузуки имело большой<n> успех благодаря\nтому, как ярко оно<n> показало, что её мысли\nвсегда заняты<n> бегом.",
             "name": "Монолог"
         }
     ]

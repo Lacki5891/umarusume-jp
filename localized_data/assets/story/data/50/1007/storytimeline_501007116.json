@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "This whole Book of Secrets thing and the\nclues\nthat supposedly lead to Eden are a\ncomplete\nmystery.",
+            "text": "Вся эта история с Книгой тайн и<n>зацепками,\nякобы ведущими в Эдем, —<n>сплошная загадка.",
             "name": "Монолог"
         },
         {
-            "text": "They could just be someone's way of\ngetting Gold\nShip motivated for races.",
+            "text": "Возможно, кто-то просто нашёл<n>способ\nмотивировать Голд Шип на забеги.",
             "name": "Монолог"
         },
         {
-            "text": "Whatever the case, they're doing a great\njob of\ngetting her revved up.",
+            "text": "Как бы то ни было, это отлично<n>распаляет её\nазарт.",
             "name": "Монолог",
             "choice_data_list": [
                 "(I should play into it and really maximize the\ngains here!)"
             ]
         },
         {
-            "text": "It's time to train for the next race.",
+            "text": "Пора начинать тренировки к<n>следующему забегу.",
             "name": "Монолог"
         },
         {
@@ -25,54 +25,54 @@
             "name": "Монолог"
         },
         {
-            "text": "I walk all over the academy, eventually\nending up\non the roof of the school\nbuilding.",
+            "text": "Обойдя всю академию вдоль и<n>поперёк, я в\nитоге поднимаюсь на крышу<n>школьного корпуса.",
             "name": "Монолог"
         },
         {
-            "text": "It's strange. We've had plenty of heated\nclashes\nbefore...",
+            "text": "Странно. Мы ведь и раньше не раз<n>сходились в\nжарких схватках...",
             "name": "Голд Шип"
         },
         {
-            "text": "But I'm more irked today than ever,\nNakayama...",
+            "text": "Но сегодня ты бесишь меня как<n>никогда,\nНакаяма...",
             "name": "Голд Шип"
         },
         {
-            "text": "A little voice in my head is telling me I\n<i>have</i> to\nbeat you no matter what.",
+            "text": "Тихий голосок в голове твердит<n>мне, что я\n<i>обязана</i> уделать тебя<n>во что бы то ни стало.",
             "name": "Голд Шип"
         },
         {
-            "text": "That I'll never find Eden if I don't surpass\nyou first!",
+            "text": "Что мне ни за что не добраться до<n>Эдема, пока\nя не превзойду тебя!",
             "name": "Голд Шип"
         },
         {
-            "text": "Heh. I don't know what this \"Eden\" crap\nis about,\nbut you've got my attention.",
+            "text": "Хех. Без понятия, что это ещё за<n>бред про\n«Эдем», но ты привлекла моё<n>внимание.",
             "name": "Накаяма Феста"
         },
         {
-            "text": "You want a challenge? Bring it on. The\nfiercer,\nthe better.",
+            "text": "Хочешь бросить вызов? Давай сюда.<n>Чем жёстче,\nтем лучше.",
             "name": "Накаяма Феста"
         },
         {
-            "text": "Good, then let's strike while the iron's\nhot and get\nstarted right away!",
+            "text": "Отлично, тогда куём железо пока<n>горячо и\nначинаем прямо сейчас!",
             "name": "Голд Шип"
         },
         {
-            "text": "Perfect timing, Trainer! You can be our\nwitness!",
+            "text": "Идеальный тайминг, Тренер! Будешь<n>нашим\nсвидетелем!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Huh?"
             ]
         },
         {
-            "text": "The race is on! Try to keep up with my\n\nafterimages, slowpoke!",
+            "text": "Гонка началась! Попробуй угнаться<n>за моими\nостаточными силуэтами, копуша!",
             "name": "Голд Шип"
         },
         {
-            "text": "The two challengers take off, leaving me\nto race\nafter them as fast as my legs will\ncarry me.",
+            "text": "Обе дуэлянтки срываются с места, а<n>мне\nостаётся лишь бежать за ними со<n>всех ног.",
             "name": "Монолог"
         },
         {
-            "text": "Let's start things out spicy! A classic\nbattle of who\ncan take the heat. Bring\nout the goods, El!",
+            "text": "Начнём с огоньком! Классическая<n>битва: кто\nвыдержит больше остроты.<n>Тащи товар, Эль!",
             "name": "Голд Шип"
         },
         {
@@ -80,59 +80,59 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Two special sandwiches dripping with\nhabanero\nchili sauce! They're extra\npicante, just as\nrequested!",
+            "text": "Два фирменных сэндвича, истекающих<n>соусом\nчили с хабанеро! Экстра-пиканте,<n>всё как\nзаказывали!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Hold up, this \"sandwich\" is completely\nred... It\nlooks like murder on toast!",
+            "text": "Погоди-ка, этот «сэндвич» вообще<n>насквозь\nкрасный... Выглядит как<n>кровавое месиво на тосте!",
             "name": "Накаяма Феста"
         },
         {
-            "text": "Well, it wouldn't be much of a challenge\n\notherwise, would it? Now come on! Let's\ndo this!",
+            "text": "Ну так иначе это и вызовом не<n>назвать, разве\nнет? А теперь давай!<n>Вперёд!",
             "name": "Голд Шип"
         },
         {
-            "text": "Ngh! This is no joke! My mouth is on fire!",
+            "text": "Гх! Это не шутки! Во рту просто<n>пожар!",
             "name": "Накаяма Феста"
         },
         {
-            "text": "<i>Cough!</i> But I finished the whole thing, so\nthere!\n<i>Cough!</i>",
+            "text": "<i>Кхе!</i> Но я всё сожрала до<n>последней\nкрошки, выкуси! <i>Кха!</i>",
             "name": "Голд Шип"
         },
         {
-            "text": "Bueno! You both finished without a\ncrumb left on\nyour plates! I call this a\ndraw!",
+            "text": "Буэно! Обе тарелки чисты, ни<n>крошки не\nосталось! Объявляю ничью!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I feel like my face is melting off... But\nwe're not\ndone yet! Ryan! You're up!",
+            "text": "Такое чувство, будто лицо<n>плавится... Но мы\nещё не закончили!<n>Райан! Твой черёд!",
             "name": "Голд Шип"
         },
         {
-            "text": "Sure thing. Let's get some gains in! Your\n\nchallenge is to do a hundred sit-ups in\none\nminute! Let's gooo!",
+            "text": "Без проблем. Качнём мышцы! Ваша<n>задача —\nсделать сто скручиваний на<n>пресс за одну минуту!\nПогнали-и-и!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "A hundred sit-ups in a minute? Haha!\nYou're on!",
+            "text": "Сто скручиваний за минуту? Ха-ха!<n>Принимаю\nвызов!",
             "name": "Накаяма Феста"
         },
         {
-            "text": "<i>Huff... Huff...</i> What kind of unhinged\nchallenges\neven are these?!",
+            "text": "<i>Ха-а... фух...</i> Что это<n>вообще за\nбезумные испытания такие?!",
             "name": "Накаяма Феста"
         },
         {
-            "text": "<i>Huff... Puff...</i> You keep complaining, but\nwe both\npulled it off... <i>Wheeeze!</i>",
+            "text": "<i>Фух... ха-а...</i> Ты только и<n>делаешь,\nчто жалуешься, но мы обе<n>справились... <i>Кхе-е-\nе!</i>",
             "name": "Голд Шип"
         },
         {
-            "text": "Nicely done! That was exactly a hundred\nsit-ups!\nIt's a tie!",
+            "text": "Отличная работа! Ровно по сотне<n>скручиваний!\nСнова ничья!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "...It's packed here. You've really upped\nthe scale\nof whatever this contest is.",
+            "text": "...Тут же толпа народу. Ну и<n>масштабы ты\nзакрутила для этого<n>дурацкого состязания.",
             "name": "Накаяма Феста"
         },
         {
-            "text": "Of course! Our statue skills are gonna\nput the pro\nmall mannequins to shame!",
+            "text": "Ещё бы! Наш навык притворяться<n>статуями\nзаткнёт за пояс даже<n>профессиональных манекенов из\nторгового<n>центра!",
             "name": "Голд Шип"
         },
         {
@@ -140,15 +140,15 @@
             "name": "Накаяма Феста"
         },
         {
-            "text": "All right, Bamboo! Live up to your title\nas head of\nthe discipline committee and\nkeep an eye on us\nall disciplinary-like!",
+            "text": "Так, Бамбо! Оправдай своё звание<n>главы\nдисциплинарного комитета и следи<n>за нами во все\nдисциплинарные глаза!",
             "name": "Голд Шип"
         },
         {
-            "text": "You can count on me! My eyes are\npeeled for any\nstray movements! Ready?\nBegin!",
+            "text": "Можете на меня положиться! Я не<n>спущу с вас\nглаз и замечу малейшее<n>движение! Готовы? Начали!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Hey, are we seriously doing this?",
+            "text": "Слушай, мы что, на полном серьёзе<n>этим\nзанимаемся?",
             "name": "Накаяма Феста"
         },
         {
@@ -160,11 +160,11 @@
             "name": "Накаяма Феста"
         },
         {
-            "text": "Mommy? What are those two doing?",
+            "text": "Мамочка? А что эти две делают?",
             "name": "Child"
         },
         {
-            "text": "Shh! It's rude to stare!",
+            "text": "Тсс! Неприлично так глазеть!",
             "name": "Mother"
         },
         {
@@ -176,110 +176,113 @@
             "name": "Накаяма Феста"
         },
         {
-            "text": "Hey, aren't they from the academy?",
-            "name": "Umamusume Passerby A"
+            "text": "Слушай, а они разве не из академии?",
+            "name": "Прохожая Ума А"
         },
         {
-            "text": "Huh, they are. What're they doing? So\nweird...",
-            "name": "Umamusume Passerby B"
+            "text": "Ой, точно они. А чем они заняты?<n>Странные\nкакие-то...",
+            "name": "Прохожая Ума Б"
         },
         {
             "text": "...Augh!",
             "name": "Накаяма Феста"
         },
         {
-            "text": "...Dammit, this is ridiculous! Why do I\ngotta put\nup with this humiliation\nanyway?!",
+            "text": "...Чёрт подери, это же бред<n>собачий! С какой\nстати я вообще должна<n>терпеть этот позор?!",
             "name": "Накаяма Феста"
         },
         {
-            "text": "Uh-oh, you moved. Sorry, Nakayama,\nbut you're\nout!",
+            "text": "Ой-ой, ты шевельнулась. Прости,<n>Накаяма, но\nты выбываешь!",
             "name": "Бамбу Мемори"
         },
         {
-            "text": "Aww, yeah! I win, I win! Victory is mine!",
+            "text": "О да-а-а! Я выиграла, я победила!<n>Победа за\nмной!",
             "name": "Голд Шип"
         },
         {
-            "text": "You got me, Golshi! You dragged me\nright into\nyour court.",
+            "text": "Уделала, Голши! Втянула меня в<n>свою дурацкую\nигру.",
             "name": "Накаяма Феста"
         },
         {
-            "text": "But ridiculous as your challenges were, a\nwin's a\nwin! I'm not so petty as to argue\nthat.",
+            "text": "Но какими бы нелепыми ни были твои<n>испытания,\nпобеда есть победа! Я не<n>настолько мелочная, чтобы\nс этим<n>спорить.",
             "name": "Накаяма Феста"
         },
         {
-            "text": "I'll tell you one thing, though—next time\nwe clash,\nit's gonna be on my turf, and\nI'm gonna crush you!",
+            "text": "Но скажу тебе одно: в следующий<n>раз мы\nсойдёмся на моей территории, и я<n>сотру тебя в\nпорошок!",
             "name": "Накаяма Феста"
         },
         {
-            "text": "You can try! Tell you what, I'll keep my\nfists\nwarmed up till then!",
+            "text": "Попробуй! Так и быть, буду держать<n>кулаки\nнаготове к тому моменту!",
             "name": "Голд Шип"
         },
         {
             "text": "Голд Шипп vs. Накаяма Феста: victory!\n(To be\ncontinued...)",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Накаяма Феста"
+            ]
+        },
+        {
+            "text": "И на этом затянувшаяся на целый<n>день полоса\nиспытаний Голши наконец<n>подходит к концу.",
             "name": "Монолог"
         },
         {
-            "text": "And with that, the day-long Golshi\nGauntlet\nfinally draws to a close.",
-            "name": "Монолог"
-        },
-        {
-            "text": "Whew, I'm burned clean outta energy.\nI'm so\nburnt out, I'm practically charred\ncarbon, like pot\nstickers left on a hot\nstove overnight.",
+            "text": "Фух, из меня выжало всю энергию до<n>капли. Я\nвыгорела настолько, что<n>превратилась в уголёк,\nбудто пельмени,<n>забытые на раскалённой плите на\nвсю<n>ночь.",
             "name": "Голд Шип"
         },
         {
-            "text": "That said, I beat <i>the</i> Nakayama. Surely\nthat's\ngood enough. Maybe I can even\nreach Eden\nnow...",
+            "text": "И всё же я одолела <i>саму</i><n>Накаяму. Этого\nуж точно должно хватить.<n>Может, теперь я наконец\nсмогу попасть в<n>Эдем...",
             "name": "Голд Шип"
         },
         {
-            "text": "Now that I think about it, she's brought\nup Eden\nquite a few times today.",
+            "text": "Если подумать, она сегодня уже не<n>раз\nупоминала Эдем.",
             "name": "Монолог"
         },
         {
-            "text": "For someone who clean forgot about it\nbefore,\nit's curious she's so gung ho all\nof a sudden.",
+            "text": "Удивительно, как рьяно она вдруг<n>за него\nухватилась, учитывая, что<n>раньше напрочь о нём\nзабыла.",
             "name": "Монолог"
         },
         {
-            "text": "What's with the staring, huh? You that\nshocked\nby how focused I can be when I\ngot my eye on the\nprize?",
+            "text": "Ты чего уставился? Неужели<n>настолько в шоке\nот того, какой<n>сосредоточенной я бываю, когда\nвижу<n>цель перед глазами?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "You could say that."
             ]
         },
         {
-            "text": "Guess I should let the cat outta the\nbag... But this\ninformation's for your ears\nonly, okay?",
+            "text": "Ладно, придётся раскрыть все<n>карты... Но эта\nинфа только для твоих<n>ушей, понял?",
             "name": "Голд Шип"
         },
         {
-            "text": "I've been having some weird dreams\nrecently.\nDreams where a mysterious\nvoice tells me to go\nto Eden and stuff.",
+            "text": "В последнее время мне снятся<n>странные сны.\nСны, в которых<n>таинственный голос велит\nмне<n>отправиться в Эдем и всё такое.",
             "name": "Голд Шип"
         },
         {
-            "text": "What's really throwing me for a loop is\nhow\nnostalgic the voice makes me feel...",
+            "text": "Но что больше всего сбивает меня с<n>толку, так\nэто то, какую дикую<n>ностальгию он во мне\nвызывает...",
             "name": "Голд Шип"
         },
         {
-            "text": "It feels familiar like McQueen, but not as\nproper.\nIt's more casual, like Nakayama...",
+            "text": "Он кажется родным, как МакКуин, но<n>не такой\nблагонравный. Скорее<n>развязный, как Накаяма...",
             "name": "Голд Шип"
         },
         {
-            "text": "I know that voice like I know—well,\n<i>almost</i> like I\nknow the smell of my\ngramps's tatami flooring.",
+            "text": "Я знаю этот голос так же<n>отчётливо, ну...\n<i>почти</i> так же,<n>как запах татами у дедули.",
             "name": "Голд Шип"
         },
         {
-            "text": "I expected to get another outlandish tall\ntale\nfrom her, but what she tells me is\nshockingly\nbelievable!",
+            "text": "Я ожидал услышать от неё очередную<n>дикую\nнебылицу, но её слова звучат<n>поразительно\nправдоподобно!",
             "name": "Монолог"
         },
         {
-            "text": "All the same, the Book of Secrets is the\nthing that\nstarted this whole quest for\nEden.",
+            "text": "И всё же именно Книга тайн<n>положила начало\nвсем этим поискам Эдема.",
             "name": "Монолог"
         },
         {
-            "text": "Is it possible whoever wrote it can also\nmake\nthemselves appear in her dreams?",
+            "text": "Неужели тот, кто написал её,<n>способен\nпроникать и в её сны?",
             "name": "Монолог"
         },
         {
-            "text": "Anyhoo, I'm gonna head back. I'm gonna\ngo at a\nlight all-out sprint, so try to\nkeep up.",
+            "text": "Как бы то ни было, я пошла<n>обратно. Побегу в\nлёгком спринте изо<n>всех сил, так что попытайся не\nотстать.",
             "name": "Голд Шип"
         },
         {

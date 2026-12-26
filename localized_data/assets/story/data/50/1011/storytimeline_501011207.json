@@ -2,12 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Here it is, the long-awaited Arima Kinen!\nAnd out\nof all the Umamusume chosen\nto participate, the\none making headlines\nis...",
+            "text": "Вот он, долгожданный Arima Kinen!<n> И из всех\nУм, отобранных для участия,<n> та, кто попала во\nвсе заголовки, это...",
             "name": "Комментатор"
         },
         {
             "text": "The Beast, Грасс Вандер! Everyone is on\nthe\nedge of their seats, eagerly awaiting\nher clash\nwith her biggest rival, Special\nWeek!",
-            "name": "Комментатор"
+            "name": "Комментатор",
+            "color_text_info_list": [
+                "Зверь"
+            ]
         },
         {
             "text": "...",
@@ -17,23 +20,23 @@
             ]
         },
         {
-            "text": "Hehe... Calm. And very much so. You\ncould say\nI've found my comfort zone.",
+            "text": "Хе-хе... Спокойно. И даже очень.<n>Можно\nсказать, я нашла свою зону<n>комфорта.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'm looking forward to the moment when\nthe\nstarting gate opens.",
+            "text": "Я с нетерпением жду момента, когда<n>откроются\nстартовые ворота.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'm both grateful and honored to share\nthe\nracecourse with such worthy\ncompetitors.",
+            "text": "Я благодарна и польщена тем, что<n> разделю\nбеговую дорожку с такими<n> достойными\nсоперницами.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But most importantly, I will press\nforward.",
+            "text": "Но самое главное, я буду двигаться<n>вперёд.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And overtake them all!",
+            "text": "И обойду их всех!",
             "name": "Грасс Вандер"
         },
         {
@@ -45,7 +48,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'm gonna win... This is my race!",
+            "text": "Я выиграю... Это мой забег!",
             "name": "Спешл Уик"
         },
         {
@@ -53,19 +56,19 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Let's give this race our all!",
+            "text": "Давай выложимся в этом забеге по<n>полной!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "You two look excited. Don't get too\ndown on\nyourselves when I turn out the\nwinner.",
+            "text": "Вы двое выглядите взволнованными.<n> Не слишком\nрасстраивайтесь, когда<n> победительницей окажусь\nя.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "For me, losin' here ain't an option.\nComprenden?",
+            "text": "Для меня проиграть здесь — не<n>вариант.\nComprenden?",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Here it is: the fanfare of the Arima\nKinen!",
+            "text": "Вот они: фанфары Arima Kinen!",
             "name": "Монолог"
         }
     ]

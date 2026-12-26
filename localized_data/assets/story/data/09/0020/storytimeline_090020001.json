@@ -7,11 +7,11 @@
         },
         {
             "name": "Водка",
-            "text": "This is the Christmas event at Haron \nTower…! It's really exciting! And \nthe decorations are terrible!"
+            "text": "Так вот оно какое, рождественское событие<n>в\nБашне Фёрлонг! Народу тут — <i>тьма<n>тьмущая</i>! И\nдекорации просто чумовые!"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Hey, there's a Snowdrift Wolf over \nthere! Let's get a picture—"
+            "text": "Эй, глянь. Вон там снеговики в виде Ум!<n>Надо\nобязательно сфотографироваться—"
         },
         {
             "name": "Both",
@@ -23,26 +23,27 @@
         },
         {
             "name": "Нарита Брайан",
-            "text": "Isn't this the usual fight?"
+            "text": "Они разве не как обычно собачатся?"
         },
         {
-            "name": "Sakura Laurel",
-            "text": "Hmm… Maybe it's not the usual one?"
-        },
-        {
-            "name": "Эйр Грув",
-            "text": "*sigh* I have to do something before \nChristmas. The two of you are the stars \nof this 'lighting ceremony'…"
-        },
-        {
-            "text": "Time goes back several months."
+            "name": "Сакура Лорель",
+            "text": "Хм, даже не знаю... Что-то тут не так."
         },
         {
             "name": "Эйр Грув",
-            "text": "Halong Tower… You all know it, right? \nIt's a commercial facility and a \npopular symbol of the city."
+            "text": "<i>Вздох...</i> Придётся это как-то уладить,<n>притом\nбыстро. Эти двое — главные звёзды<n>церемонии\nзажжения огней."
+        },
+        {
+            "text": "Несколькими месяцами ранее...",
+            "name": "Монолог"
         },
         {
             "name": "Эйр Грув",
-            "text": "An annual Christmas event was held \nthere, and an official ambassador \nwas set up to liven things up."
+            "text": "Башня Фёрлонг... Вы ведь обе о ней<n>знаете? Это\nне просто торговый комплекс, а<n>всеми любимый\nсимвол всего города."
+        },
+        {
+            "name": "Эйр Грув",
+            "text": "Каждую зиму выбирают официальных послов,<n>дабы\nподогреть интерес к проходящему там<n>\nрождественскому событию."
         },
         {
             "name": "Эйр Грув",
@@ -54,112 +55,115 @@
         },
         {
             "name": "Both",
-            "text": "Official Ambassador!?"
+            "text": "Мы — официальные послы?!"
         },
-        {},
+        {
+            "name": "Монолог",
+            "text": "Озаряя сердца"
+        },
         {
             "name": "Водка",
             "text": "Official Ambassador… That's so cool! Ambassador… \nAmbassador Водка! …Heheh♪"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Idiot, you're still in the middle of talking! \nJust listen quietly!"
+            "text": "Дурочка, она ещё не закончила! Помолчи и<n>\nпослушай!"
         },
         {
             "name": "Эйр Грув",
-            "text": "You'll be doing all sorts of work this time, but \nthe most important thing is the lighting \nceremony on Christmas Day."
+            "text": "...На вас возложат ряд обязанностей, но<n>главная\nзадача связана с церемонией<n>зажжения огней в\nрешающий день."
         },
         {
             "name": "Эйр Грув",
-            "text": "At night, the tower is illuminated with a \nlimited design. Two lights that look like two \nSantas run up the tower in a spiral―"
+            "text": "Башню украсит особая праздничная<n>иллюминация.\nОгни, символизирующие двух<n>Сант, побегут вверх\nпо башне спиралью..."
         },
         {
             "name": "Эйр Грув",
-            "text": "When we reach the top, Christmas lights shine in \nthe sky. It's Santa's gift of light."
+            "text": "А когда они достигнут вершины, в небо<n>брызнет\nпраздничный свет, олицетворяя дар<n>сияния от\nСанты каждому из нас."
         },
         {
             "name": "Эйр Грув",
-            "text": "I spoke with the person who planned this design, \nbut… I'm a passionate fan of yours."
+            "text": "Мне довелось пообщаться с дизайнером<n>нынешней\nсветовой композиции. На самом<n>деле она ваша\nпреданная фанатка."
         },
         {
             "name": "Эйр Грув",
-            "text": "As her one and only rival, she wanted \nto liven up the event with a performance \nthat matched her breathing."
+            "text": "Она сказала, что надеется: «заклятые<n>соперницы»\nсделают это событие<n>по-настоящему захватывающим\nсвоим<n>потрясающим выступлением."
         },
         {
             "name": "Both",
-            "text": "My one and only… rival?"
+            "text": "Заклятые... соперницы?"
         },
         {
             "name": "Эйр Грув",
-            "text": "You two were the same age, in the same class, and even in \nthe same room, but because your dispositions were completely \ndifferent, there was no end to the fight."
+            "text": "Хоть вы одного возраста, учитесь в одном<n>классе\nи даже делите одну комнату, ваши<n>противоположные\nхарактеры вечно приводят к<n>бесконечной\nперепалке."
         },
         {
             "name": "Эйр Грув",
-            "text": "But once we run, we recognize each other as our \none and only rivals, and compete with each other."
+            "text": "И всё же, когда вы бежите вместе, каждая<n>видит в\nдругой истинную соперницу,<n>подталкивающую к\nновым вершинам."
         },
         {
             "name": "Эйр Грув",
-            "text": "There's something about the explosive power you \ntwo have when you stand side by side. I have \nhigh hopes for you."
+            "text": "Когда вы сходитесь вместе, это неизменно<n>рождает\nбурю эмоций и восторга. У меня<n>большие надежды\nна это событие."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "I-I appreciate the offer, but… I can't believe \nyou're my one and only rival!"
+            "text": "Эм, спасибо за столь лестные слова, но...<n>чтобы\n<i>она</i> была моей главной соперницей?"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "(Yeah, you're right. I'm the \nonly one who can handle her.)"
+            "text": "(Хотя... это ведь правда? Я же чуть ли не\n<n>единственная на свете, кто способен с ней\n<n>сладить.)"
         },
         {
             "name": "Водка",
-            "text": "Th-That's right! Scarlet and I aren't like that!"
+            "text": "Д-да с чего бы это?! Никакие мы не такие<n>— вот\nуж дудки!"
         },
         {
             "name": "Водка",
-            "text": "(I guess I'm the only one \nwho can keep up with her.)"
+            "text": "(Хотя, пожалуй... я и <i>впрямь</i><n>единственная, кому\nпод силу поставить её<n>на место.)"
         },
         {
             "name": "Эйр Грув",
-            "text": "The two of them have chosen a pair. \nIf you don't like it, we'll have to \nask you to get off together."
+            "text": "Организаторы просят, чтобы вы выступали<n>парой.\nЕсли не согласитесь работать<n>сообща, ни одна из\nвас участвовать не<n>будет."
         },
         {
             "name": "Водка",
-            "text": "What?! No way, I wanna do it, Ambassador!"
+            "text": "Чего?! Ну уж нет! Я хочу быть послом!"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "I'm fine, too! You went through \nthe trouble of choosing me!"
+            "text": "Я тоже! Я ни за что не откажусь от такой<n>чести!"
         },
         {
             "name": "Эйр Грув",
-            "text": "Then, even if you can't accept it, swallow it. \nWhat should we do?"
+            "text": "Тогда придётся принять условия, нравится<n>вам это\nили нет. Каково ваше решение?"
         },
         {
             "name": "Водка",
-            "text": "…Geez, I can't help it. I \nreally don't want to, but…"
+            "text": "...Блин, видать, выбора нет. Ну и отстой."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "I don't like it either! But…"
+            "text": "Мне это претит больше всех! Но..."
         },
         {
             "name": "Эйр Грув",
-            "text": "It looks like it's decided. The Student Council \nwill be supporting you. I'll explain right away, \nbut before that… Go get changed."
+            "text": "Решено. Студсовет окажет содействие в<n>\nподготовке. Хотелось бы сразу перейти к<n>деталям,\nно для начала... идите<n>переоденьтесь."
         },
         {
             "name": "Both",
-            "text": "Cool! So cute!"
+            "text": "Слишком круто! Слишком мило!"
         },
         {
             "name": "Эйр Грув",
-            "text": "It's still in the sample phase, but it doesn't \nlook like there's anything to fix it. It looks \ngood on you two."
+            "text": "Это пока лишь предварительные образцы,<n>но...\nсущественных правок я не вижу. Обе<n>выглядите\nпревосходно."
         },
         {
             "name": "Эйр Грув",
-            "text": "As I mentioned earlier, the other party has \ntaken quite a liking to you. They were the ones \nwho created the design beforehand."
+            "text": "Как я уже говорила, дизайнер питает к вам<n>обеим\nбольшую симпатию. Она даже заранее<n>подготовила\nэти концепты нарядов для нас."
         },
         {
             "name": "Водка",
-            "text": "Wow! I'm really grateful. And Scarlet, you…"
+            "text": "С ума сойти! Надо будет обязательно её<n>\nпоблагодарить! А ты, Скарлет... Выглядишь<n>так,\nэ-э..."
         },
         {
             "name": "Дайва Скарлет",
@@ -171,31 +175,31 @@
         },
         {
             "name": "Эйр Грув",
-            "text": "Let's call the other members and continue \nexplaining the event outline."
+            "text": "Хорошо, я позову остальную команду, чтобы<n>ввести\nвсех в курс плана мероприятия."
         },
         {
             "name": "Эйр Грув",
-            "text": "The Christmas decorations at Haron Tower have \nalready begun. We will only be participating on \nthe last day of Christmas."
+            "text": "Башню Фёрлонг уже начали украшать к<n>праздникам.\nМы будем участвовать лишь в<n>канун Рождества, во\nвремя кульминации<n>события."
         },
         {
             "name": "Эйр Грув",
-            "text": "There are several plans to entertain the visitors until the \nlight-up ceremony at night. It's the ambassador's job to \nparticipate and liven things up. There's also…"
+            "text": "В преддверии церемонии запланирован ряд<n>\nразвлечений для гостей. От послов<n>ожидается\nучастие в них ради поддержания<n>праздничной\nатмосферы. Кроме того..."
         },
         {
             "name": "Водка",
-            "text": "…Hey. I don't remember you \nhaving such short hair."
+            "text": "...Эй. А у президента всегда были такие<n>короткие\nволосы?"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "You're so stupid! That's Laurel!"
+            "text": "Не тупи! Это Лорель, а не президент!"
         },
         {
             "name": "Водка",
-            "text": "But you know, without any explanation, the three \nof you came out like, 'It's the Student \nCouncil.' It's possible Pres changed her image…"
+            "text": "И всё равно, вошли втроём с таким видом,<n>будто\n«студсовет на проводе». Вдруг<n>президент сменила\nимидж."
         },
         {
-            "name": "Sakura Laurel",
-            "text": "I'm the Student Council President, Sakura Laurel!"
+            "name": "Сакура Лорель",
+            "text": "Можно сказать и так, сменила имидж.<n>Теперь я\nСакура Лорель, президент<n>студсовета!"
         },
         {
             "name": "Both",

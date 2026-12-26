@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The sky was overcast before the race,\nbut now it's\nbright and sunny.",
+            "text": "Перед забегом небо было затянуто<n>тучами, но\nсейчас стало ясно и солнечно.",
             "name": "Монолог"
         },
         {
@@ -10,53 +10,53 @@
             "name": "Crowd"
         },
         {
-            "text": "What an overwhelming sight.",
+            "text": "Какое потрясающее зрелище.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Congrats, McQueen!",
+            "text": "Поздравляю, МакКуин!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "That was amazing. You did so well!",
+            "text": "Это было невероятно. Ты так<n>отлично\nсправилась!",
             "name": "Мэдзиро Добер"
         },
         {
-            "text": "The crowd... And my family...",
+            "text": "Зрители... И моя семья...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "To think I would receive this amount of\npraise and\ncongratulations...",
+            "text": "Подумать только, я получаю столько<n>похвалы и\nпоздравлений...",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Look at what you just did! You deserve it all!"
             ]
         },
         {
-            "text": "...Yes. I feel as though I finally\nunderstand now.",
+            "text": "...Да. Кажется, теперь я наконец<n>понимаю.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "What sort of objective I had actually\nset...",
+            "text": "Какую цель я перед собой<n>поставила...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "And the joy of accomplishing it.",
+            "text": "И какую радость приносит её<n>достижение.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "So, does it feel good?"
             ]
         },
         {
-            "text": "Yes... more than I could possibly put into\nwords!",
+            "text": "Да... сильнее, чем можно выразить<n>словами!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "At times I felt troubled and wrestled\nwith\nself-doubt. But I never gave in, and\nfor that, I am\nhappy.",
+            "text": "Порой мне было тяжело, меня<n>одолевали\nсомнения. Но я не сдалась, и<n>потому я счастлива.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Happy to be the first Mejiro to achieve\nvictory in\nthe Twin Tenno Sho!",
+            "text": "Счастлива стать первой Мэджиро,<n>одержавшей\nпобеду в Twin Tenno Sho!",
             "name": "Мэдзиро МакКуин"
         }
     ]

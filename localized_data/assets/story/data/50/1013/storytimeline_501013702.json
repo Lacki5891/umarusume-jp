@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "What? My hobbies?",
+            "text": "Что? Мои увлечения?",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -10,30 +10,30 @@
             "name": "Монолог"
         },
         {
-            "text": "Isn't that a bit rude? Asking a lady to\nreveal her\nsecrets?",
+            "text": "Разве это не несколько бестактно?<n>Просить\nледи раскрыть её секреты?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Since you've chosen to cross this line, I\nsuppose it\nonly proves your genuine\ninterest in the matter.",
+            "text": "Но раз уж ты решил переступить эту<n>черту,\nполагаю, это лишь доказывает<n>твой искренний\nинтерес к этому вопросу.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Of course!"
             ]
         },
         {
-            "text": "Very well, then. I will share with you, if\njust a\nlittle. Now, come with me.",
+            "text": "Что ж, хорошо. Я поделюсь с тобой,<n>пусть и\nсамую малость. А теперь идём со<n>мной.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "She brings me along to...",
+            "text": "Она приводит меня к...",
             "name": "Монолог"
         },
         {
-            "text": "Here we are. This isn't publicly known,\nbut...",
+            "text": "Вот мы и на месте. Об этом мало<n>кому\nизвестно, но...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I... enjoy cinema.",
+            "text": "Мне... нравится кино.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -41,33 +41,33 @@
             "name": "Монолог"
         },
         {
-            "text": "But seeing as we've come all this way to\nthe\nmovie theater, it would be a shame\nto simply\nreturn to the academy now.",
+            "text": "Но раз уж мы проделали весь этот<n>путь до\nкинотеатра, было бы обидно<n>просто взять и\nвернуться в академию.",
             "name": "Монолог",
             "choice_data_list": [
                 "Do you want to see a movie now?"
             ]
         },
         {
-            "text": "You mean together?! Uh, well, I\nwouldn't mind,\nbut...",
+            "text": "Вдвоём?! Эм, ну, я была бы не<n>против, но...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "How does one appreciate a film with\nsomeone\nelse?",
+            "text": "Как вообще смотрят кино в чьей-то<n>компании?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "What do you mean?"
             ]
         },
         {
-            "text": "I... just don't know what to do. For some\nreason, I\nfeel nervous...",
+            "text": "Я... просто не знаю, как себя<n>вести. Отчего-\nто я нервничаю...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "S-since I can't seem to remain calm, I'll\nlet you\ntake the lead. I trust you'll do\nwell.",
+            "text": "Р-раз уж мне никак не удаётся<n>успокоиться, я\nпозволю тебе взять<n>инициативу на себя. Надеюсь, ты\nне<n>подведёшь.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Now... which film should we watch?",
+            "text": "Итак... какой фильм мы посмотрим?",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -79,123 +79,123 @@
             ]
         },
         {
-            "text": "<i>Five-Hour Inferno!</i> Now that is a film of\nepic\nproportions. Originally, it was only\nthree and a\nhalf hours long, but...",
+            "text": "<i>«Пятичасовой ад»!</i> Вот уж<n>фильм\nпоистине эпических масштабов.<n>Изначально он длился\nвсего три с<n>половиной часа, но...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The director's cut is said to have\nlengthened the\nruntime to a total of five\nhours. Truly a\nnightmarish film...",
+            "text": "Говорят, в режиссёрской версии<n>хронометраж\nувеличили аж до пяти часов.<n>Поистине кошмарное\nкино...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Very well then. With two of us watching\nit\ntogether, the nightmare won't be so\nscary. Let's\ngo!",
+            "text": "Что ж, прекрасно. Если мы будем<n>смотреть его\nвдвоём, кошмар окажется не<n>столь пугающим. Пойдём!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Phew. I felt like we were in there all day!\nBut, I\nfeel more resilient now for having\nwatched it.",
+            "text": "Фух. Мне показалось, будто мы<n>провели там\nцелый день! Но после<n>просмотра я чувствую себя\nкуда более<n>стойкой.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Was it hard to get through?"
             ]
         },
         {
-            "text": "No. After all, you were there with me to\nexchange\nglances and laughter!",
+            "text": "Вовсе нет. Ведь рядом был ты —\nмы<n>переглядывались и смеялись вместе!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Hehe, I suppose it <i>is</i> reassuring to have\nsomeone\nwith me to share the\nexperience.",
+            "text": "Хе-хе, пожалуй, это и<n><i>правда</i> придаёт\nсил — когда рядом<n>есть с кем разделить впечатления.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>The Great Prison Escape!</i> It's a suspense\nfilm\nabout a man who uses ingenuity to\nbreak out of\nan inescapable prison.",
+            "text": "Преодолев пять часов ада, Мэджиро<n>МакКуин,\nпохоже, закалила свою силу<n>воли!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Very well. We shall watch in anticipation\nhow the\nprisoner manages to pull off this\ngreat feat.",
+            "text": "<i>«Великий побег из тюрьмы»!</i><n>Это\nостросюжетный фильм о человеке,<n>который благодаря\nсвоей<n>изобретательности сбегает из<n>неприступной\nтюрьмы.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "My goodness! I never imagined the main\n\ncharacter would escape by becoming a\n\nfifth-dimensional being!",
+            "text": "Что ж, давай с замиранием сердца<n>понаблюдаем,\nкак заключённому удастся<n>совершить этот великий\nподвиг.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "To be frank, the film's logic was utterly\n\nincoherent to me, but I found it\ninsightful all the\nsame.",
+            "text": "Боже правый! Я и представить не<n>могла, что\nглавный герой сбежит,<n>превратившись в пятимерное\nсущество!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "It was a surprisingly intellectual movie.\nMejiro\nMcQueen seems to have learned\na lot as a result.",
+            "text": "Признаться откровенно, логика<n>фильма\nоказалась для меня совершенно<n>непостижимой, но тем\nне менее я нашла в<n>нём немало интересного.",
             "name": "Монолог"
         },
         {
-            "text": "After overcoming the five hours of hell,\nMejiro\nMcQueen seems to have boosted\nher willpower!",
+            "text": "Это оказалось на удивление<n>интеллектуальное\nкино. Похоже, Мэджиро<n>МакКуин почерпнула из него\nмного нового.",
             "name": "Монолог"
         },
         {
-            "text": "I wonder how she came to like movies?\nFeeling\ncurious, I decide to ask her...",
+            "text": "Интересно, как она полюбила кино?<n>Сгорая от\nлюбопытства, я решаю спросить<n>её об этом...",
             "name": "Монолог"
         },
         {
-            "text": "It was a... reactionary development.\nFrom an early\nage, I had been dedicated\nto hobbies befitting a\nMejiro, such as\nflower arrangement and tea\nceremony.",
+            "text": "Это стало... своего рода<n>протестом. С ранних\nлет я посвящала<n>себя увлечениям, подобающим\nсемье<n>Мэджиро: икебане, чайной церемонии...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "But later, I found myself wanting to\nenjoy\nsomething that would let me relax\nand destress.",
+            "text": "Но со временем мне захотелось<n>найти занятие,\nкоторое помогло бы мне<n>просто расслабиться и снять\nнапряжение.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Um... This is a secret between you and\nme, all\nright?",
+            "text": "Эм... Это наш с тобой секрет,<n>договорились?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I understand. I won't tell a soul."
             ]
         },
         {
-            "text": "Thank you. Remember, a promise is a\npromise.",
+            "text": "Спасибо. Помни: обещание есть<n>обещание.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Heh. Somehow, I feel as though I've\nconveyed too\nmuch.",
+            "text": "Хех. Мне отчего-то кажется, что я<n>открыла\nтебе слишком много лишнего.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Um... I wanted to tell you. The time we\nspent\ntogether today was, um...\nenjoyable.",
+            "text": "Эм... Я хотела сказать тебе.<n>Время, которое\nмы провели сегодня<n>вместе, было... приятным.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "You are a little different from those in\nthe Mejiro\nhousehold.",
+            "text": "Ты немного отличаешься от людей из<n>поместья\nМэджиро.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "...How so?"
             ]
         },
         {
-            "text": "With the exception of my relatives,\neveryone in\nthe Mejiro household tends\nto have a line drawn\nbetween themselves\nand me.",
+            "text": "За исключением моих родственников,<n>все\nостальные в доме Мэджиро словно<n>проводят невидимую\nчерту между мной и<n>собой.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "From my chauffeur to my private tutor,\nthey're all\npolite, yet somewhat\nreserved.",
+            "text": "Начиная от личного шофёра и<n>заканчивая\nрепетитором — все они<n>учтивы, но держатся\nнесколько<n>отстранённо.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "But you aren't like them. You cross over\nthat line\nwithout hesitation, and... I like\nthat.",
+            "text": "Но ты не такой. Ты переступаешь<n>эту черту без\nмалейших колебаний, и...<n>мне это по душе.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Normally, I don't watch movies with the\nhelpers or\nanyone I only have a work\nrelationship with. But,\nI...",
+            "text": "Обычно я не смотрю кино с<n>прислугой или с\nтеми, с кем меня<n>связывают чисто рабочие\nотношения. Но<n>я...",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Wait, are you trying to say..."
             ]
         },
         {
-            "text": "N-never mind! What I said just now was a\nbit\nodd... It must be an aftereffect from\nthe theater.",
+            "text": "Н-не бери в голову! То, что я<n>сейчас сказала,\nпрозвучало странно...<n>Должно быть, это всё\nвпечатления после<n>кинотеатра.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Just... It was not a terrible experience.\nMaybe,\nnext time...",
+            "text": "Просто... это было вовсе не плохо.<n>Возможно,\nв следующий раз...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "No, I will leave this conversation to\ncontinue at\nanother opportunity. Have a\ngood night, Trainer.",
+            "text": "Впрочем, продолжим этот разговор<n>как-нибудь в\nдругой раз. Доброй ночи,<n>Тренер.",
             "name": "Мэдзиро МакКуин"
         },
         {

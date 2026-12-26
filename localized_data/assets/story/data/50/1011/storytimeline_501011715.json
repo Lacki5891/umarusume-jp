@@ -6,7 +6,7 @@
             "name": "Монолог"
         },
         {
-            "text": "There she goes! Laser focused! Blazing\nahead and\nacross the finish liiine!",
+            "text": "Вон она! Максимально<n>сосредоточена! Рвётся\nвперёд и<n>пересекает финишную черту!",
             "name": "Комментатор"
         },
         {
@@ -14,18 +14,18 @@
             "name": "Монолог"
         },
         {
-            "text": "Excuse me, Trainer.",
+            "text": "Прошу прощения, тренер.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "What's the matter?"
             ]
         },
         {
-            "text": "I know we planned to watch races\ntoday... But do\nyou mind if we do\nsomething different?",
+            "text": "Я знаю, что мы планировали сегодня<n> посмотреть\nгонки... Но ты не против,<n> если мы займёмся\nчем-то другим?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Listening to all those cheers. I can't just\nstand\naround twiddling my thumbs.",
+            "text": "Слушать все эти крики поддержки. Я<n>просто не\nмогу стоять на месте сложа<n>руки.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Let's head back and do some laps.",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "text": "Listening to all those cheers. I can't just\nstand\naround twiddling my thumbs.",
+            "text": "Слушать все эти крики поддержки. Я<n>просто не\nмогу стоять на месте сложа<n>руки.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Let's head back and do some laps.",
@@ -41,34 +41,37 @@
             ]
         },
         {
-            "text": "Great! Thank you so much.",
+            "text": "Отлично! Огромное тебе спасибо.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Let's hurry, then. We must begin before\nthis fire\nwithin me dims.",
+            "text": "Тогда давай поспешим. Мы должны<n>начать до\nтого, как этот огонь внутри<n>меня угаснет.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I understand that, but...",
+            "text": "Мы вместе возвращаемся в академию,<n>и Грасс\nВандер бегает до поздней ночи.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "We'll do extra training tomorrow, okay?"
             ]
         },
         {
-            "text": "...Heh. Fair enough. I look forward to\nwhat you\nplan on adding.",
+            "text": "Я это понимаю, но...",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Завтра мы проведём дополнительную\nтренировку, хорошо?"
+            ]
+        },
+        {
+            "text": "...Хех. Справедливо. Я с<n>нетерпением жду\nтого, что ты планируешь<n>добавить.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Right now... I'll pay full attention to\nthese races\nand preserve this urge to\nfuel me for tomorrow.",
-            "name": "Грасс Вандер"
-        },
-        {
-            "text": "We head back to the academy together,\nand\nGrass Wonder runs late into the\nnight.",
+            "text": "А прямо сейчас... Я уделю всё своё<n> внимание\nэтим гонкам и сохраню это<n> желание как топливо\nдля завтрашнего дня.",
             "name": "Монолог"
         },
         {
-            "text": "For the rest of our time at the venue,\nGrass\nWonder observes every race with\nhawk-like\nattention.",
+            "text": "Всё оставшееся время на трибуне<n> Грасс Вандер\nнаблюдает за каждой гонкой<n> со вниманием\nястреба.",
             "name": "Монолог"
         }
     ]

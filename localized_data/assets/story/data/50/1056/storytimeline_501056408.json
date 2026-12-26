@@ -3,14 +3,17 @@
     "text_block_list": [
         {
             "text": "The day of Матиканэфукукитару's debut\nhas\narrived. With the pressure on, she\nbegins to\ncrumble.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "дебюта"
+            ]
+        },
+        {
+            "text": "Однако она никогда не бывает одна —<n>ведь на\nеё стороне боги!",
             "name": "Монолог"
         },
         {
-            "text": "However, she is never alone—for she has\nthe gods\non her side!",
-            "name": "Монолог"
-        },
-        {
-            "text": "Remembering this, she offers her prayers\nwith the\nutmost grace and makes her\nway onto the track.",
+            "text": "Вспомнив об этом, она с величайшим<n>изяществом\nвозносит молитвы и выходит<n>на дорожку.",
             "name": "Монолог"
         }
     ]

@@ -6,8 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "She wants to enter a \"hot\" race next, so I\nset our\nsights on the Hopeful Stakes.\nTime to get swole\non protein in order to\nseize victory!",
-            "name": "Монолог"
+            "text": "Дальше она хочет поучаствовать в<n>каком-нибудь\n«жарком» забеге, поэтому я<n>нацеливаюсь на Hopeful\nStakes. Пора<n>накачаться белком, чтобы вырвать\nпобеду!",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Hopeful Stakes"
+            ]
         }
     ]
 }

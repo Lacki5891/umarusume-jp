@@ -6,8 +6,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Frustrated with the result, El Condor\nPasa\nchallenges her to a rematch at the\nJapan Cup.",
-            "name": "Монолог"
+            "text": "Разочарованная результатом, Эль<n>Кондор Паса\nбросает ей вызов на матч-<n>реванш на Japan Cup.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Japan Cup"
+            ]
         },
         {
             "text": "But this would warrant a change in our\nagenda.\nWhile Грасс Вандер ponders\nthe idea, we're\napproached by\nМарузенски.",
@@ -15,10 +18,13 @@
         },
         {
             "text": "She taunts Грасс Вандер by saying El\nCondor\nPasa may be more deserving of\nthe moniker\n\"Beast's Successor,\" then\nleaves.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Преемница Зверя"
+            ]
         },
         {
-            "text": "Not one to take that lying down, Grass\nWonder\ndecides to accept El Condor\nPasa's challenge.",
+            "text": "Не из тех, кто сносит подобное<n>молча, Грасс\nВандер решает принять<n>вызов Эль Кондор Пасы.",
             "name": "Монолог"
         }
     ]

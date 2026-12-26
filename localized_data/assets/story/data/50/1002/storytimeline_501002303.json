@@ -16,15 +16,15 @@
             ]
         },
         {
-            "text": "Hehe. Not really.",
+            "text": "Хе-хе. Не совсем.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I know there are more difficult races to\ncome.",
+            "text": "Я знаю, что впереди нас ждут куда<n>более\nтрудные забеги.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm looking forward to them.",
+            "text": "И я с нетерпением жду их.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "We'll face them together."
@@ -38,29 +38,29 @@
             ]
         },
         {
-            "text": "No, you're right. We're in this together.",
+            "text": "Нет, ты прав. Мы проходим через<n>это вместе.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But, well... I guess it does feel a little\nstrange...",
+            "text": "Но, эм... наверное, это просто<n>кажется\nнемного непривычным...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You'll get used to it."
             ]
         },
         {
-            "text": "I certainly hope so.",
+            "text": "Очень на это надеюсь.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "We'll be running in many races together,\nafter all.",
+            "text": "В конце концов, нам предстоит<n>пробежать\nвместе ещё множество забегов.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Let's do our best!"
             ]
         },
         {
-            "text": "Yes... I'll be counting on you, Trainer.",
+            "text": "Да... Я рассчитываю на тебя,<n>Тренер.",
             "name": "Сайленс Судзука"
         },
         {
@@ -68,35 +68,41 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Congratulations on your debut! You\nwere super\ncool out there!",
+            "text": "Поздравляю с дебютом! Ты была<n>мегакрутой на\nдорожке!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Oh, Spe... I don't know if I'd say <i>super.</i>",
-            "name": "Сайленс Судзука"
+            "text": "О, Спе... Не знаю, можно ли<n>назвать это\n<i>мегакрутым</i>.",
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "Спе"
+            ]
         },
         {
-            "text": "Oh, hello! You're Suzuka's trainer, right?",
+            "text": "О, здравствуйте! Вы ведь тренер<n>Сузуки, верно?",
             "name": "Спешл Уик"
         },
         {
             "text": "I'm Suzuka's roomie, Спешл Уик! I've\nheard all\nabout you!",
+            "name": "Спешл Уик",
+            "color_text_info_list": [
+                "Спешл Уик"
+            ]
+        },
+        {
+            "text": "Она рассказывала, что вы очень<n>добрый и\nразрешаете ей делать всё по-<n>своему!",
             "name": "Спешл Уик"
         },
         {
-            "text": "She says you're super nice and let her do\nthings\nher own way!",
-            "name": "Спешл Уик"
-        },
-        {
-            "text": "Huh?! I-I didn't say it like <i>that!</i>",
+            "text": "А?! Я-я говорила совсем не<n><i>так!</i>",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Sorry! That's pretty much the gist\nthough, right?",
+            "text": "Прости-прости! Но суть ведь<n>примерно в этом,\nправда?",
             "name": "Спешл Уик"
         },
         {
-            "text": "That might be the case, but still!",
+            "text": "Может и так, но всё равно!",
             "name": "Сайленс Судзука"
         },
         {
@@ -104,7 +110,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I want to make sure she's able to run in\nall the\nraces she needs in order to\nachieve her goal!",
+            "text": "Я сделаю всё, чтобы она смогла<n>принять\nучастие во всех необходимых<n>забегах и достичь\nсвоей цели!",
             "name": "Монолог"
         }
     ]

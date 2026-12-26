@@ -2,62 +2,73 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Нарита Таисин has a short stride, but the\nrush she gets in the\nhomestretch is fierce.\nMore than anything else, she longs to win."
+            "text": "Нарита Таисин has a short stride, but the\nrush she gets in the\nhomestretch is fierce.\nMore than anything else, she longs to win.",
+            "name": "Монолог"
         },
         {
-            "text": "A bit of searching reveals a video of a race\nshe ran before applying to\nTracen."
+            "text": "После недолгих поисков я нахожу запись её<n>\nзабега ещё до поступления в Трейсен.",
+            "name": "Монолог"
         },
         {
             "text": "<i>Pant, pant...</i>",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Her expression has no hint of impatience.\nShe's running comfortably\nin the back,\ncalm and controlled."
+            "text": "На лице ни тени нетерпения. Она<n> спокойно\nдержится сзади, уверенно<n> контролируя темп.",
+            "name": "Монолог"
         },
         {
-            "text": "She takes it slow. Usually, letting the\nfrontrunners save their energy\nfor the final\nsprint would be a mistake."
+            "text": "Не торопится. Обычно позволять<n> лидерам беречь\nсилы до последнего<n> рывка — ошибка.",
+            "name": "Монолог"
         },
         {
-            "text": "But in one beautiful stroke, she flips those\nodds around."
+            "text": "Но одним прекрасным движением она\nпереворачивает<n> весь расклад.",
+            "name": "Монолог"
         },
         {
             "text": "Gaaaaagh!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "With a burst of fearsome strength, she\ntears away from the pack."
+            "text": "Взрыв чудовищной силы — и она<n> вырывается из\nгруппы.",
+            "name": "Монолог"
         },
         {
-            "text": "She rages forward like a storm, and takes\nthe win!"
+            "text": "Бурей проносится вперёд и<n>побеждает!",
+            "name": "Монолог"
         },
         {
-            "text": "I scramble through Taishin's portfolio to\ncheck the times. Her speed in\nthe first half\nisn't anything special, but the <i>second</i>\nhalf..."
+            "text": "Я спешно проверяю результаты Тайшин.<n> В первой\nполовине дистанции скорость ничем<n> не\nпримечательна, а вот во <i>второй</i>...<n>",
+            "name": "Монолог"
         },
         {
-            "text": "The last three furlongs are incredibly fast\nfor this type of race!",
+            "text": "Последние три фарлонга — невероятно быстро<n> для\nтакого забега!",
             "choice_data_list": [
                 "(That's her real strength!)"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "She got impatient at the tryouts and\nwasted her energy early on, so\nshe didn't\nhave enough to sustain her last spurt.",
+            "text": "На отборе она поддалась нетерпению<n> и\nрастратила силы в самом начале. На<n> последний\nрывок их уже не хватило.",
             "choice_data_list": [
                 "(If she saves her stamina, she can do it!)"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "It's early to be thinking strategy, but I\ncan't help tracking Taishin\ndown."
+            "text": "О стратегии думать ещё рано, но мне уже<n> не\nтерпится разыскать Тайшин.",
+            "name": "Монолог"
         },
         {
-            "text": "You're the trainer from yesterday...",
+            "text": "Ты же вчерашний тренер...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Oh! You're the trainer who was with\nTaishin last night! Could this be\nwhat I\nthink it is?",
+            "text": "О! Ты тот тренер, что был вчера<n> с Тайшин! Это\nчто, то самое, о чём<n> я думаю?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You're here to scout her?!",
+            "text": "Ты хочешь взять её к себе?!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Exactly!"
@@ -68,17 +79,18 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "The hell does that mean? I flipped out on\nyou last night. Why would...",
+            "text": "Это ещё с чего? Я же вчера на тебя<n> наорала.\nЗачем тебе...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "She looks at me perplexed, and I tell her\nabout the race footage I\nwatched.",
+            "text": "Она недоумённо смотрит на меня, и я\nрассказываю<n> о просмотренной записи забега.",
             "choice_data_list": [
                 "Your final sprint is amazing!"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "Uh huh... So?",
+            "text": "Ну да... И?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "I want us to seize victory together!"
@@ -97,27 +109,27 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "I-I'm, I'm... I'm sho touuuched!",
+            "text": "Я-я, я... Я так трону-у-ута-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Let's gooo! This trainer's got the stuff!\nTaishin, this one's speciaaal!",
+            "text": "Ура-а-а! Этот тренер что надо!<n> Тайшин, он\nосо-о-обенный!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Please... You think everyone's special.",
+            "text": "Да ладно... У тебя все особенные.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "So?! Are you gonna accept?! Are you\ngonna team up?!",
+            "text": "Ну так что?! Ты согласишься?! Будете<n> работать\nвместе?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Wh-why would I pair up with this weirdo?",
+            "text": "С-с какой стати мне работать с этим чудаком?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "A shame. All would have sailed smoothly if\nonly you were on board.",
+            "text": "Жаль. Дай ты согласие — всё прошло<n> бы куда\nпроще.",
             "name": "Симболи Рудольф"
         },
         {
@@ -125,11 +137,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Sorry to intrude. I have a pressing matter\nat hand, and I need your\nassistance, Narita\nTaishin.",
+            "text": "Прости, что вмешиваюсь. У меня срочное дело,<n> и\nмне понадобится твоё содействие, Нарита<n>\nТайшин.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Pre... President?!",
+            "text": "Пре... Президент?!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -141,11 +153,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "The reasons are many: your recent\nlackluster results, concerns for your\n\nwellbeing, and—however noble the\nintention—your repeated\ndisregard for\ncurfew.",
+            "text": "Причин несколько: недавние невыразительные<n>\nрезультаты, опасения за твоё здоровье<n> и, при\nвсей похвальности<n> стремлений, постоянное\nнарушение комендантского<n> часа.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "I presented counterarguments on your\nbehalf, but as matters stand... I\nmust ask\nyou to aid me yourself.",
+            "text": "Я приводила доводы в твою защиту, но в<n>\nсложившихся обстоятельствах... Мне придётся<n>\nпопросить помощи у тебя самой.",
             "name": "Симболи Рудольф"
         },
         {
@@ -153,43 +165,43 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Yes. You see, the concerns about you were\nvoiced predominantly by\nacademy faculty.",
+            "text": "Да. Дело в том, что опасения высказывают<n>\nглавным образом преподаватели академии.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "The simplest way to convince them is to\noffer proof of your abilities.",
+            "text": "Проще всего убедить их, предъявив<n>\nдоказательство твоих способностей.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Please, endeavor to dispel the accusations\nagainst you, Narita\nTaishin.",
+            "text": "Постарайся развеять сомнения на твой<n> счёт,\nНарита Тайшин.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "(\"Dispel the accusations,\" she says... How\nthe hell am I supposed to\npull that off?)",
+            "text": "(«Развеять сомнения», значит... И<n> как я, чёрт\nвозьми, это сделаю?)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "NOOOOO! We can't let them expel you,\nTaishiiin!",
+            "text": "НЕ-Е-ЕТ! Нельзя, чтобы тебя отчислили,<n>\nТайши-и-ин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "T-Ticket, you... Don't tell me you were\neavesdropping!",
+            "text": "Т-Тикет, ты... Только не говори, что<n>\nподслушивала!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'd NEVER! I was just listening intently!",
+            "text": "НИКОГДА! Я просто внимательно слушала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's exactly what eavesdropping is...",
+            "text": "Это и называется подслушивать...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Indeed. But the situation is more dire than\nI expected.",
+            "text": "Именно. Но положение серьёзнее, чем я<n>ожидала.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hayahide?! Not you too!",
+            "text": "Хаяхиде?! И ты туда же!",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "What should we do?!"
@@ -200,35 +212,35 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Now, if we are to achieve what the\npresident indicated, there is but\none path\navailable.",
+            "text": "Если мы хотим добиться того, о<n> чём говорила\nпрезидент, путь у нас только<n> один.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Whoa, there's a way?! You're amazing,\nHayahideee! Just say the word!\nHow can\nwe help?!",
+            "text": "Ого, есть способ?! Хаяхиде, ты<n> потряса-а-ющая!\nТолько скажи! Что нам<n> делать?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I really don't see why you're so worked up\nabout this.",
+            "text": "Не понимаю, чего вы так<n>всполошились.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "If we are to inspire high expectations of\nyour racing potential, it\nfollows that we\nmust demonstrate it on the track.",
+            "text": "Чтобы в твой потенциал<n> поверили, нам нужно\nпродемонстрировать<n> его на трассе.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We need to gather people for a\nscrimmage. The two of us will join as\nwell.",
+            "text": "Соберём участниц для тренировочного<n> забега. Мы\nвдвоём тоже побежим.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Yeeeah! That's perfect! Let's do this,\nTaishin!",
+            "text": "Да-а-а! Отлично! Давай,<n>Тайшин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You think I need your pity? That I need\nyou to throw a race just to get\na win?",
+            "text": "Думаете, мне нужна ваша жалость?<n> Что без\nподдавков я не выиграю?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Not for a second. Putting me aside, you\nshould know well that there's\none racer\nhere who doesn't know the meaning of\nholding back.",
+            "text": "Ничуть. Даже если не брать в расчёт<n> меня, ты\nпрекрасно знаешь:<n> кое-кто здесь просто не\nумеет<n> сдерживаться.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -236,11 +248,11 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "The reason we are trying to help is quite\nsimple. Though that which is\nsimple is\noften difficult to put in words.",
+            "text": "Почему мы хотим помочь, объяснить<n> просто. Хотя\nпростые вещи порой<n> труднее всего выразить\nсловами.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "So forget it. I look forward to seeing you\nat the scrimmage, Taishin.",
+            "text": "Так что оставим это. Жду тебя на<n> тренировочном\nзабеге, Тайшин.",
             "name": "Бива Хаяхидэ"
         }
     ]

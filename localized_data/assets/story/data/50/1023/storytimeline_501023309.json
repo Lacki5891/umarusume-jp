@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I heard her voice while I was running.",
+            "text": "Во время забега я слышала её голос.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -10,11 +10,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I can't count how many times all her silly\nyelling\nhas cheered me up.",
+            "text": "Не сосчитать, сколько раз её дурашливые крики<n>\nподнимали мне настроение.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But today, it terrified me.",
+            "text": "Но сегодня они меня испугали.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -22,11 +22,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Why isn't anything working? Why can't\nI...",
+            "text": "Почему ничего не выходит? Почему я не<n> могу...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Tic-ke-zo! Tic-ke-zo! Tic-ke-zo!\nTic-ke-zo!",
+            "text": "Ти-ке-зо! Ти-ке-зо! Ти-ке-зо!<n> Ти-ке-зо!",
             "name": "Spectators"
         },
         {
@@ -34,11 +34,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeaaah! I did it, I did it, <i>I did it!</i> I <i>WON!</i>",
+            "text": "Да-а-а! Получилось, получилось, <i>получилось!</i> Я\n<i>ПОБЕДИЛА!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Thank you so much, everyone! I did it! I\nreally did\nit!",
+            "text": "Огромное спасибо всем! Получилось! Правда<n>\nполучилось!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -46,27 +46,27 @@
             "name": "Announcer"
         },
         {
-            "text": "Thank you! I'm so, so, so happy right\nnow!",
+            "text": "Спасибо! Я сейчас такая, такая, такая<n>\nсчастливая!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I poured my heart and soul into this race.\nWinning\nthe Derby has been my dream\nfor so long, and I\ntrained as hard as I\ncould for it.",
+            "text": "Я вложила в этот забег всю душу. Так<n> давно\nмечтала выиграть дерби<n> и тренировалась ради\nэтого как<n> только могла.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Sob...</i> I did it all for the sake of this\nvictory!",
+            "text": "<i>Хнык...</i> Всё ради этой<n> победы!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "And you did fantastic!",
+            "text": "И вы прекрасно справились!",
             "name": "Announcer"
         },
         {
-            "text": "I'm gonna work even harder! I'm gonna\nkeep\ngiving my fans the most exciting\nraces possible!",
+            "text": "Буду стараться ещё усерднее! Хочу и<n> дальше\nдарить болельщикам самые<n> захватывающие забеги!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Thank you for your support, everyone! I\nhope\nyou'll continue to cheer me on!",
+            "text": "Спасибо за поддержку, все! Надеюсь,<n> вы и\nдальше будете за меня болеть!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -74,11 +74,11 @@
             "name": "Монолог"
         },
         {
-            "text": "She's planning to become even faster\nthan that?",
+            "text": "Она собирается стать ещё<n> быстрее?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "If she does, then I'll... I'll...",
+            "text": "Тогда я... Я...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -89,7 +89,7 @@
             ]
         },
         {
-            "text": "Thanks, but... I wasn't good enough—I\nlost.",
+            "text": "Спасибо, но... Я не справилась. Я<n> проиграла.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -97,11 +97,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "She's still reeling from the loss and\nremains silent.",
+            "text": "Она всё ещё не оправилась от поражения<n> и\nмолчит.",
             "name": "Монолог"
         },
         {
-            "text": "What can I say to make her feel better?\nIt reminds\nme of before...",
+            "text": "Что сказать, чтобы помочь? Вспоминается<n>\nпрежний случай...",
             "name": "Монолог"
         },
         {
@@ -120,14 +120,14 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Her shoulders jump. It appears she does,\nand her\ncurrent worries have some\nconnection to it.",
+            "text": "Она вздрагивает. Кажется, помнит.<n> И нынешние\nтревоги как-то с<n> этим связаны.",
             "name": "Монолог",
             "choice_data_list": [
                 "What have you been thinking about since then?"
             ]
         },
         {
-            "text": "Talk about rubbing salt in the wound...",
+            "text": "Прямо соль на рану...",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -135,23 +135,23 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I can't stop thinking about how I keep\nlosing.",
+            "text": "Не могу перестать думать о своих<n> поражениях.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I've lost twice now. Once to Taishin at\nthe Satsuki\nSho, and again to Ticket at\nthe Japanese Derby.",
+            "text": "Я проиграла уже дважды. Тайшин<n> на Сацуки Сё и\nТикет на<n> Японском дерби.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We planned for so many scenarios and\ntried to\nanticipate so many variables. But\nthey just have\nsomething I lack.",
+            "text": "Мы предусмотрели столько сценариев,<n> пытались\nучесть столько переменных. Но у них<n> просто\nесть что-то, чего нет у меня.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I don't know what to do.",
+            "text": "Не знаю, что делать.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Whatever that something is, if it's not\nsimply an\noversight... If it's something I'm\nintrinsically\nmissing, then beating them is\nimpossible.",
+            "text": "Если это не просто упущение...<n> Если во мне\nизначально недостаёт<n> чего-то важного, победить\nих<n> невозможно.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "I think I understand now."
@@ -172,7 +172,7 @@
             ]
         },
         {
-            "text": "Where are you getting that confidence\nfrom? I\ndon't have the foggiest idea\nwhat it could be, so\nhow am I supposed\nto solve for it?",
+            "text": "Откуда такая уверенность?<n> Я понятия не имею,\nчто<n> это за величина. Как же<n> её найти?",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -180,14 +180,14 @@
             "name": "Монолог"
         },
         {
-            "text": "It's why she always tries to solve\neverything alone,\neven when facing an\ninsurmountable challenge.\nBut...",
+            "text": "Поэтому и пытается всё решить<n> одна, даже\nстолкнувшись с<n> непреодолимой трудностью. Но...",
             "name": "Монолог",
             "choice_data_list": [
                 "You can still give it a shot."
             ]
         },
         {
-            "text": "You can't be serious.",
+            "text": "Вы не можете говорить серьёзно.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Hey, if you plug in enough variables, you'll\neventually nail it, right?"
@@ -198,15 +198,15 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "You really think I can find the right\nanswer by\nrepeatedly testing a baseless\ncalculation?",
+            "text": "Вы правда думаете, что я найду верный<n> ответ,\nмногократно проверяя ничем не обоснованный<n>\nрасчёт?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "That's absolutely absurd. Not only does\nit make\nno sense, it's completely\nillogical.",
+            "text": "Это полная нелепица. Не только<n> бессмысленно,\nно и совершенно<n> нелогично.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Only someone utterly desperate to solve\nan\nequation would try something like\nthat.",
+            "text": "Такое попробует лишь тот, кто<n> отчаянно хочет\nрешить<n> уравнение.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Which is why I suggested it."
@@ -217,11 +217,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "You know me too well.",
+            "text": "Вы слишком хорошо меня знаете.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We stay and talk in the waiting room for\na while.",
+            "text": "Мы ещё некоторое время разговариваем в комнате<n>\nожидания.",
             "name": "Монолог"
         },
         {
@@ -229,60 +229,60 @@
             "name": "Монолог"
         },
         {
-            "text": "I've identified what our priority should\nbe based\non our discussion.",
+            "text": "После нашего разговора я поняла,<n> что сейчас\nважнее всего.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "And that is?"
             ]
         },
         {
-            "text": "Equipping me with the iron will to\nimprove. I need\nyou to think back for a\nsecond.",
+            "text": "Обрести железную волю<n> становиться лучше.\nВспомните на<n> минуту.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Tch... I'm fine. I can keep going.",
+            "text": "Тц... В порядке. Могу продолжать.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "You saw Hayahide's race. She was\namazing. I want\nto win harder than ever,\nbut...",
+            "text": "Ты видела забег Хаяхиде. Она была<n> невероятна.\nМне теперь ещё сильнее хочется победить,<n> но...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I poured my heart and soul into this race.\nWinning\nthe Derby has been my dream\nfor so long, and I\ntrained as hard as I\ncould for it.",
+            "text": "Я вложила в этот забег всю душу. Так<n> давно\nмечтала выиграть дерби<n> и тренировалась ради\nэтого как<n> только могла.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "My hypothesis is that Ticket and\nTaishin's\nwillingness to do whatever it\ntakes to win is the\nsource of their drive\nand determination.",
+            "text": "Предполагаю, именно готовность<n> сделать ради\nпобеды всё что угодно<n> даёт Тикет и Тайшин\nтакую целеустремлённость<n> и решимость.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Makes sense."
             ]
         },
         {
-            "text": "Good. I have a favor to ask you.",
+            "text": "Хорошо. У меня к вам просьба.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Going forward, don't be afraid to push\nme to my\nlimits. In fact, I <i>want</i> you to\nmake me work harder.",
+            "text": "Отныне не бойтесь доводить меня до<n> предела.\nБолее того, я <i>хочу,</i> чтобы вы<n> давали мне больше\nнагрузки.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Are you sure?"
             ]
         },
         {
-            "text": "I'm sure. I don't ever want to taste\ndefeat again,\nand to ensure that I don't,\nI need to push myself\nharder!",
+            "text": "Уверена. Я больше не хочу знать<n> вкус\nпоражения. А для этого нужно<n> требовать от себя\nбольшего!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "She starts running again, this time with a\nnew\nstrategy.",
+            "text": "Она снова приступает к тренировкам — теперь с<n>\nновой стратегией.",
             "name": "Монолог"
         },
         {
-            "text": "I won't ever lose again!",
+            "text": "Я больше никогда не проиграю!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "And so, with a determination bordering\non\nobsession...",
+            "text": "С решимостью, граничащей с<n> одержимостью...",
             "name": "Монолог"
         },
         {

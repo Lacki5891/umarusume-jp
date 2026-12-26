@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One morning, as I arrive at the academy\ngate...",
+            "text": "Однажды утром у ворот<n>академии...",
             "name": "Монолог"
         },
         {
@@ -10,37 +10,37 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Good morning! Isn't this weather the\nbest?",
+            "text": "Доброе утро! Погода замечательная,<n>правда?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Why are you wearing your signature racewear?"
             ]
         },
         {
-            "text": "We've got a biiig test today! If I fail, I'll\nneed to\ntake extra classes!",
+            "text": "У нас сегодня важная контрольная! Если\nпровалю, придётся<n> ходить на дополнительные\nзанятия!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I actually tried my best to study, but I'm\nnot\nconfident at all...",
+            "text": "Я, вообще-то, старалась готовиться, но совсем<n>\nв себе не уверена...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's where the signature racewear\ncomes in!",
+            "text": "Вот тут-то и пригодится соревновательная<n>форма!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Meaning... what, exactly?"
             ]
         },
         {
-            "text": "Well, you know—when I wear this, I feel\nlike I can\nwin any race, right?!",
+            "text": "Ну, понимаешь: когда я её надеваю, кажется,<n>\nчто могу выиграть любой забег!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So if I take my test in my racewear, I'm\nsure I'll get\na WAY better score!",
+            "text": "Значит, если писать контрольную в этой форме,<n>\nоценка точно будет НАМНОГО лучше!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Having confidence will probably help\nher on the\ntest, but I can't imagine her\nteacher will like it.",
+            "text": "Уверенность наверняка поможет на<n> контрольной.\nНо преподавателю такой наряд<n> вряд ли\nпонравится.",
             "name": "Монолог",
             "choice_data_list": [
                 "Let's explain the racewear to your teacher\ntogether.",
@@ -48,45 +48,45 @@
             ]
         },
         {
-            "text": "Whoa, wait, huh?! Are you really coming\nwith me?",
+            "text": "Ого, погоди, что?! Ты правда пойдёшь<n>со мной?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I tell her that, as her trainer, I should\nhelp explain\nthe effect of the racewear\nin avoiding the need\nfor extra classes.",
+            "text": "Как тренеру мне стоит помочь объяснить,<n> как\nэта форма убережёт её от дополнительных<n>\nзанятий. Об этом я ей и говорю.",
             "name": "Монолог"
         },
         {
-            "text": "Does that mean you're going to watch\nover me\nduring my test?!",
+            "text": "То есть ты будешь за мной присматривать<n> на\nконтрольной?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Then I'll definitely get full marks! Yay!",
+            "text": "Тогда точно получу высший балл! Ура!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "(I think she's misunderstanding something...)"
             ]
         },
         {
-            "text": "Come on, let's hurry to the classroom!\nHehe, this\nis just like parents' day!",
+            "text": "Ну же, скорее в класс! Хе-хе, прямо как<n> день\nоткрытых уроков для родителей!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Teeeaach! I brought my trainer!",
+            "text": "Учи-и-итель! Я привела тренера!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oh? But why? And why are you wearing\nyour\nracewear?!",
+            "text": "О? Но зачем? И почему ты в соревновательной<n>\nформе?!",
             "name": "Teacher",
             "choice_data_list": [
                 "Excuse me, I'll explain..."
             ]
         },
         {
-            "text": "Hehehe! I'm gonna get full marks!",
+            "text": "Хе-хе-хе! Получу высший балл!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "After I explain the situation, the teacher\nagrees\nto let Ticket stay in her racewear.\nAll that's left is\nto see how she fares...",
+            "text": "Выслушав объяснение, преподаватель разрешает<n>\nТикет остаться в соревновательной форме.<n>\nОстаётся посмотреть, как она справится...",
             "name": "Монолог"
         },
         {
@@ -94,75 +94,88 @@
             "name": "Teacher"
         },
         {
-            "text": "B-but she got a perfect score?! It's only\na quiz,\nbut this is incredible!",
+            "text": "А т-тут все ответы правильные?! Это всего лишь<n>\nнебольшой тест, но всё равно невероятно!",
             "name": "Teacher"
         },
         {
-            "text": "Woohoo! I did it! FULL MAAARKS!",
+            "text": "Ура! Получилось! ВЫСШИЙ БА-А-АЛЛ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It's all thanks to my racewear! I'm SUPER\nhappy!",
+            "text": "Всё благодаря моей форме! Я<n>СУПЕРсчастлива!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Whaaat?! Why can't I take the test\ndressed like\nthis?!",
+            "text": "Тикет в восторге. А потрясённый силой<n>\nсоревновательной формы преподаватель<n> запрещает\nей снова приходить в таком<n> виде на уроки.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Your teacher will scold you."
             ]
         },
         {
-            "text": "Is that for real?! Hmm, I don't want\nthat...",
-            "name": "Уиннинг Тикит"
+            "text": "Что-о-о?! Почему нельзя писать контрольную<n> в\nэтом наряде?!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Преподаватель будет ругаться.",
+                "Преподаватель будет ругаться."
+            ]
         },
         {
-            "text": "But I hate doing extra classes even more.\nAre you\nsure I can't use the power of my\nracewear?",
+            "text": "Правда?! Хм, не<n>хочется...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Maybe you'll get better results in your uniform."
             ]
         },
         {
-            "text": "I tell her that when she's wearing her\nuniform, she\nmight remember things she\nheard while in class.\nThis makes her\nthink.",
-            "name": "Монолог"
+            "text": "Но дополнительные занятия я ненавижу ещё\nбольше.<n> Точно нельзя воспользоваться силой\nсоревновательной<n> формы?",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Может, в школьной форме результат будет\nлучше."
+            ]
         },
         {
             "text": "...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Waaaahhhh! I'm so s-sorryyyy!",
+            "text": "...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "...?"
             ]
         },
         {
-            "text": "My uniform was always, ALWAYS with\nme when I\nstudied... It tried so hard to\nhelp me, but I...",
+            "text": "Уа-а-а! Прости-и-ите!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "...?"
+            ]
+        },
+        {
+            "text": "Моя школьная форма всегда, ВСЕГДА была<n> со\nмной, когда я училась... Так старалась<n> мне\nпомогать, а я...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I almost left my precious partner\nbehind... I'm so\nsorry for thinking of\nbetraying yoouuu! <i>Sniffle!</i>",
+            "text": "Я чуть не оставила свою дорогую<n> напарницу...\nПрости за мысли о<n> предательстве! <i>Шмыг!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I won't do that ever again! Let's get\nthrough the\ntest <i>together</i> !",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "<i>Sniff...</i> Trainer, thanks for helping me\nunderstand!",
+            "text": "Больше так не буду! Пройдём эту<n> контрольную\n<i>вместе!</i>",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Uh, sure!"
             ]
         },
         {
-            "text": "Wait for me, uniform! I'll come and get\nchanged\nright now!",
-            "name": "Уиннинг Тикит"
+            "text": "<i>Шмыг...</i> Тренер, спасибо! Теперь я<n>всё поняла!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Эм, пожалуйста!"
+            ]
         },
         {
-            "text": "Ticket is overjoyed, but the shocked\nteacher,\ntrembling before the might of\nthe racewear,\nforbids her from wearing it\nagain to class.",
+            "text": "Жди меня, школьная форма! Сейчас прибегу<n>\nпереодеваться!",
             "name": "Монолог"
         },
         {

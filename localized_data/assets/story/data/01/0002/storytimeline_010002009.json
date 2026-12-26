@@ -2,23 +2,32 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "A decorated runner who passes on her\n\nambition to your trainee is called a\n\nVeteran Umamusume.",
+            "text": "Прославленная Ума, которая передает<n>свои стремления\nвашей воспитаннице, называется<n>Умамусумэ-ветераном.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "Умамусумэ-ветераном"
+            ]
+        },
+        {
+            "text": "Как только Ума завершает свою Карьеру,<n>она может\nбыть зарегистрирована как Умамусумэ-<n>ветеран\nи выбрана в качестве Наследия.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "зарегистрирована как Умамусумэ-ветеран и выбрана в качестве Наследия"
+            ]
+        },
+        {
+            "text": "А теперь, пожалуйста, сделайте выбор и<n>\nопределите ваше Наследие.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Once a runner has completed her\nCareer,\nshe can be registered as a\nVeteran\nUmamusume and chosen as a\nLegacy.",
-            "name": "Тазуна Хаякава"
+            "text": "Наследие может передавать Искры<n>вдохновения, которые\nдают вашей воспитаннице<n>бонусы к характеристикам и\nподсказки к навыкам,<n>помимо прочих преимуществ.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "Искры вдохновения"
+            ]
         },
         {
-            "text": "Now then, go ahead and choose your\n\nLegacies.",
-            "name": "Тазуна Хаякава"
-        },
-        {
-            "text": "Legacies can pass on Sparks of\n\nInspiration, which grant your trainee\n\nattribute boosts and skill hints, among\n\nother benefits.",
-            "name": "Тазуна Хаякава"
-        },
-        {
-            "text": "And don't worry, Legacies can inspire\nnew\ntrainees as many times as you like!",
+            "text": "И не волнуйтесь, Наследие может вдохновлять\n<n>новых воспитанниц сколько угодно раз!",
             "name": "Тазуна Хаякава"
         }
     ]

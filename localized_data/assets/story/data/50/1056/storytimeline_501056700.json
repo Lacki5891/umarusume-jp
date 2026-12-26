@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Yawn...</i> Aye, aye, sir...",
+            "text": "<i>Зевает...</i> Да-да, сэр...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Are you okay?"
             ]
         },
         {
-            "text": "Oh... Trainer... It's you. Perfect timing...",
+            "text": "Ох... тренер... Это ты. Как раз<n>вовремя...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "How about some hot-off-the-press\ndivination,\nready to go? I spent my\nwhole day off thinking it\nup. I didn't get\na wink of sleep!",
+            "text": "Как насчёт свеженького гадания,<n> прямо с пылу с\nжару? Я провела весь<n> свой выходной, придумывая\nего. Ни на<n> секунду не сомкнула глаз!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "First, you make a peace sign like this,\nokay? And\nthen you...",
+            "text": "Сначала сделай знак мира вот так,<n>окей? А\nзатем ты...",
             "name": "Матиканэфукукитару"
         },
         {

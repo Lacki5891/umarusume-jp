@@ -28,14 +28,14 @@
             ]
         },
         {
-            "text": "Oh, c'mon! I'm fine, I tell you!",
+            "text": "Да брось! Говорю же, я в полном<n>порядке!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "The commander's orders are final!"
             ]
         },
         {
-            "text": "Now they're official orders? Drat. Can't\noverride\nthose even if I wanted to...",
+            "text": "Уже официальный приказ? Блин. Его<n>даже при\nвсём желании не перезапишешь...",
             "name": "Голд Шип"
         },
         {
@@ -43,11 +43,11 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Suggestion approved. Golshiroid,\ninitiating\nupgrade sequence!",
+            "text": "Голд Шип недовольна тем, что её<n>уложили в\nпостель на несколько дней, и<n>после полного\nвыздоровления отрывается<n>на полную катушку.",
             "name": "Голд Шип"
         },
         {
-            "text": "Engaging instantaneous upgrade.",
+            "text": "Предложение принято. Голшироид<n>начинает\nпоследовательность обновления!",
             "name": "Голд Шип"
         },
         {
@@ -55,11 +55,11 @@
             "name": "Голд Шип"
         },
         {
-            "text": "What gives?! Everything was fine just a\nsecond\nago...",
+            "text": "Ой-ой-ой!",
             "name": "Голд Шип"
         },
         {
-            "text": "Great, now I'm just a pile of scrap. <i>Sigh...</i>",
+            "text": "Да что за фигня?! Секунду назад<n>всё же\nнормально было...",
             "name": "Голд Шип"
         },
         {
@@ -70,11 +70,11 @@
             ]
         },
         {
-            "text": "Hmm... Confirmation pending.",
+            "text": "Самодиагностика явно не принесла<n>радостных\nвестей, потому что она<n>внезапно становится пугающе\nтихой.",
             "name": "Голд Шип"
         },
         {
-            "text": "Approved. The current operating\nprogram can\nonly be upgraded under\none condition.",
+            "text": "<i>Б-б-бип.</i> Предложение<n>подтверждено.\nЗапуск последовательности<n>обновления!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What condition?"
@@ -85,11 +85,14 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Her self-diagnostics clearly didn't\nproduce good\nresults, because she\nsuddenly gets eerily quiet.",
-            "name": "Монолог"
+            "text": "Одобрено. Текущая операционная<n>система может\nбыть обновлена лишь при<n>одном условии.",
+            "name": "Монолог",
+            "choice_data_list": [
+                "При каком условии?"
+            ]
         },
         {
-            "text": "There's no getting around it. I accept her\n\ncondition, and then two of us rework her\ntraining\nschedule.",
+            "text": "<i>Бип-бип-бип...</i> Для<n>обновления\nГолшироида требуется<n>мороженое из школьного\nларька. Иначе<n>обновление откладывается\nна<n>неопределённый срок.",
             "name": "Монолог"
         },
         {

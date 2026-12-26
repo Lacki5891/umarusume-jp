@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "At long last, we've arrived at the\nlegendary ramen\nshop!",
+            "text": "Наконец-то мы добрались до той<n>самой\nлегендарной рамэнной!",
             "name": "Голд Шип"
         },
         {
-            "text": "We're going to create the best ramen\nshop in\nJapan, and to do that... we've\ngotta steal their\nflavors!",
+            "text": "Мы откроем лучшую рамэнную во всей<n>Японии, а\nдля этого... мы должны<n>выкрасть их секретный вкус!",
             "name": "Голд Шип"
         },
         {
-            "text": "So yeah, we're ordering everything on\nthe menu!\nFollow my lead, Trainer!",
+            "text": "Так что заказываем всё меню<n>подряд! Делай как\nя, Тренер!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Just the special is enough!",
@@ -18,42 +18,45 @@
             ]
         },
         {
-            "text": "Oh, c'mon! Don't chicken out now!",
+            "text": "Да брось! Только не говори, что<n>струсил!",
             "name": "Голд Шип"
         },
         {
-            "text": "Wait a second... Maybe focusing all our\nenergies\nonly on the house special <i>is</i> our\nbest shot...",
+            "text": "Погоди-ка секунду... А ведь<n>сосредоточить все\nсилы на фирменном<n>блюде и впрямь <i>лучшая</i>\nидея...",
             "name": "Голд Шип"
         },
         {
-            "text": "Of course! The house special is the very\n\nmanifestation of the ramen chef's heart\nand soul!\nWhy bother with the rest?!",
+            "text": "Ну конечно! Фирменное блюдо — это<n>же\nвоплощение сердца и души мастера<n>рамэна! Зачем\nразмениваться на<n>остальное?!",
             "name": "Голд Шип"
         },
         {
-            "text": "All right, Chef! What's your top\nrecommendation\nhere?",
+            "text": "Ладно, шеф! Что тут у вас самое<n>коронное?",
             "name": "Голд Шип"
         },
         {
-            "text": "Aww, yeah! Let's start from the top!",
+            "text": "Голд Шип смакует порцию<n>легендарного\nзолотистого бульона с<n>тонкой упругой лапшой. Она\nсделала<n>важный первый шаг на пути к\nрамэнному<n>мастерству.",
             "name": "Голд Шип"
         },
         {
-            "text": "Guh... You're a worthy foe...",
+            "text": "О-о да-а! Начнём с первой строчки<n>меню!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Ohhh, my stomach..."
             ]
         },
         {
-            "text": "But our struggle wasn't for nothing. I can\nsee our\npath to victory!",
-            "name": "Голд Шип"
+            "text": "Гх... Ты достойный соперник...",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "О-о-ох, мой живот..."
+            ]
         },
         {
             "text": "Oh, Trainer!",
             "name": "Голд Шип"
         },
         {
-            "text": "Take my hand! We'll conquer every\nchallenge on\nthe long, rugged road to\nramen mastery!",
+            "text": "О, Тренер!",
             "name": "Голд Шип"
         },
         {

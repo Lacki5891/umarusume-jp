@@ -2,8 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "After the Satsuki Sho, the world shifts its\ngaze\nfrom the \"top two\" to the battle\nbetween the\nthree powerful members of\n\"BNW\"!",
-            "name": "Монолог"
+            "text": "После Сацуки Сё мир переключает<n> внимание с\n«двух фавориток» на<n> поединок трёх сильнейших\nучастниц<n> BNW!",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "BNW"
+            ]
         },
         {
             "text": "Namely—Бива Хаяхидэ, Нарита Таисин,\nand\nУиннинг Тикит.",
@@ -14,7 +17,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Racing against a rival who is striving so\n\nsingle-mindedly toward her dream\nshould have a\ngood effect on Narita\nTaishin... But does it really?",
+            "text": "Соперница, так упорно идущая<n> к мечте, должна<n>\nхорошо влиять на Тайшин...<n> Но так ли это?",
             "name": "Монолог"
         }
     ]

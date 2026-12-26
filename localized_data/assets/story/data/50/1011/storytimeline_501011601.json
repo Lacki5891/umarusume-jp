@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The last race left me with much to\nreflect on.",
+            "text": "Прошлый забег оставил мне много<n>поводов для\nразмышлений.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Thanks to that insight, I was able to take\nfull\nadvantage of what little time I had.",
+            "text": "Благодаря этому озарению я смогла<n>в полной\nмере использовать то немногое<n>время, что у меня\nбыло.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But I refuse to go through that\nexperience again.",
+            "text": "Но я отказываюсь проходить через<n>этот опыт\nснова.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Let's win this one!"
             ]
         },
         {
-            "text": "Hehe. I'll make sure there's no reason for\nregret\nthis time. ♪",
+            "text": "Хе-хе. Я позабочусь о том, чтобы<n>на этот раз\nне было причин для<n>сожалений. ♪",
             "name": "Грасс Вандер"
         }
     ]

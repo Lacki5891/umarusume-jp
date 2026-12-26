@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The autumn Tenno Sho, the Japan Cup,\nand the\nArima Kinen.",
+            "text": "Autumn Tenno Sho, Japan Cup и<n>Arima Kinen.",
             "name": "Монолог"
         },
         {
@@ -10,18 +10,18 @@
             "name": "Монолог"
         },
         {
-            "text": "Phew! That makes the last of them.",
+            "text": "Фух! С этим мы наконец разобрались.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm sorry for taking up so much space in\nyour\noffice.",
+            "text": "Прости, что заняла так много места<n>в твоём\nкабинете.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "That's a lot of stuff."
             ]
         },
         {
-            "text": "Indeed. I'm very thankful for everyone's\n\ngenerosity.",
+            "text": "Да. Я безмерно благодарна каждому<n>за такую\nщедрость.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Congrats again on winning the Senior Autumn\nTriple Crown!"
@@ -32,11 +32,11 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "It was only with your help that I found\nsuccess in\nthe Twin Tenno Sho, a first for\nthe Mejiro family,\nas well as the Senior\nAutumn Triple Crown.",
+            "text": "Лишь с твоей помощью мне удалось<n>одержать\nпобеду в Twin Tenno Sho —<n>впервые для семьи\nМэджиро, — а также в<n>Senior Autumn Triple Crown.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "For all of this, I am extremely grateful.\nThank you\nvery—",
+            "text": "За всё это я бесконечно тебе<n>признательна.\nОгромное тебе спаси...",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -51,46 +51,46 @@
             "name": "???"
         },
         {
-            "text": "Oh... I'm sorry. Were you in the middle\nof\nsomething?",
+            "text": "Ой... Прошу прощения. Я вам не<n>помешала?",
             "name": "Сатоно Даймонд"
         },
         {
-            "text": "Satono. No, you aren't interrupting\nanything.\nWhat can we do for you?",
+            "text": "Сатоно. Вовсе нет, ты ничему не<n>помешала. Чем\nмы можем помочь?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I came to congratulate the two of you.\n\nCongratulations on your Senior Autumn\nTriple\nCrown!",
+            "text": "Я пришла поздравить вас обоих.<n>Поздравляю с\nпобедой в Senior Autumn<n>Triple Crown!",
             "name": "Сатоно Даймонд"
         },
         {
-            "text": "Ah... That's very thoughtful of you.\nThank you for\ngoing out of your way.",
+            "text": "Ах... Это очень мило с твоей<n>стороны.\nСпасибо, что зашла.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "But we've already received your\ncelebratory gift,\nSatono.",
+            "text": "Но мы уже получили твой<n>праздничный подарок,\nСатоно.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "It was the largest package to come—a\ngolden\nclaw machine filled with plushies\nof myself.",
+            "text": "Это была самая огромная коробка из<n>всех —\nзолотой автомат-хватайка,<n>доверху наполненный\nплюшевыми фигурками<n>меня.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "(It was the <i>heaviest</i> gift too!)"
             ]
         },
         {
-            "text": "No, that alone isn't enough! That's why I\ncame to\nspeak with you directly.",
+            "text": "Нет, одного этого недостаточно!<n>Вот почему я\nпришла поговорить лично.",
             "name": "Сатоно Даймонд"
         },
         {
-            "text": "You're truly amazing, McQueen. I was\nreminded\nof this when I saw you race the\nother day.",
+            "text": "Ты поистине поразительна, МакКуин.<n>Я вновь\nвспомнила об этом, когда<n>наблюдала за твоим\nзабегом на днях.",
             "name": "Сатоно Даймонд"
         },
         {
-            "text": "You've become an even more dazzling\nrole model\nfor the rest of us. I've never\nbeen happier.",
+            "text": "Ты стала ещё более ослепительным<n>примером для\nподражания для всех нас. Я<n>безмерно счастлива.",
             "name": "Сатоно Даймонд"
         },
         {
-            "text": "I will put all my efforts into pursuing the\nkind of\nradiance you have.",
+            "text": "Я приложу все силы, чтобы<n>приблизиться к\nтакому же сиянию.",
             "name": "Сатоно Даймонд"
         },
         {
@@ -102,11 +102,11 @@
             "name": "Сатоно Даймонд"
         },
         {
-            "text": "My apologies. That just didn't sound like\nmuch of\na congratulatory thing to say.",
+            "text": "Прошу прощения. Просто это<n>прозвучало не\nсовсем как поздравление.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "You seemed to be declaring your\nintentions to\nsurpass me one day.",
+            "text": "Похоже, ты только что объявила о<n>своём\nнамерении однажды превзойти меня.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -114,15 +114,15 @@
             "name": "Сатоно Даймонд"
         },
         {
-            "text": "Oh, it's all right though, don't worry. I\naccept\nyour competitive spirit as the\ngreatest\ncongratulations I could receive.",
+            "text": "О, всё в порядке, не переживай. Я<n>принимаю\nтвой дух соперничества как<n>величайшее поздравление\nиз всех<n>возможных.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I look forward to competing with you.\nThe\nchallenge you bring will push me to\neven greater\nheights.",
+            "text": "Я с нетерпением буду ждать<n>возможности\nпосоревноваться с тобой.<n>Твой вызов подтолкнёт\nменя к ещё<n>большим вершинам.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Okay. I know I'll get there someday!",
+            "text": "Хорошо. Я верю, что однажды<n>достигну этой\nвершины!",
             "name": "Сатоно Даймонд"
         },
         {
@@ -130,7 +130,7 @@
             "name": "Монолог"
         },
         {
-            "text": "By the way, are you enjoying the claw\ngame?",
+            "text": "Кстати, тебе нравится автомат-<n>хватайка?",
             "name": "Сатоно Даймонд"
         },
         {
@@ -138,7 +138,7 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Hmm? Since you knew what was inside\nthe box, I\nassumed you'd played it\nalready.",
+            "text": "Хм? Раз ты знала, что внутри<n>коробки, я\nрешила, что ты уже успела<n>сыграть.",
             "name": "Сатоно Даймонд"
         },
         {
@@ -146,7 +146,7 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I-I certainly intend to capture all of the\nplushies\none of these days!",
+            "text": "Я... я непременно вытащу оттуда<n>все плюшевые\nигрушки на днях!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "(She goofed.)"

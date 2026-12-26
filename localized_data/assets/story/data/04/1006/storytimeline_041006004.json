@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Five days left until tryouts...",
+            "text": "До отборочных остаётся пять дней...",
             "name": "Монолог"
         },
         {
@@ -10,11 +10,11 @@
             "name": "Монолог"
         },
         {
-            "text": "New shoes? For me?",
+            "text": "Новые кроссовки? Мне?",
             "name": "Огури Кэп"
         },
         {
-            "text": "...But why? I'm not even your trainee yet.",
+            "text": "...Но зачем? Я ведь даже не твоя<n>подопечная.",
             "name": "Огури Кэп"
         },
         {
@@ -22,11 +22,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Tama said that? I see. So that's how\ntryouts work.",
+            "text": "Тама так сказала? Понятно. Значит, вот<n>как устроен\nотбор.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Got it. Thanks for the shoes. I'll break\nthem in as I practice for the\nrace.",
+            "text": "Ясно. Спасибо за кроссовки. Разношу их,<n>пока буду\nготовиться к забегу.",
             "name": "Огури Кэп"
         },
         {
@@ -34,11 +34,11 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Pant, pant...</i> <i>Huff, huff...</i> Haha... Hahahaha!",
+            "text": "<i>Фух, фух...</i> <i>Ха, ха...</i> Ха-<n>ха... Ха-ха-\nха-ха!",
             "name": "Огури Кэп"
         },
         {
-            "text": "This is amazing! My legs... are light as\nfeathers!",
+            "text": "Потрясающе! Ноги... словно пёрышки,<n>такие лёгкие!",
             "name": "Огури Кэп"
         },
         {
@@ -46,11 +46,11 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "Thank you again for the shoes.",
+            "text": "Ещё раз спасибо за кроссовки.",
             "name": "Огури Кэп"
         },
         {
-            "text": "They're... absolutely perfect. I'll take good\ncare of them.",
+            "text": "Они... просто идеальны. Я буду их<n>беречь.",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "I'm just glad to see you running so happily."
@@ -68,26 +68,26 @@
             ]
         },
         {
-            "text": "It's no big deal... I think. It's just... Uh...",
+            "text": "Ничего страшного... наверное. Просто...<n>Эм...",
             "name": "Огури Кэп"
         },
         {
-            "text": "What you said. It felt really... familiar...",
+            "text": "То, что ты сказал. Это прозвучало<n>так... знакомо...",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Familiar?"
             ]
         },
         {
-            "text": "It's nothing. Don't worry about it.",
+            "text": "Ничего. Не бери в голову.",
             "name": "Огури Кэп"
         },
         {
-            "text": "In any case, thank you one last time for\nthe shoes. I promise to pull\nout all the\nstops come tryouts.",
+            "text": "В любом случае, ещё раз огромное<n>спасибо за обувь.\nОбещаю выложиться без<n>остатка на отборочных.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Five days pass, and the time for tryouts\nfinally arrives.",
+            "text": "Проходит пять дней, и наконец наступает<n>время\nотборочных забегов.",
             "name": "Монолог"
         },
         {
@@ -95,31 +95,31 @@
             "name": "Монолог"
         },
         {
-            "text": "The podiums are absolutely buzzing with\nexcitement.  If I didn't know\nany better, I'd\nthink this is a G1 race.",
+            "text": "Трибуны просто гудят от предвкушения.<n>Если бы я не\nзнал, что это отбор,<n>подумал бы, что попал на\nзабег G1.",
             "name": "Монолог"
         },
         {
-            "text": "Wow. There sure are a lot of people here\ntoday.",
+            "text": "Ух ты. Сколько же сегодня здесь людей.",
             "name": "Супер Крик"
         },
         {
-            "text": "You're right. Are tryouts always like this?",
+            "text": "И правда. На отборочных всегда так?",
             "name": "Огури Кэп"
         },
         {
-            "text": "No, actually. It's quite unusual to have this\nlarge of an audience... I\nwonder if there's\nsome celebrity here today.",
+            "text": "Вообще-то нет. Столько зрителей бывает<n>очень редко...\nИнтересно, может,<n>сегодня здесь какая-нибудь\nзнаменитость?",
             "name": "Супер Крик"
         },
         {
-            "text": "A celebrity? That would explain the\ncrowd.",
+            "text": "Знаменитость? Это бы объяснило такую<n>толпу.",
             "name": "Огури Кэп"
         },
         {
             "text": "Супер Крик, please get ready for the\nrace!",
-            "name": "Tryouts Staff A"
+            "name": "Сотрудница отбора А"
         },
         {
-            "text": "Yes, ma'am! I'll be right there! I have to go\nnow.",
+            "text": "Да, сейчас буду! Мне уже пора идти.",
             "name": "Супер Крик"
         },
         {
@@ -127,15 +127,15 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "Wait, who even was that?",
+            "text": "Погодите, а кто это вообще была?",
             "name": "Огури Кэп"
         },
         {
-            "text": "The two are completely oblivious to all the\nattention they're\ngarnering. Although\nmaybe in this case, ignorance is bliss...",
+            "text": "Обе совершенно не замечают, сколько<n>внимания\nпривлекают. Хотя, возможно, в<n>данном случае\nневедение — к лучшему...",
             "name": "Монолог"
         },
         {
-            "text": "Not that it matters. Once they start racing,\nthe crowd roars with\nexcitement, and it's\nclear why everyone's here today.",
+            "text": "Впрочем, это неважно. Как только<n>начинается забег,\nтолпа взрывается<n>восторженным рёвом, и сразу\nстановится<n>ясно, ради кого сегодня все собрались.",
             "name": "Монолог"
         },
         {
@@ -143,43 +143,43 @@
             "name": "Комментатор"
         },
         {
-            "text": "Almost there! She's taking the lead! But\nwait! Creek is speeding up!\nWill she be\nable to lose Oguri?! It's gonna be a close\nmatch! Who will\nwin?! Oguri or Creek?!",
+            "text": "Почти догнала! Она вырывается вперёд!<n>Но постойте!\nКрик ускоряется! Сможет ли<n>она оторваться от\nОгури?! Намечается<n>напряжённая борьба! Кто же\nпобедит?!<n>Огури или Крик?!",
             "name": "Комментатор"
         },
         {
-            "text": "Oguri ends up in second place behind\nSuper Creek, who won by a\nmere fraction\nof a second.",
+            "text": "Огури финиширует второй, уступив Супер<n>Крик буквально\nдолю секунды.",
             "name": "Монолог"
         },
         {
-            "text": "Second place... Huh...",
+            "text": "Второе место... Вот как...",
             "name": "Огури Кэп"
         },
         {
-            "text": "I got brand-new shoes... and ran as fast as I\ncould... But I still got\nsecond...",
+            "text": "У меня были новенькие кроссовки... и я<n>бежала изо\nвсех сил... Но всё равно<n>пришла второй...",
             "name": "Огури Кэп"
         },
         {
-            "text": "This place really is something else. Once I\ndebut, I'll be able to race\neven more rivals\nlike Tama and Creek...",
+            "text": "Это место и впрямь особенное. После<n>дебюта я смогу\nсоревноваться с ещё<n>большим числом соперниц вроде\nТамы и<n>Крик...",
             "name": "Огури Кэп"
         },
         {
-            "text": "This is awesome... and exciting!",
+            "text": "Это здорово... и так захватывает!",
             "name": "Огури Кэп"
         },
         {
             "text": "Nice job, Огури Кэп! You were amazing!",
-            "name": "Skilled Trainer A"
+            "name": "Опытный тренер А"
         },
         {
-            "text": "Indeed. Very impressive. I'm currently\nlooking to recruit more talented\nrunners to\ntrain under my tutelage, if you're\ninterested...",
-            "name": "Veteran Trainer A"
+            "text": "Весьма впечатляюще. Я сейчас как раз<n>набираю\nталантливых Ум к себе в<n>команду, если тебе\nинтересно...",
+            "name": "Тренер-ветеран А"
         },
         {
-            "text": "Ah, right... I need to get scouted before I\ncan make my debut...",
+            "text": "А, точно... Чтобы дебютировать, меня<n>должен кто-\nнибудь выбрать...",
             "name": "Огури Кэп"
         },
         {
-            "text": "Thanks, but... Sorry, I'll have to decline.\nExcuse me.",
+            "text": "Спасибо, но... Простите, мне придётся<n>отказаться.\nИзвините.",
             "name": "Огури Кэп"
         },
         {
@@ -187,7 +187,7 @@
             "name": "Монолог"
         },
         {
-            "text": "...Did you watch the race?",
+            "text": "...Ты смотрел забег?",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Yep! You were amazing!"
@@ -198,7 +198,7 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "Um... yeah, it has to be you.",
+            "text": "Эм... да, это должен быть именно ты.",
             "name": "Огури Кэп"
         },
         {
@@ -206,15 +206,15 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "The guidance you gave and your words of\nsupport... They felt\ngenuine.",
+            "text": "Твои советы и слова поддержки... В них<n>чувствовалась\nискренность.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Praise or criticism, you're genuine like the\nfolks back home. It feels\nnice. Really takes\nme back.",
+            "text": "И в похвале, и в замечаниях ты такой же<n>искренний,\nкак мои земляки. Мне с тобой<n>спокойно. Как будто\nснова дома<n>оказалась.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Even though I'm far from home, as long as\nyou're my trainer, I feel like\nI can ease my\nmind and put my all into running.",
+            "text": "Даже вдали от дома, пока ты будешь моим<n>тренером, я\nчувствую, что смогу не<n>переживать и полностью\nотдаться бегу.",
             "name": "Огури Кэп"
         },
         {
@@ -225,11 +225,11 @@
             ]
         },
         {
-            "text": "...Of course! I wouldn't want anything less.\nLet's do it!",
+            "text": "...Конечно! Другого ответа я и не<n>ждала. Договорились!",
             "name": "Огури Кэп"
         },
         {
-            "text": "All right. First things first...",
+            "text": "Так. Но первым делом...",
             "name": "Огури Кэп"
         },
         {
@@ -237,7 +237,7 @@
             "name": "Монолог"
         },
         {
-            "text": "...Let's grab something to eat.",
+            "text": "...Давай пойдём перекусим.",
             "name": "Огури Кэп"
         },
         {

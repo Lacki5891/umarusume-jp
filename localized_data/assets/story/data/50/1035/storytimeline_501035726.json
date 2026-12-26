@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, while out and about with\nWinning\nTicket...",
+            "text": "Однажды на прогулке с<n>Уиннинг Тикет...",
             "name": "Монолог"
         },
         {
-            "text": "Hahaha! It's so fun to hang out with you,\nTrainer!",
+            "text": "Ха-ха-ха! С тобой так весело гулять,<n>тренер!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -14,44 +14,44 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Waaahhhh! Traineeer!",
+            "text": "Уа-а-а! Тре-е-ене-е-ер!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "What's wrong?!"
             ]
         },
         {
-            "text": "Following her gaze as she yells, I see a\nbunch of\nclaw machines packed with\nplush toys.",
+            "text": "Проследив за её взглядом, я замечаю ряд<n>\nавтоматов с клешнёй, набитых мягкими<n>\nигрушками.",
             "name": "Монолог"
         },
         {
-            "text": "I just realized something terrible.",
+            "text": "Я только что поняла кое-что ужасное.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm happy as can be, 'cause I've got you\nto hang\nout with...",
+            "text": "Я такая счастливая, потому что могу<n> гулять с\nтобой...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But what about those cuties? If nobody\ntakes\nthem home, won't they be stuck in\nthere forever?",
+            "text": "А как же эти милашки? Если никто не<n> заберёт их\nдомой, они навсегда останутся<n> взаперти?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Huh... I guess so."
             ]
         },
         {
-            "text": "Waaaah! That's so <i>saaad!</i> We have to\nsave them!",
+            "text": "Уа-а-а! Это же так <i>грустно-о-о!</i> Надо их<n>спасти!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Now that she's grown attached to the\nplushies, I\ncan see her crying over their\nlonesome fate for\nthe rest of the day...",
+            "text": "Она уже привязалась к игрушкам.<n> Такими темпами\nбудет весь день<n> оплакивать их одинокую\nсудьбу...",
             "name": "Монолог",
             "choice_data_list": [
                 "Got it. I'll save them."
             ]
         },
         {
-            "text": "Woohoo, Trainer! I'll be cheering you on!",
+            "text": "Ура, тренер! Я буду за тебя болеть!",
             "name": "Уиннинг Тикит"
         },
         {

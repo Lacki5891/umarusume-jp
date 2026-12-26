@@ -2,19 +2,25 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "We're finally ready to give racing a try!",
+            "text": "Мы наконец-то готовы попробовать<n>свои силы в забегах!",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Attention! Before participating in a race,\n\nbe sure to always check your skills!",
-            "name": "Директор Акикава"
+            "text": "Внимание! Перед участием в забеге<n>всегда\nобязательно проверяйте свои<n>навыки!",
+            "name": "Директор Акикава",
+            "color_text_info_list": [
+                "навыки"
+            ]
         },
         {
-            "text": "Take this! Allow me to grant you some\n\nskill points for this special occasion!",
-            "name": "Директор Акикава"
+            "text": "Держите! Позвольте мне подарить вам<n>немного очков\nнавыков по<n>этому особому случаю!",
+            "name": "Директор Акикава",
+            "color_text_info_list": [
+                "очков навыков"
+            ]
         },
         {
-            "text": "Skill points can be acquired at various\n\ntimes during your Career playthrough!",
+            "text": "Очки навыков можно получать в разное<n>время\nво время прохождения карьеры!",
             "name": "Тазуна Хаякава"
         }
     ]

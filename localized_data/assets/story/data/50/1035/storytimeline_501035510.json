@@ -2,49 +2,49 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Whoaaaa! What's with this huge\ndownpour?!",
+            "text": "Ух ты-ы-ы! Что это за<n>ливень?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Wow, it's basically flooding! I can't even\nsee the\ntrack! If this keeps up, today's\ntraining is gonna\nbe...",
+            "text": "Да тут почти потоп! Даже дорожки не<n> видно!\nЕсли так пойдёт, сегодняшняя<n> тренировка...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Impossible, I'd say."
             ]
         },
         {
-            "text": "Oh NOOO! And today I was thinking of\nrunning\nwith Taishin too!",
+            "text": "О НЕТ! А я сегодня как раз хотела<n> побегать с\nТайшин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What? I don't remember you asking me.",
+            "text": "Что? Не помню, чтобы ты меня спрашивала.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Trainer! Can't you make the clouds go\naway?",
+            "text": "Тренер! А можешь облака<n>разогнать?",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "That's... out of my pay grade."
             ]
         },
         {
-            "text": "But at this rate, I can't run with Taishiiin!",
+            "text": "Но так я не смогу побегать с Тайши-и-ин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Like I said, you never—ugh, whatever...",
+            "text": "Говорю же, ты меня даже... Ух, ладно...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Besides, no one can change the weather.\nIt's\nnever gonna happen.",
+            "text": "И вообще, погоду никто изменить не<n> может.\nНичего не выйдет.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Really? Are you sure?",
+            "text": "Правда? Точно?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ticket looks over my way with hope in\nher eyes.",
+            "text": "Тикет с надеждой смотрит в мою<n>сторону.",
             "name": "Монолог",
             "choice_data_list": [
                 "We could make some sunshine dolls to pray for\nsunny weather.",
@@ -52,23 +52,23 @@
             ]
         },
         {
-            "text": "That's a great idea! Taishin, come join\nus!",
+            "text": "Отличная идея! Тайшин, давай с<n>нами!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Sunshine dolls? What are you, a little\nkid? I'm not\ndoing that.",
+            "text": "Куколки на ясную погоду? Ты что, маленькая?<n> Я\nэтим заниматься не буду.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Why not? It's fun! At least watch me\nmake one!",
+            "text": "Почему? Это весело! Хотя бы посмотри, как<n> я\nделаю!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oh, come <i>on...</i>",
+            "text": "Да <i>брось ты...</i>",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Let's see. We'll need a white\nhandkerchief and\nsomething to fill it up\nwith... Trainer, do you have\nstuff in your\noffice? Let's go look!",
+            "text": "Так... Нужен белый<n> платочек и что-нибудь\nвнутрь.<n> Тренер, у тебя в кабинете такое есть?<n>\nПойдём поищем!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -76,97 +76,104 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Look at this, Trainer! I made so many\nsunshine\ndolls!",
+            "text": "Смотри, тренер! Сколько куколок на ясную<n>\nпогоду я сделала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "A whole pile of them is sitting on my\ndesk.",
+            "text": "На моём столе возвышается целая<n>гора.",
             "name": "Монолог"
         },
         {
-            "text": "I figured if I'm putting up one, I might as\nwell\nmake a whole bunch. Maybe it'll\nwork faster that\nway!",
+            "text": "Я подумала: раз уж одну вешать, можно<n> сразу\nцелую кучу сделать. Может, так<n> быстрее\nсработает!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ugh, the sight of all those dolls in one\nplace is\nkinda creeping me out...",
+            "text": "Ух, от такого количества куколок в<n> одном месте\nмне жутковато...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "How did you not get sick of making\nthem?",
+            "text": "Как тебе не надоело их<n>делать?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Get sick of it? As long as I've got\nmaterials, I\ncould make them forever!",
+            "text": "Надоело? Да пока есть материалы,<n> я могу делать\nих вечно!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Good idea, me! I'm gonna keep making\nmore until\nit's sunny!",
+            "text": "Точно! Буду мастерить, пока<n>солнце не выглянет!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Just then, a ray of sunlight shines in\nthrough the\nwindow, as bright and clear\nas if there was never\na cloud in the sky.",
+            "text": "В этот момент в окно льётся<n> ясный солнечный\nлуч — словно<n> на небе и не было ни облачка.",
             "name": "Монолог"
         },
         {
-            "text": "WOW! It got sunny! All the sunshine\ndolls I made\nreally worked!",
+            "text": "ОГО! Распогодилось! Мои куколки<n> правда\nсработали!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You're giving them credit for this? You\ndidn't\neven hang them up yet.",
+            "text": "И ты им это приписываешь? Ты же даже<n> не успела\nих развесить.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "A little while later...",
+            "text": "Глядя на огромную кучу куколок, невольно<n>\nдумаешь: возможно, именно<n> упорство Уиннинг\nТикет и спасло<n> положение.",
             "name": "Монолог"
         },
         {
-            "text": "Yaaay! It stopped! The rain is GONE!",
+            "text": "Немного позже...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But the track's still a muddy mess. I don't\nthink\nwe're out of the woods just yet—",
+            "text": "Ура! Кончился! Дождя БОЛЬШЕ НЕТ!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm gonna go do some light jogging!",
+            "text": "Но дорожка всё ещё сплошная грязь.<n> По-моему,\nрадоваться пока...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ugh, she's not listening to a word I say.",
+            "text": "Пойду легонько пробегусь!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Taishiiin! Trainer! I'm back!",
+            "text": "Ух, вообще меня не слушает.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "How's the track?"
             ]
         },
         {
-            "text": "It's still pretty muddy, but if you think of\nit as a\nsoft dirt track, it's nothing I can't\nhandle!",
-            "name": "Уиннинг Тикит"
+            "text": "Тайши-и-ин! Тренер! Я вернулась!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Как дорожка?"
+            ]
         },
         {
-            "text": "It could actually work as great training\nfor\ncontrolling our balance while\nrunning!",
+            "text": "Ещё довольно грязно. Но если считать, что<n> это\nмягкая грунтовая дорожка, ничего<n> сложного!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Hmm, maybe you're right."
             ]
         },
         {
-            "text": "Yeah? You think so too? Okay, Taishin,\nthat\nsettles it!",
+            "text": "Зато можно здорово потренировать<n> равновесие на<n>\nбегу!",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Хм, возможно, ты права.",
+                "Хм, возможно, ты права."
+            ]
+        },
+        {
+            "text": "Ага? Ты тоже так думаешь? Ну всё,<n> Тайшин,\nрешено!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Go get changed so we can run!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "How many times do I have to say this? I\nnever\nsaid I'd run with you today!",
+            "text": "Переодевайся, будем бегать!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Whaaat? No way!",
+            "text": "Сколько раз повторять? Я не говорила,<n> что буду\nсегодня с тобой бегать!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -174,51 +181,51 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "For real?! THIS IS HORRIBLE!",
+            "text": "Может!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Uerghhh! I was really looking forward to\nit too!",
+            "text": "Правда?! КАКОЙ УЖАС!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I really wanted... <i>sniff...</i> to run together...",
+            "text": "У-у-ух! А я так<n>ждала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Gah! You're so annoying! Stop crying!",
+            "text": "Так хотела... <i>шмыг...</i> вместе побегать...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "<i>Sniffle...</i> Then... will you join me?",
+            "text": "Ух! Какая же ты назойливая! Прекрати реветь!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Why would I—ugh, turning you down is\njust\ngetting exhausting at this point.",
+            "text": "<i>Шмыг...</i> Тогда... побегаешь со мной?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm still not joining you today, but... let's\ndo it\nsometime soon, okay?",
+            "text": "С чего бы... Ух, отказывать<n>тебе уже сил нет.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Really?! Yaaaay!",
+            "text": "Сегодня всё равно не буду. Но... давай<n>\nкак-нибудь скоро, ладно?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yay, yay, yay! It's a promise!",
+            "text": "Правда?! Ура-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right! I gotta get faster before we run\nthen!",
+            "text": "Ура, ура, ура! Ты обещала!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "...You're such a dummy.",
+            "text": "Та-а-ак! Значит, к тому времени нужно стать<n>\nбыстрее!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Looking around at the huge pile of dolls,\nI can't\nhelp but feel like Winning\nTicket's perseverance\ntruly did save the\nday.",
+            "text": "...Ну ты и дурёха.",
             "name": "Монолог"
         },
         {

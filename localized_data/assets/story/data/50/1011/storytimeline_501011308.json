@@ -2,53 +2,53 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Pathetic. That's all there is to say.",
+            "text": "Жалко. Больше нечего сказать.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But I haven't the time to be discouraged\nwith\nmyself.",
+            "text": "Но у меня нет времени<n>разочаровываться в себе.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "For now... I must improve!",
+            "text": "А сейчас... я должна стать лучше!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And so, I ask you, Trainer. Please...",
+            "text": "И поэтому я прошу тебя, тренер.<n>Пожалуйста...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Take me to the Arima Kinen.",
+            "text": "Запиши меня на Arima Kinen.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Arrange it so that I may face her at the\nillustrious\nNakayama Racecourse.",
+            "text": "Устрой всё так, чтобы я смогла<n>встретиться с\nней на прославленном<n>ипподроме Nakayama.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "It's time to challenge Марузенски!"
             ]
         },
         {
-            "text": "Yes. That's been my intention since I\nstarted on\nthis path.",
+            "text": "Да. В этом заключалось моё<n>намерение с тех\nпор, как я вступила на<n>этот путь.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Determination. I cannot turn my back on\nthat\npromise.",
+            "text": "Решимость. Я не могу повернуться<n>спиной к\nэтому обещанию.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I will prove my worth as Maruzen's\n\n\"Successor\"—and then I will overtake her\nas the\ntrue Beast!",
+            "text": "Я докажу свою ценность как<n>«Преемница»\nМарузен — а затем обгоню её<n>как истинный Зверь!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Only then will... Oh?",
+            "text": "Только тогда... Ох?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Is something wrong?"
             ]
         },
         {
-            "text": "No, but I thought I heard...",
+            "text": "Нет, но мне показалось, я<n>слышала...",
             "name": "Грасс Вандер"
         },
         {
@@ -68,23 +68,23 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "...? I wonder what's wrong.",
+            "text": "...? Интересно, что случилось.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Normally, we'd be hearing her laughter\nfrom miles\naway about now.",
+            "text": "Обычно в это время мы бы слышали<n>её смех за\nмного миль.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I think back on how tenacious El Condor\nPasa\nappeared during summer camp.",
+            "text": "Я вспоминаю, насколько упорной<n>казалась Эль\nКондор Паса во время<n>летнего лагеря.",
             "name": "Монолог"
         },
         {
-            "text": "It's gotta be me.",
+            "text": "Это должна быть я.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I <i>have</i> to be the one her eyes are\nfollowing on the\ntrack—the one she\nglares at with such fire!",
+            "text": "Я <i>должна</i> быть той, за кем<n>следят её\nглаза на дорожке — той, на<n>кого она смотрит с\nтаким огнём!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -100,22 +100,22 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Now you're acting strange too. Is\nsomething the\nmatter?",
+            "text": "Теперь и ты ведёшь себя странно.<n>Что-то\nслучилось?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "...No, it's nothing."
             ]
         },
         {
-            "text": "This is an extremely important time for\nGrass\nWonder.",
+            "text": "Это чрезвычайно важное время для<n>Грасс Вандер.",
             "name": "Монолог"
         },
         {
-            "text": "After all the work she's been putting in,\ntelling\nher now might throw her off pace.",
+            "text": "После всей проделанной ею работы,<n>если я\nскажу ей сейчас, это может сбить<n>её с темпа.",
             "name": "Монолог"
         },
         {
-            "text": "So, I keep my mouth shut.",
+            "text": "Поэтому я держу рот на замке.",
             "name": "Монолог"
         }
     ]

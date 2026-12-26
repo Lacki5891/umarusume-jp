@@ -6,67 +6,70 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "How impressed are you?! Go on, you can\npraise\nme as much as you want!",
+            "text": "Насколько ты впечатлён?! Давай,<n>можешь\nхвалить меня сколько влезет!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Um... Congratulations, Fukukitaru. But...",
+            "text": "Эм... Мои поздравления,<n>Фукукитару. Но...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Are you really okay?",
+            "text": "Ты правда в порядке?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Whatever could you mean, Suzuka? As\nyou can\nsee, I'm absolutely sublime.",
+            "text": "Что ты имеешь в виду, Сузука? Как<n>видишь, я\nабсолютно великолепна.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "You ran fantastically, but... your eyes\nlook\ndifferent.",
+            "text": "Ты пробежала фантастически, но...<n>твои глаза\nвыглядят иначе.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's almost like you're a different person.\nLike\nyou've been swept away by\nsomething.",
+            "text": "Как будто ты другой человек. Как<n>будто тебя\nчто-то захлестнуло.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Engulfed, even.",
+            "text": "Даже поглотило.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Engulfed? The only thing I can possibly\nthink of\nbeing engulfed by... is good\nfortune. Is that a bad\nthing?",
+            "text": "Поглотило? Единственное, о чём я<n> могу\nподумать, что могло меня<n> поглотить... это\nхорошая удача. Разве<n> это плохо?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Is that even possible? Although...",
+            "text": "Такое вообще возможно? Хотя...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What is it?"
             ]
         },
         {
-            "text": "It's true I'm not really acting like myself.\nI've been\nletting luck lead me along and\ncontrol my actions.",
+            "text": "Правда в том, что я веду себя не<n>совсем как\nобычно. Я позволяла удаче<n>вести меня за собой и\nконтролировать<n>мои действия.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I mean, I'm not really doing anything. I\njust go\nwherever the tides of fortune\ntake me...",
+            "text": "В смысле, я на самом деле ничего<n> не делаю. Я\nпросто иду туда, куда несут<n> меня течения\nудачи...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's like I'm possessed by a fox spirit...\nI've forked\nover my entire being just to\nwin...",
+            "text": "Как будто я одержима духом лисы...<n>Я отдала\nвсё своё существо только ради<n>того, чтобы\nпобеждать...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "...Can I even call this <i>my</i> victory?",
+            "text": "...Могу ли я вообще называть эту<n>победу\n<i>своей</i>?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "These thoughts stop her dead in her\ntracks. The\nluck that she was always\nfaithful to appears to be\nturning into\nsomething dark and sinister.",
+            "text": "Эти мысли заставляют её застыть<n> как вкопанную.\nУдача, которой она<n> всегда была верна, похоже,\nпревращается<n> во что-то тёмное и зловещее.",
             "name": "Монолог"
         },
         {
-            "text": "I tell her that our next goal is the\nTakarazuka\nKinen. She doesn't respond.",
-            "name": "Монолог"
+            "text": "Я говорю ей, что наша следующая<n>цель —\nTakarazuka Kinen. Она не<n>отвечает.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Takarazuka Kinen"
+            ]
         }
     ]
 }

@@ -6,43 +6,52 @@
             "name": "Монолог"
         },
         {
-            "text": "Intending to let the fates decide her\nnext goal,\nshe asks me to draw a fortune\nslip.",
+            "text": "Намеренная позволить судьбе решить<n>её\nследующую цель, она просит меня<n>вытянуть\nпредсказание.",
             "name": "Монолог"
         },
         {
-            "text": "It reads \"Yayoi Sho.\"",
+            "text": "Там написано «Yayoi Sho».",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Yayoi Sho"
+            ]
+        },
+        {
+            "text": "Следуя воле предсказания, похоже,<n>наш\nследующий забег — Yayoi Sho.",
             "name": "Монолог"
         },
         {
-            "text": "Following the will of the fortune slip, it\nseems our\nnext race is the Yayoi Sho.",
+            "text": "Первое весеннее препятствие уже<n>здесь! Битва\nМатиканэфукукитару<n>началась!",
             "name": "Монолог"
         },
         {
-            "text": "It reads \"Spring Stakes.\"",
+            "text": "Там написано «Spring Stakes».",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Spring Stakes"
+            ]
+        },
+        {
+            "text": "Следуя воле предсказания, похоже,<n>наш\nследующий забег — Spring Stakes.",
             "name": "Монолог"
         },
         {
-            "text": "Following the will of the fortune slip, it\nseems our\nnext race is the Spring Stakes.",
+            "text": "Первое весеннее препятствие уже<n>здесь! Битва\nМатиканэфукукитару<n>началась!",
             "name": "Монолог"
         },
         {
-            "text": "It reads \"Mainichi Hai.\"",
+            "text": "Там написано «Mainichi Hai».",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Mainichi Hai"
+            ]
+        },
+        {
+            "text": "Следуя воле предсказания, похоже,<n>наш\nследующий забег — Mainichi Hai.",
             "name": "Монолог"
         },
         {
-            "text": "Following the will of the fortune slip, it\nseems our\nnext race is the Mainichi Hai.",
-            "name": "Монолог"
-        },
-        {
-            "text": "The first hurdle of spring is here!\n\nMatikanefukukitaru's battle has begun!",
-            "name": "Монолог"
-        },
-        {
-            "text": "The first hurdle of spring is here!\n\nMatikanefukukitaru's battle has begun!",
-            "name": "Монолог"
-        },
-        {
-            "text": "The first hurdle of spring is here!\n\nMatikanefukukitaru's battle has begun!",
+            "text": "Первое весеннее препятствие уже<n>здесь! Битва\nМатиканэфукукитару<n>началась!",
             "name": "Монолог"
         }
     ]

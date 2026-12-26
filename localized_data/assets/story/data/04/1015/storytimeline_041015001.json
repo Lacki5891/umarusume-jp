@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's almost time for tryouts, where\nUmamusume show potential trainers\nwhat\nthey're capable of.",
+            "text": "Почти настало время отборочных<n> забегов, в\nкоторых Умамусумэ<n> демонстрируют своим\nпотенциальным<n> будущим тренерам то, на что они<n>\nспособны.",
             "name": "Монолог"
         },
         {
-            "text": "As the day draws closer, runners devote\nthemselves to nonstop\ntraining.",
+            "text": "По мере того, как приближается этот<n> день, они\nполностью посвящают себя<n> беспрерывным\nтренировкам.",
             "name": "Монолог"
         },
         {
-            "text": "But there is one among them who decides\non an entirely different\napproach to\npreparing.",
+            "text": "Но есть среди них и та, кто решает<n>совершенно\nпо-другому подойти к<n>подготовке.",
             "name": "Монолог"
         },
         {
@@ -18,27 +18,27 @@
             "name": "Т.М. Опера О"
         },
         {
-            "text": "What could one call an act so bold? \"T.M.\nOpera O, Prelude to the\nCrown!\" ...is how\nit will be known.",
+            "text": "Как можно назвать столь смелый<n>поступок? «Т.М.\nОпера О, Прелюдия к<n>Коронации!» ...вот как это\nбудет<n>называться.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Heh. From the name alone, it is sure to be\nunrivaled in beauty and\npassion!",
+            "text": "Хех. Даже судя по одному только названию<n>оно,\nнесомненно, не имеет себе равных в<n>красоте и\nстрасти!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I imagine what will come, and hark! I can\nalready hear the fanfare of\nangels, ringing\nfrom the heavens!",
+            "text": "Я лишь представляю, что грядёт, и<n>внемлю! Я уже\nслышу ангельские фанфары,<n>звенящие с небес!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Now, all that's left is to wait for the\naudience to arrive, but...",
+            "text": "А теперь, всё, чего остаётся ждать,<n> так это\nкогда же прибудет моя<n> долгожданная публика,\nно...",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Hmmm, everyone must be preoccupied\nwith training. There aren't\nmany passersby\nat all.",
+            "text": "Хм-м-м, должно быть, все поглощены<n>\nтренировками. Вокруг совсем не видно<n> прохожих.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "That student is talking in the middle of an\nempty plaza. She's rather...\ndifferent than\nthe other racers.",
+            "text": "Эта ученица разговаривает сама с собой<n> посреди\nпустой площади. Она похоже<n> немного...\nотличается от других Ум.",
             "name": "Монолог",
             "choice_data_list": [
                 "(What in the world is she doing?)"
@@ -49,140 +49,140 @@
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Just as I'm thinking this to myself, our eyes\nmeet.",
+            "text": "Ровно в момент, как я думаю об этом,<n> наши\nвзгляды пересекаются.",
             "name": "Монолог"
         },
         {
-            "text": "Ahhh! You there! Welcome and well met!",
+            "text": "Ах-х! Эй, ты! Добро пожаловать и<n>приятно\nвстретить тебя!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Hehe, you needn't say a word. I know\nyou've come to see my most\nepic\nperformance.",
+            "text": "Хе-хе, не стоит утруждать себя<n>словами. Я знаю,\nчто ты пришёл, чтобы<n>посмотреть моё эпическое\nвыступление.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "How could you resist? <i>I</i> am the librettist! <i>I</i>\nam the director! And <i>I</i> am\nthe star! Gifted\nwith a splendid cast—namely, me—it shall\nbe the\ngreatest opera of all time!",
+            "text": "Как же ты мог устоять? <i>Я</i><n> либреттист! <i>Я</i>\nрежиссёр! И<n> <i>я</i> сама звезда! Одарённая<n>\nвеликолепным составом—а точнее,<n> мной—оно будет\nлучшей оперой всех времён!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Please, take your seat on that bench there.\nAhem, attention please.\nThe show will now\nbegin.",
+            "text": "Прошу, присаживайся на вон ту лавку.<n>Кхем,\nминуточку внимания. Шоу вот-вот<n>начнётся.",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "H-hold on a sec!"
             ]
         },
         {
-            "text": "Hm? What's wrong?",
+            "text": "Хм-м? Что не так?",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "What do you mean you're performing an opera?"
             ]
         },
         {
-            "text": "Heh... It's simple, really.",
+            "text": "Хе... Это проще, чем кажется.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Listen well. In three days' time, I will run in\nthe tryouts. It is to be a\ngrand event, with\nmuch of the academy in attendance.",
+            "text": "Значит слушай внимательно. По<n> истечении трёх\nдней, я буду участвовать<n> в отборочном забеге.\nЭто будет<n> грандиозное мероприятие, на котором<n>\nбудет присутствовать большая часть<n> академии.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "And thus, I'm here performing a stunning\noverture to celebrate its\neve. My opera\nwill stir talk of the race into a tempest of\nexcitement!",
+            "text": "И таким образом, здесь я исполняю<n>потрясающую\nувертюру, чтобы<n>отпраздновать её канун. Моя\nопера<n>породит бурю обсуждений, что перетекут<n>в\nнастощий океан восторга!",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "But wouldn't the \"eve\" of the race be the day\nbefore?"
             ]
         },
         {
-            "text": "My, what a peculiar thing to claim. Who\ndecided that the eve <i>must</i> be\nexactly one\nday before?",
+            "text": "Боже, какое странное заявление. И кто<n>же это\nрешил, что канун <i>обязан</i><n>быть ровно за день\nдо события?",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "You know, like, the definition of the word..."
             ]
         },
         {
-            "text": "Hahaha! Again, who ever said that words\nbe <i>restricted</i> to their\ndefinitions?",
+            "text": "Ха-ха-ха! Опять же, кто вообще когда-то решил,<n>\nчто все слова будут<n>ограничены своим значением?",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "To be shackled by common sense is\nentirely nonsensical.",
+            "text": "Быть в плену у здравого смысла — это<n>полнейшая\nбессмыслица.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Why you ask? For I am king among kings!\n<i>That</i> is why I have been\ndubbed the\nCenturial Overlord!",
+            "text": "Почему, спросишь ты? Да потому<n>что я король\nсреди королей! <i>Вот</i><n>почему меня прозвали\nВековым<n>Властителем!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "And so, what does it matter to an overlord\nwhether the eve is one or\nthree days\nbefore? Heh, do you finally understand?",
+            "text": "И так, что вообще значит для<n> властителя то, за\nдень или за три от<n> события находится канун?\nХех, понял ли<n> ты наконец?",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "Not at all..."
             ]
         },
         {
-            "text": "Hm, appreciation for the fine arts <i>is</i> an\nacquired taste. You'll get\nthere eventually.",
+            "text": "Хм, тяга к великому искусству это<n><i>приобретаемый</i>\nвкус. Думаю, со<n>временем ты поймёшь.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Worry not—I nonetheless welcome you as\nfirst to bear witness to my\nshow.",
+            "text": "Не волнуйся, тем не менее, я<n> приветствую тебя\nкак первого, кто<n> станет свидетелем моего шоу.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "My phenomenal performance will live in\nyour soul for eterni—hm?",
+            "text": "Моё феноменальное выступление<n>останется в твоей\nдуше наве—хм?",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Hold for a moment. That pin, glimmering\nin the midday sun—is it not a\ntrainer\nbadge?",
+            "text": "Подожди-ка. Этот значок, сияющий в<n>свете\nполуденного солнца—это ли не<n>тренерский бейдж?",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "Yeah, it is..."
             ]
         },
         {
-            "text": "Heh... Haha... Ahahaha! Haaah ha ha ha!",
+            "text": "Хе... Ха-ха... А-ха-ха-ха! Хаа-ха-ха-ха!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Perfect! I am at this very moment in need\nof a trainer! For <i>I</i> shall soon\nbe speeding\ndown the road to victory!",
+            "text": "Чудесно! Именно в этот самый момент я<n> и\nнуждаюсь в тренере! И <i>я</i> скоро<n> буду мчаться по\nдороге к победе!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "This is nothing less than fate! As someone\nso utterly captivated by my\nopera, you'll\nbe most fitting for the job!",
+            "text": "Это ничто иное, как судьба! А ты, как<n>человек,\nсовершенно очарованный моей<n>оперой, будешь\nидеальным претендентом<n>на эту роль!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Do not be shy—take my hand! Come now!",
+            "text": "Прошу, не стесняйся—возьми мою руку!<n>Давай же!",
             "name": "Т.М. Опера О",
             "choice_data_list": [
                 "Uh, this is kinda sudden!"
             ]
         },
         {
-            "text": "Oh? Ah, I see. You are reluctant to claim\nsuch a highly esteemed role\nfor yourself.",
+            "text": "Оу? Ах, ясно. Ты мешкаешь перед<n>предложением\nполучить столь почётную<n>роль для себя.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I understand your deep feelings about it. I,\ntoo, become overwhelmed\nwhenever I look\nmyself in the mirror.",
+            "text": "Я понимаю твои сильные чувства по<n> этому\nповоду. Я тоже, как никак,<n> испытываю\nсильнейшее потрясение, когда<n> смотрю на себя в\nзеркало.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "And so, I offer this amazing suggestion.\nBecome my provisional trainer\nin order to\nsteel thy will.",
+            "text": "И потому, я предлагаю тебе эту<n>удивительную\nсделку. Стань моим<n>временным тренером, чтобы\nвзамен<n>закалить свою волю.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "We can determine our compatibility\nbefore the tryouts this way!",
+            "text": "Так, мы можем определить нашу истинную<n>\nсовместимость перед отборочными забегами!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I shall neither run nor hide. Take all the\ntime you need to acclimate to\nmy glorious\npresence!",
+            "text": "Я не посмею ни сбежать, ни скрыться.<n> Не\nторопись, пытаясь свыкнуться с моим<n>\nвеликолепным присутствием!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Haaah ha ha ha! The curtains now rise on\nmy triumph, fair trainer!",
+            "text": "Хааа-ха-ха-ха! Теперь занавес<n>поднимется,\nоткрывая мой триумф,<n>честный тренер!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I try to reason with the imposing student\nover and over, but she just\nwon't listen.",
+            "text": "Я снова и снова пытаюсь урезонить эту<n>\nнапористую ученицу, но она просто меня<n> не\nслушает.",
             "name": "Монолог"
         },
         {

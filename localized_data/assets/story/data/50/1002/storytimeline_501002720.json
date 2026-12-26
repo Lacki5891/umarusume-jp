@@ -6,33 +6,33 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh! A custo―I mean, a student! Hello!",
+            "text": "О! Клиент... ой, то есть ученица!<n>Приветик!",
             "name": "???"
         },
         {
-            "text": "Are you hurt? Sick? Stressed? Whatever\nit is, I\ntreat it all!",
+            "text": "У тебя травма? Болезнь? Стресс?<n>Что бы ни\nбыло, я лечу всё!",
             "name": "???",
             "choice_data_list": [
                 "Who are you?!"
             ]
         },
         {
-            "text": "Well, considering you're at the academy\n\ninfirmary, I'd say that makes me your\ntrusty\nschool nurse! Yup, just your\naverage school\nemployee!",
+            "text": "Ну, раз уж ты в школьном лазарете,<n>логично\nпредположить, что я твоя верная<n>медсестра! Ага,\nсамый обычный сотрудник<n>школы!",
             "name": "???",
             "choice_data_list": [
                 "...No you aren't?"
             ]
         },
         {
-            "text": "Ahaha! Guess there's no fooling you. I\nsuppose I\nshould start by giving you my\nname.",
+            "text": "А-ха-ха! Похоже, тебя не<n>проведёшь. Полагаю,\nстоит начать со<n>знакомства.",
             "name": "???"
         },
         {
-            "text": "Ahem! Allow me to introduce myself!",
+            "text": "Кхм! Позвольте представиться!",
             "name": "???"
         },
         {
-            "text": "I am the (likely) savior of all\nUmamusume, the\n(self-proclaimed)\nlegendary acupuncturist with\nthe magic\ntouch...",
+            "text": "Я — (вероятная) спасительница всех<n> Умамусумэ,\n(самопровозглашённый)<n> легендарный иглотерапевт\nс волшебными<n> руками...",
             "name": "???"
         },
         {
@@ -40,6 +40,9 @@
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "..."
+            ],
+            "color_text_info_list": [
+                "Сасами Аншинзава"
             ]
         },
         {
@@ -47,60 +50,60 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Gosh! You sure seem worried! ☆",
+            "text": "Ого! А ты прямо вся на нервах! ☆",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "No matter! No matter! We've made our\n\nintroductions, so lie down and let me\nput these\nneedles to work!",
+            "text": "Не важно! Не важно! Мы<n>познакомились, так что\nложись и дай<n>моим иголочкам сотворить чудо!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Um... I think I'll pass.",
+            "text": "Эм... Я, пожалуй, откажусь.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hahaha! No need to be scared! All I'm\ngoing to do\nis slip these extraordinary\nneedles precisely into\nyour chakra\npoints.",
+            "text": "Ха-ха-ха! Нечего бояться! Всё, что<n>я сделаю —\nэто аккуратненько введу эти<n>великолепные иглы\nпрямо в твои чакры.",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Then voilà, presto! Something\nindescribable will\nhappen!",
+            "text": "И вуаля, фокус-покус! Произойдёт<n>нечто\nнеописуемое!",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "(This is indescribably sketchy...)"
             ]
         },
         {
-            "text": "And let me assure you, there's\nabsolutely nothing\nsketchy about this at\nall! It's never gone anything\nless than\nperfectly!",
+            "text": "И уверяю вас, здесь нет абсолютно<n>ничего\nподозрительного! Всё всегда<n>проходит идеально!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "...For my master.",
+            "text": "...У моего мастера.",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "For your master?! What about for you?!"
             ]
         },
         {
-            "text": "Don't fret! This is my first time, so\ntechnically, I've\nnever failed a patient\neither!",
+            "text": "Не волнуйся! Для меня это первый<n>раз, так что\nтехнически я тоже ещё ни<n>разу не подводила\nпациентов!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "And it's not like I have no experience! I\nspent ten\nyears under a legendary\nmaster, fetching dri—I\nmean, training!",
+            "text": "И не то чтобы у меня совсем не<n> было опыта! Я\nдесять лет провела под<n> началом легендарного\nмастера, подавая<n> напит... то есть усердно\nобучаясь!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "See? No worries! ☆",
+            "text": "Видишь? Никаких забот! ☆",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "(We need to get outta here, stat!)"
             ]
         },
         {
-            "text": "There's no way we're doing this. I take\nSilence\nSuzuka and head for the door,\nwhen...",
+            "text": "Мы ни за что не станем этого<n> делать. Я беру\nСайленс Сузуку и<n> направляюсь к выходу, как\nвдруг...",
             "name": "Монолог"
         },
         {
-            "text": "W-wait! Where are you going?!",
+            "text": "П-постойте! Куда же вы?!",
             "name": "Сасами Ансиндзава"
         },
         {
@@ -111,15 +114,15 @@
             ]
         },
         {
-            "text": "Have I heard of her? Of course I have!\nI'm a big\nfan!",
+            "text": "Слышала ли я о ней? Ещё бы! Я её<n>огромная\nфанатка!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "That's precisely why I'm here! To give\nyou my\nsupport! Let me help you!",
+            "text": "Именно поэтому я здесь! Чтобы<n>поддержать\nтебя! Позволь мне помочь<n>тебе!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Just give me a chance! Pleeease!",
+            "text": "Просто дай мне шанс! Ну пожа-а-<n>алуйста!",
             "name": "Сасами Ансиндзава"
         },
         {
@@ -127,38 +130,45 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Please! Pretty please with a carrot on\ntop! I'll even\nlet you choose which\nchakra I activate!",
+            "text": "Пожалуйста! Очень-очень прошу, с<n>морковкой\nсверху! Я даже позволю вам<n>самим выбрать, какую\nчакру активировать!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "I'm <i>sure</i> I won't mess up!",
+            "text": "Я <i>уверена</i>, что ничего не<n>испорчу!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Well, pretty sure.",
+            "text": "Ну, почти уверена.",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "<i>Pretty</i> sure?!"
             ]
         },
         {
-            "text": "I mean, it's on the sure side! That's <i>good,</i>\nright?\nAnyway, don't get hung up on the\ndetails!",
+            "text": "В смысле, скорее уверена, чем нет!<n>Это ведь\n<i>хорошо,</i> правда? В любом<n>случае, не\nзацикливайтесь на мелочах!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Let's get to the good stuff! Which chakra\nshould I\nactivate? Do you want a boost\nto your abilities?\nYour health? Or maybe\nyour <i>charm?</i>",
+            "text": "Давайте к самому интересному!<n>Какую чакру мне\nактивировать? Хотите<n>усилить способности?\nЗдоровье? Или,<n>может, <i>обаяние?</i>",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Go ahead and tell me which chakra you\nwant me\nto activate, then!",
+            "text": "В воздухе пахнет опасностью, но\nя<n>предполагаю, что есть шанс —<n>подчёркиваю,\n<i>шанс</i> — извлечь из<n>этой процедуры что-то\nстоящее.",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "I smell danger in the air, but I figure\nthere\nmight—and I emphasize <i>might</i>—be\na chance of\ngetting something special\nout of this treatment.",
-            "name": "Монолог"
+            "text": "Что будем делать?",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Активировать чакру силы.",
+                "Активировать чакру победы.",
+                "Активировать чакру здоровья.",
+                "Активировать чакру обаяния.",
+                "Это слишком подозрительно. Уйдём, пока целы."
+            ]
         },
         {
-            "text": "What should we do?",
+            "text": "Понятно, понятно. Значит, вы<n>хотите, чтобы я\nактивировала чакру силы?",
             "name": "Монолог",
             "choice_data_list": [
                 "Activate the strength chakra.",
@@ -169,11 +179,15 @@
             ]
         },
         {
-            "text": "I see, I see. So you want me to activate\nthe\nstrength chakra?",
-            "name": "Сасами Ансиндзава"
+            "text": "Тогда начинаем! Вы готовы? Назад<n>пути уже не\nбудет!",
+            "name": "Сасами Ансиндзава",
+            "choice_data_list": [
+                "Давай.",
+                "Погоди, постой."
+            ]
         },
         {
-            "text": "Then let's get started! Are you ready?\nThere's no\ngoing back after!",
+            "text": "Отлично, предоставьте это мне!<n> Пора найти эту\nчакру! Раз, два, три,<n> четыре, пять, я иду\nискать!",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "Go ahead.",
@@ -181,11 +195,11 @@
             ]
         },
         {
-            "text": "All right, leave it to me! Time to locate\nthat\nchakra! Ollie, ollie, oxen free!",
+            "text": "А теперь просто рассла-а-абься...<n>Видишь?\nНикаких забот! ☆",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Now, just relaaax... See? No worries! ☆",
+            "text": "И-и-и укол!",
             "name": "Сасами Ансиндзава"
         },
         {
@@ -197,7 +211,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Puncture Perfect!",
+            "text": "Тренер!",
             "name": "Монолог"
         },
         {
@@ -205,15 +219,15 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Let's start training right away! I feel like I\ncould\nrun forever!",
+            "text": "<i>Ахает...</i> Да ладно...<n>Неужели и впрямь\nсработало?!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Gasp...</i> You're kidding... It actually\nworked?!",
+            "text": "Обалде-е-еть! Не могу поверить! Я<n>просто\nгений!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "No waaay! I can't believe it! I'm a total\ngenius!",
+            "text": "Сайленс Сузука переполнена такой<n>колоссальной\nмощью, что её просто не<n>узнать!",
             "name": "Сасами Ансиндзава"
         },
         {
@@ -225,7 +239,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Would it be all right if I took the rest of\nthe day\noff?",
+            "text": "Ничего, если я возьму выходной на<n>остаток дня?",
             "name": "Сайленс Судзука"
         },
         {
@@ -233,19 +247,19 @@
             "name": "Монолог"
         },
         {
-            "text": "So... That's that, I guess...",
+            "text": "Ну... Вот как-то так получилось...",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Well, would you look at the time? I\nshould get\ngoing! Bye! ☆",
+            "text": "Ой, вы только посмотрите на часы!<n>Мне пора\nбежать! Пока! ☆",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "I see, I see. So, you want me to activate\nthe\nwinning chakra?",
+            "text": "Не стоило испытывать удачу.<n>Мучаюсь не я, но\nменя переполняет<n>чувство вины.",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Then let's get started! Are you ready?\nThere's no\ngoing back after!",
+            "text": "Понятно, понятно. Значит, вы<n>хотите, чтобы я\nактивировала чакру<n>победы?",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "Go ahead.",
@@ -253,11 +267,15 @@
             ]
         },
         {
-            "text": "All right, leave it to me! Time to locate\nthat\nchakra! Ollie, ollie, oxen free!",
-            "name": "Сасами Ансиндзава"
+            "text": "Тогда начинаем! Вы готовы? Назад<n>пути уже не\nбудет!",
+            "name": "Сасами Ансиндзава",
+            "choice_data_list": [
+                "Давай.",
+                "Погоди, постой."
+            ]
         },
         {
-            "text": "Now, just relaaax... See? No worries! ☆",
+            "text": "Отлично, предоставьте это мне!<n> Пора найти эту\nчакру! Раз, два, три,<n> четыре, пять, я иду\nискать!",
             "name": "Сасами Ансиндзава"
         },
         {
@@ -269,7 +287,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Puncture Perfect!",
+            "text": "Ай!",
             "name": "Монолог"
         },
         {
@@ -277,19 +295,19 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Let's start training right away! I feel like I\ncould\nrun forever!",
+            "text": "Тренер!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Gasp...</i> You're kidding... It actually\nworked?!",
+            "text": "Давай немедленно начнём<n>тренировку! Такое\nчувство, будто я могу<n>бежать вечно!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "No waaay! I can't believe it! I'm a total\ngenius!",
+            "text": "<i>Ахает...</i> Да ладно...<n>Неужели и впрямь\nсработало?!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "I can sense a huge improvement in\nSilence\nSuzuka's skills!",
+            "text": "Обалде-е-еть! Не могу поверить! Я<n>просто\nгений!",
             "name": "Монолог"
         },
         {
@@ -297,7 +315,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Would it be all right if I took the rest of\nthe day\noff?",
+            "text": "Мы рискнули, и это окупилось! Это<n>огромный\nскачок к достижению нашей цели!",
             "name": "Сайленс Судзука"
         },
         {
@@ -305,19 +323,19 @@
             "name": "Монолог"
         },
         {
-            "text": "So... That's that, I guess...",
+            "text": "Ничего, если я возьму выходной на<n>остаток дня?",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Well, would you look at the time? I\nshould get\ngoing! Bye! ☆",
+            "text": "Самочувствие Сайленс Сузуки<n>стремительно\nухудшается.",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "I see, I see. So, you want me to activate\nthe\nhealth chakra?",
+            "text": "Ну... Вот как-то так получилось...",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Then let's get started! Are you ready?\nThere's no\ngoing back after!",
+            "text": "Ой, вы только посмотрите на часы!<n>Мне пора\nбежать! Пока! ☆",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "Go ahead.",
@@ -325,23 +343,27 @@
             ]
         },
         {
-            "text": "All right, leave it to me! Time to locate\nthat\nchakra! Ollie, ollie, oxen free!",
+            "text": "Не стоило испытывать удачу.<n>Мучаюсь не я, но\nменя переполняет<n>чувство вины.",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Now, just relaaax... See? No worries! ☆",
+            "text": "Понятно, понятно. Значит, вы<n>хотите, чтобы я\nактивировала чакру<n>здоровья?",
             "name": "Сасами Ансиндзава"
         },
         {
             "text": "Aaand poke!",
-            "name": "Сасами Ансиндзава"
+            "name": "Сасами Ансиндзава",
+            "choice_data_list": [
+                "Давай.",
+                "Погоди, постой."
+            ]
         },
         {
             "text": "Ouch!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Puncture Perfect!",
+            "text": "А теперь просто рассла-а-абься...<n>Видишь?\nНикаких забот! ☆",
             "name": "Монолог"
         },
         {
@@ -349,15 +371,15 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Let's start training right away! I feel like I\ncould\nrun forever!",
+            "text": "Ай!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Gasp...</i> You're kidding... It actually\nworked?!",
+            "text": "Идеальный укол!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "No waaay! I can't believe it! I'm a total\ngenius!",
+            "text": "Тренер!",
             "name": "Сасами Ансиндзава"
         },
         {
@@ -369,7 +391,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Would it be all right if I took the rest of\nthe day\noff?",
+            "text": "Обалде-е-еть! Не могу поверить! Я<n>просто\nгений!",
             "name": "Сайленс Судзука"
         },
         {
@@ -377,19 +399,19 @@
             "name": "Монолог"
         },
         {
-            "text": "So... That's that, I guess...",
+            "text": "Мы рискнули, и это окупилось! Это<n>огромный\nскачок к достижению нашей цели!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Well, would you look at the time? I\nshould get\ngoing! Bye! ☆",
+            "text": "Тренер...",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "I see, I see. So, you want me to activate\nthe\ncharm chakra?",
+            "text": "Ничего, если я возьму выходной на<n>остаток дня?",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Then let's get started! Are you ready?\nThere's no\ngoing back after!",
+            "text": "Самочувствие Сайленс Сузуки<n>стремительно\nухудшается.",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "Go ahead.",
@@ -397,11 +419,11 @@
             ]
         },
         {
-            "text": "All right, leave it to me! Time to locate\nthat\nchakra! Ollie, ollie, oxen free!",
+            "text": "Ну... Вот как-то так получилось...",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Now, just relaaax... See? No worries! ☆",
+            "text": "Ой, вы только посмотрите на часы!<n>Мне пора\nбежать! Пока! ☆",
             "name": "Сасами Ансиндзава"
         },
         {
@@ -413,23 +435,27 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Puncture Perfect!",
-            "name": "Монолог"
+            "text": "Тогда начинаем! Вы готовы? Назад<n>пути уже не\nбудет!",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Давай.",
+                "Погоди, постой."
+            ]
         },
         {
             "text": "Trainer!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Let's start training right away! I feel like I\ncould\nrun forever!",
+            "text": "А теперь просто рассла-а-абься...<n>Видишь?\nНикаких забот! ☆",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Gasp...</i> You're kidding... It actually\nworked?!",
+            "text": "И-и-и укол!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "No waaay! I can't believe it! I'm a total\ngenius!",
+            "text": "Ай!",
             "name": "Сасами Ансиндзава"
         },
         {
@@ -441,7 +467,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Would it be all right if I took the rest of\nthe day\noff?",
+            "text": "Давай немедленно начнём<n>тренировку! Такое\nчувство, будто я могу<n>бежать вечно!",
             "name": "Сайленс Судзука"
         },
         {
@@ -449,15 +475,15 @@
             "name": "Монолог"
         },
         {
-            "text": "So... That's that, I guess...",
+            "text": "Обалде-е-еть! Не могу поверить! Я<n>просто\nгений!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Well, would you look at the time? I\nshould get\ngoing! Bye! ☆",
+            "text": "Сайленс Сузука так и брызжет<n> обаянием! Теперь\nвсе взгляды вокруг<n> будут прикованы только к\nней!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Aww, c'mon! Don't be like that!",
+            "text": "Мы рискнули, и это окупилось! Это<n>огромный\nскачок к достижению нашей цели!",
             "name": "Сасами Ансиндзава",
             "choice_data_list": [
                 "Decline.",
@@ -465,19 +491,19 @@
             ]
         },
         {
-            "text": "Hey! You there! I hope you know\ntrespassers <i>will</i>\nbe prosecuted!",
+            "text": "Тренер...",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Gah! I've been found out!",
+            "text": "Ничего, если я возьму выходной на<n>остаток дня?",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Welp, I'm outta here! ☆",
+            "text": "Самочувствие Сайленс Сузуки<n>стремительно\nухудшается.",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Hey! Stop right there!",
+            "text": "Ну... Вот как-то так получилось...",
             "name": "Тазуна Хаякава"
         },
         {
@@ -485,66 +511,74 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Well, I guess we should get back to\ntraining now...",
+            "text": "Не стоило испытывать удачу.<n>Мучаюсь не я, но\nменя переполняет<n>чувство вины.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Agreed."
             ]
         },
         {
-            "text": "Had a change of heart, did you? No\nworries, it\nhappens!",
+            "text": "Ну бро-о-осьте! Не будьте такими<n>занудами!",
+            "name": "Сасами Ансиндзава",
+            "choice_data_list": [
+                "Отказаться.",
+                "Передумать."
+            ]
+        },
+        {
+            "text": "Эй! Вы там! Надеюсь, вы в курсе,<n>что\nпроникновение на закрытую<n>территорию <i>будет</i>\nпреследоваться<n>по закону!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Well?! Don't leave us in suspense! Wait a\n\nsecond... How long have I been here?",
-            "name": "Сасами Ансиндзава"
-        },
-        {
-            "text": "Hey! You there! I hope you know\ntrespassers <i>will</i>\nbe prosecuted!",
+            "text": "Ой-ой! Меня засекли!",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Gah! I've been found out!",
+            "text": "Ну всё, я смываюсь! ☆",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Welp, I'm outta here! ☆",
+            "text": "Эй! Стоять на месте!",
             "name": "Сасами Ансиндзава"
         },
         {
-            "text": "Hey! Stop right there!",
+            "text": "...Она убежала.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "The situation takes a sharp turn before I\ncan\nmake a decision.",
+            "text": "Что ж, думаю, нам пора вернуться\nк<n>тренировкам...",
+            "name": "Монолог",
+            "choice_data_list": [
+                "Согласен.",
+                "Согласен."
+            ]
+        },
+        {
+            "text": "Мне любопытно, кто такая эта<n> Аншинзава на\nсамом деле, но размышлять<n> об этом нет смысла.\nЛучше просто забыть<n> о сегодняшнем дне и\nдвигаться дальше.",
             "name": "Монолог"
         },
         {
-            "text": "I should've known better than to test our\nluck. I'm\nnot the one suffering, yet I'm\nfull of regret.",
+            "text": "Передумали, да? Никаких забот,<n>бывает!",
             "name": "Монолог"
         },
         {
-            "text": "We took a chance and it paid off! This is\na great\nleap toward achieving our goal!",
+            "text": "Ну же, говорите, какую чакру вы<n>хотите, чтобы\nя активировала!",
             "name": "Монолог"
         },
         {
-            "text": "We took a chance and it paid off! This is\na great\nleap toward achieving our goal!",
+            "text": "Ну?! Не томите! Стоп,<n>секундочку... Сколько\nвремени я уже<n>здесь торчу?",
             "name": "Монолог"
         },
         {
-            "text": "I should've known better than to test our\nluck. I'm\nnot the one suffering, yet I'm\nfull of regret.",
+            "text": "Эй! Вы там! Надеюсь, вы в курсе,<n>что\nпроникновение на закрытую<n>территорию <i>будет</i>\nпреследоваться<n>по закону!",
             "name": "Монолог"
         },
         {
-            "text": "I should've known better than to test our\nluck. I'm\nnot the one suffering, yet I'm\nfull of regret.",
+            "text": "Ой-ой! Меня засекли!",
             "name": "Монолог"
         },
         {
-            "text": "We took a chance and it paid off! This is\na great\nleap toward achieving our goal!",
-            "name": "Монолог"
-        },
-        {
-            "text": "I should've known better than to test our\nluck. I'm\nnot the one suffering, yet I'm\nfull of regret.",
+            "text": "Ну всё, я смываюсь! ☆",
             "name": "Монолог"
         },
         {
@@ -552,11 +586,11 @@
             "name": "Монолог"
         },
         {
-            "text": "We took a chance and it paid off! This is\na great\nleap toward achieving our goal!",
+            "text": "Ситуация делает крутой поворот ещё<n>до того,\nкак я успеваю принять решение.",
             "name": "Монолог"
         },
         {
-            "text": "I'm curious who this Anshinzawa\ncharacter really\nis, but there's no use\nruminating over it. Best to\nforget about\ntoday and move on.",
+            "text": "Что это вообще было? Мы с Сайленс<n>Сузукой в\nполном недоумении смотрим<n>друг на друга.",
             "name": "Монолог"
         }
     ]

@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Now, shall we begin the meeting?",
+            "text": "А теперь, приступим к собранию?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "The Arima Kinen is right around the\ncorner. We\nhaven't any time to spare,\nso—",
+            "text": "Arima Kinen уже не за горами. У<n>нас нет\nлишнего времени, так что—",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ho ho ho! Haaaappy holidays!",
+            "text": "Хо-хо-хо! Счастли-и-ивых<n>праздников!",
             "name": "???"
         },
         {
@@ -18,35 +18,42 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Howdy, Grass, Grass's trainer! ♪ Havin' a\ngood\ntime?",
+            "text": "Приветствую, Грасс, тренер Грасс!<n>♪ Хорошо\nпроводите время?",
             "name": "Тайки Шаттл"
         },
         {
             "text": "The Umamusume who just burst into the\nroom is\nТайки Шаттл, an American-born\nstudent like\nGrass Wonder who happens\nto be one of her\nMiho dormmates.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Михо",
+                "Тайки Шаттл"
+            ]
         },
         {
-            "text": "T-Taiki? What's all the commotion\nabout?",
+            "text": "Т-Тайки? Из-за чего весь этот<n>переполох?",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Тайки"
+            ]
+        },
+        {
+            "text": "Я прост—воу! Ни за что... Вы,<n>должно быть,\nшутите!",
+            "name": "Тайки Шаттл"
+        },
+        {
+            "text": "Так, мне нужно, чтобы вы оба<n>помогли мне!",
+            "name": "Тайки Шаттл"
+        },
+        {
+            "text": "А? С-с чем?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'm jus—whoa! No way... Y'all gotta be\nkiddin' me!",
+            "text": "Окей, Грасс! Ты займись этой<n>мишурой! А ты,\nтренер, помоги мне вот<n>здесь!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "All right, I'm gonna need both of ya to\ngimme a\nhand!",
-            "name": "Тайки Шаттл"
-        },
-        {
-            "text": "Huh? T-to do what?",
-            "name": "Грасс Вандер"
-        },
-        {
-            "text": "Kay, Grass! You handle this tinsel! And\nTrainer,\nyou help me over here!",
-            "name": "Тайки Шаттл"
-        },
-        {
-            "text": "No no no! Put it somewhere it's gonna\nstand out!\nIt's gotta bring everything\ntogether with a nice\nPOP!",
+            "text": "Нет-нет-нет! Повесь это куда-<n> нибудь, где оно\nбудет выделяться! Это<n> должно соединить всё\nвоедино с красивым<n> БАЦ!",
             "name": "Тайки Шаттл"
         },
         {
@@ -54,30 +61,30 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh my... In the blink of an eye, your\noffice has\nbecome...",
+            "text": "Боже мой... В мгновение ока твой<n>офис стал...",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "It's a winter wonderland..."
             ]
         },
         {
-            "text": "Perfect! Thank ya both kindly. ♪",
+            "text": "Идеально! Большое вам обоим<n>спасибо. ♪",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "And where's your Kentucky spirit, Grass?\nCan't\nbelieve you done almost forgot to\ndeck the halls!",
+            "text": "И где твой дух Кентукки, Грасс?<n>Поверить не\nмогу, что ты почти забыла<n>украсить залы!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Um, I'm not from Kentucky...",
+            "text": "Эм, я не из Кентукки...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I mean, I can't blame ya, with the Arima\nKinen\ncomin' up and all. You're probably\ndyin' to show\noff your skills.",
+            "text": "В смысле, я не могу тебя винить,<n> учитывая\nприближающийся Arima Kinen и<n> всё такое. Ты,\nнаверное, умираешь от<n> желания показать свои\nнавыки.",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "But ya gotta learn to take a load off or\nyou'll run\nyourself into the ground!",
+            "text": "Но тебе нужно научиться<n>расслабляться, иначе\nты загонишь себя в<n>могилу!",
             "name": "Тайки Шаттл"
         },
         {
@@ -85,11 +92,11 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh! Would ya look at that! It's about\ntime I go hit\nthe slopes on my sleigh.",
+            "text": "Ох! Только посмотрите! Мне уже<n>пора\nотправляться покорять склоны на<n>моих санях.",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Well, let me let y'all go! Have a good\nnight, ya\nhear? ♪",
+            "text": "Что ж, позвольте мне отпустить<n>вас! Хорошего\nвечера, слышите? ♪",
             "name": "Тайки Шаттл"
         },
         {
@@ -104,14 +111,14 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hahaha... J-just look at this room!",
+            "text": "Ха-ха-ха... Т-только посмотри на<n>эту комнату!",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Can't have a serious meeting in here, can we?"
             ]
         },
         {
-            "text": "Hehe. I don't think so.",
+            "text": "Хе-хе. Думаю, нет.",
             "name": "Грасс Вандер"
         },
         {
@@ -119,7 +126,7 @@
             "name": "Монолог"
         },
         {
-            "text": "A whole boxful of chicken... Eheheh...\nIt's not\nquite the same as an American\nfestive dinner, but\nthis is special in its\nown way.",
+            "text": "Целая коробка курицы... Эхе-хе...<n>Это не\nсовсем то же самое, что<n>праздничный ужин в\nАмерике, но по-<n>своему это по-особенному.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Let's head back and eat before it gets cold!"
@@ -130,42 +137,42 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Still, I must say, this light display is\ngorgeous.",
+            "text": "И всё же, должна сказать, эта<n>световая\nинсталляция просто великолепна.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Which reminds me...",
+            "text": "Что напоминает мне...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "When I was little, I thought the strings of\nlights\nwere actual stars that had come\ndown from the\nsky.",
+            "text": "Когда я была маленькой, мне<n>казалось, что\nгирлянды из огоньков —<n>это настоящие звёзды,\nкоторые<n>спустились с неба.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "They're usually way out in space, but I\nthought\nthey made a special trip to see\nus for the\nholidays.",
+            "text": "Обычно они находятся далеко в<n>космосе, но я\nдумала, что они совершили<n>особое путешествие,\nчтобы навестить нас<n>на праздники.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Getting to touch the stars was a miracle\nto me\nevery December.",
+            "text": "Возможность прикоснуться к звёздам<n>была для\nменя чудом каждый декабрь.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You're quite the idealist."
             ]
         },
         {
-            "text": "Hehe, I <i>was</i> rather young, mind you.",
+            "text": "Хе-хе, я <i>была</i> довольно<n>юной, смею\nзаметить.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But nowadays... I don't think I need any\nmiracles,\nno matter how distant my goal\nmay seem.",
+            "text": "Но в наши дни... Не думаю, что мне<n>нужны\nкакие-либо чудеса, какой бы<n>далёкой ни казалась\nмоя цель.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I can climb to any height with my own\ntwo legs.",
+            "text": "Я смогу подняться на любую высоту<n>на своих\nсобственных ногах.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Even the stars are within my reach.",
+            "text": "Даже звёзды теперь в моей<n>досягаемости.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "And I'm certain you'll make it."
@@ -176,34 +183,37 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Those words are the best present I've\nreceived\nthis year.",
+            "text": "Эти слова — лучший подарок,<n>который я\nполучила в этом году.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Though I do have one worry... Once I\nreach those\nheights, it may prove\ndifficult to get back down.",
+            "text": "Я запомню их... чтобы они помогли<n>мне, когда\nя потянусь к этим звёздам.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'll need some point of reference to\nguide my\ndescent back\nhome—something bright enough to\nsee\nfrom the ends of the sky.",
+            "text": "Хотя есть у меня одно<n>беспокойство... Когда я\nдостигну этих<n>высот, возможно, будет\nтрудно<n>спуститься обратно.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Trainer... would you be that light?",
+            "text": "Мне понадобится какой-то ориентир,<n> который\nукажет мне путь обратно домой —<n> что-то\nдостаточно яркое, чтобы это было<n> видно с\nсамого края небес.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "I'll wave as hard as I can!"
             ]
         },
         {
-            "text": "Hehehe! That sounds like an adorable\nsight.",
+            "text": "Тренер... ты не мог бы стать этим<n>светом?",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Я буду махать тебе изо всех сил!"
+            ]
+        },
+        {
+            "text": "Хе-хе-хе! Звучит как<n>очаровательное зрелище.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'll be looking for you, when that time\ncomes.",
-            "name": "Грасс Вандер"
-        },
-        {
-            "text": "I'll remember them... to help me when I\nreach out\nto those stars.",
+            "text": "Я буду искать тебя, когда придёт<n>это время.",
             "name": "Грасс Вандер"
         }
     ]

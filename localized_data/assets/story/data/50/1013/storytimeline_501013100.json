@@ -3,93 +3,106 @@
     "text_block_list": [
         {
             "text": "At last, Мэдзиро МакКуин's journey to\ncompete in\nthe Twinkle Series begins.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Мэджиро МакКуин",
+                "Twinkle Series"
+            ]
+        },
+        {
+            "text": "Я тоже невероятно воодушевлён. Но<n>сначала мне\nнужно заглянуть в столовую<n>и перекусить.",
             "name": "Монолог"
         },
         {
-            "text": "I'm super psyched for it as well. But first,\nI need to\nhead to the cafeteria for a bite\nto eat.",
-            "name": "Монолог"
-        },
-        {
-            "text": "<i>Sigh...</i> Such a wonderful smell.",
+            "text": "<i>Ах...</i> Какой чудесный аромат.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "There's a weightiness to it, yet it's\ndelicate as\nwell.",
+            "text": "Он такой насыщенный, но в то же<n>время нежный.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Yeah, it's nice and strong. It might not\neven need\nsugar.",
+            "text": "Ага, приятный и крепкий. Сюда,<n>пожалуй, даже\nсахар не нужен.",
             "name": "Мэдзиро Райан"
         },
         {
             "text": "(That's Мэдзиро Райан, a member of the\nnoted\nMejiro family. She's athletic and\nradiates energy.)",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Мэджиро Райан"
+            ]
         },
         {
-            "text": "The academy's cafe is rather elaborate,\nisn't it?\nThere are so many flavors on the\nmenu.",
+            "text": "Кафе академии и правда изысканное,<n>не так ли?\nВ меню столько разных вкусов.",
             "name": "Мэдзиро Добер"
         },
         {
             "text": "(This is Мэдзиро Добер, also a member of\nthe\nMejiro family. She's a bit hard to\nplease.)",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Мэджиро Добер"
+            ]
         },
         {
-            "text": "L-look, look! They're from the Mejiro\nfamily!",
+            "text": "Г-глядите, глядите! Они из семьи<n>Мэджиро!",
             "name": "Умамусумэ А"
         },
         {
-            "text": "They're having a high-class conversation!\nJust\nhow I thought they'd be!",
+            "text": "Они ведут такую великосветскую<n>беседу! В\nточности как я и думала!",
             "name": "Умамусумэ Б",
             "choice_data_list": [
                 "(Now that I look at them again, they really do\nhave an impressive aura!)"
             ]
         },
         {
-            "text": "And last but not least, my\ntrainee—Mejiro\nMcQueen.",
+            "text": "И наконец, моя подопечная —<n>Мэджиро МакКуин.",
             "name": "Монолог"
         },
         {
-            "text": "Seeing her in this light, I can really sense\nthe\nnoble air she emits.",
+            "text": "Глядя на неё со стороны, я и<n>вправду ощущаю\nвеющую от неё<n>благородную ауру.",
             "name": "Монолог"
         },
         {
-            "text": "But, are you sure you don't want a\nchocolate\npudding crepe, McQueen?",
-            "name": "Мэдзиро Райан"
+            "text": "Но ты уверена, что не хочешь<n>блинчик с\nшоколадным пудингом, МакКуин?",
+            "name": "Мэдзиро Райан",
+            "color_text_info_list": [
+                "МакКуин"
+            ]
         },
         {
-            "text": "Huh? ...Yes, I'm sure!",
+            "text": "А? ...Да, уверена!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm perfectly fine! I-I brought my own\nspecial\ndessert, you see!",
+            "text": "Всё в полном порядке! Я... я<n>принесла свой\nособый десерт, видите ли!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Special dessert?",
+            "text": "Особый десерт?",
             "name": "Мэдзиро Добер"
         },
         {
-            "text": "Y-yes. I made it myself with nuts in place\nof flour.",
+            "text": "Д-да. Я приготовила его сама,<n>заменив муку\nорехами.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Low in sugar and high in protein, it's very\n\nnutritious. Above all else, the exquisite\nflavor\nsolidifies it as an exceptional\ndessert.",
+            "text": "В нём мало сахара и много белка,<n>он очень\nпитательный. А главное,<n>изысканный вкус делает его\nпревосходным<n>десертом.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ooh, that's wonderful. In that case, I'm\nsure you\nwouldn't mind if I had one of\nthose crepes myself.",
+            "text": "О, это замечательно. В таком<n>случае, полагаю,\nты не станешь<n>возражать, если я возьму себе один\nиз<n>тех блинчиков.",
             "name": "Мэдзиро Добер"
         },
         {
-            "text": "Of course, go right ahead.",
+            "text": "Разумеется, угощайся.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I take a closer look at the dessert Mejiro\n\nMcQueen has and realize it's from a\nrecipe I once\ntaught her.",
+            "text": "Я приглядываюсь к десерту Мэджиро<n>МакКуин и\nпонимаю, что он приготовлен<n>по рецепту, которому я\nеё когда-то<n>научил.",
             "name": "Монолог"
         },
         {
-            "text": "She seems to be working hard to reach\nher goals,\njust like always.",
+            "text": "Похоже, она, как и всегда, усердно<n>трудится\nради своих целей.",
             "name": "Монолог",
             "choice_data_list": [
                 "You're giving it your all, aren't you?"
@@ -100,78 +113,87 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Oh, it's McQueen's trainer. Hi!",
+            "text": "О, это же тренер МакКуин. Привет!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "You're right. McQueen has been working\nhard\nnonstop lately!",
+            "text": "Ты прав. В последнее время МакКуин<n>пашет без\nустали!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Having set a goal to conquer the Tenno\nSho, it's\nonly natural for me to work hard\nto reach it.",
-            "name": "Мэдзиро МакКуин"
+            "text": "Раз уж я поставила цель покорить<n>Tenno Sho,\nвполне естественно, что я<n>усердно тружусь ради её\nдостижения.",
+            "name": "Мэдзиро МакКуин",
+            "color_text_info_list": [
+                "Tenno Sho"
+            ]
         },
         {
-            "text": "Not to mention, my debut is very soon,\nwhich\nmeans I must brace myself and\nfocus all the more.",
+            "text": "К тому же мой дебют уже совсем<n>скоро, а\nзначит, мне нужно собраться с<n>духом и\nсосредоточиться ещё сильнее.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Let's go all out!"
             ]
         },
         {
-            "text": "Yes, of course. I hope you'll accompany\nme with\nthe intention of doing the same.",
+            "text": "Да, безусловно. Надеюсь, ты<n>пойдёшь со мной\nбок о бок с тем же<n>настроем.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Still, it's gonna be a long time before\nyou\ncompete in the Tenno Sho, right?",
+            "text": "И всё же до твоего участия в Tenno<n>Sho ещё\nкуча времени, разве нет?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Shouldn't you be aiming for the Classics\nfirst?",
-            "name": "Мэдзиро Райан"
+            "text": "Разве тебе не стоит сначала<n>нацелиться на\nClassics?",
+            "name": "Мэдзиро Райан",
+            "color_text_info_list": [
+                "Classics"
+            ]
         },
         {
-            "text": "Yes, consider conquering the Tenno Sho\nmy\nultimate goal.",
+            "text": "Да, считай покорение Tenno Sho<n>моей конечной\nцелью.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Before that, I plan to achieve success in\nthe\nClassics and make steady progress\ntoward the\nTenno Sho.",
+            "text": "До этого я планирую добиться<n>успеха в\nClassics и уверенно двигаться<n>к Tenno Sho.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ahh. Then I guess that means we'll be\nmeeting at\nthe Classics!",
+            "text": "А-а. Значит, мы встретимся на<n>Classics!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Just so you know, I'm not gonna lose!\nI've had my\nsights on the Classic Triple\nCrown for a long time\nnow!",
+            "text": "Так и знай, я не проиграю! Я уже<n>давно\nположила глаз на Classic Triple<n>Crown!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Yes, I'm well aware of just how hard\nyou've been\nworking.",
+            "text": "Да, я прекрасно знаю, насколько<n>усердно ты\nтренировалась.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Therefore, I won't be going easy on you\neither. I'll\nbe giving the Classics\neverything I have!",
+            "text": "Поэтому я тоже не стану тебе<n>поддаваться. Я\nвыложусь на Classics без<n>остатка!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Yeah, let's both give it our best shot!\n...Oh, it\nlooks like Dober is back.",
+            "text": "Ага, давай обе покажем всё, на что<n>способны!\n...О, кажется, Добер<n>вернулась.",
+            "name": "Мэдзиро Райан",
+            "color_text_info_list": [
+                "Добер"
+            ]
+        },
+        {
+            "text": "Ого, круто! Сверху на блинчике и<n>впрямь\nшоколадный пудинг!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Whoa, awesome! There really is\nchocolate\npudding on top of the crepe!",
-            "name": "Мэдзиро Райан"
-        },
-        {
-            "text": "Wh-what did you say?!",
+            "text": "Ч-что ты сказала?!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Thanks for bringing one for me too,\nDober!",
+            "text": "Спасибо, что и мне захватила,<n>Добер!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "It was no trouble. No one else was in\nline. Well, I\nthink I'll go ahead and dig\nin.",
+            "text": "Мне было несложно. В очереди<n>никого не было.\nЧто ж, пожалуй, я<n>приступлю.",
             "name": "Мэдзиро Добер"
         },
         {
@@ -182,11 +204,11 @@
             ]
         },
         {
-            "text": "Ah, uh, no, that's not it!",
+            "text": "А, э-э, нет, вовсе нет!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm not fighting to restrain myself or\nanything of\nthe sort!",
+            "text": "Я вовсе не сдерживаю себя из<n>последних сил\nили что-то в этом роде!",
             "name": "Мэдзиро МакКуин"
         },
         {

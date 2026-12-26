@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "That was so much fun!",
+            "text": "Это было так весело!",
             "choice_data_list": [
                 "Great job out there!",
                 "Great job out there!"
@@ -11,7 +11,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks. I guess mile races really are my forte. I \nalways feel so confident while I run!",
+            "text": "Спасибо. Похоже, мильные дистанции<n>— мой\nистинный конёк. На них я всегда<n>чувствую\nневероятную уверенность!",
             "choice_data_list": [
                 "Then how about running some more miles?",
                 "Then how about running some more miles?"
@@ -19,11 +19,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah, that sounds good."
+            "text": "Да, звучит заманчиво."
         },
         {
             "name": "Oguri Cap",
-            "text": "Wait... Does that mean...",
+            "text": "Постой... Значит ли это...",
             "choice_data_list": [
                 "Your next step is to become the champion!",
                 "Your next step is to become the champion!"
@@ -31,18 +31,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "The champion? Oh, you're talking about the Mile \nChampionship!",
+            "text": "Чемпионкой? О, ты про Mile<n>Championship!",
             "color_text_info_list": [
                 "Mile Championship"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah, I think I'm up to the challenge now. Let's \nride this wave and keep on winning!"
+            "text": "Да, теперь я чувствую, что готова<n> к этому\nвызову. Поймаем эту волну и<n> продолжим\nпобеждать!"
         },
         {
             "name": "Monologue",
-            "text": "With that, we decide to make the Mile \nChampionship our next goal."
+            "text": "На том и порешили: нашей следующей<n>целью\nстановится Mile Championship."
         }
     ],
     "title": "After the NHK Mile C.: Aiming for the\\nTop"

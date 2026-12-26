@@ -9,81 +9,83 @@
             "text": "Hearing a scream, I race to the arcade\nand find\nУиннинг Тикит yelling about\nsomething.",
             "choice_data_list": [
                 "What's wrong?"
-            ]
+            ],
+            "name": "Монолог"
         },
         {
-            "text": "I just can't seem to win at this motion\ncontrol\ngame! And I'm supposed to be\ngood at physical\nstuff!",
+            "text": "Никак не могу победить в этой игре<n> с\nуправлением движениями! А я<n> ведь в спорте\nсильна!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Sigh...</i> Those monsters are way too hard.\nEven the\nthree of us combined are no\nmatch for them.",
+            "text": "<i>Вздыхает...</i> Эти монстры слишком сложные.<n> Даже\nвтроём мы с ними не<n> справляемся.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Well, we got to play plenty today!\nShould we\nhead back?",
+            "text": "Ну, сегодня мы уже вдоволь поиграли!<n> Может,\nпойдём домой?",
             "name": "Спешл Уик"
         },
         {
-            "text": "No! I can't quit now! I won't stop till I\nbeat it!",
+            "text": "Нет! Сейчас не брошу! Не остановлюсь, пока не<n>\nпройду!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Uh, can't we save it for another day?",
+            "text": "Э-э, а нельзя оставить на другой день?",
             "name": "Спешл Уик"
         },
         {
-            "text": "No way! We ate an amazing parfait,\nbought a ton\nof stuff, and even rode a\nboat in the park! We\nhad a <i>blast</i> today!",
+            "text": "Нельзя! Мы съели вкуснейшее парфе,<n> столько\nвсего купили, даже на лодке в парке<n>\nпокатались! Сегодня было <i>так здорово!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So I wanted to end the day on a happy\nnote! This\nwhole day should be one\nhuge, wonderful\nmemory!",
+            "text": "Вот и закончить день хочется на счастливой\nноте!<n> Пусть весь этот день станет одним\nбольшим<n> прекрасным воспоминанием!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Tickezo! You really inspired me just now!",
+            "text": "Тикезо! Ты меня сейчас так вдохновила!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Hehe... Then let's get back to it!",
+            "text": "Хе-хе... Тогда снова за дело!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "The trio lines up in front of the huge\ngame\nmonitor, and an intense battle\nerupts the moment\na colossal dragon\nappears."
+            "text": "Все трое выстраиваются перед огромным<n> игровым\nэкраном. Стоит появиться<n> исполинскому дракону,\nкак начинается жаркая<n> битва.",
+            "name": "Монолог"
         },
         {
             "text": "<i>ROOOAAARRR!</i>",
-            "name": "Fierce Dragon"
+            "name": "Свирепый дракон"
         },
         {
-            "text": "My magic isn't working! ...Scarlet, it went\nthat\nway!",
+            "text": "Моя магия не действует! ...Скарлет, он туда<n>\nпошёл!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Grr! I'll act as bait! Regroup while I hold\nits\nattention!",
+            "text": "Гр-р! Отвлеку его на себя! Пока он за мной,<n>\nперегруппируйтесь!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Don't you DARE touch Scarleeeet!",
+            "text": "НЕ СМЕЙ трогать Скарле-е-ет!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Take this! FULL POWER IMPAAAACT!",
+            "text": "Получай! УДА-А-АР НА ПОЛНУЮ МОЩЬ!",
             "name": "Уиннинг Тикит"
         },
         {
             "text": "GRAAAHHH!",
-            "name": "Fierce Dragon"
+            "name": "Свирепый дракон"
         },
         {
-            "text": "Why'd you save me? You could have\nbeaten it if\nyou left me!",
+            "text": "Зачем меня спасла? Если бы оставила,<n> могла бы\nего победить!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "I'm not just gonna throw your life away!\nWithout\nall three of us, it'd never be a\nperfect memory!",
+            "text": "Я не собираюсь бросать тебя на погибель! Если<n>\nне будем все втроём, идеального воспоминания<n>\nне получится!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I want <i>all</i> of us to smile when we\nremember today.\nThat's what making\nmemories is all about!",
+            "text": "Хочу, чтобы мы <i>все</i> улыбались, вспоминая<n> этот\nдень. В этом ведь и смысл<n> прекрасных\nвоспоминаний!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -91,45 +93,46 @@
             "name": "Дайва Скарлет"
         },
         {
-            "text": "You're right! Let's take that monster\ndown\ntogether!",
+            "text": "Ты права! Победим этого монстра<n>вместе!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "I wanna make a perfect memory too!\nLet's fight to\nthe very end!",
+            "text": "Я тоже хочу прекрасное воспоминание!<n> Сразимся\nдо самого конца!",
             "name": "Спешл Уик"
         },
         {
-            "text": "With their hearts united as one, the\nthree of them\nperfectly synchronize their\nactions and beat the\ngame!"
+            "text": "Объединив сердца, все трое<n> действуют\nсовершенно слаженно<n> и проходят игру!",
+            "name": "Монолог"
         },
         {
-            "text": "We did it! We won! Nothing can stop us\nwhen\nwe're together!",
+            "text": "Получилось! Мы победили! Вместе нас<n> ничто не\nостановит!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Yes! Our teamwork is second to none!\nI'm so glad\nwe toughed it out!",
+            "text": "Да! С нашей командной работой никто не<n>\nсравнится! Как хорошо, что не сдались!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "YEAH! We ruuule!",
+            "text": "ДА! Мы кру-у-утые!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Great job!"
             ]
         },
         {
-            "text": "Thank yoouuu! I'll never forget this for\nas long as I\nlive! This is the best day\n<i>ever!</i>",
+            "text": "Спаси-и-ибо! До конца<n> жизни не забуду! Это<n>\n<i>самый лучший</i> день!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oh! Before we forget, how about we\ntake some\nphoto stickers?",
+            "text": "О! Пока не забыли, может,<n>сделаем фотонаклейки?",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Waaaaah! Having a pic to remember\nwould rock!\n<i>Sob!</i>",
+            "text": "Уа-а-а! Фото на память — это так<n>здорово! <i>Хнык!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hehe. You really want to remember how\nhard\nyou're crying right now?",
+            "text": "Хе-хе. Ты правда хочешь запомнить,<n> как сейчас\nревёшь?",
             "name": "Дайва Скарлет",
             "choice_data_list": [
                 "Smile!",
@@ -137,38 +140,40 @@
             ]
         },
         {
-            "text": "I want to, but the tears just keep\ncomiiing!",
+            "text": "Хочу улыбнуться, но слёзы никак не<n>\nостанавлива-а-аются!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You can cry all you want! I think happy\ntears\nmake unforgettable memories too!",
+            "text": "Плачь сколько хочется! По-моему, слёзы счастья<n>\nтоже делают воспоминания незабываемыми!",
             "name": "Спешл Уик"
         },
         {
-            "text": "WAAAAAH! Spe, you're so, so, soooo\nSWEEEET!",
+            "text": "УА-А-А! Спе, какая же ты<n>ДОБРА-А-АЯ!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ooh, shall we go get a bite to eat? I'm\nstarving!",
+            "text": "Мы фотографируемся, пока глаза<n> Уиннинг Тикет\nещё красные от слёз. Все<n> чувства видны как на\nладони — фотографии<n> получаются отличные!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Um, I'll have two hamburger sets and an\nextra\nlarge nugget combo. Oh and...",
+            "text": "О, может, сходим перекусить? Я так<n>\nпроголодалась!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Wow, Spe! I won't let you out-eat me!",
+            "text": "Э-э, мне два набора с гамбургерами и очень<n>\nбольшой набор с наггетсами. О, и ещё...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I wouldn't even try to compete if I were\nyou. Her\nstomach's like a black hole.",
+            "text": "Ого, Спе! Не уступлю тебе в аппетите!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "We take some pictures with Winning\nTicket's eyes\nstill red. Everyone's\nemotions come out clear as\nday, making\nthese some great photos!"
+            "text": "Я бы на твоём месте даже не пыталась.<n> У неё\nжелудок как чёрная дыра.",
+            "name": "Дайва Скарлет"
         },
         {
-            "text": "Уиннинг Тикит eats herself into a food\ncoma, and\nwe end up having to skip the\nphoto stickers."
+            "text": "Уиннинг Тикит eats herself into a food\ncoma, and\nwe end up having to skip the\nphoto stickers.",
+            "name": "Монолог"
         }
     ]
 }

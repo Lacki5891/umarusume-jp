@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "...I just don't get it.",
+            "text": "...Я просто не понимаю.",
             "choice_data_list": [
                 "What's wrong?",
                 "What's wrong?"
@@ -11,27 +11,27 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I should've found the place by now, but there are \nno restaurants around. I don't even see any \npeople."
+            "text": "Мы уже должны были быть на месте,<n>но кругом\nни одной закусочной. И даже<n>прохожих не видно."
         },
         {
             "name": "Oguri Cap",
-            "text": "It's lunchtime, but no one's serving any food. Do \nthey only have food trucks around here or \nsomething?"
+            "text": "Сейчас ведь время обеда, но никто<n>ничего не\nпродаёт. Неужели здесь еду<n>продают только с\nфудтраков на колёсах?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Or maybe the locals just know where all the \nrestaurants are and are gathered there?"
+            "text": "Или, может, местные жители знают<n>тайные\nресторанчики и собираются только<n>там?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Hmm... I don't get it."
+            "text": "Хм-м... Ничего не понимаю."
         },
         {
             "name": "Monologue",
-            "text": "A few days earlier..."
+            "text": "Несколькими днями ранее..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Hey, do you like takoyaki?",
+            "text": "Слушай, ты любишь такояки?",
             "choice_data_list": [
                 "...Why the random question?",
                 "...Why the random question?"
@@ -39,29 +39,29 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh, sorry. I should have given you some context."
+            "text": "Ой, прости. Мне стоило сначала<n>ввести тебя в\nкурс дела."
         },
         {
             "name": "Oguri Cap",
-            "text": "Y'know how I'm gonna be running in the Twinkle \nSeries, right?",
+            "text": "Ты ведь знаешь, что я буду<n>выступать в\nTwinkle Series, верно?",
             "color_text_info_list": [
                 "Twinkle Series"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Well, I thought it'd be nice to do something to lift \nthe mood before my debut."
+            "text": "Так вот, я подумала, что было бы<n>здорово как-\nто поднять настроение перед<n>дебютом."
         },
         {
             "name": "Oguri Cap",
-            "text": "Then Tama suggested a tasty takoyaki place in \ntown.",
+            "text": "И тогда Тама посоветовала мне одно<n>местечко в\nгороде, где готовят<n>вкуснейшие такояки.",
             "color_text_info_list": [
                 "Tama"
             ]
         },
         {
             "name": "Monologue",
-            "text": "It seems Oguri Cap has come up with her own \nunique way of working toward her debut.",
+            "text": "Похоже, Огури Кап нашла свой<n>собственный\nуникальный способ<n>подготовиться к дебюту.",
             "choice_data_list": [
                 "But why takoyaki?",
                 "But why takoyaki?"
@@ -72,80 +72,80 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "\"They're round and chewy! And they're the \nperfect snack to get a boost...\" apparently."
+            "text": "«Они круглые и такие тягучие!<n>Идеальный\nперекус, чтобы зарядиться<n>силами...» По крайней\nмере, так она<n>сказала."
         },
         {
             "name": "Oguri Cap",
-            "text": "Tama made sure to drum the location into me, so \nyou can relax. I'll take care of everything."
+            "text": "Тама прямо-таки вбила мне в голову<n>дорогу,\nтак что не переживай. Я обо<n>всём позабочусь."
         },
         {
             "name": "Monologue",
-            "text": "The two of us head out together, and in spite of \nOguri Cap's enthusiasm, I can't help but worry in \nthe back of my mind."
+            "text": "Мы отправляемся в путь вдвоём, и,<n>несмотря на\nвесь энтузиазм Огури Кап, в<n>глубине души у меня\nзреет смутная<n>тревога."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Oh no. Am I really lost again?"
+            "text": "...Ой-ой. Я что, правда снова<n>заблудилась?"
         },
         {
             "name": "Oguri Cap",
-            "text": "No, impossible... I made sure to double-check \neverything with Tama."
+            "text": "Нет, не может быть... Я же<n>перепроверила у\nТамы буквально каждый<n>шаг."
         },
         {
             "name": "Tamamo Cross",
-            "text": "I'm gonna repeat it one last time, 'kay?",
+            "text": "Повторяю в самый последний раз,<n>ясно? ★★★",
             "color_text_info_list": [
                 "★★★"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Once you're outta the station, ya gotta stroll \ndown the main street, then turn when ya get to \nMile Supermarket."
+            "text": "Выходишь со станции, идёшь прямо<n> по главной\nулице и поворачиваешь возле<n> супермаркета\n«Mile»."
         },
         {
             "name": "Tamamo Cross",
-            "text": "If ya get confused, jus' look for the car park."
+            "text": "Если запутаешься — просто ищи<n>автопарк."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Simple, right? Don't forget! The car park!"
+            "text": "Проще некуда, сечёшь? Не забудь!<n>Автопарк!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I can't find the landmark she mentioned... I've \nbeen looking and looking, and... well, here we \nare."
+            "text": "Я никак не могу найти ориентир, о<n> котором она\nговорила... Я искала и<n> искала, и... вот, мы\nздесь."
         },
         {
             "name": "Oguri Cap",
-            "text": "A car park... Where in the world could that be? I \nhaven't seen any parks at all."
+            "text": "Автопарк... И где же он может<n>быть? Я вообще\nкругом никаких парков не<n>вижу."
         },
         {
             "name": "Monologue",
-            "text": "There seems to have been a miscommunication \nbetween Oguri Cap and Tamamo Cross.",
+            "text": "Похоже, между Огури Кап и Тамамо<n>Кросс\nвозникло недопонимание из-за<n>диалекта.",
             "color_text_info_list": [
                 "Tamamo Cross"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Wait... Do you think she meant a <i>parking lot?</i>",
+            "text": "Постой... Думаешь, она имела в<n>виду\n<i>парковку?</i>",
             "choice_data_list": [
                 "That must be it."
             ]
         },
         {
             "name": "Monologue",
-            "text": "By \"car park,\" Tamamo Cross was actually \nreferring to a parking lot. Apparently, that's what \nthey call them where she's from."
+            "text": "Под «автопарком» Тамамо Кросс на<n> самом деле\nимела в виду автомобильную<n> парковку. Видимо, у\nнеё на родине их<n> называют именно так."
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh... Now that I think about it, we did walk past a \nbig parking lot."
+            "text": "Ох... Если подумать, мы ведь<n>проходили мимо\nбольшой парковки."
         },
         {
             "name": "Oguri Cap",
-            "text": "We should probably start by going back there."
+            "text": "Пожалуй, нам стоит вернуться туда."
         },
         {
             "name": "Oguri Cap",
-            "text": "But wait... How are we gonna find our way back?"
+            "text": "Но постой... А как мы найдём<n>дорогу назад?"
         },
         {
             "name": "Monologue",
@@ -156,19 +156,19 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "My stomach started growling because I was \nthinking about the takoyaki..."
+            "text": "Мой живот предательски заурчал,<n>потому что я\nслишком много думала о<n>такояки..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Urgh... Is this where it all ends?"
+            "text": "Ух... Неужели это конец?"
         },
         {
             "name": "Oguri Cap",
-            "text": "But the folks back home... I still haven't done \nthem proud!"
+            "text": "А как же земляки... Я ведь так и<n>не успела их\nпрославить!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Is this where my dream to run in the central races \ndies?"
+            "text": "Неужели моя мечта выступать в<n>центральных\nзабегах угаснет прямо здесь?"
         },
         {
             "name": "Monologue",
@@ -179,30 +179,30 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh! That would great..."
+            "text": "Ой! Это было бы чудесно..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sorry for always being so useless.",
+            "text": "Прости, что от меня вечно никакой<n>пользы.",
             "choice_data_list": [
                 "We can get takoyaki next time."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah, for sure. I won't get lost a second time!"
+            "text": "Да, обязательно! Во второй раз я<n>уже ни за\nчто не заблужусь!"
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap's eyes quietly burn with determination. \nAs long as she keeps this spirit up, making her \ndebut will be a cinch."
+            "text": "В глазах Огури Кап тихо<n> разгорается огонь\nрешимости. С таким<n> настроем её дебют пройдёт\nбез сучка и<n> задоринки."
         },
         {
             "name": "Oguri Cap",
-            "text": "Takoyaki... So round and chewy!"
+            "text": "Такояки... Такие круглые и тягучие!"
         },
         {
             "name": "Monologue",
-            "text": "...This is but the beginning of Oguri Cap's epic \ntale."
+            "text": "...И это лишь самое начало<n>грандиозной\nистории Огури Кап."
         }
     ],
     "title": "Introducing Oguri Cap!"

@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The Arima Kinen is over. Everyone gave\nit their all\nin what turned out to be a\nturbulent race.",
+            "text": "Arima Kinen завершён. Все<n>выложились на\nполную в этом бурном<n>забеге.",
             "name": "Монолог"
         },
         {
-            "text": "But only one could rise above the rest.\nOne\nincomparable racer who no longer\nstood in the\nshadow of any other...",
+            "text": "Но лишь одна смогла возвыситься<n>над\nостальными. Несравненная Ума,<n>которая больше\nне стоит ни в чьей<n>тени...",
             "name": "Монолог"
         },
         {
@@ -14,26 +14,26 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I did it. I've returned as the first place\nfinisher.",
+            "text": "Я сделала это. Я вернулась<n>победительницей на\nпервом месте.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Yes, you have!"
             ]
         },
         {
-            "text": "Oh my... Hehe. Are those tears I see?",
+            "text": "О боже... Хе-хе. Неужели я вижу<n>слёзы?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Please, Trainer. You're far too easy to\nimpress.",
+            "text": "Пожалуйста, тренер. Тебя слишком<n>легко\nвпечатлить.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "We still haven't reached the top, after\nall.",
+            "text": "В конце концов, мы ещё не достигли<n>вершины.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "There's much more climbing yet to do!",
+            "text": "Нам ещё предстоит долгий подъём!",
             "name": "Грасс Вандер"
         },
         {
@@ -45,7 +45,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I-I... really, really—I wanted to win... you\nknow?\n<i>Sniffle...</i>",
+            "text": "Я-я... правда, правда — я хотела<n>победить...\nпонимаешь?\n<i>Всхлип...</i>",
             "name": "Спешл Уик"
         },
         {
@@ -53,19 +53,19 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "<i>Sniffle...</i> Nghhh... Waaaahh!",
+            "text": "<i>Всхлип...</i> Нгхх... Уаааахх!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Thank you for not holding back against\nme, Spe.",
+            "text": "Спасибо, что не сдерживалась<n>против меня, Спэ.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Because I faced you today, I can keep\npressing\nforward.",
+            "text": "Потому что я встретилась с тобой<n>сегодня, я\nмогу продолжать двигаться<n>вперёд.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "So... when our paths cross again, let's\ncompete\none more time.",
+            "text": "Поэтому... когда наши пути снова<n>пересекутся,\nдавай посоревнуемся ещё<n>раз.",
             "name": "Грасс Вандер"
         },
         {
@@ -73,46 +73,49 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "You know, I <i>was</i> going to go and\nchallenge them\nto the Dream Trophy...",
+            "text": "Знаешь, я <i>собиралась</i> пойти<n>и бросить\nим вызов на Dream Trophy...",
+            "name": "Марузенски",
+            "color_text_info_list": [
+                "Dream Trophy"
+            ]
+        },
+        {
+            "text": "Но это бесполезно... Не думаю, что<n> смогу так\nдолго ждать, чтобы<n> посоревноваться с этими\nдвумя!",
             "name": "Марузенски"
         },
         {
-            "text": "But it's no use... I don't think I can wait\nthat long\nto race these two!",
+            "text": "Может быть, я пробегу Arima в<n>следующем году.",
             "name": "Марузенски"
         },
         {
-            "text": "Maybe I'll run in the Arima next year.",
+            "text": "Потому что серьёзно, это то, чего<n>я так, та-а-\nак долго ждала.",
             "name": "Марузенски"
         },
         {
-            "text": "Cause seriously, this is what I've been\nwaiting for\nso, sooo long.",
+            "text": "Угх, они просто слишком милые!",
             "name": "Марузенски"
         },
         {
-            "text": "Ugh, they're just too cute!",
-            "name": "Марузенски"
-        },
-        {
-            "text": "My path... our path continues with no\nend in\nsight.",
+            "text": "Мой путь... наш путь продолжается,<n>и конца\nему не видно.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'm still too clumsy and weak to say I've\nreached\nthe top.",
+            "text": "Я всё ещё слишком неуклюжа и<n>слаба, чтобы\nсказать, что достигла<n>вершины.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But for today... just today...",
+            "text": "Но на сегодня... только на<n>сегодня...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I think I'll give myself a pat on the back.",
+            "text": "Думаю, я поглажу себя по головке.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "I've got tons of praise to give you!"
             ]
         },
         {
-            "text": "Oh... This is embarrassing to say, but...",
+            "text": "Ох... Мне неловко это говорить,<n>но...",
             "name": "Грасс Вандер"
         },
         {
@@ -120,7 +123,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Just for today, let me bask in the\ncompliments. ♪",
+            "text": "Только на сегодня, позволь мне<n>погреться в\nлучах комплиментов. ♪",
             "name": "Грасс Вандер"
         }
     ]

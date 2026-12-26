@@ -3,18 +3,18 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "I've brought Oguri Cap to observe a race as part \nof her training."
+            "text": "В рамках тренировки я привожу<n>Огури Кап\nпосмотреть на забег со<n>стороны."
         },
         {
             "name": "Oguri Cap",
-            "text": "The track's shaped like a rice ball... How \nfascinating.",
+            "text": "Форма трека напоминает рисовый<n>онигири... Как\nлюбопытно.",
             "choice_data_list": [
                 "You can buy a real rice ball inside, you know."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "I've heard the Nakayama Racecourse has a great \nselection of food. I can't wait to see for myself.",
+            "text": "Я слышала, что на ипподроме<n> Nakayama отличный\nвыбор еды. Не<n> терпится увидеть всё своими\nглазами.",
             "choice_data_list": [
                 "Let's take a look around the shops until the race \nstarts."
             ]
@@ -25,11 +25,11 @@
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap's eyes twinkle with excitement as we \nwalk through the concessions area."
+            "text": "Глаза Огури Кап блестят от<n>восторга, пока мы\nидём мимо торговых<n>палаток с едой."
         },
         {
             "name": "Oguri Cap",
-            "text": "The race will start soon. Do you think we have \ntime to look at a few more?",
+            "text": "Забег скоро начнётся. Как думаешь,<n>мы успеем\nпосмотреть ещё парочку?",
             "choice_data_list": [
                 "We should go now to make sure we get a good \nspot.",
                 "Let's enjoy the race <i>and</i> the food!"
@@ -37,66 +37,66 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "But... All right. I guess the race <i>is</i> the reason we're \nhere, after all."
+            "text": "Но... Хорошо. Всё-таки забег — это<n>главная\nпричина, <i>почему</i> мы здесь."
         },
         {
             "name": "Oguri Cap",
-            "text": "There's still food left to see... but it's fine. Let's \nhead to the stands."
+            "text": "Там ещё столько неисследованной<n>еды... но\nничего. Пойдём на трибуны."
         },
         {
             "name": "Caster",
-            "text": "Would you look at that! Here's Akemichi King, \ncoming up from behind!"
+            "text": "Вы только посмотрите! Вот Akemichi<n>King,\nнакатывает из глубины!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Akemi... \"Chicken\"?"
+            "text": "Акеми... «Курочка»?"
         },
         {
             "name": "Caster",
-            "text": "Noppo Tetora is hot on her tail!"
+            "text": "Noppo Tetora висит прямо у неё на<n>хвосте!"
         },
         {
             "name": "Oguri Cap",
-            "text": "No... \"po-ta-to\"?"
+            "text": "Но... «кар-тош-ка»?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Chicken... Potato... Deep-fried... Piping hot...",
+            "text": "Курочка... картошечка... во<n>фритюре... с пылу\nс жару...",
             "choice_data_list": [
                 "Oguri? Oguri?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Mmrgh... Don't worry, it's nothing. Let's just watch \nthe race."
+            "text": "М-м-р-р... Не переживай, всё в<n>порядке. Давай\nпросто смотреть забег."
         },
         {
             "name": "Oguri Cap",
-            "text": "Chicken... Potato... It's difficult to discount either \nracer..."
+            "text": "Курочка... Картошечка... Сложно<n>сбрасывать со\nсчетов кого-либо из<n>участниц..."
         },
         {
             "name": "Monologue",
-            "text": "Although Oguri Cap is clearly struggling with \nsome ordeal, I do as she says and remain silent by \nher side."
+            "text": "Хотя Огури Кап явно ведёт<n> тяжелейшую\nвнутреннюю борьбу, я<n> слушаюсь её и молча\nостаюсь рядом."
         },
         {
             "name": "Oguri Cap",
-            "text": "The race is almost over. Will the winner be \nChicken... or Potato?"
+            "text": "Забег подходит к концу. Кто же<n>станет\nпобедителем... Курочка или<n>Картошечка?"
         },
         {
             "name": "Caster",
-            "text": "Akemichi King clinches the victory! Akemichi \nKiiiiing!"
+            "text": "Akemichi King вырывает победу!<n>Akemichi Ки-и-\nинг!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Ahhh, so Chicken won! Just as I predicted."
+            "text": "А-а-а, так значит, победила<n>Курочка! В\nточности как я и<n>предсказывала."
         },
         {
             "name": "Monologue",
-            "text": "It seems Oguri Cap managed to resist the \ngastronomic temptation and focus on the race."
+            "text": "Похоже, Огури Кап всё-таки удалось<n>побороть\nгастрономический соблазн и<n>сосредоточиться на\nзабеге."
         },
         {
             "name": "Oguri Cap",
-            "text": "Potato ran amazingly, too. I could learn a few \nthings from—"
+            "text": "Картошечка тоже бежала<n>великолепно. Мне есть\nчему поучиться<n>у..."
         },
         {
             "name": "Monologue",
@@ -108,23 +108,23 @@
         },
         {
             "name": "Monologue",
-            "text": "I treat Oguri Cap to dinner for watching the race \nso attentively."
+            "text": "Я угощаю Огури Кап ужином в<n>награду за столь\nвнимательный просмотр<n>забега."
         },
         {
             "name": "Oguri Cap",
-            "text": "Yes, of course."
+            "text": "Да, разумеется."
         },
         {
             "name": "Oguri Cap",
-            "text": "There are still a few places I have my eye on. Let's \ncheck out as many as we can before the race \nstarts."
+            "text": "Я присмотрела ещё несколько<n> лавочек. Давай\nобойдём как можно<n> больше, пока забег не\nначался."
         },
         {
             "name": "Monologue",
-            "text": "I go around the concession stands with Oguri \nCap. She's so lively, it's like she's a whole new \nperson."
+            "text": "Мы с Огури Кап обходим торговые<n>ряды. Она так\nоживляется, будто её<n>подменили."
         },
         {
             "name": "Oguri Cap",
-            "text": "The race is just starting. All right, let's get ready \nto focus!",
+            "text": "Забег вот-вот начнётся. Так,\nпора<n>сосредоточиться!",
             "choice_data_list": [
                 "You're all fired up.",
                 "You're all fired up."
@@ -132,34 +132,34 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Yes. My mind is sharper now that I have a full \nstomach."
+            "text": "Да. На сытый желудок мои мысли<n>работают куда\nбыстрее."
         },
         {
             "name": "Oguri Cap",
-            "text": "Now I can predict what the racer in second place \nwill do, or who will break out from the rear... \nThings like that.",
+            "text": "Теперь я могу предугадать, что<n>предпримет\nидущая второй участница или<n>кто вырвется из\nхвоста... Ну, вроде<n>того.",
             "choice_data_list": [
                 "Who do you think is going to win?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Good question. Judging by the current situation..."
+            "text": "Хороший вопрос. Судя по текущей<n>обстановке..."
         },
         {
             "name": "Monologue",
-            "text": "The two of us discuss our predictions for the \noutcomes of the races."
+            "text": "Мы вдвоём обсуждаем прогнозы на<n>исход забегов."
         },
         {
             "name": "Monologue",
-            "text": "Then, after the final race..."
+            "text": "А затем, после финального забега..."
         },
         {
             "name": "Oguri Cap",
-            "text": "I was right again... You see, she was sticking to \nthe outer side of the track the whole time."
+            "text": "Я снова угадала... Видишь ли, она<n>всё время\nдержалась внешней стороны<n>дорожки."
         },
         {
             "name": "Oguri Cap",
-            "text": "It looks easier to run on the outside on this \ncourse, so I figured she'd have the advantage.",
+            "text": "Похоже, на этой трассе легче<n> бежать снаружи,\nпоэтому я рассудила,<n> что у неё будет\nпреимущество.",
             "choice_data_list": [
                 "That's some great analysis.",
                 "That's some great analysis."
@@ -167,27 +167,27 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah. I should do pretty well when I get to race \nhere."
+            "text": "Да. Думаю, я смогу выступить очень<n>достойно,\nкогда мне доведётся бежать<n>здесь."
         },
         {
             "name": "Oguri Cap",
-            "text": "I think I'll make you, the folks back home, and all \nmy fans proud."
+            "text": "Думаю, мной будешь гордиться и ты,<n>и мои\nземляки, и все фанаты."
         },
         {
             "name": "Oguri Cap",
-            "text": "That's why I have to keep putting my all into my..."
+            "text": "Вот почему я должна продолжать<n>выкладываться\nна полную в своих..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Trai...ning... <i>Yaaawn...</i>"
+            "text": "Трени... ровках... <i>Зе-е-<n>евок...</i>"
         },
         {
             "name": "Monologue",
-            "text": "She may have put too much energy into analysis \nafter eating. She seems to be on the verge of a \nfood coma."
+            "text": "Она отдала слишком много сил<n> анализу после\nплотного обеда. Похоже,<n> её неумолимо клонит в\nсон."
         },
         {
             "name": "Monologue",
-            "text": "We leave the stands, dreaming of the day when \nthe crowd will all be chanting Oguri Cap's name."
+            "text": "Мы покидаем трибуны, мечтая о том<n>дне, когда\nвесь стадион будет<n>скандировать имя Огури Кап."
         }
     ],
     "title": "Running on Full"

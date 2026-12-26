@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Happy New Year, Trainer!",
+            "text": "С Новым годом, Тренер!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "After thinking about my goals for this\nyear, I\nmade a card for you.",
+            "text": "Поразмыслив над своими целями на<n>этот год, я\nприготовила для тебя<n>открытку.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Here, please accept it.",
+            "text": "Вот, пожалуйста, прими её.",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -18,41 +18,44 @@
             "name": "Монолог"
         },
         {
-            "text": "\"Conquer the Kikuka Sho.\"",
+            "text": "«Покорить Kikuka Sho».",
             "name": "Монолог",
             "choice_data_list": [
                 "That's a solid goal."
             ]
         },
         {
-            "text": "Yes, I am in my classic year now.",
+            "text": "Да, ведь теперь настал мой<n>классический год.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "As an Umamusume, I long to win the\nTriple Crown\nraces...",
+            "text": "Как Ума, я жажду одержать победу в<n>забегах\nTriple Crown...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "And as a stayer, the Kikuka Sho is the\none race\nabove all others that I don't\nwant to lose.",
+            "text": "И как стайер, Kikuka Sho — это\nтот<n>единственный забег, в котором я ни за<n>что не\nжелаю уступать.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Besides, if I win the Kikuka Sho, victory\nin the\nspring Tenno Sho will be within\nreach!",
+            "text": "К тому же, если я выиграю Kikuka<n>Sho, победа\nв spring Tenno Sho окажется<n>совсем близко!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "We'll win the Kikuka Sho for sure!"
+            ],
+            "color_text_info_list": [
+                "spring Tenno Sho"
             ]
         },
         {
-            "text": "Yes, we shall attain this goal together!",
+            "text": "Да, мы добьёмся этой цели вместе!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Now since that has been decided, I\nwould like to\nbegin training posthaste,\nhowever...",
+            "text": "И раз уж всё решено, мне хотелось<n>бы\nприступить к тренировкам<n>безотлагательно, однако...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Where should we begin?",
+            "text": "С чего нам начать?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Let's build a solid foundation for your\nendurance.",
@@ -61,31 +64,31 @@
             ]
         },
         {
-            "text": "In other words, we should maintain the\npace\nwe've set and proceed forward with\ndiligence.",
+            "text": "Иными словами, нам следует<n>придерживаться\nзаданного темпа и<n>усердно двигаться вперёд.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "You're suggesting nutritional\nsupplementation,\nthen? I understand.",
+            "text": "В таком случае можешь на меня<n>положиться. Я\nвыполню всё как подобает,<n>как и всегда.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "This time of year, the cafeteria will be\nfull of New\nYear's dishes.",
+            "text": "Ты предлагаешь восполнить запасы<n>питательных\nвеществ? Я тебя поняла.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ah, so you're suggesting we deepen our\n\nknowledge concerning the sites where\nthe\nClassics take place?",
+            "text": "В это время года в столовой полно<n>праздничных\nновогодних блюд.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "In that case, you can count on me. I will\nfollow\nthrough properly, as I always do.",
+            "text": "Хи-хи, боюсь, мне будет непросто<n>выбрать, что\nпоесть.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "It's essential to have a strategy for each\ntrack in\norder to win. I shall study them\ncarefully.",
+            "text": "А, то есть ты предлагаешь углубить<n>наши\nпознания о местах, где проходят<n>забеги Classics?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Hehe, I may have trouble choosing what\nto eat.",
+            "text": "Ради победы крайне важно иметь<n>стратегию для\nкаждого трека. Я изучу их<n>со всем вниманием.",
             "name": "Мэдзиро МакКуин"
         }
     ]

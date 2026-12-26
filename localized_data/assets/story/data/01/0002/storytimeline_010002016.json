@@ -2,16 +2,20 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Here you can manage your Veteran\n\nUmamusume, the racers who've\ncompleted\na Career playthrough. You\ncan also\nstrengthen Trainee Umamusume\nand your\nSupport Cards.",
+            "text": "Здесь вы можете управлять вашими<n>Умамусумэ-ветеранами — Умами, которые уже<n>завершили прохождение Карьеры. Вы<n>также\nможете усиливать Умамусумэ<n>и ваши\nКарты поддержки.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Strengthening your Trainee Umamusume\n\nand Support Cards will set you up to\ngain\nbetter results in your Career\nplaythroughs!",
+            "text": "Усиление ваших Умамусумэ<n>\nи Карт поддержки поможет вам добиваться<n>лучших\nрезультатов в последующих прохождениях<n>Карьеры!",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Materials used for strengthening are\n\nmainly acquired by racing.",
-            "name": "Тазуна Хаякава"
+            "text": "Материалы для усиления в основном<n>\nзарабатываются в забегах.",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "Материалы для усиления в основном",
+                "зарабатываются в забегах"
+            ]
         }
     ]
 }

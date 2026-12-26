@@ -2,55 +2,58 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "\"Ship of gold, resting beneath the\nwaves...\"",
+            "text": "«Золотой корабль, покоящийся в<n>морской\nпучине...»",
             "name": "???"
         },
         {
-            "text": "\"Now is the time to unleash your true\npotential.\nMake for the uncharted\nterritory before you...\"",
+            "text": "«Пришло время раскрыть твой<n>истинный\nпотенциал. Отправляйся в<n>неизведанные края, что\nлежат перед<n>тобой...»",
             "name": "???"
         },
         {
-            "text": "\"Go. Go to the radiant land yet\nuntrodden...\"",
+            "text": "«Иди. Иди в сияющие земли, где ещё<n>не ступала\nничья нога...»",
             "name": "???"
         },
         {
-            "text": "Urgh... What was that voice just now?",
+            "text": "Уф-ф... Что это за голос сейчас<n>был?",
             "name": "Голд Шип"
         },
         {
-            "text": "Someone with a whacked out god\ncomplex? Or\nmaybe it was another\nGolshi that awoke in me...",
+            "text": "Кто-то с поехавшим комплексом<n>бога? Или это\nво мне пробудилась ещё<n>одна Голши...",
             "name": "Голд Шип"
         },
         {
-            "text": "What's this about \"uncharted territory,\"\nanyway?\nUncharted territory...\nUncharted... Ah.",
+            "text": "Да и что это вообще за<n>«неизведанные края»?\nНеизведанные<n>края... Неизведанные... А!",
             "name": "Голд Шип"
         },
         {
-            "text": "Ohhh. I've got it!",
+            "text": "О-о-о. Дошло!",
             "name": "Голд Шип"
         },
         {
-            "text": "This whole message just means \"come to\nEden\"!",
+            "text": "Весь этот бред просто означает:<n>«приходи в\nЭдем»!",
             "name": "Голд Шип"
         },
         {
-            "text": "The first race of the Classics, the Satsuki\nSho, is\nright around the corner.",
-            "name": "Монолог"
+            "text": "Первый забег серии Classics,<n>Satsuki Sho, уже\nне за горами.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Satsuki Sho"
+            ]
         },
         {
             "text": "I need to get Голд Шипп training for it\nASAP!",
             "name": "Монолог"
         },
         {
-            "text": "OHHH YEEEAAAH!",
+            "text": "О-О-О ДА-А-А!",
             "name": "Голд Шип"
         },
         {
-            "text": "If they need an Umamusume strong\nenough to\nmake it to Eden, then I'll just\nhave to transcend\nmortality!",
+            "text": "Если им нужна Ума, достаточно<n>сильная, чтобы\nдобраться до Эдема,<n>тогда мне просто придётся\nпревзойти всё<n>смертное!",
             "name": "Голд Шип"
         },
         {
-            "text": "I... AM... GOD SHIP GOLSHI!",
+            "text": "Я... ЕСТЬ... БОГ-ШИП ГОЛШИ!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "H-hey! Where're you going?!"
@@ -61,7 +64,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I search around the academy frantically\nfor her,\nand finally...",
+            "text": "Я в панике обыскиваю всю академию<n>и наконец...",
             "name": "Монолог"
         },
         {
@@ -73,7 +76,7 @@
             "name": "Монолог"
         },
         {
-            "text": "What's this?! Who? Who dares bar the\npath of\nGod Ship Golshi?!",
+            "text": "Это ещё что?! Кто? Кто посмел<n>преградить путь\nБогу-Шипу Голши?!",
             "name": "Голд Шип"
         },
         {
@@ -81,15 +84,18 @@
             "name": "Супер Крик"
         },
         {
-            "text": "Hello there, Golshi. You sure are a ball\nof energy\ntoday.",
+            "text": "Здравствуй, Голши. Ты сегодня<n>прямо пышешь\nэнергией.",
             "name": "Супер Крик"
         },
         {
-            "text": "Ah, Creek. Of course! I was wondering\nwhat I\ncould have hit that would be so\nsoft.",
-            "name": "Голд Шип"
+            "text": "А, Крик. Ну конечно! Я-то думала,<n>обо что это\nя такое мягкое ударилась.",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "Крик"
+            ]
         },
         {
-            "text": "But enough small talk—let me through!\nOr I shall\nforce my way through with\ndivine authority!",
+            "text": "Но хватит пустой болтовни —<n>пропусти меня!\nИначе я пробью себе<n>дорогу божественной властью!",
             "name": "Голд Шип"
         },
         {
@@ -97,7 +103,7 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Eat this! Axe Bomber Avalanche!",
+            "text": "Получай! Лавина Экс Бомбера!",
             "name": "Голд Шип"
         },
         {
@@ -105,19 +111,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh, what an interesting move! That was\nso good,\nGolshi! You're very strong.",
+            "text": "Ой, какой интересный приём! Как<n>здорово\nполучилось, Голши! Ты такая<n>сильная.",
             "name": "Супер Крик"
         },
         {
-            "text": "Impossible! You don't have a scratch on\nyou!",
+            "text": "Невозможно! На тебе же ни единой<n>царапины!",
             "name": "Голд Шип"
         },
         {
-            "text": "Very well... Let's see if you can handle\nthis!",
+            "text": "Ну ладно... Посмотрим, справишься<n>ли ты с\nэтим!",
             "name": "Голд Шип"
         },
         {
-            "text": "Hundred-Strike Elbow Smash!",
+            "text": "Сокрушительный град ста локтей!",
             "name": "Голд Шип"
         },
         {
@@ -125,19 +131,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Why, look at that! Goodness, you are so\ntalented!",
+            "text": "Надо же, ты только посмотри!<n>Батюшки, какая\nты талантливая!",
             "name": "Супер Крик"
         },
         {
-            "text": "Oh, c'mon... That didn't work either?!",
+            "text": "Да ладно... И это не сработало?!",
             "name": "Голд Шип"
         },
         {
-            "text": "You've left me no choice. Looks like I\nhave to use\nmy secret technique...",
+            "text": "Ты не оставила мне выбора. Похоже,<n>придётся\nприменить мою тайную технику...",
             "name": "Голд Шип"
         },
         {
-            "text": "Divine Deliverance: Radiant Blade of\nJustice!",
+            "text": "Божественное избавление: Сияющий<n>клинок\nправосудия!",
             "name": "Голд Шип"
         },
         {
@@ -145,32 +151,35 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Huff... huff... huff...</i> How'd you like them\napples?",
+            "text": "<i>Ха-а... фух... ха-а...</i> Ну<n>как тебе\nтакое, съела?",
             "name": "Голд Шип"
         },
         {
-            "text": "Hehe, you must've practiced a lot for\nthat. What\na hard worker you are!",
+            "text": "Хи-хи, ты, должно быть, долго<n>тренировалась.\nКакая же ты умница-<n>труженица!",
             "name": "Супер Крик"
         },
         {
-            "text": "H-how is this possible?",
+            "text": "К-как это вообще возможно?",
             "name": "Голд Шип"
         },
         {
-            "text": "I see the truth now... All of creation is\nborn of\nmothers...",
+            "text": "Теперь мне открылась истина... Всё<n>сущее\nрождено матерями...",
             "name": "Голд Шип"
         },
         {
-            "text": "What is a mere god to a mommy? I never\nstood a\nchance...",
+            "text": "Что значит жалкий бог против<n>мамочки? У меня\nне было ни единого<n>шанса...",
             "name": "Голд Шип"
         },
         {
-            "text": "Despite her determination to become an\n\nUmamusume powerful enough to find\nEden, it's\nnot enough...",
+            "text": "Несмотря на решимость стать Умой,<n>достаточно\nмогущественной, чтобы<n>отыскать Эдем, этого\nоказывается мало...",
             "name": "Монолог"
         },
         {
             "text": "Голд Шипп vs. Супер Крик: defeat! (To\nbe\ncontinued...)",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Супер Крик"
+            ]
         }
     ]
 }

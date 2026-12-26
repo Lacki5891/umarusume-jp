@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I hear strange, possibly spiritual\ninvocations\ncoming from inside the\nwaiting room. I take a\npeek inside to\nfind...",
+            "text": "Я слышу странные, возможно,<n>духовные\nзаклинания, доносящиеся из<n>комнаты ожидания. Я\nзаглядываю внутрь и<n>обнаруживаю...",
             "name": "Монолог"
         },
         {
-            "text": "Glory beee! Glory beee! Glory be...",
+            "text": "Хвала! Хвала! Хвала...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "To the mighty spinach leaf!",
+            "text": "Могучему листу шпината!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Whew. I got so excited, I might have\ngotten <i>way</i>\nmore into that chant than\nusual!",
+            "text": "Фух. Я так разволновалась, что<n>увлеклась этим\nпеснопением гораздо<n>сильнее обычного!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You seem fired up."
             ]
         },
         {
-            "text": "That's right! I'm going to make use of all\nof my\nmotivation, courage, and luck in\nthis race!",
+            "text": "Именно! Я собираюсь использовать<n>всю свою\nмотивацию, мужество и удачу в<n>этом забеге!",
             "name": "Матиканэфукукитару"
         }
     ]

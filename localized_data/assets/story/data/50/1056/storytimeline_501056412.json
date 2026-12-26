@@ -6,11 +6,14 @@
             "name": "Монолог"
         },
         {
-            "text": "Always in her element to ward off evil\nspirits,\nMatikanefukukitaru is confident\nthat this monster\nof a Derby will not\noverwhelm her.",
-            "name": "Монолог"
+            "text": "Будучи в своей стихии по отгону<n>злых духов,\nМатиканэфукукитару уверена,<n>что суматоха этого\nколоссального Дерби<n>не поглотит её.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Дерби"
+            ]
         },
         {
-            "text": "She heads to the track determined to\npush herself\nto her limits.",
+            "text": "Она направляется к дорожке, полная<n>решимости\nвыложиться на пределе своих<n>возможностей.",
             "name": "Монолог"
         }
     ]

@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Trainer. I want you to come somewhere\nwith me.",
+            "text": "Тренер. Хочу, чтобы ты сходил со мной<n>\nкое-куда.",
             "name": "Марузенски"
         },
         {
-            "text": "Trainer. I want you to come somewhere\nwith me.",
+            "text": "Тренер. Хочу, чтобы ты сходил со мной<n>\nкое-куда.",
             "name": "Марузенски"
         },
         {
-            "text": "Are you free tonight?",
+            "text": "Сегодня вечером свободен?",
             "name": "Марузенски"
         },
         {
@@ -18,23 +18,23 @@
             "name": "Монолог"
         },
         {
-            "text": "One of the younger students told me\nabout\nthis! ♪ It's booming with all the\nhip young'uns!",
+            "text": "Одна из младших учениц рассказала!<n> ♪ У\nпродвинутой молодёжи это сейчас<n> жутко\nпопулярно!",
             "name": "Марузенски"
         },
         {
-            "text": "The rules are simple—reach the goal at\nthe\nshoreline. The better you place, the\nbetter your\nprize.",
+            "text": "Правила просты: добраться до<n> финиша у воды.\nЧем выше место,<n> тем лучше приз.",
             "name": "Монолог"
         },
         {
-            "text": "First place gets a chance to turn\nanything they\nwant into a figurine?!\nDoes that mean I could\nmake one of\nTata?",
+            "text": "За первое место сделают<n> фигурку чего угодно?!<n>\nЗначит, можно заказать<n> Тату?",
             "name": "Марузенски"
         },
         {
-            "text": "Omigosh! I absolutely must have one on\nmy\ndashboard!",
+            "text": "Вот это да! Обязательно поставлю её на<n>\nприборную панель!",
             "name": "Марузенски"
         },
         {
-            "text": "And with that, the haunted trail begins!",
+            "text": "Тропа ужасов начинается!",
             "name": "Монолог"
         },
         {
@@ -42,15 +42,15 @@
             "name": "Марузенски"
         },
         {
-            "text": "Yikes, that spooked me... Hey, this is\njust konjac\njelly! Geez Louise!",
+            "text": "Ух, напугало... Да это просто<n> желе конняку! Ну\nи ну!",
             "name": "Марузенски"
         },
         {
-            "text": "Haha, you get a bit of a scare, but this is\ngood\nfun! Come on, there's still more to\ngo!",
+            "text": "Ха-ха, немного страшновато, зато весело!<n>\nПойдём, впереди ещё много<n> всего!",
             "name": "Марузенски"
         },
         {
-            "text": "Usually she plays the role of everyone's\ntrusty big\nsister, so it's a little rare to see\nher acting more\nher age. We press on,\nsticking close to each\nother.",
+            "text": "Обычно она надёжная старшая сестра<n> для всех.\nРедко увидишь, как она<n> ведёт себя по возрасту.\nМы идём<n> дальше, держась рядом.",
             "name": "Монолог"
         },
         {
@@ -70,23 +70,23 @@
             "name": "Монолог"
         },
         {
-            "text": "Huh? Wh-wha... Maruzen?",
+            "text": "А? Ч-что... Марузен?",
             "name": "Свип Тошо"
         },
         {
-            "text": "Sweep Pea! Oh dear, are you all right?",
+            "text": "Свипочка! Ох, ты в порядке?",
             "name": "Марузенски"
         },
         {
-            "text": "Her playful demeanor all about\ndisappears as she\nquickly snaps back\ninto big sister mode.",
+            "text": "Игривость тут же исчезает:<n> она снова\nзаботливая<n> старшая сестра.",
             "name": "Монолог"
         },
         {
-            "text": "I-I'm <i>fine,</i> okay?! Me and Rob Roy\naccidentally\nsplit up, that's all...",
+            "text": "Я в <i>порядке,</i> ясно?! Просто мы с<n> Роб Рой\nслучайно разошлись...",
             "name": "Свип Тошо"
         },
         {
-            "text": "I may be fine all by myself, but Rob\nRoy's a big\nbaby, so she's probably off\ncrying somewhere.",
+            "text": "Я-то и одна справлюсь. Но<n> Роб Рой плакса,\nнаверняка<n> где-нибудь ревёт.",
             "name": "Свип Тошо"
         },
         {
@@ -94,25 +94,25 @@
             "name": "Монолог"
         },
         {
-            "text": "...Trainer. Can we try winning some other\ntime?",
+            "text": "...Тренер. Может, победу отложим на другой<n>\nраз?",
             "name": "Марузенски",
             "choice_data_list": [
                 "Of course."
             ]
         },
         {
-            "text": "...Trainer. Can we try winning some other\ntime?",
+            "text": "...Тренер. Может, победу отложим на другой<n>\nраз?",
             "name": "Марузенски",
             "choice_data_list": [
                 "Of course."
             ]
         },
         {
-            "text": "Thanks a bunch! ♪",
+            "text": "Большое спасибо! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "Don't you worry, Sweep Pea. Let's find\nRobby Roy\ntogether.",
+            "text": "Не волнуйся, Свипочка. Вместе<n> найдём Робби\nРой.",
             "name": "Марузенски"
         },
         {
@@ -120,15 +120,15 @@
             "name": "Монолог"
         },
         {
-            "text": "It's a straight path all the way to the\nfinish line,\nand we haven't seen her yet,\nso she's totes up\nahead.",
+            "text": "До финиша прямая дорога. Мы<n> её не видели,\nзначит, она<n> точно впереди.",
             "name": "Марузенски"
         },
         {
-            "text": "Hm, but it's quite dark around these\nparts, and\nthe path's a little wide.\nThere's a chance we just\nhaven't noticed\nher.",
+            "text": "Хм, хотя здесь темно, а<n> дорожка довольно\nширокая.<n> Могли просто не<n> заметить.",
             "name": "Марузенски"
         },
         {
-            "text": "Where could she be? Trainer, what do\nyou think?",
+            "text": "Где же она? Тренер, как<n> думаешь?",
             "name": "Марузенски",
             "choice_data_list": [
                 "Let's go to the finish line.",
@@ -136,7 +136,7 @@
             ]
         },
         {
-            "text": "Where could she be? Trainer, what do\nyou think?",
+            "text": "Где же она? Тренер, как<n> думаешь?",
             "name": "Марузенски",
             "choice_data_list": [
                 "Let's go to the finish line.",
@@ -144,43 +144,43 @@
             ]
         },
         {
-            "text": "Right, we should first try reaching the\nfinish line!",
+            "text": "Точно, сначала попробуем дойти<n> до финиша!",
             "name": "Марузенски"
         },
         {
-            "text": "We walk for a while until eventually we\nreach a\nclearing that resembles a finish\nline.",
+            "text": "Пройдя ещё немного, мы выходим на<n> поляну,\nпохожую на финишную<n> площадку.",
             "name": "Монолог"
         },
         {
-            "text": "Hm... Is Robby Roy somewhere around\nhere?",
+            "text": "Хм... Робби Рой где-нибудь<n> тут?",
             "name": "Марузенски"
         },
         {
-            "text": "Oh! There you are, Sweep! ...Maruzen!\nYou're here\ntoo?!",
+            "text": "О! Вот ты где, Свип! ...Марузен!<n> И ты здесь?!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Oh?! So, Robby Roy was here with you\nthis whole\ntime!",
+            "text": "О?! Значит, Робби Рой всё это время<n> была с\nтобой!",
             "name": "Марузенски"
         },
         {
-            "text": "That's right. We just happened to cross\npaths. At\nany rate, I'm glad you found\nSweep safe and\nsound.",
+            "text": "Да. Случайно встретились. В любом<n> случае\nхорошо, что вы нашли Свип<n> целой и невредимой.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "What gives, Rob Roy? Why'd you run\naway like\nthat?!",
+            "text": "Это что ещё, Роб Рой? Почему вот<n> так убежала?!",
             "name": "Свип Тошо"
         },
         {
-            "text": "Sorry! I-I thought that you were right\nbehind me!",
+            "text": "Прости! Я-я думала, ты сразу<n> за мной!",
             "name": "Зенно Роб Рой"
         },
         {
-            "text": "Now now, aren't you glad you're back\ntogether\nnow? Let bygones be bygones!",
+            "text": "Ну-ну, вы же рады, что снова<n> вместе? Что было,\nто прошло!",
             "name": "Марузенски"
         },
         {
-            "text": "...Hmph, whatever! It's not like I'm upset\nor\nanything. Just... don't worry me again.",
+            "text": "...Хм, ладно! Не то чтобы я сердилась.<n>\nПросто... больше меня не пугай.",
             "name": "Свип Тошо"
         },
         {
@@ -188,7 +188,7 @@
             "name": "Зенно Роб Рой"
         },
         {
-            "text": "Oh, that's right. You can have this if\nyou'd like...",
+            "text": "Ах, точно. Если хочешь, можешь<n> взять...",
             "name": "Зенно Роб Рой"
         },
         {
@@ -196,11 +196,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Um... I ended up winning because I was\nso\nfocused on running.",
+            "text": "Эм... Я так сосредоточилась на беге,<n> что в\nитоге победила.",
             "name": "Зенно Роб Рой"
         },
         {
-            "text": "Thank you for finding Sweep for me.",
+            "text": "Спасибо, что нашли для меня Свип.",
             "name": "Зенно Роб Рой"
         },
         {
@@ -208,11 +208,11 @@
             "name": "Монолог"
         },
         {
-            "text": "...I appreciate the offer, but why not\nclaim your\nprize and use it with Sweep\nPea?",
+            "text": "...Спасибо за предложение. Но почему бы вам не<n>\nполучить приз и не воспользоваться им вместе\nсо<n> Свипочкой?",
             "name": "Марузенски"
         },
         {
-            "text": "I'd appreciate it a lot more if you two\nwould let\nme know what amazing\nfigurine you end up\nmaking! ♪",
+            "text": "Мне будет гораздо приятнее, если<n> расскажете,\nкакую замечательную<n> фигурку заказали! ♪",
             "name": "Марузенски"
         },
         {
@@ -220,47 +220,47 @@
             "name": "Зенно Роб Рой"
         },
         {
-            "text": "For instance... you could make a\ncharacter from a\nstorybook, Robby Roy!",
+            "text": "Например, Робби Рой, ты могла<n> бы выбрать\nперсонажа из книги!",
             "name": "Марузенски"
         },
         {
-            "text": "And Sweep Pea, I think you would love\nmaking\nyour favorite familiar or wand.",
+            "text": "А тебе, Свипочка, наверняка понравится<n> любимый\nфамильяр или волшебная палочка.",
             "name": "Марузенски"
         },
         {
-            "text": "But... well, um, sorry... and th-thank you\nvery\nmuch!",
+            "text": "Но... ну, эм, прости... и о-огромное<n> спасибо!",
             "name": "Зенно Роб Рой"
         },
         {
-            "text": "Okey-dokey! Let's go back where we\nstarted!",
+            "text": "На следующий день Марузенски тепло<n> наблюдает,\nкак Свип Тошо и Зенно<n> Роб Рой обсуждают идеи\nдля<n> фигурки.",
             "name": "Марузенски"
         },
         {
-            "text": "We walk for a while, until eventually we\nfind\nourselves back at the starting line.\nThere we see...",
+            "text": "Ладушки! Вернёмся туда, откуда<n> начали!",
             "name": "Монолог"
         },
         {
-            "text": "Ah, it's Sweep! Tickezo, I found Sweep!",
+            "text": "Пройдя ещё немного, мы<n> снова оказываемся у\nстарта.<n> Там...",
             "name": "Спешл Уик"
         },
         {
-            "text": "Ooohhh! I'm shoo glad! We were shoo\nshoo\nwurrieed!",
+            "text": "А, Свип! Тикезо, я нашла Свип!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "H-huh? What are you two doing here?",
+            "text": "О-о-о! Как же я ра-а-ада! Мы так, так<n>\nволнова-а-ались!",
             "name": "Свип Тошо"
         },
         {
-            "text": "Well, we met up with Rob Roy at the\nfinish line,\nand she told us what\nhappened!",
+            "text": "А-а? Вы двое что здесь делаете?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Scarlet said she'd watch Rob Roy, so we\ncame\nlooking for you.",
+            "text": "Встретили Роб Рой на финише,<n> она и рассказала,\nчто<n> случилось!",
             "name": "Спешл Уик"
         },
         {
-            "text": "So that's the sitch! Good thing she's with\nScarlet!\nWhat a relief!",
+            "text": "Скарлет сказала, что присмотрит за Роб Рой.<n> Мы\nпошли тебя искать.",
             "name": "Марузенски"
         },
         {
@@ -268,42 +268,45 @@
             "name": "Монолог"
         },
         {
-            "text": "Th-that wasn't me! I'm not the slightest\nbit\nhungry...",
+            "text": "<i>Ур-р-р...</i>",
             "name": "Свип Тошо"
         },
         {
-            "text": "Hehe, now that my nerves are out of the\nway, I'm\nstarting to get hungry too.",
+            "text": "Э-это не я! Я ни капли не<n> голодная...",
             "name": "Марузенски"
         },
         {
-            "text": "Oh! I think I saw a milkshake stand down\nat the\nfinish line!",
+            "text": "Хе-хе, волнение прошло — и<n> мне тоже захотелось\nесть.",
             "name": "Спешл Уик"
         },
         {
-            "text": "How lovely. ♪ Now that things have\ncalmed\ndown, let's all go grab some\nshakes!",
+            "text": "О! Кажется, на финише видела киоск с<n> молочными\nкоктейлями!",
             "name": "Марузенски"
         },
         {
-            "text": "We regroup at the finish line and make\nour way to\nthe milkshake stand.\nHowever...",
+            "text": "Как чудесно. ♪ Раз всё<n> успокоилось, пойдём все\nза<n> коктейлями!",
             "name": "Монолог"
         },
         {
-            "text": "I'm sorry, but I only have enough to\nmake six\nmore. I'm afraid someone will\nhave to miss out...",
-            "name": "Store Clerk A (Man)"
+            "text": "Собравшись на финише,<n> мы идём к киоску.<n> Но...",
+            "name": "Монолог"
         },
         {
-            "text": "Oh! That's fine, we'll take the six! I don't\nneed to\nhave one.",
+            "text": "Простите, продуктов хватит<n> только на шесть.\nБоюсь, кому-то не<n> достанется...",
             "name": "Марузенски",
             "choice_data_list": [
                 "Would you like half of mine?"
             ]
         },
         {
-            "text": "Hehe, sure thing. Thanks, Trainer. ♪",
-            "name": "Марузенски"
+            "text": "О! Ничего, берём шесть! Мне<n> не нужно.",
+            "name": "Марузенски",
+            "choice_data_list": [
+                "Хочешь половину моего?"
+            ]
         },
         {
-            "text": "Hehe, sure thing. Thanks, Trainer. ♪",
+            "text": "Хе-хе, с радостью. Спасибо, Тренер. ♪",
             "name": "Марузенски"
         },
         {
@@ -311,7 +314,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Afterward, we sip and savor the\nmilkshakes under\na starry sky and listen\nto the sound of the waves.",
+            "text": "Потом мы наслаждаемся<n> коктейлями под звёздным\nнебом,<n> слушая шум волн.",
             "name": "Монолог"
         }
     ]

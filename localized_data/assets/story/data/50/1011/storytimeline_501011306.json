@@ -2,22 +2,22 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Despite struggling against formidable\nrivals,\nGrass Wonder manages to land a\nrespectable\nplace in the Japanese\nDerby.",
+            "text": "Несмотря на борьбу с грозными<n>соперницами,\nГрасс Вандер удаётся<n>занять достойное место на\nJapanese<n>Derby.",
             "name": "Монолог"
         },
         {
-            "text": "It's a record we should be proud of, and\nyet...",
+            "text": "Это результат, которым мы должны<n>гордиться, и\nвсё же...",
             "name": "Монолог"
         },
         {
-            "text": "This wasn't enough. How can I be\nsatisfied if I'm\nnot at the top of my\ngeneration?",
+            "text": "Этого было недостаточно. Как я<n>могу быть\nудовлетворена, если я не на<n>вершине своего\nпоколения?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "We'll have to keep training hard."
             ]
         },
         {
-            "text": "Absolutely, we must.",
+            "text": "Безусловно, мы должны.",
             "name": "Грасс Вандер"
         },
         {
@@ -29,15 +29,15 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "This ain't over yet!",
+            "text": "Это ещё не конец!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "We might have duked it out at the\nprestigious\nDerby...",
+            "text": "Мы, может, и сразились на<n>престижном Derby...",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "But even then! Your running... it was...",
+            "text": "Но даже тогда! Твой бег... он<n>был...",
             "name": "Эль Кондор Паса"
         },
         {
@@ -49,27 +49,30 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I'm runnin' in the Japan Cup next.",
+            "text": "Следующим я бегу Japan Cup.",
+            "name": "Эль Кондор Паса",
+            "color_text_info_list": [
+                "Japan Cup"
+            ]
+        },
+        {
+            "text": "Это единственный G1 в Японии, на<n> который\nсобирается так много<n> иностранных бегуний — и я\nпоклялась,<n> что докажу, что я самая сильная в\nмире!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "It's the only G1 in Japan that gets so\nmany\nforeign racers—and I swore I'm\ngonna prove I'm\nthe world's strongest!",
+            "text": "Так что тебе тоже лучше там быть!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "So you better be there too!",
-            "name": "Эль Кондор Паса"
-        },
-        {
-            "text": "At the Japan Cup?",
+            "text": "На Japan Cup?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Sí! You have to!",
+            "text": "Sí! Ты должна!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "You have to let me face you one more\ntime!",
+            "text": "Ты должна позволить мне<n>встретиться с тобой\nещё один раз!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -80,39 +83,48 @@
             ]
         },
         {
-            "text": "I had never considered it, honestly.",
+            "text": "Честно говоря, я никогда не думала<n>об этом.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "When thinking of gaining experience in\nthe\nClassics, the conventional course\nwould lead me\nto the Kikuka Sho.",
-            "name": "Грасс Вандер"
+            "text": "При мысли о получении опыта в<n> Классических\nзабегах, обычный путь<n> привёл бы меня к Kikuka\nSho.",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Kikuka Sho"
+            ]
         },
         {
-            "text": "That or perhaps the Autumn Tenno Sho,\ntaking\nmy strengths into consideration.",
-            "name": "Грасс Вандер"
+            "text": "Или, возможно, Autumn Tenno Sho,<n>учитывая мои\nсильные стороны.",
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Autumn Tenno Sho"
+            ]
         },
         {
-            "text": "Really? From where I'm standing, you\nand El\nfacing off in the Japan Cup would\nbe gnarly!",
+            "text": "Правда? На мой взгляд, ваша с Эль<n>битва на\nJapan Cup была бы просто<n>отпадной!",
             "name": "Марузенски"
         },
         {
             "text": "...! Maruzen.",
-            "name": "Грасс Вандер"
+            "name": "Грасс Вандер",
+            "color_text_info_list": [
+                "Марузен"
+            ]
         },
         {
-            "text": "Heya! ♪ Nice race! ♪ That was some rad\nrunning\nout there!",
+            "text": "Приветик! ♪ Отличный забег! ♪ Это<n>был просто\nулётный бег!",
             "name": "Марузенски"
         },
         {
-            "text": "Like, I totes flipped out! Who'd have\nthunk you\ncuties could compete with\nsuch fiery passion?",
+            "text": "Я типа ваще в восторге! Кто бы мог<n>подумать,\nчто вы, милашки, можете<n>соревноваться с такой\nогненной страстью?",
             "name": "Марузенски"
         },
         {
-            "text": "So, you were watching, then.",
+            "text": "Значит, ты смотрела.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Yep! 'Cause the thing is...",
+            "text": "Ага! Дело вот в чём...",
             "name": "Марузенски"
         },
         {
@@ -120,19 +132,19 @@
             "name": "Марузенски"
         },
         {
-            "text": "You don't say...",
+            "text": "Да что ты говоришь...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I mean, isn't she adorable? The way she\nputs\nherself out there with her heart on\nher sleeve.",
+            "text": "Я имею в виду, разве она не<n>очаровательна?\nТо, как она<n>выкладывается с душой нараспашку.",
             "name": "Марузенски"
         },
         {
-            "text": "You know, I almost think...",
+            "text": "Знаешь, я даже почти думаю...",
             "name": "Марузенски"
         },
         {
-            "text": "El might be more of a \"Beast's Successor\"\nthan\nyou. ♪",
+            "text": "Что Эль может быть в большей<n>степени\n«Преемницей Зверя», чем ты. ♪",
             "name": "Марузенски"
         },
         {
@@ -140,11 +152,11 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh, crap! I forgot I was in the middle of\n\nsomething.",
+            "text": "Ой, чёрт! Я и забыла, что была<n>занята.",
             "name": "Марузенски"
         },
         {
-            "text": "Bye, Grass! ♪ I'm looking forward to\nyour next\nrace!",
+            "text": "Пока, Грасс! ♪ С нетерпением жду<n>твоего\nследующего забега!",
             "name": "Марузенски"
         },
         {
@@ -152,19 +164,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Later, on our way back...",
+            "text": "Позже, на обратном пути...",
             "name": "Монолог"
         },
         {
-            "text": "I... was being irresolute earlier. I'm sorry.",
+            "text": "Я... раньше была нерешительной.<n>Извини.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But now, my heart is set.",
+            "text": "Но теперь, я приняла решение.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Trainer, please enter me in the Japan\nCup.",
+            "text": "Тренер, пожалуйста, запиши меня на<n>Japan Cup.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Are you sure?"
@@ -175,31 +187,31 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "How can I beat Maruzen if I'm not even\nfast\nenough to be her Successor?",
+            "text": "Как я могу превзойти Марузен, если<n>я даже\nнедостаточно быстра, чтобы быть<n>её Преемницей?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I have to prove my beastly strength once\nand for\nall.",
+            "text": "Я должна раз и навсегда доказать<n>свою\nзвериную силу.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "As she stands firm under the evening\nglow, Grass\nWonder's eyes are alight\nwith steely\ndetermination.",
+            "text": "Когда она непоколебимо стоит в<n>свете заката,\nглаза Грасс Вандер горят<n>стальной решимостью.",
             "name": "Монолог"
         },
         {
-            "text": "Our goal is now set: to run in the Japan\nCup.",
+            "text": "Теперь наша цель определена:<n>участие в Japan\nCup.",
             "name": "Монолог"
         },
         {
-            "text": "You just wait, Grass. This next one's\ngonna be\nmine... I swear it!",
+            "text": "Просто подожди, Грасс. Следующий<n>забег будет\nмоим... Клянусь!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Next time, it'll be my silhouette you're\nchasin'!",
+            "text": "В следующий раз ты будешь гнаться<n>за моим\nсилуэтом!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "No matter who it is ya might be fixated\non now!",
+            "text": "Неважно, на ком ты там сейчас<n>зациклена!",
             "name": "Эль Кондор Паса"
         }
     ]

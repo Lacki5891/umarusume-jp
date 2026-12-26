@@ -3,48 +3,52 @@
     "text_block_list": [
         {
             "text": "Today is the start of a new, full-fledged\ntraining\nregimen to get Найс Нэйчер\nready to make her\ndebut.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "дебюту",
+                "Найс Нейчер"
+            ]
         },
         {
             "text": "But first, I want to see how fast she is\ncurrently, so\nI ask some other\nUmamusume to run a scrimmage\nwith\nНайс Нэйчер. But then...",
             "name": "Монолог"
         },
         {
-            "text": "Ah. Heya, Trainer... can we talk for a\nsecond?",
+            "text": "А. Привет, Тренер... Можно на<n> минутку?",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "What's wrong?"
             ]
         },
         {
-            "text": "Nothing is <i>wrong</i> exactly, but here's the\ndeal...",
+            "text": "Да ничего такого <i>не случилось</i>,<n> просто...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "I'm happy that you put together this\nscrimmage\nfor me, and I reeeeally\nappreciate it. So much\nappreciation.\nBut...",
+            "text": "Здорово, что ты устроил для<n> меня этот забег. Я\nо-о-очень<n> благодарна. Прямо безмерно.<n> Но...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Yeeeees! I'm gonna run so fast today!",
+            "text": "Да-а-а! Сегодня буду нестись во весь опор!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's the spirit! But if you think I'm\ngonna let you\npass me, you've got\nanother thing comin'!",
+            "text": "Вот это настрой! Но если думаешь,<n> что я\nпропущу тебя вперёд, то<n> глубоко ошибаешься!",
             "name": "Хиши Амадзон"
         },
         {
-            "text": "What the heck is this lineup?! They're all\ntop-level\nrunners!",
+            "text": "Что это за состав?! Тут же одни<n> первоклассные\nбегуньи!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "She's right—I only asked the best of the\nbest. And\nit seems quite a few came,\neither out of curiosity\nor a sense of\ncamaraderie.",
+            "text": "Она права: я позвал лучших из<n> лучших. И многие\nпришли — кто из<n> любопытства, кто из чувства<n>\nтоварищества.",
             "name": "Монолог",
             "choice_data_list": [
                 "This lineup should be the perfect way to\nmeasure your strength!"
             ]
         },
         {
-            "text": "M-more like the perfect way to\nembarrass myself!",
+            "text": "С-скорее я идеально<n> опозорюсь!",
             "name": "Найс Нэйчер"
         },
         {
@@ -52,15 +56,18 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Pant... Pant... Pant...</i> Come ooooon!",
+            "text": "<i>Ха... Ха... Ха...</i> Ну дава-а-ай!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Look at Nature! She's keeping up with\nall those\namazing runners!",
-            "name": "Умамусумэ А"
+            "text": "Посмотрите на Нейчер! Она держится наравне с<n>\nтакими потрясающими Умами!",
+            "name": "Умамусумэ А",
+            "color_text_info_list": [
+                "Нейчер"
+            ]
         },
         {
-            "text": "Her results have always been solid.\nSeriously,\nNature is a great runner!",
+            "text": "У неё всегда хорошие результаты.<n> Серьёзно,\nНейчер — отличная Ума!",
             "name": "Умамусумэ Б"
         },
         {
@@ -68,22 +75,22 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Pant... Pant... Pant...</i>",
+            "text": "<i>Ха... Ха... Ха...</i>",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "I knew it—third place again.",
+            "text": "Так и знала — опять третья.",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "That was awesome!"
             ]
         },
         {
-            "text": "Well... Yeah, I guess so. With those\nrunners, I'm\nproud of myself for even\nfinishing in third place.",
+            "text": "Ну... Да, наверное. С такими<n> соперницами и\nтретьим местом<n> можно гордиться.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "But I was in the best position. I had the\nadvantage\nin terms of distance, and I\n<i>still</i> got third...",
+            "text": "Но у меня была лучшая позиция.<n> Дистанция мне\nподходила, а я<n> <i>всё равно</i> третья...",
             "name": "Найс Нэйчер"
         },
         {
@@ -91,38 +98,41 @@
             "name": "Монолог"
         },
         {
-            "text": "Nature! What a marvelous day for a\nrace! ☆",
-            "name": "Marvelous Sunday"
+            "text": "Нейчер! Какой марвелосный день для<n> забега! ☆",
+            "name": "Марвелос Сандей"
         },
         {
-            "text": "I wanna see your absolute best, Nature!\nLet's\ncompete fair and square, like\ngrown women\nshould! ♪",
-            "name": "Маяно Топ Ган"
+            "text": "Нейчер, покажи всё, на что<n> способна!\nПосоревнуемся честно,<n> как взрослые! ♪",
+            "name": "Маяно Топ Ган",
+            "color_text_info_list": [
+                "★★★"
+            ]
         },
         {
             "text": "A few days later, I put together another\n\nscrimmage. All the racers I invited seem\nto be\nacquainted with Найс Нэйчер...",
             "name": "Монолог"
         },
         {
-            "text": "Hold on here. Trainer, you just up and\nbrought all\nyour favorite racers, didn't\nyou?",
+            "text": "Погоди-ка. Тренер, ты ведь просто<n> позвал всех\nсвоих любимых<n> бегуний?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "If that's the case, I have to say... I like\nyour taste.\nIf I were you, I'd choose them\ntoo.",
+            "text": "Если так, должна сказать... У тебя<n> хороший\nвкус. Я бы выбрала тех<n> же.",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "They're all good runners."
             ]
         },
         {
-            "text": "I'm just joking. I know that they're all\nmore than\njust cute faces. They're really\nfast on top of that.",
+            "text": "Шучу я. Знаю, что они не<n> просто милашки.\nБегают тоже<n> очень быстро.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Natuuurrre! Come on, hurry up and run\nwith\nmeee! ☆",
+            "text": "Нейче-е-ер! Ну же, скорее беги со<n> мно-о-ой! ☆",
             "name": "Маяно Топ Ган"
         },
         {
-            "text": "Um... Is that an angel? Maybe she can\ncleanse my\nsoul while we're running.",
+            "text": "Эм... Это ангел? Может, заодно<n> очистит мне\nдушу на бегу.",
             "name": "Найс Нэйчер"
         },
         {
@@ -134,81 +144,87 @@
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Nature is going so fast! She's keeping up\nwith the\nother two!",
+            "text": "Как же Нейчер мчится! Не отстаёт<n> от тех двоих!",
             "name": "Umamusume C"
         },
         {
-            "text": "Woohoo, another third place finish...",
+            "text": "Ура-а, снова третье место...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Those two are sooo young. I can't even\nbegin to\ncompete with that kind of\nenergy.",
+            "text": "Они обе такие молоденькие.<n> Куда мне до такой<n>\nэнергии.",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "You aren't that much older than them."
             ]
         },
         {
-            "text": "Yes, I am. Even a one year gap can make\na huge\ndifference.",
+            "text": "Нет, старше. Даже один год —<n> большая разница.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Well, now you know, right?",
+            "text": "Ну, теперь понимаешь?",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "Know what?"
             ]
         },
         {
-            "text": "C'mon, what did I run those scrimmages\nfor? You\nwere sizing up my skills, right?",
+            "text": "Да ладно тебе. Зачем я бегала эти забеги?<n> Ты\nже хотел оценить мои способности?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "\"Close, but not quite.\" That's me in a\nnutshell.",
+            "text": "«Почти, но не совсем». Это про<n> меня.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "I run <i>okay,</i> but \"okay\" isn't gonna win me\nthe\ngold.",
+            "text": "Бегаю <i>неплохо</i>, но за «неплохо» золота<n> не дают.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "...The way I see it, the fact that she\nfinishes third\nno matter what shows that\nshe's got potential.",
+            "text": "...По-моему, само то, что она при любых<n>\nсоперницах приходит третьей, уже говорит<n> о её\nпотенциале.",
             "name": "Монолог"
         },
         {
-            "text": "But that's not how she sees it. I try to\nthink of the\nbest way to explain it to\nher, when...",
+            "text": "Но она смотрит на это иначе. Я<n> думаю, как\nлучше ей объяснить,<n> и тут...",
             "name": "Монолог"
         },
         {
-            "text": "Hey! Whatcha doing? Something fun?",
+            "text": "Эй! Чем занимаетесь? Чем-нибудь весёлым?",
             "name": "Токай Тэйо"
         },
         {
             "text": "Eh?! Teio?!",
-            "name": "Найс Нэйчер"
+            "name": "Найс Нэйчер",
+            "color_text_info_list": [
+                "Тейо"
+            ]
         },
         {
-            "text": "Were you guys running a scrimmage?\nWhat a\nwaste of time...",
+            "text": "У вас тут тренировочный забег<n> был? Ну и зря...",
             "name": "Токай Тэйо"
         },
         {
-            "text": "You guys didn't even invite the best\nracer\naround—me!",
+            "text": "Вы даже лучшую бегунью не<n> позвали — меня!",
             "name": "Токай Тэйо"
         },
         {
             "text": "Токай Тэйо. As she says herself, she is\nthe star\nrunner in the current generation.\nMany were\nsinging her praise even\nbefore her debut.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Токай Тейо"
+            ]
         },
         {
             "text": "Which means Токай Тэйо will be an\nunavoidable\nwall between Найс Нэйчер\nand glory.",
             "name": "Монолог"
         },
         {
-            "text": "She can say all that and not feel even a\ntinge of\nembarrassment. She's certainly\nsomething, I'll tell\nyou that.",
+            "text": "Говорит такое — и ни капли<n> не смущается. Да\nуж,<n> удивительная особа.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Did you say something? Whatever.\nCome on, get\nready!",
+            "text": "Ты что-то сказала? Ладно, неважно.<n> Давай\nготовься!",
             "name": "Токай Тэйо"
         },
         {
@@ -216,11 +232,11 @@
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Don't just stand there! We're going\n\nhead-to-head, Uma to Uma! ♪",
+            "text": "Не стой столбом! Бежим один на один,<n> умамусумэ\nпротив умамусумэ! ♪",
             "name": "Токай Тэйо"
         },
         {
-            "text": "I'll give you the honor of a race!",
+            "text": "Окажу тебе честь посоревноваться со мной!",
             "name": "Токай Тэйо"
         },
         {
@@ -232,7 +248,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Phew... The sunset sure is beautiful\ntoday.",
+            "text": "Фух... Какой сегодня красивый<n> закат.",
             "name": "Найс Нэйчер"
         },
         {
@@ -244,38 +260,41 @@
             "name": "Монолог"
         },
         {
-            "text": "Welp, I don't blame myself for losing to\nher! In\nfact, I did well, considering it was\nafter I ran with\nMayano and Marvelous!",
+            "text": "Ну, за проигрыш ей я себя винить<n> не стану!\nПосле забега с Маяно и<n> Марвелос я ещё неплохо\nсправилась!",
+            "name": "Найс Нэйчер",
+            "color_text_info_list": [
+                "Маяно"
+            ]
+        },
+        {
+            "text": "...Ага, всё заканчивается на «неплохо».<n> Чтобы\nтакая третьесортная Ума,<n> как я, засияла на\nтрассе... Несбыточная<n> мечта.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "...Yup, it always ends with \"I did well.\"\nThe idea of\na third-rate runner like me\nshining in a race...\nmight as well be a\npipe dream.",
-            "name": "Найс Нэйчер"
-        },
-        {
-            "text": "Do you get it now, or do you still want\nto aim for\nvictory with me?",
+            "text": "Теперь понимаешь? Или всё ещё хочешь<n> со мной\nпобеждать?",
             "name": "Найс Нэйчер",
             "choice_data_list": [
                 "Aim for victory, of course!"
             ]
         },
         {
-            "text": "I want to help make her dreams of\nshining like a\nstar come true. As long as\nwe're together, my\nfeelings will never\nchange.",
+            "text": "Я хочу помочь ей исполнить<n> мечту — засиять\nзвездой. Пока мы<n> вместе, это желание не<n>\nизменится.",
             "name": "Монолог"
         },
         {
-            "text": "I've been thinking about this for a while\nnow,\nbut... where do you get all that\nconfidence?",
+            "text": "Давно хотела спросить...<n> Откуда в тебе столько<n>\nуверенности?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Your eyes are shining brighter than mine.",
+            "text": "У тебя глаза сияют ярче, чем у меня.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Not sure if I can meet your expectations,\nbut...",
+            "text": "Не знаю, оправдаю ли твои надежды,<n> но...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Maybe... it'd be okay for me to dream a\nlittle bit.",
+            "text": "Может... и мне можно немного<n> помечтать.",
             "name": "Найс Нэйчер"
         },
         {

@@ -6,7 +6,7 @@
             "name": "Монолог"
         },
         {
-            "text": "There you are, Suzuka.",
+            "text": "Вот ты где, Сузука.",
             "name": "Эйр Грув"
         },
         {
@@ -14,11 +14,11 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Well, the student council is conducting\nan\norientation for our newest students...",
+            "text": "Студсовет проводит ознакомительную<n>встречу\nдля новеньких...",
             "name": "Эйр Грув"
         },
         {
-            "text": "And they wouldn't stop asking if they\ncould meet\nyou just once.",
+            "text": "И они без умолку просили дать им<n>возможность\nхоть разок с тобой<n>встретиться.",
             "name": "Эйр Грув"
         },
         {
@@ -26,31 +26,31 @@
             "name": "Монолог"
         },
         {
-            "text": "Omigosh! It's really Suzuka!",
-            "name": "Young Student A"
+            "text": "Боже мой! Это и правда Сузука!",
+            "name": "Младшекурсница А"
         },
         {
-            "text": "She's that \"runaway superstar,\" right?\nShe's so\ncoooool!",
-            "name": "Young Student B"
+            "text": "Она та самая «суперзвезда побега»,<n>да? Какая\nже она крута-а-ая!",
+            "name": "Младшекурсница Б"
         },
         {
-            "text": "Oh? Th-they all know me?",
+            "text": "Ой? О-они все меня знают?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Of course they do. You've garnered\nquite a few\nfollowers among the younger\nstudents as of late.",
+            "text": "Разумеется. В последнее время<n> среди\nмладшекурсниц у тебя появилось<n> немало\nпоклонниц.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Hey, Suzuka! Um, would it be all right if\nwe ran\ntogether?",
-            "name": "Young Student A"
+            "text": "Сузука! Эм, а можно нам побегать<n>вместе с\nтобой?",
+            "name": "Младшекурсница А"
         },
         {
-            "text": "Hey! No fair! I want Suzuka to teach me\nher\nrunning style too!",
-            "name": "Young Student B"
+            "text": "Эй, так нечестно! Я тоже хочу,<n>чтобы Сузука\nнаучила меня своему стилю<n>бега!",
+            "name": "Младшекурсница Б"
         },
         {
-            "text": "Now, hold on a second. Can't you see\nSuzuka's in\nthe middle of her training?",
+            "text": "Так, подождите минуту. Разве вы не<n>видите,\nчто у Сузуки сейчас тренировка?",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "I'm sure she can spare some time."
@@ -65,7 +65,7 @@
             "name": "Монолог"
         },
         {
-            "text": "All right... I'm not sure I'm quite up to\nthe task\nthough...",
+            "text": "Хорошо... Хотя я не уверена, что<n>гожусь на\nроль учителя...",
             "name": "Сайленс Судзука"
         },
         {
@@ -77,35 +77,35 @@
             ]
         },
         {
-            "text": "Run with them... Okay! Running <i>is</i> my\nspecialty.",
+            "text": "Побегать с ними... Ладно! Бег —<n><i>это</i>\nто, в чём я разбираюсь.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Really?! Yippeee! I'm so excited!",
-            "name": "Young Student A"
+            "text": "Правда?! Ура-а-а! Я так рада!",
+            "name": "Младшекурсница А"
         },
         {
-            "text": "...Suzuka. I'll say this as a precaution.\nDon't go\noverboard.",
+            "text": "...Сузука. Предупреждаю заранее:<n>не\nперестарайся.",
             "name": "Эйр Грув"
         },
         {
-            "text": "I really mean it. Do you understand me?",
+            "text": "Я совершенно серьёзно. Ты меня<n>поняла?",
             "name": "Эйр Грув"
         },
         {
-            "text": "We'll be all right. We're only running\nafter all.\nThere's nothing to worry about.",
+            "text": "Всё будет хорошо. Мы ведь просто<n>побегаем.\nБеспокоиться не о чем.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You \"only running\" is precisely what I'm\nworried\nabout.",
+            "text": "Твоё «просто побегаем» — это как<n>раз то, что\nменя больше всего тревожит.",
             "name": "Эйр Грув"
         },
         {
-            "text": "...At any rate, I'll leave them in your\nhands for\nnow.",
+            "text": "...В любом случае, пока что<n>оставляю их на\nтвоё попечение.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Okay, everyone. Ready... go!",
+            "text": "Так, все готовы? На старт... марш!",
             "name": "Сайленс Судзука"
         },
         {
@@ -117,15 +117,15 @@
             "name": "Эйр Грув"
         },
         {
-            "text": "Yes? Do you want to run too?",
+            "text": "Да? Ты тоже хочешь побегать?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Sigh..</i> No. I want to know why you're\nrunning laps\nall by yourself when you\nshould be running with\nthe students I\nleft you.",
+            "text": "<i>Вздох...</i> Нет. Я хочу знать,<n> почему ты\nнаматываешь круги в полном<n> одиночестве, когда\nдолжна бегать вместе<n> с ученицами, которых я\nтебе доверила.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Didn't I explicitly tell you not to go\noverboard?",
+            "text": "Разве я прямо не сказала тебе не<n>увлекаться?",
             "name": "Эйр Грув"
         },
         {
@@ -133,12 +133,12 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's okay! I'm super happy I got to see\nSuzuka run\nup close!",
-            "name": "Young Student A"
+            "text": "Всё в порядке! Я невероятно<n>счастлива, что\nсмогла увидеть бег<n>Сузуки вблизи!",
+            "name": "Младшекурсница А"
         },
         {
-            "text": "That's right! We wanna do our best to\nkeep up! So\nplease, keep going!",
-            "name": "Young Student B"
+            "text": "Точно! Мы очень хотим постараться<n>и догнать\nтебя! Так что, пожалуйста,<n>продолжай!",
+            "name": "Младшекурсница Б"
         },
         {
             "text": "Really?",
@@ -153,71 +153,71 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Well, if they say it's all right, then...",
+            "text": "Ну, раз они говорят, что всё<n>нормально,\nтогда...",
             "name": "Эйр Грув"
         },
         {
-            "text": "Wow! Can you believe it? Suzuka's\nteaching <i>us?!</i>",
-            "name": "Young Student B"
+            "text": "Я наблюдаю за Сайленс Сузукой,<n>пока она\nнаставляет воодушевлённых юных<n>учениц.",
+            "name": "Монолог"
         },
         {
-            "text": "Hmm... I don't know if I'd call it a <i>lesson</i>\nper se...",
+            "text": "Вау! Поверить не могу! Сузука\nучит<n><i>нас?!</i>",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Just take it step by step, Suzuka. For\nexample,\nwhat goes through your mind\nright before the\nstart of a race?",
+            "text": "Хм... Не знаю, можно ли назвать<n>это настоящим\n<i>уроком</i>...",
             "name": "Эйр Грув"
         },
         {
-            "text": "Ummm... I just think about enjoying\nrunning.",
+            "text": "Просто двигайся шаг за шагом,<n>Сузука.\nНапример, о чём ты думаешь<n>прямо перед стартом\nзабега?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "...All right. And after that?",
+            "text": "Эм-м-м... Я просто думаю о том,<n>чтобы\nполучить удовольствие от бега.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Mmm... Then I run. And then I run more.\nAnd I\nkeep running until I reach the\nfinish line.",
+            "text": "...Ладно. А потом?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I see... In hindsight, I shouldn't have\nbothered\nasking you to explain.",
+            "text": "М-м-м... Потом я бегу. А затем<n>бегу ещё\nбыстрее. И продолжаю бежать,<n>пока не пересеку\nфинишную черту.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Huh? Wh-why?",
+            "text": "Ясно... Задним умом понимаю, что<n>просить тебя\nчто-то объяснять было<n>пустой тратой времени.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Listen up! Once she's taken the lead, she\nuses her\nposition to control the pace,\nand—",
+            "text": "А? П-почему?",
             "name": "Эйр Грув"
         },
         {
-            "text": "Wow... That sounds so complicated.",
+            "text": "Слушайте внимательно! Захватив<n> лидерство, она\nиспользует своё<n> положение для контроля темпа,\nи...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "This is <i>your</i> strategy!",
+            "text": "Ого... Звучит так сложно.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Thank you so much! We'll put what\nwe've learned\nto use the next chance we\nget!",
-            "name": "Young Student B"
+            "text": "Это <i>твоя</i> стратегия!",
+            "name": "Эйр Грув"
         },
         {
             "text": "That was so easy to understand. You're\namazing,\nЭйр Грув.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Please. You've certainly heard as much\nin your\nracing tactics class.",
+            "text": "Всё было так понятно. Ты<n>потрясающая, Эйр\nГрув.",
             "name": "Эйр Грув"
         },
         {
-            "text": "And regardless of whether you adopt it\nor not, it\nwouldn't hurt to commit the\ntheorem to memory.",
+            "text": "Полно тебе. Ты наверняка слышала<n>всё это на\nуроках гоночной тактики.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Because you never know when you'll be\nin a\nposition in which you must teach\nsomeone else.",
+            "text": "И независимо от того, применяешь<n> ты это или\nнет, закрепить теорию в<n> памяти никогда не\nпомешает.",
             "name": "Эйр Грув"
         },
         {
@@ -225,26 +225,29 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Oh?</i> Are you ready for that?",
+            "text": "Ты права... Так что, эм, Эйр Грув.<n>Ты не\nпротив как-нибудь позаниматься со<n>мной снова?",
             "name": "Эйр Грув"
         },
         {
-            "text": "Well, then. Seeing as your grades could\nuse the\nhelp, I suppose we'll have to\norganize an <i>intensive</i>\nstudy session soon.",
+            "text": "<i>О как?</i> И ты готова к этому?",
             "name": "Эйр Грув",
             "choice_data_list": [
                 "That would be much appreciated."
             ]
         },
         {
-            "text": "Huh? Wait, Trainer...",
-            "name": "Сайленс Судзука"
+            "text": "Что ж. Учитывая, что твоим оценкам<n>не\nпомешает подтянуться, полагаю, в<n>скором времени\nнам придётся устроить<n><i>интенсивный</i> учебный\nсбор.",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Будем очень признательны."
+            ]
         },
         {
             "text": "I watch over Сайленс Судзука as she\ninstructs the\neager young students.",
             "name": "Монолог"
         },
         {
-            "text": "A few days later, it seems as though\nSilence\nSuzuka's grades have gone up\nthanks to Air\nGroove's instruction.",
+            "text": "Несколько дней спустя оценки<n> Сайленс Сузуки\nзаметно улучшились<n> благодаря наставлениям Эйр\nГрув.",
             "name": "Монолог"
         }
     ]

@@ -2,66 +2,66 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I head to the shopping district on my\nday off.\nWhile there, I hear some kind of\ncommotion\nunfolding.",
+            "text": "В свой выходной я отправляюсь в торговый<n>\nквартал. И там я слышу какой-то<n> поднявшийся\nшум.",
             "name": "Монолог"
         },
         {
-            "text": "I can't believe I made such a huge error...\nThere's\nno way I'll be able to use up all\nthis rice! What\nshould I do?!",
-            "name": "Bento Store Owner"
+            "text": "Поверить не могу, что совершил такую<n>ужасную\nошибку... Я ни за что не смогу<n>израсходовать\nвесь этот рис! Что же мне<n>делать?!",
+            "name": "Владелец магазина бэнто"
         },
         {
-            "text": "Oh dear, that sounds tough. But don't\nbeat\nyourself up. Everyone makes\nmistakes, you know.",
+            "text": "Ох, как досадно. Но не стоит себя винить.<n>\nЗнаете ли, все совершают ошибки.",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "We just need to think outside the box!\nAnd I\nknow just the thing!",
+            "text": "Нам просто нужно мыслить нестандартно! И<n> я\nзнаю, что делать!",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "First, we put up a poster... Okay, there\nwe go!",
+            "text": "Сначала повесим плакат... Отлично,<n>готово!",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "Greetings! Get your boxed lunches here!\nOnly\n500 yen! And for just 100 yen\nmore, you'll get\ndouble the rice!",
+            "text": "Здравствуйте! Покупайте вкусные бэнто!<n> Всего\n500 иен! А всего за 100 иен сверху<n> вы получите\nдвойную порцию риса!",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "And there's nothing wrong with it, by\nthe way!\nYou can eat it with total peace\nof mind! ♪",
+            "text": "Кстати, с ним всё в полном порядке!<n>Можете есть\nсо спокойной душой! ♪",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "Oh, isn't that Pearl over there? She's\nselling...\nbentos?",
+            "text": "О, разве вон там не Пёрл? Она продаёт...<n>бэнто?",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Wow, we get that much for that price?\nWhat a\ndeal! ♪",
+            "text": "Вау, столько еды за такую цену? Вот это<n>\nвыгода!♪",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Bueno! We were just thinking of having\nlunch!\nSuper size me, por favor!",
+            "text": "Буэно! Мы как раз думали обедать!<n>Супер-размер\nдля меня, пор фавор!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Thank you! ♪ One super size bento,\ncoming right\nup!",
+            "text": "Спасибо! ♪ Одно бэнто супер-размера уже<n>на\nподходе!",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "Wow. I can't believe how much rice the\n\nUmamusume students are buying!",
-            "name": "Bento Store Owner"
+            "text": "Ого. Поверить не могу, как много риса<n>скупают\nУмы!",
+            "name": "Владелец магазина бэнто"
         },
         {
-            "text": "Hehe, broadening your horizons opens\nup all\nkinds of possibilities. Never give\nup!",
+            "text": "Хи-хи, расширение горизонтов открывает<n>самые\nразные возможности. Никогда не<n>сдавайтесь!",
             "name": "Сикинг зе Пёрл",
             "choice_data_list": [
                 "(There's something beautiful about this scene.)"
             ]
         },
         {
-            "text": "I leave the shopping district, touched by\nwhat I've\nseen. However...",
+            "text": "Я ухожу из торгового квартала,<n>растроганный\nувиденным. Однако...",
             "name": "Монолог"
         },
         {
-            "text": "Later on, as I arrive at the shopping mall,\nI notice\nan incredibly detailed\nmannequin. It almost looks\nalive...",
+            "text": "Позже, прибыв в торговый центр, я замечаю <n>\nневероятно детализированный манекен. Он<n>\nвыглядит совсем как живой...",
             "name": "Монолог"
         },
         {
@@ -69,34 +69,34 @@
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "It... even breathes? I do a double take,\nand then I\nrealize...",
+            "text": "Он... даже дышит? Я присматриваюсь и<n>понимаю...",
             "name": "Монолог",
             "choice_data_list": [
                 "(That's Сикинг зе Пёрл!)"
             ]
         },
         {
-            "text": "Qué?! Pearl?! What are you doing here?!",
+            "text": "Ке?! Пёрл?! Что ты здесь делаешь?!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Th-that was... quite the shock.",
+            "text": "Э-это было... весьма неожиданно.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ho, ho, ho. ♪ We meet again.",
+            "text": "Хо-хо-хо. ♪ Какая встреча.",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "Actually, my friend working in retail\naccidentally\nbroke a mannequin, so now\nI'm working part-time\nas a temporary\nmannequin.",
+            "text": "На самом деле моя подруга, работающая в<n>\nмагазине, случайно сломала манекен, так<n>что\nтеперь я подрабатываю временным<n>манекеном.",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "You can do that?! I've never heard of a\njob like\nthat!",
+            "text": "Разве так можно?! Я никогда не слышала о<n>такой\nработе!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "The world works in mysterious ways. Ah,\nbut since\nI'm a mannequin, I should\nreally stay quiet. ♪",
+            "text": "Мир полный чудес. Ах, но раз уж я<n>манекен, мне\nстоит вести себя потише. ♪",
             "name": "Сикинг зе Пёрл"
         },
         {
@@ -104,31 +104,31 @@
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "Sh-she really is quiet.",
+            "text": "О-она и правда замолчала.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Um, well, we don't want to get in your\nway, so\nwe'll be leaving now. See you,\nPearl.",
+            "text": "Эм, ну, мы не хотим тебе мешать, так что<n>\nпойдём. До встречи, Пёрл.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Pearl, you were so amazing today! Do\nyou always\nspend your days off like\nthat?",
+            "text": "Пёрл, ты сегодня была просто невероятной!<n>Ты\nвсегда так проводишь свои выходные?",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Yes, I do. You see, I don't want anyone\nto\nsquander their potential.",
+            "text": "Да, именно так. Понимаешь, я не хочу,<n>чтобы\nкто-то разбазаривал свой потенциал<n>понапрасну.",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "That's why I lead through action. \"As\nlong as you\ndon't give up, a path will\nreveal itself.\" That's my\nmotto!",
+            "text": "Вот почему я вдохновляю своим примером.<n> «Пока\nты не сдаёшься, путь сам откроется<n> перед\nтобой». Таков мой девиз!",
             "name": "Сикинг зе Пёрл"
         },
         {
-            "text": "Hehe, I just can't help buying into\neverything\nPearl says.",
+            "text": "Хи-хи, ничего не могу с собой поделать —<n>я\nпросто с открытым ртом слушаю всё, что<n>говорит\nПёрл.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh, I've received thank-you messages\nfrom the\ntwo people I helped today.\nHow sweet! ♪",
+            "text": "О, мне пришли благодарственные сообщения<n>от тех\nдвоих, кому я сегодня помогла. Как<n>мило! ♪",
             "name": "Сикинг зе Пёрл"
         },
         {

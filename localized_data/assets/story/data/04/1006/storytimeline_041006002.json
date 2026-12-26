@@ -6,18 +6,18 @@
             "name": "Монолог"
         },
         {
-            "text": "Hrmmm... I'm back here again...",
+            "text": "Хммм... Я опять вернулась сюда...",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "Where are you headed today?"
             ]
         },
         {
-            "text": "Oh, it's you...",
+            "text": "О, это ты...",
             "name": "Огури Кэп"
         },
         {
-            "text": "Sorry, could you show me the way again?\nI'm trying to get to the\ntraining course this\ntime.",
+            "text": "Извини, не подскажешь дорогу ещё раз?<n>На этот раз мне\nнужно на тренировочный<n>трек.",
             "name": "Огури Кэп"
         },
         {
@@ -25,35 +25,35 @@
             "name": "Монолог"
         },
         {
-            "text": "Sorry for the wait, Tama.",
+            "text": "Прости, что заставила ждать, Тама.",
             "name": "Огури Кэп"
         },
         {
-            "text": "About time ya showed up, Oguri! A bit\nlate, but I'm prouda ya, findin'\nyour way\nhere all by yourself!",
+            "text": "Наконец-то ты явилась, Огури!<n>Припозднилась чуток, но\nя тобой горжусь<n>— сама сюда дорогу нашла!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "I was worried you'd get lost again. And\ny'know, since I can't go 'round\nleadin' ya\neverywhere, I thought it'd be a good idea\nto try leavin' ya\nto your own devices...",
+            "text": "Я уж переживала, что ты опять<n>заблудишься. Но, сама\nпонимаешь, я не<n>могу вечно тебя за ручку водить,\nвот и<n>решила попробовать оставить тебя одну...",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "I got here just fine. This trainer here\nshowed me the way.",
+            "text": "Я добралась без проблем. Этот тренер<n>показал мне\nдорогу.",
             "name": "Огури Кэп"
         },
         {
-            "text": "AND HERE I THOUGHT YA DID IT ON\nYOUR OWN!",
+            "text": "",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Ugh, it's fine. Now that you're here, let's\nhurry up 'n' get this\nscrimmage started.",
+            "text": "Ай, ладно. Раз уж ты здесь, давай<n>побыстрее начнём\nнаш тренировочный<n>забег.",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Sounds good. I'll go get ready.",
+            "text": "Хорошо. Пойду приготовлюсь.",
             "name": "Огури Кэп"
         },
         {
-            "text": "A'ight. Me too.",
+            "text": "Добро. Я тоже.",
             "name": "Тамамо Кросс"
         },
         {
@@ -61,15 +61,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Word of their race quickly spread around\nthe academy, and rightfully\nso—both\nparticipants are racers of remarkable\ntalent.",
+            "text": "Весть об их забеге быстро разлетелась<n>по академии, и\nне зря — обе участницы<n>обладают выдающимся\nталантом.",
             "name": "Монолог"
         },
         {
-            "text": "Hey, did you hear the news? Tamamo and\nthe new girl are gonna race\nover at the\npractice grounds!",
+            "text": "Эй, слышала новости? Тамамо и новенькая<n>устроят забег\nна тренировочной площадке!",
             "name": "Умамусумэ А"
         },
         {
-            "text": "Seriously?! You mean we finally get to see\nOguri Cap in action? We\n<i>gotta</i> see this.",
+            "text": "Серьёзно?! Неужели мы наконец увидим<n>Огури Кап в\nделе? Мы <i>обязаны</i> на<n>это посмотреть.",
             "name": "Умамусумэ Б"
         },
         {
@@ -77,14 +77,14 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "It's awfully loud here. Is there some kind of\nfestival going on today?",
+            "text": "Что-то тут слишком шумно. Сегодня какой-<n>то праздник?",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "They're all here to see you two race."
             ]
         },
         {
-            "text": "Is... that so? That's quite the crowd...",
+            "text": "Вот как?.. Народу-то сколько...",
             "name": "Огури Кэп"
         },
         {
@@ -95,27 +95,27 @@
             ]
         },
         {
-            "text": "Errr, well... I've never been watched by so\nmany people around my\nage. It wasn't like\nthis back home...",
+            "text": "Эм-м, ну... На меня ещё никогда не<n>смотрело столько\nсверстниц. Дома такого<n>не было...",
             "name": "Огури Кэп"
         },
         {
-            "text": "I'm not used to it... It's making me restless.",
+            "text": "Я к этому не привыкла... Как-то не по<n>себе.",
             "name": "Огури Кэп"
         },
         {
-            "text": "It's the same whenever I eat... The other\ngirls are always staring at the\nmountain of\nfood on my plate...",
+            "text": "С едой то же самое... Другие девочки<n>вечно пялятся на\nгору еды у меня в<n>тарелке...",
             "name": "Огури Кэп"
         },
         {
-            "text": "And it kinda bothers me, so I've been\neating alone in my room\nlately...",
+            "text": "И меня это немного смущает, поэтому в<n>последнее время\nя ем одна у себя в<n>комнате...",
             "name": "Огури Кэп"
         },
         {
-            "text": "Sorry for holdin' ya up, Oguri! I'm rea—",
+            "text": "Прости, что заставила ждать, Огури! Я<n>гот...",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "<i>Whoa!</i> The stadium's packed, yeah?",
+            "text": "<i>Ого!</i> Народу-то набилось, а?",
             "name": "Тамамо Кросс"
         },
         {
@@ -123,23 +123,23 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "What? Don't tell me ya got butterflies,\nOguri! How're ya s'posed to\nrun in any of\nthe G1 races?",
+            "text": "Чего? Не говори только, что у тебя<n>мандраж, Огури!\nКак ты тогда собралась<n>в забегах G1 участвовать?",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "I got just the thing for ya! All ya gotta do\nis imagine that eeeveryone\nwatching ya is\na piece of takoyaki!",
+            "text": "У меня есть верный способ! Просто<n>представь, что все-\nвсе, кто на тебя<n>смотрит, — это кусочки такояки!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Takoyaki, huh? Hm... I'll give it a shot.",
+            "text": "Такояки, значит? Хм... Попробую.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Hrmmm... Now I'm hungry...",
+            "text": "Хммм... Теперь я проголодалась...",
             "name": "Огури Кэп"
         },
         {
-            "text": "Ya sure are one peculiar gal...",
+            "text": "Ну ты и чудная девчонка...",
             "name": "Тамамо Кросс"
         },
         {
@@ -151,11 +151,11 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "I'll show ya what a girl from Naniwa's really\nmade of!",
+            "text": "Я покажу тебе, на что способна девчонка<n>из Нанивы!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Each of their steps digs deep into the\nground. It may be just a\nscrimmage, but it\nlooks like neither of them are holding back\nin this\n800 meter dash.",
+            "text": "Каждый их шаг глубоко врезается в<n>землю. Пусть это\nвсего лишь<n>тренировочный забег, но, судя по\nвсему,<n>ни одна из них не сдерживается на\nэтой<n>дистанции в 800 метров.",
             "name": "Монолог"
         },
         {
@@ -163,27 +163,27 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "I'm just getting started, Oguri!",
+            "text": "Я только разогреваюсь, Огури!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "They overtake each other again and again,\nuntil finally—",
+            "text": "Они обгоняют друг друга снова и снова,<n>пока наконец...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Pant, pant...</i> A perfect tie, huh? Not bad,\nOguri.",
+            "text": "<i>Ха, ха...</i> Точная ничья, а?<n>Неплохо, Огури.",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "You too, Tama. You're faster than I\nexpected.",
+            "text": "Ты тоже молодец, Тама. Ты быстрее, чем<n>я ожидала.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Heh. Right? But I'm gonna beat ya next\ntime, just ya wait and see.",
+            "text": "Хех. А то! Но в следующий раз я тебя<n>точно обгоню,\nвот увидишь.",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "...Anyway! Now that I'm all fired up, might\nas well go for a quick run.\nCatch ya later,\nOguri!",
+            "text": "...Короче! Раз уж я так разошлась,<n>пойду ещё немного\nпробегусь. Увидимся<n>позже, Огури!",
             "name": "Тамамо Кросс"
         },
         {
@@ -194,19 +194,19 @@
             ]
         },
         {
-            "text": "Ah, you were watching, huh?",
+            "text": "А, ты смотрел, значит?",
             "name": "Огури Кэп"
         },
         {
-            "text": "It's weird. Doctors told me I had a steady\nheart. Even right after a\nrace, my heart\nrate would go straight back to normal.",
+            "text": "Странно. Врачи говорили, что у меня<n>очень ровный\nпульс. Даже сразу после<n>забега сердцебиение\nмгновенно приходило<n>в норму.",
             "name": "Огури Кэп"
         },
         {
-            "text": "But... my heart's still pounding. And when I\nthink about the race just\nnow, my heart... it\nraces even faster.",
+            "text": "Но... сердце до сих пор колотится. А<n>когда я\nвспоминаю только что прошедший<n>забег, оно...\nначинает биться ещё<n>быстрее.",
             "name": "Огури Кэп"
         },
         {
-            "text": "It's a strange sensation, but... I think I like\nit. Am I... excited? Is this\nwhat excitement\nfeels like?",
+            "text": "Необычное ощущение, но... мне оно<n>нравится. Это и\nесть... азарт? Так<n>чувствуется волнение?",
             "name": "Огури Кэп",
             "choice_data_list": [
                 "You found yourself a worthy rival."
@@ -217,7 +217,7 @@
             "name": "Огури Кэп"
         },
         {
-            "text": "I see. So this is what central has to offer...",
+            "text": "Понятно. Так вот что ждёт меня в<n>центре...",
             "name": "Огури Кэп"
         },
         {

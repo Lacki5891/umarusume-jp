@@ -2,63 +2,64 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "(～♪)"
+            "text": "(～♪)",
+            "name": "Монолог"
         },
         {
             "name": "Сэйун Скай",
-            "text": "Woah… \nWas the <i>Droite</i> always that exciting?"
+            "text": "С ума сойти. Droit всегда был таким<n>масштабным\nсобытием?"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "No, this year is much livelier than last one. \nI'm sure our dance contributed as well."
+            "text": "Нет! В этом году он грандиознее, чем<n>когда-либо!\nИ, думаю, наш танец сыграл<n>в этом не последнюю\nроль."
         },
         {
             "name": "Сэйун Скай",
-            "text": "You think so? More importantly, should the \never popular <i>Fuji-san</i> be out here?"
+            "text": "Правда так считаешь? Погоди-ка, а ты<n>уверена, что\nвечно популярной Фудзи<n>нормально прохлаждаться\nздесь прямо<n>сейчас?"
         },
         {
             "name": "Сэйун Скай",
-            "text": "Aren't you doing a speech at the end too? \nSounds pretty tough."
+            "text": "Если я правильно помню, тебе ещё нужно<n>произнести\nзаключительную речь. Нелегко<n>тебе приходится, а?"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Before that, I wanted to get some fresh air. \nAnd you're fairly popular yourself. \nYour friends were looking for you."
+            "text": "Я решила немного подышать воздухом<n>перед этим. И\nнадеюсь, ты понимаешь,<n>что ты не менее популярна.\nВсе твои<n>подруги тебя искали."
         },
         {
             "name": "Сэйун Скай",
-            "text": "They're probably just looking to tease me. \nAnyway, if you came out here to thank me, \nThere's no need."
+            "text": "Я бы предпочла избежать насмешек... Но<n>если ты\nпришла поблагодарить меня, я<n>вся во внимании."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "You really are clever. \nBut I don't think you understand how passionate I am."
+            "text": "Хе-хе, я знала, что ты догадлива. Но<n>ты всё ещё\nне понимаешь, что я чувствую<n>на самом деле."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Thank you, Sky… \n…for being my date."
+            "text": "Спасибо тебе, Скай... за то, что стала<n>моей парой."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "My judgment ended up being right. \nYou really were the best trickster out there. \nThe crowd's cheers were proof of that."
+            "text": "Я в тебе не ошиблась. Ты оказалась<n>настоящей\nтрюкачкой. Овации были тому<n>доказательством."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "I'm sure it'll be a wonderful memory for everyone. \nThank you so much! \nI'm sorry for forcing you into it."
+            "text": "Наш танец стал чудесным воспоминанием<n>для всех\nприсутствующих. Хе-хе,<n>огромное тебе спасибо.\nПрости, что не<n>принимала отказа."
         },
         {
             "name": "Сэйун Скай",
-            "text": "You don't need to apologize. \nI'm the one who agreed to your conditions. \nAnd anyway, I don't think…"
+            "text": "Не нужно извиняться. Я сама<n>согласилась на твою\nсделку. Да и ты,<n>наверное..."
         },
         {
             "name": "Сэйун Скай",
-            "text": "Well, we definitely got to see a new side of Shakur-san."
+            "text": "Ну, узнала всё о специфических<n>талантах Шакур и\nвсё такое."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "We'd better thank her as well. \nIt looks like we'll be having a lot of mock races next year."
+            "text": "Хех, мне и правда нужно поблагодарить<n>её тоже. У\nменя такое чувство, что со<n>следующей недели я буду\nорганизовывать<n>немало тренировочных забегов."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "But, I think my darling little ponies will start to worry. \nI'm going to head back in. So…"
+            "text": "...Ох, держу пари, мои милые Умы уже<n>начинают\nволноваться. Мне пора<n>возвращаться."
         },
         {
             "name": "Сэйун Скай",
@@ -66,11 +67,11 @@
         },
         {
             "name": "Сэйун Скай",
-            "text": "Oh, that's right! \nThere was something I wanted to say to you, Fuji-san."
+            "text": "Ах, да. Я тоже хотела тебе кое-что<n>сказать."
         },
         {
             "name": "Сэйун Скай",
-            "text": "Won't you lend me your ear?"
+            "text": "Одолжи-ка мне свои ушки..."
         },
         {
             "name": "Фудзи Кисэки",
@@ -82,7 +83,7 @@
         },
         {
             "name": "Сэйун Скай",
-            "text": "You look beautiful in your dress."
+            "text": "Твоё платье... прекрасно на тебе<n>смотрится."
         },
         {
             "name": "Фудзи Кисэки",
@@ -90,67 +91,67 @@
         },
         {
             "name": "Сэйун Скай",
-            "text": "I had a hard time being honest, but… \nYou really do look like a goddess."
+            "text": "Мне было трудно сказать тебе это,<n>потому что...\nты и впрямь похожа на<n>богиню."
         },
         {
             "name": "Сэйун Скай",
-            "text": "Gotcha, just kidding!"
+            "text": "...Отлично я тебя разыграла! ☆"
         },
         {
             "name": "Сэйун Скай",
-            "text": "My surprise was a huge success! \nI figured I'd get my revenge at some point. \nThat was a glimpse of my handsome side!"
+            "text": "Ещё один большой сюрприз в копилочку.<n>Фух, мне\nтак хотелось поквитаться с<n>тобой после того, как\nты втянула меня<n>во всё это, поэтому я решила\nприменить<n>этот крутой, обходительный подход. ☆"
         },
         {
             "name": "Сэйун Скай",
-            "text": "Anyway, looks like it's time to get back in there. \nGood luck with your speech! Later!"
+            "text": "Ну что ж, не пора ли? Удачи с твоей<n>речью.\nУвидимся! ☆"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "That really did surprise me… \nYou didn't have to, if it'd embarrass you so much."
+            "text": "...Вот так шок. Хе-хе, не стоило этого<n>делать,\nесли ты потом будешь так<n>смущаться."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "(But it seems like her feelings are completely refreshed. \nI'm glad.)"
+            "text": "(Но, кажется, ей и правда стало лучше.<n>Я рада.)"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "(I'm the head of a different dorm, so I didn't want to meddle… \nBut when I saw her looking like that… You know.)"
+            "text": "(Будучи старостой другого общежития, я<n>боялась\nслишком сильно вмешиваться. Но<n>я ничего не могла с\nсобой поделать,<n>видя, в каком она была состоянии.)"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Now seeing as my date, for all her shyness, finally complimented \nme… I'd better give them a great speech."
+            "text": "Ладно. Это не было настоящим<n>свиданием, но свой\nкомплимент я<n>получила. Осталось только\nпроизнести<n>захватывающую речь."
         },
         {
             "name": "Student Host",
-            "text": "Alright, since we've announced the best couple of the night… \nIt's time for our closing speech!"
+            "text": "А теперь, когда мы объявили «лучшую<n>пару» этого\nвечера, пришло время<n>завершать наше мероприятие!"
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "Everyone, did you enjoy this year's <i>Ligne Droite?</i>\nFor some of you it's the first time, \nAnd others, it's the last…"
+            "text": "Приветствую всех. Вам всем понравился<n>Ligne\nDroite в этом году? Для кого-то<n>из вас он был\nпервым... Для других,<n>возможно, последним."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "But we'll always be fighting. No matter where we may be, every \nsingle day. To the extent that we exhaust our hearts and bodies. \nWe run with all our might."
+            "text": "Но все мы всегда будем стремиться<n>вперёд. И куда\nбы мы ни отправились,<n>каждый день мы будем бежать,\nпока наши<n>тела и сердца не истощатся."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "That's what we've always dreamed of! So we never \nstop. But… When you've worked too hard, and tired \nyourselves out, I want you to remember today."
+            "text": "Это то, что мы выбрали, и мы никогда<n>не\nперестанем гнаться за своими<n>мечтами. Но в\nследующий раз, когда вам<n>покажется, что вы не\nможете сделать ни<n>шагу... вспомните эту ночь."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "You, and the girl next to you, everyone is dashing down their own \npath in life. And each one of you is beautiful… and precious, \nthe lead actors in your own lives!"
+            "text": "Вы, Ума рядом с вами... Все вы бежите<n>по своим\nсобственным жизненным путям.<n>Помните, что каждая\nиз вас прекрасна...<n>и является главной звездой\nсвоей<n>собственной истории."
         },
         {
             "name": "Фудзи Кисэки",
-            "text": "That stretch is one only you can run. \nSo take that step however you like! \nAnd make it count!"
+            "text": "Только вы можете пробежать эту<n>финишную прямую.\nТак следуйте же зову<n>своего сердца, рвитесь\nвперёд... и<n>пересеките финишную черту!"
         },
         {
             "name": "Сэйун Скай",
-            "text": "I knew it, Fuji-san and I are nothing alike. \nI mean, she's so pretty."
+            "text": "Я так и знала... Я просто не пара для<n>Фудзи. Я не\nмогу... сравниться с этой<n>красотой."
         },
         {
             "name": "Сэйун Скай",
-            "text": "You got me to dance with you this time, \nBut I swear I'll return the favor someday… \nMy lovely <i>date.</i>"
+            "text": "Я ещё отыграюсь за то, что ты<n>заставила меня\nплясать под твою<n>дудку... моя дорогая партнёрша."
         },
         {
             "name": "Unsu",
@@ -158,11 +159,11 @@
         },
         {
             "name": "Сэйун Скай",
-            "text": "Oh, I have a feeling things are going to get annoying. \nAnd I was <i>just</i> about to plan out my next race. \nWhich means…"
+            "text": "Угх, чую приближение большой<n>нервотрёпки. Но раз\nуж я так близка к<n>тому, чтобы придумать новую\nстратегию<n>для забегов, полагаю, мне придётся..."
         },
         {
             "name": "Сэйун Скай",
-            "text": "Time to split♪"
+            "text": "Сбежать! ♪"
         }
     ]
 }

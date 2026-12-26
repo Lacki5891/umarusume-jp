@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "That's it for the Kikuka Sho...",
+            "text": "Вот и закончился Кикка Сё...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "It is."
@@ -20,20 +20,22 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I <i>will</i> win the next one.",
+            "text": "В следующий раз я <i>обязательно</i> выиграю.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "I know you will!"
             ]
         },
         {
-            "text": "Бива Хаяхидэ put everything on the\nline for the\nKikuka Sho. But now that it's\nover, things feel a\nlittle different than\nusual."
+            "text": "Бива Хаяхидэ put everything on the\nline for the\nKikuka Sho. But now that it's\nover, things feel a\nlittle different than\nusual.",
+            "name": "Монолог"
         },
         {
-            "text": "As soon as we get back to the\nacademy..."
+            "text": "Стоит нам вернуться в<n> академию...",
+            "name": "Монолог"
         },
         {
-            "text": "Hiii! Hey, Hayahide!",
+            "text": "Приве-е-ет! Эй, Хаяхиде!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -41,11 +43,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hehe, we didn't really get a chance to\ntalk after\nthe concert, so I brought\nTaishin with me!",
+            "text": "Хе-хе, после концерта толком<n> поговорить не\nуспели, вот я и<n> привела Тайшин!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I gotta say, you looked a lot scarier out\nthere\ntoday than you ever have. I mean,\nlike... seriously\nscary.",
+            "text": "Слушай, сегодня на трассе ты была<n> страшнее,\nчем когда-либо. Ну то<n> есть... правда страшная.",
             "name": "Уиннинг Тикит"
         },
         {
@@ -53,7 +55,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But I'm gonna keep getting better and\nbetter, so\nyou'd better watch out for me!\nYeeeaaah! Woo!",
+            "text": "Но я буду становиться всё лучше<n> и лучше, так\nчто берегись!<n> Да-а-а! У-у-у!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -61,34 +63,34 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Does she ever think about anyone other\nthan\nherself?",
+            "text": "Она вообще думает о ком-нибудь,<n> кроме себя?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I mean, I do understand what she means.\nIt was\nlike we finally saw your full\nabilities out there\ntoday.",
+            "text": "Хотя понимаю, о чём она. Сегодня<n> мы словно\nнаконец увидели<n> все твои способности.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Anyway, have you decided on your next\nrace yet?",
+            "text": "Кстати, следующий забег уже<n> выбрала?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Good question. Well, since we finished\nall the\nClassic Triple Crown races, the\nnext one available\nafter winter is...",
+            "text": "Хороший вопрос. С классической<n> Тройной короной\nпокончено. Следующий<n> доступный забег после\nзимы...",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "The spring Tenno Sho."
             ]
         },
         {
-            "text": "Exactly. It's a prestigious race in Kyoto,\nand I\nreally want to compete with elite\nracers there.",
+            "text": "Именно. Престижный забег в Киото. Очень<n> хочу\nвстретиться там с сильнейшими<n> Умами.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'll have to win it if I want to be called\nthe best of\nmy generation.",
+            "text": "Чтобы называться лучшей в своём поколении,<n> мне\nнужно его выиграть.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Good luck with that. I'll be there too.",
+            "text": "Ну, удачи. Я тоже там буду.",
             "name": "Нарита Таисин"
         },
         {
@@ -96,26 +98,27 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "And I'll be there to win. Later.",
+            "text": "И приду побеждать. Пока.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I guess Taishin has a selfish side to her\ntoo.",
+            "text": "Пожалуй, и у Тайшин есть своя эгоистичная<n>\nсторона.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But it's natural that she'd want to win.\nHehe, I'm\njust glad to have finally\ncaught up to Taishin and\nTicket.",
+            "text": "Но хотеть победы совершенно естественно.<n>\nХе-хе, я просто рада, что<n> наконец догнала\nТайшин и Тикет.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "You heard them, Trainer! We'd better go\nat this\nnext one with the same energy!",
+            "text": "Вы слышали, Тренер! К следующему забегу<n> нужно\nподойти с той же энергией!",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "You know it!"
             ]
         },
         {
-            "text": "It's an utter relief seeing how much\nbrighter her\nsmile is than before."
+            "text": "Смотреть, как ярко она теперь<n> улыбается, —\nнастоящее облегчение.",
+            "name": "Монолог"
         }
     ]
 }

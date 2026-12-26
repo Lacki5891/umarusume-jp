@@ -3,14 +3,21 @@
     "text_block_list": [
         {
             "text": "Мэдзиро МакКуин and I have begun our\nforay into\nthe Twinkle Series.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Мэджиро МакКуин",
+                "Twinkle Series"
+            ]
         },
         {
-            "text": "To become a racer worthy of the noble\nMejiro\nfamily name, she sets the goal of\nconquering the\nTenno Sho.",
-            "name": "Монолог"
+            "text": "Чтобы стать Умой, достойной<n>благородного\nимени семьи Мэджиро, она<n>ставит перед собой цель\nпокорить Tenno<n>Sho.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Tenno Sho"
+            ]
         },
         {
-            "text": "The first step of preparing for the Tenno\nSho is to\nwin her upcoming debut race.",
+            "text": "Первый шаг в подготовке к Tenno<n>Sho —\nпобедить в её предстоящем<n>дебютном забеге.",
             "name": "Монолог"
         }
     ]

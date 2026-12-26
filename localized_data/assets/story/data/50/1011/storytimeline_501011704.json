@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "After spending some time out with Grass\n\nWonder...",
+            "text": "После того, как мы немного<n>прогулялись с\nГрасс Вандер...",
             "name": "Монолог"
         },
         {
-            "text": "Look at that, Trainer. The setting sun's\nreflection\non the river is so beautiful.",
+            "text": "Посмотри на это, тренер. Отражение<n>заходящего\nсолнца на реке так прекрасно.",
             "name": "Грасс Вандер"
         },
         {
@@ -14,46 +14,46 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh? Did something just fall in?",
+            "text": "А? Туда только что что-то упало?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ugh... I was so sure this scenery would\njog my\nmemory! Grrr!",
+            "text": "Угх... Я была так уверена, что<n>этот пейзаж\nосвежит мою память! Гррр!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Taiki? What are you up to?",
+            "text": "Тайки? Что ты задумала?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh! Grass! I'm just here rackin' my brain\nover\nsomethin' I forgot from earlier! It's\ndrivin' me nuts!",
+            "text": "О! Грасс! Я просто ломаю голову<n>над кое-чем,\nчто забыла из того, что<n>было раньше! Это сводит\nменя с ума!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "I wonder what it could be...",
+            "text": "Интересно, что бы это могло быть...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "It's some Japanese poem I learned in\nclass! It's got\nsomethin' to do about a\nfrog fallin' in some water.",
+            "text": "Это какое-то японское<n>стихотворение, которое\nя выучила на<n>уроке! Там что-то про лягушку,\nпадающую<n>в воду.",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Don'tcha worry, though. That splash ya\nheard just\nnow was a stone I threw, not a\nfrog. Hahaha!",
+            "text": "Но не волнуйся. Тот всплеск, что<n> вы только что\nслышали, был от камня,<n> который я бросила, а не\nот лягушки. Ха-<n> ха-ха!",
             "name": "Тайки Шаттл",
             "choice_data_list": [
                 "A frog... in water?"
             ]
         },
         {
-            "text": "Oh, is it the haiku written by the famous\npoet\nMatsuo Basho?",
+            "text": "О, это хайку, написанное известным<n>поэтом\nМацуо Басё?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Uhhh... The name kinda rings a bell...",
+            "text": "Уххх... Имя вроде кажется<n>знакомым...",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "But the Japanese was kinda complex, so\nI can't\nremember what it meant!",
+            "text": "Но японский был таким сложным, что<n>я не могу\nвспомнить, что это значило!",
             "name": "Тайки Шаттл"
         },
         {
@@ -64,59 +64,59 @@
             ]
         },
         {
-            "text": "Well, I declare! Givin' me the English is\nsure to do\nthe trick!",
+            "text": "Боже правый! Английский уж точно<n>поможет делу!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Very well. If I recall correctly...",
+            "text": "Очень хорошо. Если я правильно<n>помню...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "By an old pondside, A frog leaps and\nbreaks the\nstill With watery thump.",
+            "text": "",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh! That's the one! No doubt about it!",
+            "text": "О! То самое! Без сомнений!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "It's such a beautiful poem! Like that\nwabi-sabi\nwhatchamacallit, right?",
+            "text": "Это такое красивое стихотворение!<n>Как этот,\nкак его там, ваби-саби, верно?",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Yes. I think it's expressed well in English\ntoo.",
+            "text": "Да. Я думаю, по-английски оно тоже<n>хорошо\nвыражено.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Its form and rhythm creates a faithful\n\nrepresentation of the original, allowing\nthe haiku\nto touch the hearts and minds\nof people around\nthe world.",
+            "text": "Его форма и ритм создают точное<n>представление\nоригинала, позволяя хайку<n>трогать сердца и умы\nлюдей по всему<n>миру.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "That's right! It's super pretty!",
+            "text": "Верно! Это суперкрасиво!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Well, that sure takes a load off of my\nshoulders!\nThanks a bunch!",
+            "text": "Что ж, это гора с плеч! Большое<n>спасибо!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "One can always count on a proper\nNadeshiko gal\nlike you havin' your\nstudies all in order!",
+            "text": "Всегда можно рассчитывать на то,<n> что у такой\nправильной Надэсико-гёрл<n> всё в порядке с\nучёбой!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Well, I'll catch y'all at a later time. I'm\nfixin' to go\nhunt some jumpin' frogs!",
+            "text": "Ну, увидимся позже. Я собираюсь<n>поохотиться\nна прыгающих лягушек!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "No more skipping stones, though!",
+            "text": "Но больше никаких прыгающих<n>камушков!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hehe. Taiki is such a ball of energy.",
+            "text": "Хе-хе. Тайки — такой комок энергии.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Still, did she call me a \"Nadeshiko gal\"?\nWhat a\ncurious phrase...",
+            "text": "И всё же, она назвала меня<n>«Надэсико-гёрл»?\nКакая любопытная<n>фраза...",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Maybe I'll start calling you that too.",
@@ -125,7 +125,7 @@
             ]
         },
         {
-            "text": "Still, did she call me a \"Nadeshiko gal\"?\nWhat a\ncurious phrase...",
+            "text": "И всё же, она назвала меня<n>«Надэсико-гёрл»?\nКакая любопытная<n>фраза...",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Maybe I'll start calling you that too.",
@@ -134,49 +134,53 @@
             ]
         },
         {
-            "text": "Dear me... That would make things a\nlittle\nawkward, wouldn't it?",
+            "text": "Боже мой... Это было бы немного<n>неловко, не\nтак ли?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Why, if you were to use that name, I\nmight have\nto follow suit and call you\n\"Trainer Samurai\"!",
+            "text": "Да ведь, если бы ты использовал<n> это имя, мне,\nвозможно, пришлось бы<n> последовать твоему\nпримеру и называть<n> тебя «Тренер Самурай»!",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Umm... Can't say I'm exactly a fan..."
             ]
         },
         {
-            "text": "Right? Now, let's be on our way, Trainer\n\nSamurai. ♪",
+            "text": "Правда? А теперь пойдём, Тренер<n>Самурай. ♪",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hehehe. That's nice of you to say.",
+            "text": "Пока мы возвращаемся в академию, я<n> горячо\nумоляю Грасс Вандер снова начать<n> обращаться ко\nмне как обычно.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'm glad that I was able to connect two\nplaces I\nlove.",
+            "text": "Хе-хе-хе. Мило с твоей стороны<n>сказать это.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Tell me more about America sometime."
             ]
         },
         {
-            "text": "Gladly. You can rest assured this\nNadeshiko gal\nwon't disappoint you.",
+            "text": "Я рада, что смогла соединить два<n>места,\nкоторые я люблю.",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Расскажи мне как-нибудь больше об Америке.",
+                "Расскажи мне как-нибудь больше об Америке."
+            ]
+        },
+        {
+            "text": "С радостью. Можешь быть уверен,<n>эта Надэсико-\nгёрл не разочарует тебя.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Nothing would make me happier than to\nteach\nyou about my home. ♪",
+            "text": "Ничто не сделало бы меня<n>счастливее, чем\nрассказать тебе о моём<n>доме. ♪",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hehe. I've taken a liking to it.",
+            "text": "Грасс Вандер всю обратную дорогу<n>до академии\nразвлекает меня историями<n>об Америке.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I think I'm more of a Nadeshiko gal than\na\ntraditional Yamato Nadeshiko.",
-            "name": "Грасс Вандер"
-        },
-        {
-            "text": "I'd actually love it if my fans could call\nme that\nwhen they cheer for me at races,\ntoo.",
+            "text": "Хе-хе. А мне понравилось.",
             "name": "Грасс Вандер"
         },
         {
@@ -187,15 +191,18 @@
             ]
         },
         {
-            "text": "Hehe. I'm counting on you, then.",
+            "text": "Вообще, я была бы рада, если бы<n> мои фанаты\nтоже могли называть меня<n> так, когда будут\nболеть за меня на<n> скачках.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Japan and the US. You and I. In each\ncase, both\nelements are essential.",
-            "name": "Грасс Вандер"
+            "text": "Это действительно показывает<n>вдохновение,\nкоторое я черпаю из обоих<n>своих домов — Грасс\nВандер, японская<n>леди <i>и</i> американская\nдевчонка.",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Давай сделаем это реальностью."
+            ]
         },
         {
-            "text": "A single strand doesn't make a rope.\nWith you by\nmy side, I believe it may\ncome to be. ♪",
+            "text": "Хе-хе. Тогда я рассчитываю на тебя.",
             "name": "Грасс Вандер"
         },
         {

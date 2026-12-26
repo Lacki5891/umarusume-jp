@@ -2,41 +2,41 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "In front of a restaurant, a flag\nadvertising a\nspecial fair flutters in the\nwind.",
+            "text": "Перед рестораном развевается\nфлаг,<n>рекламирующий специальный фестиваль.",
             "name": "Монолог"
         },
         {
-            "text": "Trainer... am I dreaming? What do you\nsee written\non that flag?",
+            "text": "Тренер... я сплю? Что написано на<n>том флаге?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "\"Unlimited Mont Blanc buffet! Eat till you drop!\""
             ]
         },
         {
-            "text": "Is this not a dream?! Who did this?! Who\nthought\nup this sinful fair?!",
+            "text": "Так это не сон?! Кто это устроил?!<n>Кто\nпридумал этот греховный праздник?!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ahh, I can smell the chestnut cream from\nhere...\nAnd it's 3 p.m., the time of day\nwhen a young\nlady's heart may waver...",
+            "text": "Ах-х, я даже отсюда чувствую<n>аромат\nкаштанового крема... А ведь<n>сейчас три часа дня —\nвремя, когда<n>сердце юной леди особенно уязвимо...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "There is no possible way for me to fight\nthis\ntemptation.",
+            "text": "Я ни за что не смогу устоять перед<n>этим\nискушением.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "This is a rare opportunity, so why fight it? I'll\njoin you."
             ]
         },
         {
-            "text": "...Thank goodness. If you had told me to\ngo\nalone, well... I have little confidence I\nwould have\nbeen capable of\nself-restraint.",
+            "text": "...Слава богу. Если бы ты велел<n>мне идти\nодной, ну... вряд ли я смогла<n>бы сдержать себя.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Now, what do you think I should do? I\nsee an\nincline of temptation rising\nbefore me, like the\nslope of Nakayama.",
+            "text": "И как же мне поступить? Передо<n>мной высится\nкрутой подъём искушения,<n>словно склон Накаямы.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Shall I run up it at full speed?",
+            "text": "Рвануть ли мне вверх на полной<n>скорости?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Why not take a measured approach?",
@@ -44,61 +44,64 @@
             ]
         },
         {
-            "text": "Ahem... Y-you are right, of course...\nMont Blanc is\na dessert to be consumed\nwith elegance and\ndignity.",
+            "text": "Кхм... Т-ты прав, разумеется...<n>«Монблан» —\nэто десерт, который следует<n>вкушать с\nэлегантностью и достоинством.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I shall eat in moderation. That's what I\nhad in\nmind to start with, for what it's\nworth. It is what's\nproper.",
+            "text": "Я съем совсем немного. Впрочем, я<n>с самого\nначала именно так и<n>планировала. Так велит\nприличие.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...You're very cruel, Trainer.",
+            "text": "...Ты очень жесток, Тренер.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Did you say something?"
             ]
         },
         {
-            "text": "No... Well, shall we?",
+            "text": "Нет... Что ж, пойдём?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Phew, that went well. My sweet tooth\nwas sated\nafter the first plate. I managed\nto control myself.",
+            "text": "Фух, всё прошло хорошо. Тяга к<n>сладкому\nутихла после первой же<n>тарелки. Мне удалось\nсовладать с собой.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "We'd best not approach this restaurant\nfor a\nwhile. Better safe than sorry, right?",
+            "text": "Лучше нам какое-то время не<n>приближаться к\nэтому ресторану.<n>Бережёного бог бережёт, верно?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Are <i>those</i> your instructions?! I can't\ndecide\nwhether to shake your hand or\nslap you in the\nface.",
+            "text": "Мэджиро МакКуин удерживает себя\nот<n>переедания. То, что она не стала<n>налегать на\nсладкое, кажется, помогло<n>ей сохранить ясную\nголову.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Very well, I shall brace myself. Let's\nbegin our\njourney, to reach the other\nside of this slope.",
+            "text": "И <i>это</i> твои указания?! Я<n>даже не знаю,\nпожать тебе руку или<n>влепить пощёчину.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Hic...</i> What a magnificent, yet\nregrettable\nexperience. On the one hand\nI'm satisfied, on the\nother, I'm plagued\nwith guilt.",
+            "text": "Что ж, ладно, я соберусь с духом.<n>Отправимся\nже в путь, чтобы покорить<n>эту вершину!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Was that a creak just now?! Trainer,\nplease tell\nme that came from your\nmouth.",
+            "text": "<i>Ик...</i> Какое великолепное и<n>в то же\nвремя прискорбное чувство. С<n>одной стороны, я\nдовольна, а с другой —<n>меня мучает чувство вины.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I might've said something..."
             ]
         },
         {
-            "text": "Y-yes, surely that's the case. No matter\nhow much\nI may have eaten, it couldn't\nbe so much that the\nasphalt would creak\nbeneath me.",
+            "text": "Это сейчас что-то хрустнуло?!<n>Тренер, умоляю,\nскажи, что этот звук<n>издал ты.",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Может, и я..."
+            ]
+        },
+        {
+            "text": "Д-да, несомненно. Сколько бы я ни<n>съела,\nасфальт подо мной точно не мог<n>затрещать.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I shall burn off what I ate through\ntraining. Now\nto throw myself\nwholeheartedly into it!",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "Although we overindulge, Mejiro\nMcQueen's\npotential seems to grow in\nproportion to the\nnumber of calories she\nconsumes.",
+            "text": "Я сожгу всё съеденное на<n>тренировке. А теперь\nотдамся ей всей<n>душой!",
             "name": "Монолог"
         },
         {

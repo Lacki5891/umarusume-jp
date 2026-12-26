@@ -2,18 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Now that training's over, it's time for\nthat special\nreward... Pretty please!",
+            "text": "Теперь, когда тренировка окончена,<n>самое\nвремя для той особой награды...<n>Ну пожалуйста!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "What reward again?"
             ]
         },
         {
-            "text": "I saw it in my morning fortune-telling\nsession! \"A\nshuttle full of sparkles.\" That\ncan only mean—",
+            "text": "Я видела это во время своего<n>утреннего\nгадания! «Шаттл, полная<n>блеска». Это может\nозначать только—",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hey! You called?",
+            "text": "Хей! Меня звали?",
             "name": "Тайки Шаттл"
         },
         {
@@ -21,31 +21,31 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Wait... Could this mean that Taiki is the\nshuttle\nthat brings the sparkles?!",
+            "text": "Погоди... Может ли это означать,<n>что Тайки —\nтот самый шаттл, который<n>приносит блеск?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oho! So you want somethin' sparkly, do\nya? Then,\nI got just the thing!",
+            "text": "Охо! Так тебе хочется чего-то<n>блестящего, да?\nТогда у меня есть как<n>раз то, что нужно!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "(Great! Taiki's from the US, so I bet it's a\ngreat\nbig piggy bank full of silver\ndollars!)",
+            "text": "(Отлично! Тайки из США, так что<n> держу пари,\nэто огромная копилка,<n> полная серебряных\nдолларов!)",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Come partner runnin' with me! Your\nskin'll shine\nreal good with the sweat I'll\nhave you workin'\nup! ♪",
+            "text": "Давай побегаем в паре! Твоя кожа<n>будет сиять\nпросто отлично от пота,<n>который я заставлю тебя\nпролить! ♪",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "You want us to go partner running? I\nguess that\nwould be one way to create\nan abundance of\nsparkles...",
+            "text": "Ты хочешь, чтобы мы побегали в<n>паре? Полагаю,\nэто был бы один из<n>способов создать изобилие\nблеска...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh, haha! I'd love to, but I need my\ntrainer's\npermission first...",
+            "text": "О, ха-ха! Я бы с удовольствием, но<n>сначала\nмне нужно разрешение тренера...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What should I do? Run with Taiki... or do\nyou\nhave a reward for me?",
+            "text": "Что же мне делать? Побегать с<n>Тайки... или у\nтебя есть для меня<n>награда?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Go running!",
@@ -53,15 +53,15 @@
             ]
         },
         {
-            "text": "Argh! I had an feeling you'd say that!",
+            "text": "Арх! У меня было предчувствие, что<n>ты так\nскажешь!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Yeehaw! Let's go!",
+            "text": "Иха! Вперёд!",
             "name": "Тайки Шаттл"
         },
         {
-            "text": "Yesss! I worked super hard today, after\nall! So,\nwhat kind of sparkly reward have\nyou got for\nme? ♪",
+            "text": "Матиканэфукукитару выкладывается<n>на полную на\nсвоей дополнительной<n>тренировке.",
             "name": "Матиканэфукукитару"
         },
         {
@@ -73,7 +73,7 @@
             "name": "Монолог"
         },
         {
-            "text": "I meet both their expectations by giving\nthem two\nsparkling... cans of juice.",
+            "text": "Я оправдываю ожидания обеих, дав<n>им две\nблестящие... баночки с соком.",
             "name": "Монолог"
         }
     ]

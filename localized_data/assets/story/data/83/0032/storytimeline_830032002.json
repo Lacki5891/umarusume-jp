@@ -2,7 +2,8 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "As I'm heading to the cafeteria for lunch,\nI see an\nUmamusume who, for some\nreason, is staring\nintently at the other\nstudents as they eat."
+            "text": "Когда я направляюсь в столовую на обед,<n>то\nзамечаю Уму, которая по какой-то<n>причине\nпристально наблюдает за обедающими<n>ученицами.",
+            "name": "Монолог"
         },
         {
             "text": "<i>Stare...</i>",
@@ -12,53 +13,53 @@
             ]
         },
         {
-            "text": "I am observing everyone's behavior.",
+            "text": "Я наблюдаю за поведением окружающих.",
             "name": "Yaeno Muteki",
             "choice_data_list": [
                 "Any... special reason?"
             ]
         },
         {
-            "text": "Yes. Simply by observing these\nmealtimes, I can\ngain insight into\neveryone's priorities. For\nexample...",
+            "text": "Да. Просто наблюдая за приёмами пищи,<n>можно\nпонять приоритеты каждого.<n>Например...",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Cake again, Creek? You might end up\nregretting\nthose extra calories, you\nknow?",
+            "text": "Снова торт, Крик? Смотри, как бы потом не\n<n>пожалела о лишних калориях!",
             "name": "Inari One"
         },
         {
-            "text": "Well, it's lunchtime, after all. And they\ndo say\ndessert is food for the soul.",
+            "text": "Ну, сейчас же время обеда. К тому же<n>говорят,\nчто десерт — это пища для души.",
             "name": "Супер Крик"
         },
         {
-            "text": "You've barely had anything yourself,\nInari. You\nonly asked for a small portion\nof soba. Is that\nenough for you?",
+            "text": "Ты и сама толком ничего не поела, Инари.<n>Взяла\nлишь маленькую порцию собы. Тебе<n>этого хватит?",
             "name": "Супер Крик"
         },
         {
-            "text": "Y-yep, it's plenty! Finishing soba swiftly\nis\nconsidered the epitome of chic!",
+            "text": "Д-да, вполне! Быстро съесть собу — это<n>вершина\nшика!",
             "name": "Inari One"
         },
         {
-            "text": "As you can see... for racers, even daily\nmeals are\nan essential part of training.",
+            "text": "Как видишь... для Ум даже ежедневный<n>приём пищи\n— важнейшая часть<n>тренировочного процесса.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Which means there must be various\napproaches\nto them. I wish to\nunderstand and learn from\nthese\nperspectives.",
+            "text": "А значит, и подходы к нему бывают<n>совершенно\nразные. Я хочу понять эти<n>взгляды и чему-то у\nних научиться.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "At the dojo, it was commonplace to\nlearn by\nwatching other students train,\nyou see.",
+            "text": "В додзё ведь тоже было принято учиться,<n>\nнаблюдая за тренировками других учеников.",
             "name": "Yaeno Muteki",
             "choice_data_list": [
                 "So what's your own approach to meals?"
             ]
         },
         {
-            "text": "I prioritize nutritional balance. I strive\nnot to\nbecome too accustomed to luxury\nor gourmet\nfoods.",
+            "text": "Я ставлю во главу угла баланс питательных\n<n>веществ. И стараюсь не привыкать к<n>роскоши или\nизысканной еде.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "However, I imagine others have their\nown ways of\nthinking. And the more\nexceptional the runner,\nthe more\nsteadfast her philosophies...",
+            "text": "Впрочем, у других могут быть свои<n> соображения.\nИ чем выдательнее Ума, тем<n> непреклоннее её\nфилософия...",
             "name": "Yaeno Muteki"
         },
         {
@@ -66,27 +67,27 @@
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Phew... I'm starving.",
+            "text": "Фух... Голодна как волк.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Oguri... A top-notch talent, indeed. I\nmust\ncarefully observe her choices.",
+            "text": "Огури... Поистине первоклассный талант. Я<n>\nдолжна внимательно проследить за её<n> выбором.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Hmmm, what to choose, what to choose?",
+            "text": "Хммм, что же выбрать, что же выбрать?",
             "name": "Огури Кэп"
         },
         {
-            "text": "Right. I'll start with the miso mackerel\nset.",
+            "text": "Так. Начну, пожалуй, с обеденного сета с<n>\nскумбрией в мисо.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Hm, she chose the same meal I did.\nMackerel is\nrich in nutrients, so I assume\nOguri must also\nvalue hea—",
+            "text": "Хм, она выбрала то же блюдо, что и я.<n>Скумбрия\nбогата питательными веществами,<n>так что,\nполагаю, Огури тоже ценит здо—",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Ten portions should do it.",
+            "text": "Десяти порций должно хватить.",
             "name": "Огури Кэп"
         },
         {
@@ -94,31 +95,31 @@
             "name": "Yaeno Muteki"
         },
         {
-            "text": "I'll definitely need some hamburger\nsteaks too.\nFive plates of those. And five\nportions of the\nextra-large katsudon.\nOh, they have rice balls\ntoo.",
+            "text": "Ещё мне точно понадобится немного<n>бифштексов.\nПять тарелок. И пять порций<n>самого большого\nкацудона. О, у них есть и<n>рис.",
             "name": "Огури Кэп"
         },
         {
-            "text": "Those would go well with pickled\nvegetables...\nHmmm, katsudon alone just\nisn't enough fried\nfood... I'd better grab\nsome fried chicken too.",
+            "text": "Он отлично пойдёт с маринованными<n>овощами...\nХммм, одного кацудона мало для<n>жареного... Надо\nзахватить ещё и жареной<n>курочки.",
             "name": "Огури Кэп"
         },
         {
-            "text": "...I can't make sense of it! What could\npossibly\ncompel Oguri to order such\ncopious—",
+            "text": "...Уму непостижимо! Что вообще могло<n>заставить\nОгури заказать столько—",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Ah! Could it be?!",
+            "text": "Ах! Неужели?!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Is she... using these meals as a way to\ntest her\nlimits?!",
+            "text": "Она... использует еду как способ<n>проверить свои\nпределы?!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "That would explain why she's eating so\nmuch!\nHave I been underestimating the\nsignificance of\nmeals all along?!",
+            "text": "Это бы объяснило, почему она столько ест!\n<n>Неужели я всё это время недооценивала всю\n<n>важность еды?!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "I will not fall behind! I'll follow her lead\nand go for\nseconds!",
+            "text": "Я не стану отставать! Я последую её<n>примеру и\nвозьму добавку!",
             "name": "Yaeno Muteki",
             "choice_data_list": [
                 "Eat to your heart's content!",
@@ -126,55 +127,55 @@
             ]
         },
         {
-            "text": "Osu! The time has come to dig in!",
+            "text": "Осс! Пришло время взяться за дело!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Excuse me! I'd like five more portions of\nthe\ntatsuta fried chicken and three more\nof the ginger\npork set!",
+            "text": "Извините! Пожалуйста, ещё пять порций<n>жареной\nкурицы тацута и три порции сета со<n>свининой и\nимбирём!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "You're going in for more too, Yaeno?",
+            "text": "Ты тоже решила взять добавки, Яэно?",
             "name": "Огури Кэп"
         },
         {
-            "text": "Oguri. You have opened my eyes.",
+            "text": "Огури. Ты открыла мне глаза.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Not even my stomach can be allowed to\nlag\nbehind! I must catch up!",
+            "text": "Даже моему желудку нельзя позволить<n> отставать!\nЯ должна догнать тебя!",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "What? Catch up? Ketchup...",
+            "text": "Чего? Кетчуп...?",
             "name": "Огури Кэп"
         },
         {
-            "text": "Ah! You're right... I, too, have my own\nthoughts\nand reasoning behind my meal\nchoices...",
+            "text": "...Надо бы добавить его к курице. А ещё<n>\nзаказать той свинины с имбирём.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "When it comes to martial arts, wavering\nand\nbeing fickle achieves nothing... I\nalmost strayed\nfrom my path and lost\nsight of myself there.",
+            "text": "Ах! Твоя правда... У меня ведь и у самой<n>есть\nсобственные мысли и логика в выборе<n>еды...",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Hmmm... That said...",
+            "text": "В боевых искусствах колебания и<n> непостоянство\nни к чему не приводят...<n> Чуть не сошла со\nсвоего пути и едва не<n> потеряла себя.",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "Hm... Now what about dessert?",
+            "text": "Хммм... И всё же...",
             "name": "Огури Кэп"
         },
         {
-            "text": "I'll have donuts, cheese tarts, crepes...\nAnd I'll\nthrow some fruits in for a\nrefreshing touch...",
+            "text": "Хм... А что на десерт?",
             "name": "Огури Кэп"
         },
         {
-            "text": "Oguri is truly to be feared. Her meal\nchoices\nalone shake me to my core. I\nhave much to learn...",
+            "text": "Возьму пончики, сырные тарталетки,<n>блины... И\nдобавлю немного фруктов для<n>свежести...",
             "name": "Yaeno Muteki"
         },
         {
-            "text": "...I should try some on my fried chicken.\nAnd I'm\nordering some of that ginger\npork too.",
+            "text": "Огури поистине устрашающа. Один лишь её<n>выбор\nеды сотрясает меня до глубины души.<n>Мне еще\nучиться и учиться...",
             "name": "Огури Кэп"
         }
     ]

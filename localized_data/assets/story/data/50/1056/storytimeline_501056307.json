@@ -2,67 +2,70 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Pant... Pant...</i> Trainer... We did it, we\nreally did it!",
+            "text": "<i>Тяжело дышит...</i> Тренер...<n>Мы сделали\nэто, мы и правда сделали это!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "With all the heavens observing my trial, I\n\nmanaged to put on a race that will not\ninvite their\nscorn. With this, my life has\nrun its course...",
+            "text": "Пока все небеса наблюдали за моим<n> испытанием,\nмне удалось показать забег,<n> который не\nнавлечёт их презрение. На<n> этом моя жизнь\nподошла к концу...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "...Well, I'm still alive and kicking, but\nstill... I'm\njust so happy with this result!\nPraise be!",
+            "text": "...Ну, я всё ещё жива и здорова,<n> но тем не\nменее... Я просто так<n> счастлива этому\nрезультату! Слава<n> небесам!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You did great. Thank you."
             ]
         },
         {
-            "text": "Oh come on, no need for that! I just did\nwhat I\ncould.",
+            "text": "Ох, да ладно тебе, не стоит! Я<n>просто сделала\nто, что могла.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Although... I can say that Suzuka and I\nhave\nforged a brilliant testament to our\ngeneration's\nDerby!",
+            "text": "Хотя... Могу сказать, что мы с<n>Сузукой\nвыковали блестящее<n>свидетельство Дерби нашего\nпоколения!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Are you ready for the next challenge?"
             ]
         },
         {
-            "text": "Huh? Oh, I guess so... But the next one\nshould be\neasier, right?",
+            "text": "А? Ох, думаю, да... Но следующий<n>должен быть\nлегче, верно?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "We must consult <i>the sticks!</i> Oh, this\ndoesn't bode\nwell... Alas, there can be\nno doubt!",
+            "text": "Мы должны обратиться к<n><i>палочкам!</i> Ох,\nэто не сулит<n>ничего хорошего... Увы, в этом не\nможет<n>быть никаких сомнений!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The divination stick is engraved with the\n\nvenerable crest of the Kikuka\nchrysanthemum.\nWhich can only mean—",
+            "text": "На гадательной палочке<n> выгравирован почтенный\nгерб хризантемы<n> Kikuka. Что может означать\nтолько одно —",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "The Kikuka Sho?"
             ]
         },
         {
-            "text": "Gyahhhhh! Let it be anything but that!\nGods,\nBuddha, Trainer, anyone—have\nmercy!",
+            "text": "Гья-я-я-я! Пусть это будет что<n>угодно, но\nтолько не он! Боги, Будда,<n>тренер, кто-нибудь —\nсжальтесь!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The Kikuka Sho is 3,000 meters long!\nAnd the\ndreaded Yodo Hill on the third\ncorner is even\nsteeper than the abyss\nthat leads to the\nunderworld!",
-            "name": "Матиканэфукукитару"
+            "text": "Kikuka Sho — это целых 3000<n>метров! А ужасный\nхолм Ёдо на третьем<n>повороте ещё круче, чем\nбездна, ведущая<n>в подземный мир!",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Kikuka Sho"
+            ]
         },
         {
-            "text": "I don't have enough luck for that kind of\ndistance!\nLet's go somewhere shorter!",
+            "text": "У меня не хватит удачи для такой<n>дистанции!\nДавай отправимся куда-<n>нибудь, где покороче!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "But what about your divination?"
             ]
         },
         {
-            "text": "Urk... You're right. The gods do work in\n\nmysterious ways...",
+            "text": "Урк... Ты прав. Пути богов<n>неисповедимы...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So be it! Even bad—nay, grave\ncircumstances can\nstill be turned around!",
+            "text": "Да будет так! Даже плохие — нет,<n>тяжёлые\nобстоятельства всё ещё можно<n>обернуть в свою\nпользу!",
             "name": "Матиканэфукукитару"
         }
     ]

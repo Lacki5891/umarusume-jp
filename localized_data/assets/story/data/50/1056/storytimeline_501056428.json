@@ -6,39 +6,48 @@
             "name": "Монолог"
         },
         {
-            "text": "Eager to sweep through the rest of\nsummer, she\nhas a completely new\noutlook on running.",
+            "text": "Сгорая от желания пронестись через<n>остаток\nлета, она полностью меняет свой<n>взгляд на бег.",
             "name": "Монолог"
         },
         {
-            "text": "Regardless, she decides to let fortune\nslips\nchoose her next race, as usual.",
+            "text": "Несмотря на это, она решает<n>позволить\nпредсказаниям выбрать её<n>следующий забег, как\nобычно.",
             "name": "Монолог"
         },
         {
-            "text": "But this time she won't be relying on\nluck—she\nwants to prove that she can\ntake on whatever\nchallenge fate has in\nstore.",
+            "text": "Но на этот раз она не будет<n>полагаться на\nудачу — она хочет<n>доказать, что может принять\nлюбой<n>вызов, который приготовила судьба.",
             "name": "Монолог"
         },
         {
-            "text": "The fortune slip reads \"Hakodate Kinen.\"",
+            "text": "В предсказании написано «Hakodate<n>Kinen».",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Hakodate Kinen"
+            ]
+        },
+        {
+            "text": "Пришло время принять вызов<n>Hakodate Kinen!\nМатиканэфукукитару<n>устремляется к краю ночного\nпейзажа на<n>миллион долларов!",
             "name": "Монолог"
         },
         {
-            "text": "The fortune slip reads \"Kokura Kinen.\"",
+            "text": "В предсказании написано «Kokura<n>Kinen».",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Kokura Kinen"
+            ]
+        },
+        {
+            "text": "Пришло время принять вызов Kokura<n> Kinen!\nМатиканэфукукитару устремляется<n> навстречу\nпылающей битве на Кюсю, земле<n> богов огня!",
             "name": "Монолог"
         },
         {
-            "text": "The fortune slip reads \"Sapporo Kinen.\"",
-            "name": "Монолог"
+            "text": "В предсказании написано «Sapporo<n>Kinen».",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Sapporo Kinen"
+            ]
         },
         {
-            "text": "It's time to take on the Hakodate Kinen!\n\nMatikanefukukitaru hurtles toward the\nland of the\nmillion-dollar night view!",
-            "name": "Монолог"
-        },
-        {
-            "text": "It's time to take on the Kokura Kinen!\n\nMatikanefukukitaru hurtles toward a\nblazing\nbattle in Kyushu, the land of the\nfire gods!",
-            "name": "Монолог"
-        },
-        {
-            "text": "It's time to take on the Sapporo Kinen!\n\nMatikanefukukitaru aims for victory in\nthe\nmidsummer heat, determined to\ncreate a festival\nof luck to rival the\nwinter Snow Festival.",
+            "text": "<size=30>Пришло время принять вызов Sapporo<n> Kinen!\nМатиканэфукукитару нацелена на<n> победу в середине летней\nжары, полная<n> решимости устроить фестиваль удачи,<n>\nспособный соперничать с зимним Снежным<n> фестивалем.</size>",
             "name": "Монолог"
         }
     ]

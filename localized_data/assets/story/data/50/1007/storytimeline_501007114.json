@@ -6,14 +6,17 @@
             "name": "Монолог"
         },
         {
-            "text": "Only the best of the best gather for this\nGrand\nPrix race. One cannot even hope\nto seize victory\nwithout training hard for\nit.",
+            "text": "Лишь лучшие из лучших собираются<n>на этот\nзабег категории Grand Prix. Без<n>упорных тренировок\nнельзя даже<n>надеяться на победу.",
             "name": "Монолог",
             "choice_data_list": [
                 "(It's time to get serious today!)"
+            ],
+            "color_text_info_list": [
+                "Grand Prix"
             ]
         },
         {
-            "text": "I psyche myself up as I head for the\ntrainer's\noffice, only to be distracted by\nthe sound of\nlaughter in an\nall-too-familiar voice.",
+            "text": "Я настраиваюсь на рабочий лад по<n>пути в\nтренерскую, как вдруг моё<n>внимание привлекает смех\nдо боли<n>знакомого голоса.",
             "name": "Монолог"
         },
         {
@@ -21,15 +24,15 @@
             "name": "Голд Шип"
         },
         {
-            "text": "The essential element to being the best\n\nUmamusume of all is simple. And that is:\n\noverwhelming beauty!",
+            "text": "Главный секрет того, как стать<n>лучшей Умой на\nсвете, предельно прост.<n>И это — сокрушительная\nкрасота!",
             "name": "Голд Шип"
         },
         {
-            "text": "Why, with my incomparable loveliness,\n\ndominating Paris Fashion Week would\nbe but a\ntrifle!",
+            "text": "Да с моим-то несравненным<n>очарованием\nпокорить Парижскую неделю<n>моды — плёвое дело!",
             "name": "Голд Шип"
         },
         {
-            "text": "Oh-hohoho! Ohhh-hohohoho!",
+            "text": "О-хо-хо-хо! О-о-о-хо-хо-хо-хо!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Hey, hold it right there!"
@@ -40,7 +43,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Beauty! Beauty! Beauty!",
+            "text": "Красота! Красота! Красота!",
             "name": "Голд Шип"
         },
         {
@@ -48,11 +51,11 @@
             "name": "Голд Шип"
         },
         {
-            "text": "There, now that's what I call aesthetics!\nI'll have\nthe whole world ensnared in no\nti―",
+            "text": "Вот, вот это я понимаю — эстетика!<n>Весь мир\nпадёт к моим ногам в два счё...",
             "name": "Голд Шип"
         },
         {
-            "text": "What lofty dreams you have.",
+            "text": "Сколь возвышенны твои мечты.",
             "name": "???"
         },
         {
@@ -60,7 +63,7 @@
             "name": "Голд Шип"
         },
         {
-            "text": "However, it would behoove you to save\nthe\n\"ensnaring the world\" talk until you\ncan best me.",
+            "text": "Однако тебе стоило бы приберечь<n>речи о\n«покорении мира» до тех пор,<n>пока ты не\nпревзойдёшь меня.",
             "name": "???"
         },
         {
@@ -68,46 +71,49 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Indeed, 'tis I! The living embodiment of\nbeauty!\nThe chosen child graced with\nheavenly light!\nNone other than T―",
+            "text": "Именно, это я! Живое воплощение<n>красоты!\nИзбранное дитя, озарённое<n>небесным светом! Никто\nиная, как Т...",
             "name": "Т.М. Опера О"
         },
         {
             "text": "Т.М. Опера О!",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "Т.М. Опера О"
+            ]
+        },
+        {
+            "text": "Гх! Как ты посмела лишить меня<n>столь\nграндиозного представления!",
+            "name": "Т.М. Опера О"
+        },
+        {
+            "text": "Похоже, мне тоже не следует тебя<n>недооценивать\n, Голши.",
+            "name": "Т.М. Опера О"
+        },
+        {
+            "text": "Что ж, прекрасно! Давай разрешим<n>этот спор\nраз и навсегда.",
+            "name": "Т.М. Опера О"
+        },
+        {
+            "text": "Сегодня мы выясним, чья красота<n>превосходнее\nи кому благосклоннее<n>улыбается богиня-\nпокровительница нашего<n>искусства!",
+            "name": "Т.М. Опера О"
+        },
+        {
+            "text": "Звучит отлично! Погнали!",
             "name": "Голд Шип"
         },
         {
-            "text": "Guh! How dare you rob me of my grand\n\nintroduction!",
-            "name": "Т.М. Опера О"
-        },
-        {
-            "text": "It seems it would also behoove me not to\n\nunderestimate you, Golshi.",
-            "name": "Т.М. Опера О"
-        },
-        {
-            "text": "Very well! Let us settle this matter once\nand for\nall.",
-            "name": "Т.М. Опера О"
-        },
-        {
-            "text": "Today we shall establish whose beauty is\nsuperior,\nand upon whom the matron\ngoddess of our art\nmost favorably smiles!",
-            "name": "Т.М. Опера О"
-        },
-        {
-            "text": "Sounds great! Let's do it!",
+            "text": "Готовься трепетать перед мощью<n>моей красоты,\nотшлифованной наждачкой!",
             "name": "Голд Шип"
         },
         {
-            "text": "Get ready to be awed by the power of\nmy\nsandpaper-polished beauty!",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "Hey, get over here, Trainer!",
+            "text": "Эй, дуй сюда, Тренер!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "M-me?!"
             ]
         },
         {
-            "text": "You be the judge of this beauty contest.\nAnd\nyou'd better cast your vote fairly!",
+            "text": "Ты будешь судьёй на этом конкурсе<n>красоты. И\nсмотри, голосуй честно!",
             "name": "Голд Шип"
         },
         {
@@ -115,11 +121,11 @@
             "name": "Монолог"
         },
         {
-            "text": "And so it begins...",
+            "text": "И битва началась...",
             "name": "Монолог"
         },
         {
-            "text": "All right, let's see you try to act out <i>this!</i>\nA\nweeping willow dancing in the breeze\natop a hill!",
+            "text": "Ладно, попробуй-ка изобразить<n><i>вот это!</i>\nПлакучая ива танцует на<n>ветру на вершине холма!",
             "name": "Голд Шип"
         },
         {
@@ -127,83 +133,83 @@
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Th-that wasn't half bad!",
+            "text": "А э-это было весьма недурно!",
             "name": "Голд Шип"
         },
         {
-            "text": "Now, allow me to issue your challenge.\nWhite\nfeathers dancing down from the\nheavens!",
+            "text": "А теперь позволь мне бросить тебе<n>вызов.\nБелоснежные перья, кружась,<n>опускаются с небес!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "<i>Fwahhh...</i> What do you think?",
+            "text": "<i>Ф-у-у-ух...</i> Ну как тебе?",
             "name": "Голд Шип"
         },
         {
-            "text": "Ngh... Perfect, as expected.",
+            "text": "Кх... Безупречно, как и следовало<n>ожидать.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Oh, I'm just getting started. I'm only\nusing a\nquarter of my strength right now!",
+            "text": "Ой, я только разогреваюсь. Я пока<n>выложилась\nот силы на четверть!",
             "name": "Голд Шип"
         },
         {
-            "text": "Hmph! As am I! Now, what is my next\nchallenge?!",
+            "text": "Хм! Как и я! Каков же мой<n>следующий вызов?!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "A largish clam!",
+            "text": "Увесистый моллюск!",
             "name": "Голд Шип"
         },
         {
-            "text": "A lonely rose blooming in twilight!",
+            "text": "Одинокая роза, расцветающая в<n>сумерках!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "A stalk of seaweed living in the modern\nworld!",
+            "text": "Стебель морской капусты,<n>выживающий в\nсовременном мире!",
             "name": "Голд Шип"
         },
         {
-            "text": "A flash of azure lightning from beyond\nthe clouds!",
+            "text": "Всполох лазурной молнии из-за<n>облаков!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "The heated battle carries on...",
+            "text": "Ожесточённое противостояние<n>продолжается...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Huff... Huff... Huff...</i>",
+            "text": "<i>Ха-а... фух... ха-а...</i>",
             "name": "Голд Шип"
         },
         {
-            "text": "<i>Huff... Puff...</i> Ngh...",
+            "text": "<i>Уф... фух...</i> Кх...",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Hehe, we've been at it for four hours...",
+            "text": "Хе-хе, мы рубимся уже четыре часа<n>подряд...",
             "name": "Голд Шип"
         },
         {
-            "text": "Indeed. Yet no clear victor has\nemerged...",
+            "text": "И то верно. Но явный победитель<n>так и не\nопределился...",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "Loath as I am to admit it, it seems I have\nno\nchoice but to acknowledge your\nprowess.",
+            "text": "Как бы мне ни претило это<n>признавать, но у\nменя нет иного выбора,<n>кроме как признать твоё\nмастерство.",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "I was just thinking the same thing.",
+            "text": "Я как раз думала о том же самом.",
             "name": "Голд Шип"
         },
         {
-            "text": "Your power level is a match for mine!\nYou are a\nworthy opponent!",
+            "text": "Твоя сила не уступает моей! Ты<n>достойный\nсоперник!",
             "name": "Голд Шипп and Т.М. Опера О"
         },
         {
-            "text": "Hehe, we should do this again sometime!\nThen we\ncan settle this once and for all!",
+            "text": "Хе-хе, надо как-нибудь повторить!<n>И тогда мы\nточно расставим все точки<n>над «i»!",
             "name": "Голд Шип"
         },
         {
-            "text": "I wouldn't have it any other way! Victory\nshall be\nmine in our next battle!",
+            "text": "С превеликим удовольствием! В<n>следующей битве\nпобеда непременно будет<n>за мной!",
             "name": "Т.М. Опера О"
         },
         {
@@ -211,11 +217,11 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Ha ha ha ha ha!",
+            "text": "Ха-ха-ха-ха-ха!",
             "name": "Т.М. Опера О"
         },
         {
-            "text": "And so, their competition ends without\nme having\nto say a word.",
+            "text": "И на этом их состязание<n>заканчивается, а мне\nтак и не<n>приходится проронить ни слова.",
             "name": "Монолог"
         },
         {

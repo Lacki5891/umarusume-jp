@@ -3,10 +3,13 @@
     "text_block_list": [
         {
             "text": "The day of Сайленс Судзука's debut is\nhere.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "дебюта"
+            ]
         },
         {
-            "text": "She declares her excitement for today's\nrace and\nthe many races to come, and\nsteps forward to\nmake her debut.",
+            "text": "Она выражает радостное<n>предвкушение перед\nсегодняшним забегом<n>и многими последующими и\nделает шаг<n>навстречу своему дебюту.",
             "name": "Монолог"
         }
     ]

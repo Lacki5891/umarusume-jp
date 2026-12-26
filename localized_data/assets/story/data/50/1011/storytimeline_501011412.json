@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The Takarazuka Kinen has finally arrived.",
+            "text": "Takarazuka Kinen наконец настал.",
             "name": "Монолог"
         },
         {
@@ -11,7 +11,10 @@
         },
         {
             "text": "Determined to walk her own path, Grass\nWonder\nheads for the track, where her\nformidable\nopponent Спешл Уик\nawaits.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Спешл Уик"
+            ]
         }
     ]
 }

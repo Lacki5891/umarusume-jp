@@ -2,15 +2,18 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The momentous occasion is finally upon\nus! The\nTokyo Yushun, the Japanese\nDerby, the race of\nall races!",
+            "text": "Торжественный момент наконец-то<n>настал! Tokyo\nYushun, Японское Дерби,<n>забег всех забегов!",
+            "name": "Матиканэфукукитару",
+            "color_text_info_list": [
+                "Tokyo Yushun"
+            ]
+        },
+        {
+            "text": "Сегодня будет явлена самая<n>благословлённая\nнебесами Ума! Какая<n>радость! Какое блаженство!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Today, the Umamusume most blessed by\nthe\nheavens shall be revealed! What joy!\nWhat bliss!",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "But, do I really have to run? I'm already\ntaking on\nthe role of oracle, so...",
+            "text": "Но, мне и правда нужно бежать? Я и<n>так уже\nберу на себя роль оракула, так<n>что...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Yes, you do."
@@ -21,34 +24,34 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm kidding, really! I'm all fired up, you\nknow!\nPlus, I need to keep my promise\nto Suzuka.",
+            "text": "Знаешь, вообще-то я шучу! Я вся<n> горю от\nпредвкушения! К тому же, мне<n> нужно сдержать\nсвоё обещание перед<n> Сузукой.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "My sister was great, but Suzuka is like,\nten times\nmore capable than even her.\nShe's like ten sisters\nrolled into one!",
+            "text": "Моя сестра была великолепна, но<n>Сузука, типа,\nв десять раз способнее<n>даже её. Она как десять\nсестёр в одной!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But that's not going to stop me from\nbeating her!",
+            "text": "Но это не остановит меня от победы<n>над ней!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "...Is what I wish I was cool enough to say.\nBut I'll\nput on a brave face and give it\nmy all, at least.",
+            "text": "...Это то, что я сказала бы, если<n>бы была\nдостаточно крутой. Но я хотя бы<n>напущу на себя\nхрабрый вид и выложусь<n>на полную.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I usually get by on luck, so I should be\nable to put\non a good race for you,\nTrainer.",
+            "text": "Обычно я выезжаю за счёт удачи,<n>так что я\nдолжна быть в состоянии<n>показать тебе хороший\nзабег, тренер.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "All right! Show everyone what you can do!"
             ]
         },
         {
-            "text": "Right! My warding spells are all set to\nprotect me\nfrom this monster of a race!",
+            "text": "Именно! Мои защитные заклинания<n>готовы\nуберечь меня от этого забега-<n>монстра!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I am a blessed Uma, a veritable picture\nof good\nhealth! I vow to carry myself to\nthe finish line and\naccomplish my goals!",
+            "text": "Я — благословенная Ума, истинное<n> воплощение\nдоброго здравия! Клянусь, я<n> доберусь до финиша\nи достигну своих<n> целей!",
             "name": "Матиканэфукукитару"
         }
     ]

@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Huff... huff... huff...</i>",
+            "text": "<i>Ха... ха... ха...</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You were so close, Tickezo! But that was\na great\nrace!",
+            "text": "Чуть-чуть не получилось, Тикезо! Но забег был<n>\nзамечательный!",
             "name": "Fan A"
         },
         {
-            "text": "Yeah! It was so awesome! Good luck\nnext time!",
+            "text": "Ага! Просто потрясающий! Удачи в<n>следующий раз!",
             "name": "Fan B"
         },
         {
@@ -18,7 +18,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I... I made it all the way to the Derby...\nBut I\nfailed.",
+            "text": "Я... Я добралась до самого Дерби... Но<n> не\nсмогла.",
             "name": "Уиннинг Тикит"
         },
         {
@@ -26,7 +26,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I can't believe it! This is the wooorst!",
+            "text": "Не могу поверить! Всё ужа-а-асно!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -34,7 +34,7 @@
             "name": "Монолог"
         },
         {
-            "text": "After the race, she can't stop crying, and\nI try to\nconsole her on the way home.",
+            "text": "После забега она никак не может перестать\nплакать.<n> По дороге домой я пытаюсь её утешить.",
             "name": "Монолог"
         },
         {
@@ -45,38 +45,38 @@
             ]
         },
         {
-            "text": "Yeah... I feel a little better. Thanks,\nTrainer.",
+            "text": "Ага... Уже немного легче. Спасибо,<n>тренер.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "She's always been quick to tears, but\nI've never\nseen her this sad.",
+            "text": "Её всегда легко растрогать, но такой<n> печальной\nя вижу её впервые.",
             "name": "Монолог"
         },
         {
-            "text": "But just as I'm wondering how I can\ncheer her up...",
+            "text": "Я всё думаю, как её подбодрить,<n>и тут...",
             "name": "Монолог"
         },
         {
-            "text": "I know what those two would say if they\nwere\nhere. They'd tell me, \"You can't cry\nforever.\"",
+            "text": "Знаю, что сказали бы те двое, будь они<n> здесь.\nЧто-то вроде: «Нельзя же плакать<n> вечно».",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hehe... Now that I've gotten that out of\nmy\nsystem, I've realized something.",
+            "text": "Хе-хе... Сейчас вот выплакалась<n> и кое-что\nпоняла.",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Really? What?"
             ]
         },
         {
-            "text": "Even though I lost, my fans said it was a\ngreat\nrace.",
+            "text": "Хотя я и проиграла, болельщики сказали, что\nзабег<n> был классным.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Winning... isn't the only thing that's\nimportant.",
+            "text": "Победа... не единственное, что<n>важно.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It's the serious competition, the huge\nclash\nbetween rivals that makes a race so\nawesome!",
+            "text": "Ведь именно настоящая борьба, столкновение<n>\nсоперниц во всю силу и делает забег таким<n>\nпотрясающим!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -84,7 +84,7 @@
             "name": "Монолог"
         },
         {
-            "text": "Thinking about it like that, I was still\nable to give\nthem an exciting race!",
+            "text": "Если так посмотреть, я всё же смогла<n> подарить\nим захватывающий забег!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "No doubt—it was a great race!"
@@ -95,11 +95,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right, the next goal is the Kikuka\nSho, right?",
+            "text": "Ладно, следующая цель — Кикка<n>Сё, да?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That one has to be a great race too! I'm\ngonna\nmake sure of it!",
+            "text": "Этот забег тоже должен получиться классным! Я<n>\nобязательно об этом позабочусь!",
             "name": "Уиннинг Тикит"
         },
         {

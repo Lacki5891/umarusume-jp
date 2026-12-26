@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "...So what I'm saying is, I've come to a\nrealization.",
+            "text": "...Короче, я тут кое-что осознала.",
             "name": "Голд Шип"
         },
         {
-            "text": "You're not really free unless you're\npaying your\nown way.",
+            "text": "По-настоящему свободен лишь тот,<n>кто сам себя\nобеспечивает.",
             "name": "Голд Шип"
         },
         {
-            "text": "Otherwise, you're just living like a sheep\noff\nsomeone else's dime! And I ain't no\nlamb chop!",
+            "text": "Иначе ты просто овца, живущая за<n>чужой счёт!\nА я вам не какая-нибудь<n>овечка на заклание!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "What are you talking about?",
@@ -18,38 +18,38 @@
             ]
         },
         {
-            "text": "I'm heading to a part-time gig, duh! And\nyou're\ncoming with me!",
+            "text": "Я иду на подработку, дурилка! И ты<n>идёшь со\nмной!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "A part-time gig?!"
             ]
         },
         {
-            "text": "Yep! I'm gonna get moolah on the clock.\nPull\nmyself up by my bootstraps,\ny'know?",
+            "text": "Ага! Буду рубить бабло по часам.<n>Пора\nвставать на собственные ноги,<n>сечёшь?",
             "name": "Голд Шип"
         },
         {
-            "text": "Now that I think about it, Tracen\nAcademy does\nallow part-time work, as\nlong as the student gets\npermission.",
+            "text": "Если подумать, в академии Трейсен<n>разрешено\nподрабатывать, если ученица<n>получила официальное\nразрешение.",
             "name": "Монолог"
         },
         {
-            "text": "Thing is, permission is taking <i>forever.</i>\nWeird,\nright? Can't they see how raring\nto go I am?",
+            "text": "Вот только выдавать его тянут<n><i>целую\nвечность.</i> Странно, да? Они<n>что, не видят, как\nя рвусь в бой?",
             "name": "Голд Шип"
         },
         {
-            "text": "...I'd have reservations about letting her\nloose on\nthe world as well.",
+            "text": "...Честно говоря, я бы тоже сто<n>раз подумал,\nпрежде чем выпускать её в<n>свет.",
             "name": "Монолог"
         },
         {
-            "text": "Hey, don't go nodding along with that!\nDoesn't it\nbother you that your student's\ngetting frozen\nout?!",
+            "text": "Эй, ты чего там поддакиваешь?!<n>Тебя вообще не\nволнует, что твою<n>ученицу так беспардонно динамят?!",
             "name": "Голд Шип"
         },
         {
-            "text": "Well, I'm not gonna stand for this!\nThere's only\none thing for it...",
+            "text": "Ну уж нет, я этого так не оставлю!<n>Выход тут\nтолько один...",
             "name": "Голд Шип"
         },
         {
-            "text": "I gotta practice up before I take on the\nreal thing!",
+            "text": "Нужно как следует потренироваться,<n>прежде чем\nбраться за настоящее дело!",
             "name": "Голд Шип"
         },
         {
@@ -57,22 +57,22 @@
             "name": "Монолог"
         },
         {
-            "text": "Ding ding ding! Got some hits!",
+            "text": "Дзынь-дзынь-дзынь! Есть отклики!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "That was fast!"
             ]
         },
         {
-            "text": "Better screw on your thinking cap, 'cause\nit's\ndecision time!",
+            "text": "Включай мозги на полную, настало<n>время выбора!",
             "name": "Голд Шип"
         },
         {
-            "text": "Your choices are... One: Fantabulous ☆\nPhysical\nLabor with the Dorm Leader! Or\ntwo:\nSplendiferous ☆ Yakisoba Noodle\nFry-Up!",
+            "text": "Варианты такие... Первый:<n>Сногсшибательный ☆\nФизический труд с<n>комендантом общежития! Или\nвторой:<n>Феерическая ☆ Жарка лапши якисоба!",
             "name": "Голд Шип"
         },
         {
-            "text": "Tick, tock... Oh, and if you run out the\nclock,\nyou're in for some Paintastic ☆\nTrainer Origami!",
+            "text": "Тик-так... О, а если время<n>истечёт, тебя ждёт\nМучительно-<n>прекрасное ☆ Тренерское оригами!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Go with the physical labor!",
@@ -80,19 +80,19 @@
             ]
         },
         {
-            "text": "Ahahaha! So you've come to help, have\nyou?\nThanks a million!",
+            "text": "А-ха-ха! Так вы пришли на помощь?<n>Огромное\nспасибо!",
             "name": "Фудзи Кисэки"
         },
         {
-            "text": "It's Ritto Dorm's turn to clean the pool,\nbut we're\nrather shorthanded. You're\nlifesavers!",
+            "text": "Очередь общежития Ритто мыть<n>бассейн, но у\nнас не хватает рук. Вы<n>просто спасители!",
             "name": "Фудзи Кисэки"
         },
         {
-            "text": "Think nothing of it, young mistress—your\nfaithful\nmaid Golshi lives only to serve!\nThis limescale will\nbe all gone in a\nscrub-scrubbity-scrub!",
+            "text": "Не стоит благодарности, юная<n>госпожа! Ваша\nверная горничная Голши<n>живёт лишь ради служения!\nЭтот<n>известковый налёт исчезнет в мгновение<n>ока —\nшорк-шорк-шорк!",
             "name": "Голд Шип"
         },
         {
-            "text": "Erm... That sounds splendid, but... why\nare you\ntalking like that?",
+            "text": "Эм-м... Звучит чудесно, но...<n>почему ты так\nразговариваешь?",
             "name": "Фудзи Кисэки"
         },
         {
@@ -100,55 +100,55 @@
             "name": "Монолог"
         },
         {
-            "text": "All right, dirt! Prepare to meet your\nmaker!",
+            "text": "Ну всё, грязища! Молись своим<n>грязным богам!",
             "name": "Голд Шип"
         },
         {
-            "text": "What graceful technique! She wields the\nbrush\nlike an extension of her arm... No,\nher entire body\nis one with the brush!",
-            "name": "Ritto Dorm Students"
+            "text": "Какая грациозная техника! Она<n>орудует щёткой\nтак, словно это<n>продолжение её руки... Нет, всё её\nтело<n>слилось со щёткой воедино!",
+            "name": "Ученицы общежития Ритто"
         },
         {
-            "text": "You too? What on earth has gotten into\neveryone\ntoday?",
+            "text": "И ты туда же? Да что с вами всеми<n>сегодня\nтакое?",
             "name": "Фудзи Кисэки"
         },
         {
-            "text": "Phew! I \"maid\" short work of that\nmission!",
+            "text": "Фух! С этой миссией горничная<n>справилась на\nотлично!",
             "name": "Голд Шип"
         },
         {
-            "text": "I'm impressed. Without your help, this\nwould have\ntaken twice the time.",
+            "text": "Я впечатлена. Без вашей помощи мы<n>бы\nпровозились вдвое дольше.",
             "name": "Фудзи Кисэки"
         },
         {
-            "text": "I can't offer you money, but still, I'd like\nto\nreward your efforts somehow.",
+            "text": "Денег предложить не могу, но всё<n>же мне\nхотелось бы как-то отблагодарить<n>вас за труды.",
             "name": "Фудзи Кисэки"
         },
         {
-            "text": "For real?! I can have anything I want?\nThat's what\nyou said, right?!",
+            "text": "В натуре?! Всё, что захочу?! Ты<n>ведь именно\nэто сказала, да?!",
             "name": "Голд Шип"
         },
         {
-            "text": "Not in the slightest!",
+            "text": "Вовсе нет!",
             "name": "Фудзи Кисэки"
         },
         {
-            "text": "Hmm-hmm! Let's see...",
+            "text": "Хм-хм! Поглядим...",
             "name": "Голд Шип"
         },
         {
-            "text": "I've got it! I wanna freeze all the water in\nthis pool\nand make shaved ice out of it!",
+            "text": "Придумала! Я хочу заморозить всю<n>воду в этом\nбассейне и настрогать из<n>неё ледяную стружку!",
             "name": "Голд Шип"
         },
         {
-            "text": "Ahaha... That's an amusing idea, but\nfrom a\nhygiene perspective, I'm afraid\nthere would be\nissues...",
+            "text": "А-ха-ха... Забавная мысль, но<n>боюсь, с точки\nзрения гигиены тут<n>возникнут вопросики...",
             "name": "Фудзи Кисэки"
         },
         {
-            "text": "Hey, Tachyooon! Gimme some of that\n\ninsta-freeze powder, and lots of it!",
+            "text": "Эй, Тахио-о-он! Отсыпь-ка того<n>порошка\nмгновенной заморозки, да<n>побольше!",
             "name": "Голд Шип"
         },
         {
-            "text": "The perfect partner in crime! ...I mean,\nhold it,\nGolshi! Stop, I say!",
+            "text": "Идеальная сообщница!.. В смысле,<n>стоять,\nГолши! А ну стой!",
             "name": "Фудзи Кисэки"
         },
         {
@@ -156,27 +156,27 @@
             "name": "Монолог"
         },
         {
-            "text": "I've come for yakisoba. I hear this place\nserves\nthe good stuff.",
+            "text": "Голд Шип в мгновение ока собирает<n>всю посуду\nи ингредиенты для якисобы.",
             "name": "Огури Кэп"
         },
         {
-            "text": "You heard right, my friend! So just one...\nno, two\nof you today?",
+            "text": "Я пришла за якисобой. Говорят,<n>здесь подают\nпервоклассную еду.",
             "name": "Голд Шип"
         },
         {
-            "text": "Oohhh, dat's one nice-lookin' pan ya got\ndere.\nAnd dat stove looks like it could\nput out some\nreal heat!",
+            "text": "Правильно говорят, дружище! Так<n>что, одна\nпорция... нет, вас сегодня<n>двое?",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Naniwa's gutsiest's got a cravin'... I got\nhigh hopes\nfor dat yakisoba, Golshi!",
+            "text": "О-о-о, а сковородочка-то<n>загляденье! Да и\nплитка, видать, жарит<n>что надо!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Sorry, but I got no words to say to either\nof you.",
+            "text": "У самой напористой девахи Нанивы<n>разыгрался\nаппетит... Я возлагаю на эту<n>якисобу большие\nнадежды, Голши!",
             "name": "Голд Шип"
         },
         {
-            "text": "My frying pan does all the talkin'. That's\nthe vow I\nmade when I chose this life five\nminutes ago!",
+            "text": "Простите, но мне нечего сказать ни<n>одной из\nвас.",
             "name": "Голд Шип"
         },
         {
@@ -184,47 +184,47 @@
             "name": "Монолог"
         },
         {
-            "text": "OHHH YEEEAAAHHH!",
+            "text": "Голд Шип ловко жарит лапшу прямо<n>как\nнастоящий профи!",
             "name": "Голд Шип"
         },
         {
-            "text": "Whoa... Her form's darn near flawless! Da\nway she\nflips da noodles... She's steamin'\noff all dat excess\nwater so's dey don't\nget soggy!",
+            "text": "О-О-О ДА-А-А!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "...This isn't good, Tama. For the first time\nin my\nlife, I fear... I may drool!",
+            "text": "Ого... Движения почти безупречные!<n>Как она\nпереворачивает лапшу...<n>Выпаривает всю лишнюю\nводу, чтобы та не<n>размякла!",
             "name": "Огури Кэп"
         },
         {
-            "text": "Da heck's up wid dis?!",
+            "text": "...Дело плохо, Тама. Впервые в<n>жизни я\nбоюсь... что у меня потекут<n>слюнки!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "...Dis here flavor, I can't put it inna\nwords...\nNothin'll do it justice!",
+            "text": "Да что за дела?!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Seconds, please!",
+            "text": "...Этот вкус словами не<n>передать... Никакие\nслова не отдадут<n>ему должное!",
             "name": "Огури Кэп"
         },
         {
-            "text": "Heh... Well, maybe dat'll do.",
+            "text": "Добавку, пожалуйста!",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Tamamo, does that mean...",
+            "text": "Хех... Ну, пожалуй, потянет.",
             "name": "Голд Шип"
         },
         {
-            "text": "Yeah, yer legit! Naniwa's soul lives in ya!\nThe title\nof ultimate yakisoba fryin'\nUmamusume is all yers!",
+            "text": "Тамамо, это значит...",
             "name": "Тамамо Кросс"
         },
         {
-            "text": "Tamamo! Thank you so much!",
+            "text": "Ага, ты могёшь! В тебе живёт душа<n>Нанивы!\nТитул непревзойдённой Умы-<n>мастера якисобы по\nправу твой!",
             "name": "Голд Шип"
         },
         {
-            "text": "Um... Seconds please...",
+            "text": "Тамамо! Спасибище тебе огромное!",
             "name": "Огури Кэп"
         },
         {

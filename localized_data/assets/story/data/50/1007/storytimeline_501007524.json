@@ -2,30 +2,30 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I step innocently through the academy's\nfront\ngate one day, only to be accosted.",
+            "text": "Как-то раз я спокойно вхожу в<n>главные ворота\nакадемии, как вдруг ко<n>мне подскакивают.",
             "name": "Монолог"
         },
         {
-            "text": "Aha! I've found us a judge!",
+            "text": "Ага! Судья найден!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Who, me?"
             ]
         },
         {
-            "text": "Yeah, and the time for you to cast\njudgment upon\nus has come.",
+            "text": "Ага, и пришёл твой час вершить над<n>нами суд!",
             "name": "Голд Шип"
         },
         {
-            "text": "Why must you always speak so\ncryptically?",
+            "text": "Ну почему ты вечно говоришь какими-<n>то\nзагадками?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "No comment! Anyway, you heard me!\nLet's get\nmoving!",
+            "text": "Без комментариев! Короче, ты всё<n>слышал!\nПогнали!",
             "name": "Голд Шип"
         },
         {
-            "text": "And so, I'm promptly dragged to a\nkaraoke room.",
+            "text": "И вот меня уже волокут прямиком в<n>караоке.",
             "name": "Монолог"
         },
         {
@@ -33,23 +33,23 @@
             "name": "Монолог"
         },
         {
-            "text": "All right, Mac, you ready to meet your\nmaker?!",
+            "text": "Ну что, Мак, готова встретиться с<n>создателем?!",
             "name": "Голд Шип"
         },
         {
-            "text": "First one to drop from exhaustion loses!\nWelcome\nto the gates of hell!",
+            "text": "Кто первый свалится без сил, тот и<n>проиграл!\nДобро пожаловать к вратам ада!",
             "name": "Голд Шип"
         },
         {
-            "text": "You have quite the nerve to challenge\nme in a\nbattle of stamina, your strange\nchoice of stage\nnotwithstanding.",
+            "text": "Какая дерзость — бросить мне вызов<n>в\nсостязании на выносливость, даже не<n>говоря уж о\nтвоём странном выборе места.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Your audaciousness has gone unchecked\nfor far\ntoo long...",
+            "text": "Твоя наглость слишком долго<n>оставалась\nбезнаказанной...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "It's time someone puts you in your place!",
+            "text": "Пора поставить тебя на место!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "(Is she in a bad mood?)"
@@ -60,39 +60,39 @@
             "name": "Монолог"
         },
         {
-            "text": "You noticed too, eh? Yeah, for some\nreason she's\nin a real bad—",
+            "text": "Ты тоже заметил, а? Да, она почему-<n>то\nсегодня жутко не в настр...",
             "name": "Голд Шип"
         },
         {
-            "text": "Enough idle chatter! Let's begin!",
+            "text": "Хватит пустой болтовни! Начинаем!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The karaoke battle gets underway, and\nlet's just\nsay: there's a reason why\nMcQueen's renowned\nfor her stamina.",
+            "text": "Караоке-битва начинается, и,<n>скажем так:\nМакКуин не зря славится<n>своей фантастической\nвыносливостью.",
             "name": "Монолог"
         },
         {
-            "text": "<i>Huff... Huff... Cough!</i> Nghhh!",
+            "text": "<i>Ха-а... Ха-а... Кхе!</i> Нгх-х-<n>х!",
             "name": "Голд Шип"
         },
         {
-            "text": "Phew... Oh? Finished already? I knew\nyou couldn't\nback up your claims.",
+            "text": "Фух... О? Уже всё? Так я и знала,<n>что за\nтвоими громкими словами ничего<n>не стоит.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Dang it! I knew about your infinite\nsupply of\nstamina on the racecourse...",
+            "text": "Чёрт подери! Я знала, что на<n>трассе у тебя\nбесконечный запас<n>выносливости...",
             "name": "Голд Шип"
         },
         {
-            "text": "But your ability to sing nonstop is\ngod-tier too! It\nmust be because of all\nthose three-hour sessions\nyou spend\nsinging baseball chants, huh?",
+            "text": "Но твоя способность орать песни<n>без остановки\n— это просто божественный<n>уровень! Небось\nнатренировалась за<n>трёхчасовым горлодёрством на\nбейсболе,<n>да?",
             "name": "Голд Шип"
         },
         {
-            "text": "Wh-wh-what are you implying? That is\nneither\nhere nor there! I don't even\nattend any games in\nthe first place!",
+            "text": "Н-на что это ты намекаешь?! Это<n>тут вообще ни\nпри чём! Я и на матчи-то<n>никакие не хожу!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Dang it all... What do I do now? At this\nrate, I'll\nnever win!",
+            "text": "Проклятье... И что теперь делать?<n>Так я точно\nпродую!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Get a drink and rally!",
@@ -100,7 +100,7 @@
             ]
         },
         {
-            "text": "Dang it all... What do I do now? At this\nrate, I'll\nnever win!",
+            "text": "Проклятье... И что теперь делать?<n>Так я точно\nпродую!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Get a drink and rally!",
@@ -108,7 +108,7 @@
             ]
         },
         {
-            "text": "<i>Gasp!</i> That's right... I almost forgot\nabout the\nsoda fountain!",
+            "text": "<i>Ох!</i> Точно... Я же совсем<n>забыла про\nавтомат с газировкой!",
             "name": "Голд Шип"
         },
         {
@@ -116,26 +116,26 @@
             "name": "Монолог"
         },
         {
-            "text": "Sorry to keep ya waitin'!",
+            "text": "Простите, что заставила ждать!",
             "name": "Голд Шип"
         },
         {
-            "text": "Ack! What in the world is that bubbling\n\nabomination, and why is it such a\ngrotesque\ncolor?!",
+            "text": "Ой! Что это ещё за бурлящее<n>недоразумение и\nпочему у него такой<n>кошмарный цвет?!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Here you go, Trainer! Down the hatch!",
+            "text": "Держи, Тренер! Пей до дна!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "<i>I</i> have to drink it?!"
             ]
         },
         {
-            "text": "Duh, who else would it be for? Now,\nopen wide!",
+            "text": "А кому ещё-то? Давай, открывай рот<n>пошире!",
             "name": "Голд Шип"
         },
         {
-            "text": "<i>Glug, glug, glug...</i>",
+            "text": "<i>Бульк, бульк, бульк...</i>",
             "name": "Монолог"
         },
         {
@@ -143,22 +143,22 @@
             "name": "Монолог"
         },
         {
-            "text": "...ainer... Trainer! Oh, thank goodness...\nYou're\nawake!",
+            "text": "...ренер... Тренер! Ох, слава<n>богу... Ты\nочнулся!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Wh-what happened?"
             ]
         },
         {
-            "text": "Enough! ...I've had enough.",
+            "text": "Хватит! ...С меня хватит.",
             "name": "Голд Шип"
         },
         {
-            "text": "The battle is over. I see the truth now...\nand\nyou're the one who showed me it.",
+            "text": "Битва окончена. Теперь я вижу<n>истину... и\nоткрыл её мне ты.",
             "name": "Голд Шип"
         },
         {
-            "text": "I understand now that fighting is\npointless!",
+            "text": "Теперь я поняла, что сражаться<n>бессмысленно!",
             "name": "Голд Шип"
         },
         {
@@ -170,22 +170,25 @@
             "name": "Голд Шип"
         },
         {
-            "text": "Yes... You're right...",
+            "text": "<i>Ох!</i>",
             "name": "Голд Шип"
         },
         {
-            "text": "How could I forget those grueling days\nof singing\nfrom sunup to sundown with a\ndragon on my\nstomach for core-building\npurposes!",
+            "text": "Да... Ты прав...",
             "name": "Голд Шип",
             "choice_data_list": [
                 "(I knew it!)"
             ]
         },
         {
-            "text": "Thanks for opening my eyes! The real me\nis ready\nfor action!",
-            "name": "Голд Шип"
+            "text": "Как я могла забыть те<n>изнурительные дни,\nкогда ради<n>укрепления пресса пела от рассвета\nдо<n>заката с драконом на животе!",
+            "name": "Голд Шип",
+            "choice_data_list": [
+                "(Так и знал!)"
+            ]
         },
         {
-            "text": "...I have to commend you for your\nperseverance.\nYou're tenacious, I'll\nacknowledge that much!",
+            "text": "Спасибо, что открыл мне глаза!<n>Настоящая я\nготова к бою!",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -193,11 +196,11 @@
             "name": "Монолог"
         },
         {
-            "text": "The result is a pure, refreshing draw.",
+            "text": "И Голд Шип с Мэджиро МакКуин поют<n>до тех пор,\nпока обе не валятся от<n>усталости.",
             "name": "Монолог"
         },
         {
-            "text": "<i>Cough, hack...</i> Nope, I'm done for. I\ncan't even\nbelt out another verse, let\nalone a full song.",
+            "text": "Итог — честная, освежающая ничья.",
             "name": "Голд Шип"
         },
         {
@@ -205,31 +208,31 @@
             "name": "Голд Шип"
         },
         {
-            "text": "I'm not sure about the details, but the\nkaraoke\nbattle is declared a draw due to\nthe\n\"pointlessness of fighting.\"",
+            "text": "Заверши всё на высокой ноте, лады,<n>Тренер? На\nбис нужно обязательно<n>грянуть гимн академии\nТрейсен!",
             "name": "Монолог"
         },
         {
-            "text": "Then, on the way home...",
+            "text": "Затем, по дороге домой...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Sniff, sniff...</i> Hey, anyone else getting a\nwhiff of\nthat yummy smell?",
+            "text": "<i>Нюх-нюх...</i> Эй, вы тоже<n>чуете этот\nумопомрачительный запах?",
             "name": "Голд Шип"
         },
         {
-            "text": "Someone's gotta be selling baked sweet\npotatoes\nnearby! Let's get one,\nMcQueen!",
+            "text": "Тут неподалёку точно продают<n>печёный батат!\nДавай купим, МакКуин!",
             "name": "Голд Шип"
         },
         {
-            "text": "Sweet potatoes? But―",
+            "text": "Батат? Но...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Actually, I did sing quite a lot. Having\nhalf a\nsweet potato would be\nacceptable.",
+            "text": "Впрочем, я и правда спела немало.<n>Пожалуй,\nполовинка батата не повредит.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "All right! You heard her. Open up your\nwallet,\nTrainer!",
+            "text": "Отлично! Ты слышал её. Расчехляй<n>кошелёк,\nТренер!",
             "name": "Голд Шип"
         },
         {
@@ -237,34 +240,34 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Sigh...</i> It's been forever since I've tasted\nthis\nlovely sweetness...",
+            "text": "<i>Эх...</i> Целую вечность я не<n>пробовала\nэтой восхитительной<n>сладости...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ohhh? Mac, is that a cute lil' smile I see\non your\nface?",
+            "text": "О-о-о? Мак, неужто это милая<n>улыбочка на\nтвоём личике?",
             "name": "Голд Шип"
         },
         {
-            "text": "Why, I... Q-quit teasing me!",
+            "text": "Да я... П-перестань меня дразнить!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Hmph. You truly are a strange one.",
+            "text": "Хмф. Ну и чудачка же ты.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I can't help but smile, looking at Mejiro\n\nMcQueen's soft expression and Gold\nShip's\nsatisfied grin.",
+            "text": "Я невольно улыбаюсь, глядя на<n>умиротворённое\nлицо Мэджиро МакКуин и<n>довольную ухмылку Голд Шип.",
             "name": "Монолог"
         },
         {
-            "text": "Whoops, got your wallet, Trainer! You\nwon't mind\nif I take it on a shopping\nspree, right? 'Kay,\nthanks, byyye!",
+            "text": "Опаньки, твой кошелёчек у меня,<n>Тренер! Ты же\nне против, если я устрою<n>набег по магазинам? Ага,\nспасибки, пока-<n>а-а!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Stop right there!"
             ]
         },
         {
-            "text": "It takes a long and arduous struggle\nbefore I\nmanage to reclaim my wallet.",
+            "text": "Мне приходится выдержать долгую и<n>упорную\nборьбу, прежде чем удаётся<n>вернуть кошелёк назад.",
             "name": "Монолог"
         }
     ]

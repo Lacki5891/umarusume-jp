@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Pant... Pant...</i> Almost there... Just one\nmore lap!",
+            "text": "*Пых... Пых...* Почти дошла... Еще всего<n>один\nкруг!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Nature... She seems to be overexerting\nherself of\nlate.",
+            "text": "Нэйчер... Кажется, в последнее время она<n>себя\nперенапрягает.",
             "name": "Ikuno Dictus"
         },
         {
-            "text": "Her last race must be bothering her.\nHmmm... In\nthat case...",
+            "text": "Её последний забег, должно быть, не дает ей\n<n>покоя. Хм-м... В таком случае...",
             "name": "Ikuno Dictus"
         },
         {
@@ -18,39 +18,39 @@
             "name": "Quiz Host"
         },
         {
-            "text": "Hehe, looks like we've got quite the\naudience.\nOoh, fantastic! This is going to\nbe <i>exciting!</i>",
+            "text": "Хе-хе, кажется, у нас собралась немалая<n>\nаудитория. О-о, фантастика! Это будет<n>\n*захватывающе!*",
             "name": "Токай Тэйо"
         },
         {
-            "text": "...Uhhh, Ikuno? How come you're giving\nus a quiz?",
+            "text": "...Э-э, Икуно? С чего это ты устроила нам\n<n>викторину?",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "You're only going to end up getting hurt\nif you\nkeep pushing yourself so hard.",
+            "text": "Ты только пострадаешь, если продолжишь так<n>себя\nзагонять.",
             "name": "Ikuno Dictus"
         },
         {
-            "text": "So I thought that perhaps if you went up\nagainst\nTeio <i>off</i> the track, you might\nfinally brighten up.",
+            "text": "Поэтому я подумала: может, если ты<n>сразишься с\nТейо *вне* трека, то наконец<n>взбодришься.",
             "name": "Ikuno Dictus"
         },
         {
-            "text": "Really now? Geez... You're letting your\n\nimagination run away with ya.",
+            "text": "Серьезно? Боже... Твое воображение<n>заводит тебя\nслишком далеко.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Let's get started already, Nature! Better\nbrace\nyourself though! Or else the\nInvincible Teio will\nbest you in this quiz\ntoo!",
+            "text": "Давай уже начинать, Нэйчер! Лучше<n> соберись! А\nне то Непобедимая Тейо<n> обыграет тебя и в этой\nвикторине!",
             "name": "Токай Тэйо"
         },
         {
-            "text": "Teio, you seriously like this stuff?! I\nswear, you're\ngame for just about\nanything!",
+            "text": "Тейо, тебе правда это нравится?! Клянусь,<n>ты\nготова взяться за что угодно!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Ugh! <i>Fine!</i> It's not like you two are giving\nme\nmuch of a say in this anyhow!",
+            "text": "Ух! *Ладно!* Всё равно вы двое не особо<n>\nспрашиваете моего мнения!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Okay, time for the first question. What is\nthe\nname of the traditional Japanese\nunderwear that\ncovers the waist to the\nankles?",
+            "text": "Итак, время для первого вопроса. Как<n>называется\nтрадиционное японское нижнее<n>белье, покрывающее\nвсё от талии до<n>лодыжек?",
             "name": "Quiz Host"
         },
         {
@@ -58,7 +58,7 @@
             "name": "Найс Нэйчер"
         },
         {
-            "text": "<i>Ding ding ding!</i>",
+            "text": "*Дзинь-дзинь-дзинь!*",
             "name": "Монолог"
         },
         {
@@ -66,15 +66,15 @@
             "name": "Quiz Host"
         },
         {
-            "text": "\"Don't count your carrots before the\nharvest!\"\nAnd the next answer—that type\nof ancient grave\nis called a\nZenpokoenfun!",
+            "text": "«Не считай морковок до сбора урожая!» А<n>\nследующий ответ — такой тип древних<n>гробниц\nназывается дзэмпокоэнфун!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "<i>Ding ding ding! Ding ding ding!</i>",
+            "text": "*Дзинь-дзинь-дзинь! Дзинь-дзинь-дзинь!*",
             "name": "Монолог"
         },
         {
-            "text": "Wow, you're on a roll, Nature! I need to\ncatch up!",
+            "text": "Ух ты, ты на коне, Нэйчер! Мне нужно<n>\nнаверстывать!",
             "name": "Токай Тэйо"
         },
         {
@@ -82,11 +82,11 @@
             "name": "Монолог"
         },
         {
-            "text": "...Ooh, I know that series! It's <i>On Our\nFair Wings!</i>",
+            "text": "...О-о, я знаю этот сериал! Это *На наших\n<n>честных крыльях!*",
             "name": "Токай Тэйо"
         },
         {
-            "text": "<i>Ding ding ding!</i>",
+            "text": "*Дзинь-дзинь-дзинь!*",
             "name": "Монолог"
         },
         {
@@ -94,31 +94,31 @@
             "name": "Quiz Host"
         },
         {
-            "text": "Heh, how do you like that?! Now <i>that's</i>\nwhat you\ncall a comeback!",
+            "text": "Хе, как тебе такое?! Вот это я называю<n>камбэк!",
             "name": "Токай Тэйо"
         },
         {
-            "text": "What?! Seriously?! How'd she close the\ngap so\nfast?!",
+            "text": "Что?! Серьезно?! Как она так быстро<n>сократила\nразрыв?!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "She's practically glowing with\nconfidence. Well,\nthat figures...",
+            "text": "Она буквально светится от уверенности. Ну,<n>это\nожидаемо...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Everything was perfect! I had the win in\nthe bag!\nBut that darn Teio just had to...",
+            "text": "Всё было идеально! Победа была у меня в<n>\nкармане! Но этой проклятой Тейо<n> пришлось...",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Dang it, dang it, <i>dang it!</i> I can't <i>believe</i>\nthis!",
+            "text": "Черт, черт, *черт!* Я не могу в это<n>*поверить*!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Ugh, wake up Nature! If I give up now,\nI'm just\ngoing to end up frustrated again!",
+            "text": "Ух, проснись, Нэйчер! Если я сдамся<n>сейчас, то\nснова останусь ни с чем!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "This isn't over yet! The answer is\nsankin-kotai! The\nJapanese pit viper! A\nrakugo performer!",
+            "text": "Это еще не конец! Ответ — санкин-котай!<n>\nЯпонская куфия! Актер ракуго!",
             "name": "Найс Нэйчер"
         },
         {
@@ -134,39 +134,39 @@
             "name": "Монолог"
         },
         {
-            "text": "...I beat Teio. I... <i>won!</i>",
+            "text": "...Я победила Тейо. Я... *выиграла!*",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Ahhh, sooo close! This is sooo\nfrustrating!",
+            "text": "А-ах, так близко! Это так *досадно!*",
             "name": "Токай Тэйо"
         },
         {
-            "text": "...But you won't be so lucky next time,\nNature!\nThis isn't over!",
+            "text": "...Но в следующий раз тебе так не<n>повезет,\nНэйчер! Это еще не конец!",
             "name": "Токай Тэйо"
         },
         {
-            "text": "What the?! Now she's acting like the\nmain\ncharacter on her redemption arc?!",
+            "text": "Что за?! Теперь она ведет себя как<n> главный\nгерой в арке искупления?!",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "...Geez. Her optimism's unwavering.",
+            "text": "...Боже. Ее оптимизм непоколебим.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Heheh. In any case, Nature, you finally\ngot your\nwin.",
+            "text": "Хе-хе. В любом случае, Нэйчер, ты наконец\n<n>добилась своей победы.",
             "name": "Ikuno Dictus"
         },
         {
-            "text": "Oh, Ikuno... Yeah, I did.",
+            "text": "О, Икуно... Да, это так.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "Still... I know I won today, but the\nfrustration's\nstill there.",
+            "text": "И всё же... я знаю, что выиграла сегодня,<n>но\nдосада никуда не делась.",
             "name": "Найс Нэйчер"
         },
         {
-            "text": "So I'm not going to rest—not until I beat\nTeio in a\nrace!",
+            "text": "Так что я не успокоюсь — пока не обогоню<n>Тейо в\nзабеге!",
             "name": "Найс Нэйчер"
         }
     ]

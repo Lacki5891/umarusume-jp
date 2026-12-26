@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Drum roll, please... And ta-DAH!",
+            "text": "Барабанная дробь, прошу... И та-ДА-<n>АМ!",
             "name": "Голд Шип"
         },
         {
-            "text": "That comes to an even seven! The\nquestion is, of\nwhat?!",
+            "text": "Ровно семь штук! Вопро-ос: чего<n>именно?!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "The number of watermelons you split at camp.",
@@ -18,19 +18,22 @@
             "name": "Голд Шип"
         },
         {
-            "text": "The answer is the number of\nfancy-schmancy\nbrooches in McQueen's\ncollection!",
-            "name": "Голд Шип"
+            "text": "Правильный ответ: столько<n>расфуфыренных\nброшек в коллекции<n>МакКуин!",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "МакКуин"
+            ]
         },
         {
-            "text": "That has nothing to do with summer\ncamp,\nthough!",
+            "text": "Но это же вообще никак не связано<n>с летним\nлагерем!",
             "name": "Монолог"
         },
         {
-            "text": "You know the drill! As punishment for\nanswering\nincorrectly, you have to walk\nback to the\nacademy! Bye!",
+            "text": "Правила ты знаешь! В наказание за<n>неверный\nответ пойдёшь до академии<n>пешком! Чао!",
             "name": "Голд Шип"
         },
         {
-            "text": "I make a beeline for the bus before it\ngets a\nchance to leave me behind.",
+            "text": "Я со всех ног несусь к автобусу,<n>пока меня не\nоставили позади.",
             "name": "Монолог"
         }
     ]

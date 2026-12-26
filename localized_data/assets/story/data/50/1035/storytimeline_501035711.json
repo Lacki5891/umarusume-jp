@@ -2,23 +2,23 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Again... I lost again...",
+            "text": "Опять... Опять проиграла...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Why do I keep losing? I know I did\neverything I\ncould...",
+            "text": "Почему я всё время проигрываю? Я же<n> сделала\nвсё, что могла...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Is full power not enough? Am I just...",
+            "text": "Разве выложиться по полной недостаточно?\nМожет, я просто...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Sniffle...</i> Ugh... <i>Sob...</i>",
+            "text": "<i>Шмыг...</i> У-у... <i>Хнык...</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I-it's... all over for me...",
+            "text": "М-мне... конец...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "It's not over for you, Ticket!",
@@ -26,11 +26,11 @@
             ]
         },
         {
-            "text": "Huh? Wh-why?",
+            "text": "А? П-почему?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I mean, look at how many times I've lost\nnow!",
+            "text": "Посмотри, сколько раз я уже<n>проиграла!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "But I believe you'll win the next one! I believe in\n<i>you!</i>"
@@ -49,26 +49,26 @@
             "name": "Монолог"
         },
         {
-            "text": "Ow... Th-that hurt! I slapped myself too\nhard!",
+            "text": "Ай... Б-больно! Слишком сильно себя по щеке<n>\nхлопнула!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Wh-what are you doing?!"
             ]
         },
         {
-            "text": "It's okay! It's what I deserve!",
+            "text": "Ничего! Так мне и надо!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You believe in me, but all I've been is\n\nwishy-washy!",
+            "text": "Ты в меня веришь, а я тут только нюни<n>\nраспускаю!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "No more! I slapped it out of me, so I'm\ngood now!",
+            "text": "Всё! Выбила из себя всю эту хандру! Теперь я<n> в\nпорядке!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I've gotta live up to how you see me.\nAnd next\ntime, I <i>won't</i> lose!",
+            "text": "Надо оправдать твою веру в меня. В<n> следующий\nраз я <i>не</i> проиграю!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -76,15 +76,15 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "N-no way! I CAN'T stop now!",
+            "text": "...А-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I mean, I haven't given everyone enough\n\nexcitement yet!",
+            "text": "Н-нет! Я НЕ МОГУ сейчас остановиться!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So... so... It can't be over yet! I can't let\nit end like\nthis!",
+            "text": "Я ведь ещё не подарила всем столько ярких\nвпечатлений,<n> сколько хочу!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "In that case, let's wipe those tears away."
@@ -92,29 +92,35 @@
         },
         {
             "text": "Y-yeah!",
-            "name": "Уиннинг Тикит"
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Тогда давай вытрем слёзы."
+            ]
         },
         {
-            "text": "You gotta tell me! How do I stop this\nlosing\nstreak?",
+            "text": "Д-да!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "We'll get stronger, by working together!"
             ]
         },
         {
-            "text": "Yeah, you're right. That's the only way!",
+            "text": "Скажи мне! Как прервать эту череду<n>поражений?",
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Станем сильнее — вместе!"
+            ]
+        },
+        {
+            "text": "Да, ты прав. Только так!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Trainer, I'm gonna do my best. And the\nnext time\nI cry...",
+            "text": "Тренер, я буду стараться. И когда в следующий<n>\nраз заплачу...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "They'll be tears of happiness after I win\nthe race!",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "I'll keep going at this, again and again,\nuntil I\nsmash through this wall!",
+            "text": "Это будут слёзы счастья после победы в<n>забеге!",
             "name": "Уиннинг Тикит"
         }
     ]

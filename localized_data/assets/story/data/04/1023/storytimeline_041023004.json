@@ -2,28 +2,31 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Are you ready? Then let's begin.",
+            "text": "Готовы? Тогда начнём.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "However small the step, we must get\ncloser to perfecting the winning\nequation...\nThere's nothing left to do but recalculate,\nrevise, and\nreformulate!",
+            "text": "Нужно хоть на шаг приблизиться<n> к совершенству\nуравнения победы... Остаётся<n> лишь считать\nзаново, уточнять и<n> пересматривать формулу!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "With the task of running in Нарита Брайан's\nplace left to her, Biwa\nHayahide is\ndetermined to race in the Sprout Kinen."
+            "text": "With the task of running in Нарита Брайан's\nplace left to her, Biwa\nHayahide is\ndetermined to race in the Sprout Kinen.",
+            "name": "Монолог"
         },
         {
-            "text": "However, given the high expectations for\nBrian, this sudden change is\nsure to\ndisappoint her fans."
+            "text": "Но на Брайан возлагали большие надежды.<n> Столь\nвнезапная замена наверняка разочарует<n> её\nпоклонников.",
+            "name": "Монолог"
         },
         {
-            "text": "But the erudite racer continues onward,\nundeterred."
+            "text": "И всё же рассудительная Ума не<n>отступает.",
+            "name": "Монолог"
         },
         {
-            "text": "Though, to be honest, I would be lying if I\nsaid I wasn't worried.",
+            "text": "Хотя, признаться, я бы солгала, сказав, что<n>\nсовсем не волнуюсь.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "But I have hope... There are people who\nbelieve I can prove my\ntheory and\ncomplete the winning equation.",
+            "text": "Но у меня есть надежда... Есть те, кто верит:<n>\nя смогу доказать свою теорию и довести<n>\nуравнение победы до совершенства.",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -34,74 +37,76 @@
             ]
         },
         {
-            "text": "And what kind of big sister would I be if I\ncould not even keep a\npromise to my\nsister?",
+            "text": "Какой же я буду старшей сестрой, если<n> даже\nобещание младшей сдержать не<n> сумею?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "That reminds me. Let me know if all this\nbrainstorming is making you\nfeel hungry.",
+            "text": "Кстати, если от всех этих<n> размышлений\nпроголодаетесь, скажите.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I happen to have some curry I prepared\nlast night.",
+            "text": "У меня как раз осталось карри, которое я\nприготовила<n> вчера вечером.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Curry, huh?"
             ]
         },
         {
-            "text": "Yes, the diced vegetables stewed quite\nnicely... It's a nutritious curry\nthat even\npicky eaters would enjoy.",
+            "text": "Да. Мелко нарезанные овощи отлично<n>\nпротушились... Карри получилось питательным и\nпридётся<n> по вкусу даже привередам.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Unable to resist the offer, we chow down\nwhile working on the\nequation, and time\nflies by."
+            "text": "От такого предложения трудно отказаться. Мы\nедим и<n> продолжаем работать над уравнением.\nВремя летит<n> незаметно.",
+            "name": "Монолог"
         },
         {
-            "text": "It's the day of the Sprout Kinen. Under a\nperfectly clear sky, a throng\nof spectators\ncome to the track to see the big race."
+            "text": "Наступает день Спраут Кинэн. Под<n> безоблачным\nнебом к трассе стекаются зрители<n> в\nпредвкушении большого забега.",
+            "name": "Монолог"
         },
         {
-            "text": "Good morning. The weather and wind\nspeed appear satisfactory.",
+            "text": "Доброе утро. Погода и скорость<n> ветра вполне\nблагоприятны.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "How are you feeling?"
             ]
         },
         {
-            "text": "I am in ideal shape to perform at my best.\nStill...",
+            "text": "Я в идеальной форме и готова показать всё, на\nчто способна.<n> И всё же...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'd like one final strategy meeting with\nyou, Trainer.",
+            "text": "Хочу ещё раз обсудить с вами стратегию,<n>Тренер.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I have a complete rundown on our\nopponents. The focus will be on\ntwo in\nparticular.",
+            "text": "Я собрала полные сведения о<n> соперницах.\nОсобого внимания заслуживают<n> две из них.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "We should expect the local favorite,\nThrough Passport, to be a\nskilled front\nrunner. That was her running style for each\nof the past\ntwelve scrimmages, you see.",
+            "text": "Фаворитка местной публики Тру Паспорт<n>\nнаверняка умело поведёт забег. Именно<n> такую\nтактику она использовала во всех двенадцати<n>\nпоследних тренировочных встречах.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "And Titan Frypan will make a definite\nmove from the center. The\nlikelihood of a\nlate surge approach is incredibly high.",
+            "text": "А Титан Фрайпэн будет прорываться из<n> середины\nгруппы. Вероятность того, что она<n> выберет\nпоздний рывок, чрезвычайно высока.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Their caution and mental strength are\nrather... comparable to Brian's.",
+            "text": "Своей осмотрительностью и силой духа<n> они...\nвполне сравнимы с Брайан.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "So they're the perfect opponents!"
             ]
         },
         {
-            "text": "Perfect opponents? Hahaha, you sure are\nconfident. One might even\nsay optimistic.",
+            "text": "Идеальные соперницы? Ха-ха-ха! Какая<n>\nуверенность. Даже оптимизм, я бы сказала.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Though I suppose this daring positivity of\nyours does help ease my\ntension.",
+            "text": "Впрочем, ваша смелая вера в успех и правда<n>\nпомогает мне справиться с волнением.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "It's time... Shall we?",
+            "text": "Пора... Идём?",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -109,43 +114,43 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "(Brian... I hope you're watching.)",
+            "text": "(Брайан... Надеюсь, ты смотришь.)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "<i>Pant, pant...</i> All right! Watch me pick up\nthe pace, Brian!",
-            "name": "Young Hayahide"
+            "text": "<i>Ха, ха...</i> Ну что! Смотри, Брайан, сейчас<n>\nпобегу быстрее!",
+            "name": "Маленькая Хаяхиде"
         },
         {
-            "text": "Wow! Me too, me too! I'm gonna catch\nyou, Sis!",
+            "text": "Ого! Я тоже, я тоже! Я тебя догоню,<n>сестрёнка!",
             "name": "Young Brian"
         },
         {
-            "text": "(Or since you left me behind already,\nmaybe you can't even see me\nanymore.)",
+            "text": "(Хотя ты уже оставила меня позади.<n> Может,\nтеперь и не замечаешь.)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "(Never mind... That doesn't matter now.)",
+            "text": "(Нет... Сейчас это неважно.)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I'm going to show you... I'll make you\nremember.",
+            "text": "Я тебе покажу... Заставлю<n>вспомнить.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "You'll remember what it was like trailing\nbehind me!",
+            "text": "Ты вспомнишь, каково это — бежать у меня<n> за\nспиной!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "It's fair blue skies today for the Sprout\nKinen! And these ten leaders\nof the next\ngeneration are sure going to give us a\nfantastic show!",
+            "text": "Сегодня Спраут Кинэн встречает нас<n> ясным\nнебом! Десять лидеров нового<n> поколения\nнаверняка подарят нам<n> незабываемый забег!",
             "name": "Комментатор"
         },
         {
-            "text": "(All right, an excellent start!)",
+            "text": "(Отлично. Прекрасный старт!)",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "What's this?! Through Passport, the\nexperienced front runner, is\nhaving some\ntrouble! She's dragging behind! What\ncould be wrong?!",
+            "text": "Но что это?! Опытная лидер<n> Тру Паспорт\nиспытывает трудности!<n> Она отстаёт! Что могло<n>\nслучиться?!",
             "name": "Комментатор"
         },
         {
@@ -153,19 +158,19 @@
             "name": "Комментатор"
         },
         {
-            "text": "The results will be proof that I'm correct!",
+            "text": "Результат докажет мою правоту!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "My technique is my theory! The winning\nequation!",
+            "text": "Моя тактика — воплощение моей теории!\nУравнения<n> победы!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "They're approaching the final corner! And\nhere comes Titan Frypan!\nShe's flying\naround from the outside!",
+            "text": "Впереди последний поворот! И вот она,<n> Титан\nФрайпэн! Стремительно<n> обходит группу снаружи!",
             "name": "Комментатор"
         },
         {
-            "text": "I won't let you overtake me now!",
+            "text": "Теперь я не позволю себя обогнать!",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -177,7 +182,7 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "You'll be the one trying to keep up, Brian!",
+            "text": "Теперь ты будешь пытаться догнать меня,\nБрайан!",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -189,68 +194,70 @@
             "name": "Комментатор"
         },
         {
-            "text": "<i>Wooooo!</i>"
+            "text": "<i>Wooooo!</i>",
+            "name": "Монолог"
         },
         {
-            "text": "First place. Well, not surprising.",
+            "text": "Первое место. Ну, ничего удивительного.",
             "name": "Нарита Брайан"
         },
         {
-            "text": "As expected of my big sis.",
+            "text": "От моей старшей сестры другого и не ждала.",
             "name": "Нарита Брайан"
         },
         {
-            "text": "Yeeeaaah! BIWA HAYAHIDE! That was an\namazing race, huh,\nTaishin?!",
+            "text": "Да-а-а! БИВА ХАЯХИДЕ! Потрясающий<n> забег,\nправда, Тайшин?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "So damn loud... Go bother someone else.\nI'm leaving.",
+            "text": "Да сколько можно орать... Иди к кому-нибудь<n>\nдругому. Я ухожу.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Huh?! W-w-wait a sec! Where are you\ngoing?!",
+            "text": "А?! П-п-погоди! Ты<n>куда?!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I have to train.",
+            "text": "Тренироваться надо.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "<i>Gasp!</i> I get it! Seeing Hayahide got you all\nfired up! I know exactly\nhow you feel!",
+            "text": "<i>Ах!</i> Понятно! Посмотрела на Хаяхиде — и сразу<n>\nзахотелось бегать! У меня то же самое!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'm coming tooooo! It's training time!\nWhoo-hooooo!",
+            "text": "Я с тобо-о-ой! Пора тренироваться!<n>Ура-а-а!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "That's not why... Hey! Quit following me!",
+            "text": "Да не поэтому... Эй! Не иди за мной!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "There... We've gotten the result we were\nlooking for.",
+            "text": "Ну вот... Мы получили нужный<n>результат.",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "That's one step closer to completing the\nwinning equation."
             ]
         },
         {
-            "text": "<i>Heheh...</i> Indeed. But that means we still\nhave a long way to go.",
+            "text": "<i>Хе-хе...</i> Верно. Но это лишь шаг. Впереди<n> ещё\nдолгий путь.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "No matter though... We will get there,\neventually.",
+            "text": "Неважно... Рано или поздно мы дойдём<n>до цели.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "With that said, let's head back and get to\nwork!",
+            "text": "А значит, возвращаемся к<n>работе!",
             "name": "Бива Хаяхидэ",
             "choice_data_list": [
                 "Yeah!"
             ]
         },
         {
-            "text": "Our days of trying to perfect the winning\nequation together have\nbegun!"
+            "text": "Так начинаются наши совместные поиски<n>\nсовершенного уравнения победы!",
+            "name": "Монолог"
         }
     ]
 }

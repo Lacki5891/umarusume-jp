@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "The spring Tenno Sho has arrived. Tamamo Cross \nis competing, so Oguri Cap and I came to scope \nher out. However...",
+            "text": "Настал день весеннего забега<n>spring Tenno\nSho. В нём участвует<n>Тамамо Кросс, поэтому мы с\nОгури Кап<n>пришли оценить её форму. Однако...",
             "color_text_info_list": [
                 "spring Tenno Sho"
             ]
@@ -14,27 +14,27 @@
         },
         {
             "name": "Monologue",
-            "text": "It's an incredible race."
+            "text": "Это поистине потрясающее зрелище."
         },
         {
             "name": "Caster",
-            "text": "She's pulled ahead! Tamamo Cross has taken the \nlead! Tamamo Cross is out in front! Tamamo Cross \nis leading the pack!"
+            "text": "Она вырывается вперёд! Тамамо<n> Кросс\nзахватывает лидерство! Тамамо<n> Кросс впереди\nвсех! Тамамо Кросс<n> возглавляет пелотон!"
         },
         {
             "name": "Monologue",
-            "text": "Tamamo Cross breaks away from the middle and \nimmediately overtakes everyone in front of her."
+            "text": "Тамамо Кросс вырывается из<n>середины строя и в\nмгновение ока<n>обходит всех соперниц."
         },
         {
             "name": "Caster",
-            "text": "Tamamo Cross blazes forward at lightning speed! \nShe's got a commanding lead!"
+            "text": "Тамамо Кросс мчится вперёд с<n>молниеносной\nскоростью! У неё<n>колоссальный отрыв!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Tama's incredible."
+            "text": "Тама невероятна."
         },
         {
             "name": "Oguri Cap",
-            "text": "She's truly fast... and powerful too."
+            "text": "Она по-настоящему быстра... и<n>полна\nнесокрушимой мощи."
         },
         {
             "name": "Oguri Cap",
@@ -42,11 +42,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I really want to compete against Tama!"
+            "text": "Я невероятно сильно хочу сойтись<n>на дорожке с\nТамой!"
         },
         {
             "name": "Monologue",
-            "text": "In that case, there's only one choice for our next \nrace.",
+            "text": "В таком случае для нашего<n>следующего забега\nостаётся лишь один<n>вариант.",
             "choice_data_list": [
                 "Let's enter the autumn Tenno Sho!",
                 "Let's enter the autumn Tenno Sho!"
@@ -54,11 +54,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks! I'm gonna give her a run for her money!"
+            "text": "Спасибо! Я покажу ей настоящую<n>борьбу!"
         },
         {
             "name": "Monologue",
-            "text": "The Arima Kinen is still ahead of us, but Oguri \nCap has already found her next goal!"
+            "text": "Arima Kinen всё ещё впереди, но<n>Огури Кап уже\nнашла для себя следующую<n>великую цель!"
         }
     ],
     "title": "At the Tenno Sho (Весна)"

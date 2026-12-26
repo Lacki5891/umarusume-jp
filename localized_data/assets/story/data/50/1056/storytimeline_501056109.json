@@ -2,172 +2,181 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The holiday season is upon us once\nagain. It\ncomes and goes faster than a\nrunner in the\nSatsuki Sho...",
+            "text": "Вновь наступил сезон праздников.<n>Он приходит\nи уходит быстрее, чем Ума в<n>Satsuki Sho...",
             "name": "Монолог"
         },
         {
-            "text": "Argh! Who ever suggested that I should\ncome\nthrough the chimney? It's narrow\nbeyond belief!",
+            "text": "Аргх! Кто вообще предложил мне<n>лезть через\nдымоход? Он невероятно<n>узкий!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ugh, my bag's all caught up. This calls\nfor a bit of\npushing to make things right!",
+            "text": "Ух, мой мешок застрял. Придётся<n>немного\nподнажать, чтобы всё исправить!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ack, I've ripped it! But at least it's loose!",
+            "text": "Ай, я порвала его! Но по крайней<n>мере он\nосвободился!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Burglar?!"
             ]
         },
         {
-            "text": "Hyuck hyuck, indeed I am! Now, hand\nover yer\ngold!",
+            "text": "Хрясь-хрясь, он самый! А ну, гони<n>своё золото!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "...Hold up. It's the holidays, right? No\npoint in\nhiding it now...",
+            "text": "...Стоп. Сейчас же праздники,<n>верно? Нет\nсмысла скрывать это теперь...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm Mati-santa Fuku-claus! I'm here to\ngive\npresents to all the good boys and\ngirls!",
+            "text": "Я Мати-санта Фуку-клаус! Я здесь,<n>чтобы\nраздавать подарки всем хорошим<n>мальчикам и\nдевочкам!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "I'm sorry. Can you say your name again?"
             ]
         },
         {
-            "text": "Oof! Please, could I not? It's not like I\ndidn't say it\nright the first time...",
+            "text": "Ох! Пожалуйста, можно не надо? Не<n>то чтобы я\nне сказала его правильно с<n>первого раза...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "A-anyway, I have a present for you. Put\nyour hand\nin the bag and pull out\nwhatever you like.",
+            "text": "В л-любом случае, у меня для тебя<n>есть\nподарок. Засунь руку в мешок и<n>вытащи всё, что\nтебе приглянется.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm giving out presents, fortune-slip\nstyle! I'll give\nyou whatever you pull out,\nall right?",
+            "text": "Я раздаю подарки в стиле гадания!<n>Я подарю\nтебе то, что ты вытащишь,<n>хорошо?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I put my hand in and grab the first thing\nI touch...",
+            "text": "Я засовываю руку и хватаю первое,<n>к чему\nприкасаюсь...",
             "name": "Монолог"
         },
         {
-            "text": "Let's take a look... Great fortune!\n\nCongratulations! Pulling great fortune is\na gift in\nitself!",
+            "text": "Давай посмотрим... Большая удача!<n>Мои\nпоздравления! Вытащить большую<n>удачу — это уже\nсамо по себе подарок!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "..."
             ]
         },
         {
-            "text": "Oh, are you not happy? Guess I'll have\nto make\nthis right. Here, take this!",
+            "text": "Ох, ты не рад? Думаю, мне придётся<n>это\nисправить. Держи, возьми вот это!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ta-dah! Inside the box is a festive tree\nthat's a\nthousand years old! A plastic\nreplica of it,\nanyway.",
+            "text": "Та-дам! Внутри коробки праздничное<n>дерево,\nкоторому тысяча лет! Во всяком<n>случае, его\nпластиковая копия.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's a good prize. Go on, open it!",
+            "text": "Это отличный приз. Давай, открывай!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I unwrap my present and open the box...",
+            "text": "Я разворачиваю свой подарок и<n>открываю\nкоробку...",
             "name": "Монолог"
         },
         {
-            "text": "Wait, nooo! The star at the top of the\ntreeeee!",
+            "text": "Погоди, не-е-ет! Звезда на<n>верхушке дерева-а-\nа-а-а!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The star has snapped right off. It\nprobably broke\nwhen she snagged it\ninside the chimney.",
+            "text": "Звезда отломилась. Вероятно, она<n>сломалась,\nкогда Матиканэфукукитару<n>зацепилась ею внутри\nдымохода.",
             "name": "Монолог"
         },
         {
-            "text": "Uuugh, I can only apologize... What sort\nof\nMati-santa am I...",
+            "text": "У-у-ух, я могу только<n>извиниться... Что же я\nза Мати-санта<n>такая...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Um, Trainer. Could you come outside\nwith me for\na moment?",
+            "text": "Эм, тренер. Не мог бы ты выйти со<n>мной на\nминутку?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Excuse me! Can I get some glue and\ntape, please?",
+            "text": "Прошу прощения! Можно мне немного<n>клея и\nскотча, пожалуйста?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Just give me a moment—I'll fix this right\nup.\nUuugh, this is so embarrassing...",
+            "text": "Дай мне минутку — я мигом всё<n>починю. У-у-ух,\nэто так неловко...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I really wanted today's celebrations to\nbe a little\nmore holy-feeling. This is so\npathetic...",
+            "text": "Я очень хотела, чтобы сегодняшнее<n> торжество\nощущалось чуточку более<n> святым. Это так\nжалко...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "I don't mind at all."
             ]
         },
         {
-            "text": "Trainer! <i>Sniff...</i> You're so kind!",
+            "text": "Тренер! <i>Хнык...</i> Ты такой<n>добрый!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "While you're being so kind, could I ask\nyou for\nanother favor? When we get\nback, could you help\nme stick the star\nback on?",
+            "text": "Раз уж ты такой добрый, могу я<n> попросить тебя\nоб ещё одном одолжении?<n> Когда мы вернёмся, не\nмог бы ты помочь<n> мне приклеить звезду обратно?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It can wait until after we've eaten our\nholiday\ncake, though. Hehe.",
+            "text": "Впрочем, это может подождать до<n>тех пор, пока\nмы не съедим наш<n>праздничный торт. Хе-хе.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Okay, plan B! Time to pull out my secret\nweapon!\nCome on, Trainer, lift the tree\nhigh up into the\nsky!",
+            "text": "Несмотря на все невзгоды, мы<n>весело проводим\nвремя, пытаясь вместе<n>починить дерево. Как ни\nстранно,<n>праздник оказался довольно душевным.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Doesn't it look like there's a real star on\ntop of it\nnow? How romantic is that!",
+            "text": "Окей, план Б! Время достать моё<n>секретное\nоружие! Давай, тренер,<n>подними дерево высоко в\nнебо!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "I want to have a proper star on top."
             ]
         },
         {
-            "text": "Ack! My little illusion wasn't good\nenough for\nyou? I thought I really turned\non the charm\nthere...",
-            "name": "Матиканэфукукитару"
+            "text": "Разве теперь не кажется, что на<n>макушке\nнастоящая звезда? Как же это<n>романтично!",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "Я хочу, чтобы на верхушке была нормальная\nзвезда."
+            ]
         },
         {
-            "text": "I guess I'd better use the star that fell\noff, huh?\n<i>Sigh...</i>",
+            "text": "Ой! Моя маленькая иллюзия<n> оказалась для тебя\nнедостаточно хороша?<n> А я думала, что в самом\nделе включила<n> своё очарование на полную...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Why don't you use the star that you'll win at the\nArima Kinen?"
             ]
         },
         {
-            "text": "Huh? The Arima Kinen? That's still\ncoming... up...",
-            "name": "Матиканэфукукитару"
+            "text": "Полагаю, мне лучше использовать ту<n>звезду,\nчто отвалилась, да?<n><i>Вздох...</i>",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "Почему бы тебе не использовать звезду,\nкоторую ты выиграешь на Arima Kinen?"
+            ]
         },
         {
-            "text": "Ah, I see what you did there! That was\nactually\npretty cool. Seems I'm no match\nfor you.",
+            "text": "А? Arima Kinen? Он ещё только...<n>впереди...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Promise me you'll get that star?"
             ]
         },
         {
-            "text": "Oh, Trainer... Y-yeah, I'll do it. By the\nway...",
+            "text": "А, я поняла, что ты тут сделал!<n>Это было\nдовольно круто. Кажется, я<n>тебе не ровня.",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "Обещаешь мне, что добудешь эту звезду?"
+            ]
+        },
+        {
+            "text": "Ох, тренер... Д-да, я сделаю это.<n>К слову...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "You're dressed to impress today, huh?\nMy heart is\nracing just looking at you...",
+            "text": "А ты сегодня вырядился, чтобы<n>произвести\nвпечатление, да? Моё сердце<n>бешено колотится,\nпросто глядя на<n>тебя...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "My face is so red, I'm about to become\n\nMatikane-feelin'-the-heat-now. Wait,\nwe're right\nin the middle of winter. Did I\njust flub another\njoke?",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "We still don't have the star we need for\nthe tree.\nIt's time to go and win it for\nourselves.",
+            "text": "Моё лицо такое красное, что я вот-<n> вот\nпревращусь в Матиканэ-чувствую-<n> жар. Стоп, у\nнас же середина зимы. Я<n> что, только что\nзапорола ещё одну шутку?",
             "name": "Монолог"
         },
         {
-            "text": "Despite the tribulations, we have fun\ntrying to\nmend the tree together.\nStrangely enough, it's\nturned out to be a\npretty heartwarming holiday.",
+            "text": "У нас всё ещё нет нужной звезды<n>для дерева.\nНастало время пойти и<n>выиграть её для себя.",
             "name": "Монолог"
         }
     ]

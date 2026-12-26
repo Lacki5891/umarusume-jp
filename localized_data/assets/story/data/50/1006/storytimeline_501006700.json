@@ -3,19 +3,19 @@
     "text_block_list": [
         {
             "name": "Tamamo Cross",
-            "text": "Oguri! O-gu-ri! C'mon, wake up already!"
+            "text": "Огури! О-гу-ри! Да просыпайся уже!"
         },
         {
             "name": "Oguri Cap",
-            "text": "<i>Yawn...</i> Tama? What is it?"
+            "text": "<i>Зевок...</i> Тама? Что такое?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Don't ya \"What is it?\" me! You're the one who \nbegged me to bring ya to the cafeteria for lunch!"
+            "text": "И нечего мне тут «что такоекать»!<n>Ты же сама\nумоляла отвести тебя в<n>столовую пообедать!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh yeah... Lunch... <i>Yawn...</i>",
+            "text": "А, точно... Обед... <i>Зевок...</i>",
             "choice_data_list": [
                 "You look exhausted.",
                 "You look exhausted."
@@ -23,15 +23,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I was up all night trying to figure something out... \nBefore I knew it, the sun was up."
+            "text": "Я всю ночь пыталась кое в чём<n>разобраться...\nИ оглянуться не успела,<n>как взошло солнце."
         },
         {
             "name": "Oguri Cap",
-            "text": "And to make matters worse, I couldn't solve my \nproblem... Can either of you help me?"
+            "text": "И что хуже всего, я так ничего и<n>не решила...\nПоможете мне?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Sounds like ya were really racking your brains last \nnight. Go on then, hit us with it!"
+            "text": "Похоже, ты минувшей ночью не на<n>шутку ломала\nголову. Ну давай,<n>выкладывай!"
         },
         {
             "name": "Oguri Cap",
@@ -39,7 +39,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Yesterday, I ate a rice ball while I was running on \nthe track..."
+            "text": "Вчера я ела рисовый онигири прямо<n>во время\nпробежки по дорожке..."
         },
         {
             "name": "Tamamo Cross",
@@ -47,19 +47,19 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I thought that if I ate while training, it would \nmake me stronger."
+            "text": "Я подумала: если есть прямо на<n>ходу во время\nтренировки, это сделает<n>меня сильнее."
         },
         {
             "name": "Oguri Cap",
-            "text": "But it didn't make much of a difference. Should I \nbe eating more? Or do I need to swap out the rice \nball for some bread?"
+            "text": "Но особой разницы я не заметила.<n> Может, мне\nстоит есть ещё больше? Или<n> лучше заменить\nонигири на хлеб?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Pretty sure that's not the issue here!"
+            "text": "Уж поверь, загвоздка явно не в<n>этом!"
         },
         {
             "name": "Monologue",
-            "text": "Soon after, a half-asleep Oguri Cap devours \nlunch beside an astonished Tamamo Cross."
+            "text": "Вскоре сонная Огури Кап с<n>аппетитом уплетает\nобед на глазах у<n>ошеломлённой Тамамо Кросс."
         }
     ],
     "title": "Sleep Deprived"

@@ -3,10 +3,14 @@
     "text_block_list": [
         {
             "text": "Голд Шипп and Тосэн Джордан are both\nready to\nrumble in the all-important\nGrand Prix race, the\nTakarazuka Kinen!",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Takarazuka Kinen",
+                "Grand Prix"
+            ]
         },
         {
-            "text": "Suddenly, a familiar voice reaches my\nears.\nHowever, it's impossible to locate\nthe speaker.\nMystifying!",
+            "text": "Внезапно до моих ушей доносится<n>знакомый\nголос. Вот только определить<n>говорившего никак не\nудаётся. Сплошная<n>загадка!",
             "name": "Монолог"
         }
     ]

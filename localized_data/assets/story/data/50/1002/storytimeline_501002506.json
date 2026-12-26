@@ -13,48 +13,48 @@
             ]
         },
         {
-            "text": "It's just... I'm still not used to dancing in\nfront of\ncrowds.",
+            "text": "Просто... я всё ещё не привыкла<n>танцевать\nперед толпой.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm okay during races because I'm so\nfocused on\nrunning, but...",
+            "text": "Во время забегов всё в порядке,<n>ведь я\nполностью сосредоточена на беге,<n>но...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Concerts are a different story. That's\nwhy I want\nyou to cheer me on as loud as\nyou can.",
+            "text": "Концерты — совсем другое дело.<n>Поэтому я\nхочу, чтобы ты кричал мне<n>слова поддержки так\nгромко, как только<n>сможешь.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I do as she asks, cheering her on as she\ndances.",
+            "text": "Я выполняю её просьбу и громко<n>поддерживаю\nеё, пока она танцует.",
             "name": "Монолог"
         },
         {
-            "text": "Thank you very much for coming today.",
+            "text": "Большое спасибо всем, что пришли<n>сегодня.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Suzukaaa!"
             ]
         },
         {
-            "text": "I hope that you enjoy the concert just as\nmuch as\nthe race.",
+            "text": "Надеюсь, вы получите от концерта<n>столько же\nудовольствия, сколько и от<n>забега.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "First place! Congraaats!"
             ]
         },
         {
-            "text": "W-with that said...",
+            "text": "И... и на этом...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You were amazing!"
             ]
         },
         {
-            "text": "...I'm sorry, Trainer.",
+            "text": "...Прости, Тренер.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I just can't concentrate. What should I\ndo?",
+            "text": "Я никак не могу сосредоточиться.<n>Что же мне\nделать?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "That's why we're rehearsing!",
@@ -62,7 +62,7 @@
             ]
         },
         {
-            "text": "I just can't concentrate. What should I\ndo?",
+            "text": "Я никак не могу сосредоточиться.<n>Что же мне\nделать?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "That's why we're rehearsing!",
@@ -70,52 +70,55 @@
             ]
         },
         {
-            "text": "You're right... There will be even more\npeople at\na real performance.",
+            "text": "Ты прав... На настоящем<n>выступлении людей\nбудет ещё больше.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm sorry for stopping so suddenly. Let's\ntry again.",
+            "text": "Прости, что так внезапно<n>прервалась. Давай\nпопробуем снова.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Errr... Where was I? Oh, right... So,\nplease enjoy\nthe first song—",
+            "text": "Э-э-э... На чём я остановилась? Ах<n>да...\nИтак, приятного прослушивания<n>первой песни...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Look over here!"
             ]
         },
         {
-            "text": "Hm? Over where?",
+            "text": "Хм? Куда именно?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I suggest she try responding to the\ncrowd in\nmoments when she can't keep\nfocus.",
+            "text": "Хоть и с некоторым трудом, Сайленс<n> Сузуке\nудаётся завершить выступление,<n> даже когда в\nушах звенят мои возгласы.<n> Думаю, к настоящему\nконцерту она готова.",
             "name": "Монолог"
         },
         {
-            "text": "I see. I'll try it.",
+            "text": "Я предлагаю ей отвечать зрителям в<n>те\nмоменты, когда ей трудно удерживать<n>внимание.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Suzukaaa!"
             ]
         },
         {
-            "text": "Yes. That's me.",
+            "text": "Понятно. Я попробую.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "First place! Congraaats!"
             ]
         },
         {
-            "text": "Thank you very much.",
+            "text": "Да. Это я.",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Первое место! Поздравля-я-ем!"
+            ]
+        },
+        {
+            "text": "Большое спасибо.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I hope you all enjoy the concert.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "Phew... How was that?",
+            "text": "Надеюсь, вам всем понравится<n>концерт.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Don't forget the actual performance."
@@ -123,7 +126,10 @@
         },
         {
             "text": "Oh, right...",
-            "name": "Сайленс Судзука"
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Главное — не забывай про само выступление."
+            ]
         },
         {
             "text": "With a bit of struggle, Сайленс Судзука\nmanages to\ncomplete her performance\neven with my cheers\nringing in her ears. I\nthink she's ready for the real\nthing.",

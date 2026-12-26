@@ -2,30 +2,30 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's my day off. I'm headed back home\nafter some\nshopping when...",
+            "text": "У меня выходной. Возвращаясь домой<n>после\nпокупок, я вдруг замечаю...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Sigh...</i> You have to be kidding...",
+            "text": "<i>Вздох...</i> Да вы, должно<n>быть, шутите...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "What's wrong?"
             ]
         },
         {
-            "text": "Oh, Trainer. Don't worry about it. It's\nnothing,\nreally.",
+            "text": "О, Тренер. Не переживай. Ничего<n>страшного,\nчестно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's just... there were roadworks on my\nusual\njogging route, so I couldn't go that\nway...",
+            "text": "Просто... на моём привычном<n>маршруте для\nпробежек начался дорожный<n>ремонт, и туда нельзя\nбыло пройти...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And everywhere else I went was the\n\nsame—roadworks or closed off.",
+            "text": "И куда бы я ни пошла, везде одно и<n>то же:\nлибо стройка, либо всё перекрыто.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And then the rain...",
+            "text": "А потом ещё и дождь пошёл...",
             "name": "Сайленс Судзука"
         },
         {

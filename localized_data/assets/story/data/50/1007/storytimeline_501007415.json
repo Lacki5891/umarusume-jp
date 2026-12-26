@@ -2,8 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's the day of the autumn Tenno Sho,\nand Gold\nShip unveils her secret weapon\nin preparation for\nthis massive stage.",
-            "name": "Монолог"
+            "text": "Настал день autumn Tenno Sho, и<n>Голд Шип\nдемонстрирует своё секретное<n>оружие для подготовки\nк этой<n>грандиозной сцене.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "autumn Tenno Sho"
+            ]
         },
         {
             "text": "The weapon? A pile of prickly sea\nurchin-stuffed\nchestnuts, spiky shells\nand all! With these, all of\nГолд Шип's\nrivals will eat her dust! ☆",

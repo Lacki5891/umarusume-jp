@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm at the cafeteria deciding on what to\neat\nwhen...",
+            "text": "Я стою в столовой, решая, что бы мне<n> съесть,\nкак вдруг...",
             "name": "Монолог"
         },
         {
-            "text": "I was not expecting this...",
+            "text": "Такого я не ожидала...",
             "name": "Эйсин Флэш"
         },
         {
@@ -17,15 +17,15 @@
             ]
         },
         {
-            "text": "The dish I am partial to here was\nsuddenly\nremoved from the menu today\ndue to supply\nissues...",
+            "text": "Блюдо, которому я отдаю предпочтение,<n>сегодня\nвнезапно убрали из меню из-за<n>перебоев с\nпоставками...",
             "name": "Эйсин Флэш"
         },
         {
-            "text": "This has disrupted my planned food\nintake and\nhas left me at a loss for what\nto do.",
+            "text": "Это нарушило мой запланированный рацион<n>питания\nи поставило меня в тупик.",
             "name": "Эйсин Флэш"
         },
         {
-            "text": "Formulating a new menu plan now would\ncarry a\nhigh risk of introducing extended\ndelays to the\nrest of my scheduled\nactivities...",
+            "text": "Составление нового плана питания прямо<n>сейчас\nнесет высокий риск серьезных<n>задержек для всех\nостальных<n>запланированных дел...",
             "name": "Эйсин Флэш",
             "choice_data_list": [
                 "Why not take this chance to try something new?",
@@ -33,7 +33,7 @@
             ]
         },
         {
-            "text": "Formulating a new menu plan now would\ncarry a\nhigh risk of introducing extended\ndelays to the\nrest of my scheduled\nactivities...",
+            "text": "Составление нового плана питания прямо<n>сейчас\nнесет высокий риск серьезных<n>задержек для всех\nостальных<n>запланированных дел...",
             "name": "Эйсин Флэш",
             "choice_data_list": [
                 "Why not take this chance to try something new?",
@@ -41,34 +41,34 @@
             ]
         },
         {
-            "text": "Perhaps you are correct. I shall use this\n\nopportunity to expand the breadth of\nmy food\nselection here.",
+            "text": "Возможно, ты прав. Я использую эту<n>\nвозможность, чтобы расширить спектр<n> доступных\nмне блюд здесь.",
             "name": "Эйсин Флэш"
         },
         {
-            "text": "That way, I will be able to create a\nsub-plan to\ndeal with unexpected\noccurrences like what\nhappened today.",
+            "text": "Таким образом я смогу сформировать<n> запасной\nплан на случай непредвиденных<n> обстоятельств,\nподобных сегодняшнему.",
             "name": "Эйсин Флэш",
             "choice_data_list": [
                 "You might discover something unexpectedly\ndelicious too."
             ]
         },
         {
-            "text": "Indeed. If that is the case, perhaps this\nchange of\nplans will be quite beneficial.",
+            "text": "Действительно. Если так, то эта смена<n>планов\nможет оказаться весьма полезной.",
             "name": "Эйсин Флэш"
         },
         {
-            "text": "Danke schön for your help.",
+            "text": "Danke schön за помощь.",
             "name": "Эйсин Флэш"
         },
         {
-            "text": "It is as you say. All that remains is for me\nto\nperform a swift reworking of my plan.",
+            "text": "Поблагодарив меня, Эйшин Флэш<n>возвращается к\nвыбору блюда для обеда.",
             "name": "Эйсин Флэш"
         },
         {
-            "text": "I will check my planned nutritional\nintake for\ntoday and compare it to the\nmenu items that are\ncurrently displayed.",
+            "text": "Все так, как ты и говоришь. Мне остается<n>лишь\nоперативно пересмотреть свой план.",
             "name": "Эйсин Флэш"
         },
         {
-            "text": "Danke schön for your help.",
+            "text": "Я сверю запланированную на сегодня норму<n>\nпитательных веществ с позициями меню,<n>\nпредставленными на витрине в данный<n>момент.",
             "name": "Эйсин Флэш"
         },
         {

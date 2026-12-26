@@ -3,23 +3,23 @@
     "text_block_list": [
         {
             "name": "Уиннинг Тикит",
-            "text": "<i>This is Ticket! Go straight for a while, then cyuuu \ndiagonally left and after you're through the byooo part \nyou should see the plane!</i>"
+            "text": ""
         },
         {
             "name": "Токай Тэйо",
-            "text": "<i>Teio here! I have no clue what you're saying, \nget me some directions. Over!</i>"
+            "text": "На связи Тэйо! Я понятия не имею, что всё<n>это\nзначит, так что дай нормальные<n>указания! Конец\nсвязи!"
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "Here it is… the wings are wrecked but the power unit looks \nessentially intact. I think we can make great use of that."
+            "text": "Так вот он какой, прототип... Крылья<n>повреждены,\nно двигатель, похоже, цел.<n>Если так, мы сможем\nвосстановить машину."
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "…… Taishin, can you help?"
+            "text": "...Тайшин, ты справишься с этим?"
         },
         {
             "name": "Нарита Таисин",
-            "text": "Mm, I just need to take it apart into chunks that fit \non the truck, right? I'll fix any small issues while at it."
+            "text": "Хм. Мне нужно разобрать его, чтобы<n>погрузить на\nгрузовик. По ходу дела<n>постараюсь починить то,\nчто смогу."
         },
         {
             "name": "Нарита Таисин",
@@ -27,27 +27,27 @@
         },
         {
             "name": "Нарита Таисин",
-            "text": "(Even the welding angles have been considered in detail. \nThese marks are from constant readjustments… As Hayahide \nsaid, you can feel just how much work went into this…)"
+            "text": "(Видно, какие мельчайшие изменения они<n>внесли в\nугол сварки, да и внутри заметны<n>следы\nпеределок. Хаяхидэ была права —<n>очевидно, что в\nэтот самолёт вложили уйму<n>времени и сил...)"
         },
         {
             "name": "Нарита Таисин",
-            "text": "(But even so… they couldn't succeed……)"
+            "text": "(Но... даже со всеми доработками они не<n>смогли\nдостичь своей цели...)"
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "How's it, Taishin!? \nSee anything useful as a mechanical engineer?"
+            "text": "Как успехи, Тайшин?! Думаешь, сможешь<n>\nиспользовать свои таланты Инженера, чтобы\n<n>починить самолёт?"
         },
         {
             "name": "Нарита Таисин",
-            "text": "Hm? Umm… hmm? There's something here \nnot on the researcher's plane… This the part \nshe said lead it to crash maybe? But—"
+            "text": "А? Э-э... Хм? Тут есть деталь, которой<n>нет в её\nтекущей тестовой модели. Не то ли<n>это изменение,\nиз-за которого, по её<n>словам, произошло\nкрушение? Но..."
         },
         {
             "name": "Нарита Таисин",
-            "text": "This can't be it… if anything, it's what let it fly this far. \nAnd the improvements to be made are actually really obvious."
+            "text": "Не думаю, что это ошибка... Скорее уж<n>самолёт\nпролетел так далеко именно<n>благодаря её\nдоработке. Да и улучшение,<n>которые нам нужно\nвнести, видны с первого<n>взгляда."
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "Really!? What a relieeeeeff! \nThat should take a load off her shoulders too!"
+            "text": "Серьёзно?! Как же мне отлегчило! Спорим,<n>это\nснимет хотя бы часть той вины, которую<n>она\nчувствовала!"
         },
         {
             "name": "Нарита Таисин",
@@ -55,7 +55,7 @@
         },
         {
             "name": "Нарита Таисин",
-            "text": "(I hated failing… I didn't want to lose. \nI thought it only showed my own weakness.)"
+            "text": "(Раньше я думала... что мне не нужно<n>\nзацикливаться на ошибках или поражениях.<n>В конце\nконцов, зачем мне застревать в<n>собственной\nслабости?)"
         },
         {
             "name": "Нарита Таисин",
@@ -63,35 +63,35 @@
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "Everything has been loaded up. \nIt's on you now, chauffeur Teio!"
+            "text": "Мы закончили погрузку обломков. Тэйо,<n>можешь\nвести грузовик обратно в<n>мастерскую."
         },
         {
             "name": "Токай Тэйо",
-            "text": "<i>Wah</i>— Whoa, whoa, whoa, whoa……! Oh jeez!!"
+            "text": "У-у-у-ва-а-а! Ой-ёй-ёй!"
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "It would seem the heavy load is quite troubling. \n… I forgot a truck like this drives very differently."
+            "text": "Похоже, он плохо слушается руля из-за<n>тяжёлого\nгруза. Я просчиталась — думала,<n>что управлять\nэтим грузовиком всё равно<n>что любой другой\nмашиной."
         },
         {
             "name": "Токай Тэйо",
-            "text": "—But we can't well give up, can we?"
+            "text": "Может и так, но сдаваться пока рановато!"
         },
         {
             "name": "Токай Тэйо",
-            "text": "We won't lose! Won't give up!! \nAnd we're flying that plane!"
+            "text": "Это лишь небольшая заминка, но мы не<n>позволим ей\nнас остановить! Мы заставим<n>этот самолёт <i>летать!</i>"
         },
         {
             "name": "Токай Тэйо",
-            "text": "Prodigal Driver Teio's on the scene!! \nHer driving skills will make short work of tow trucks!"
+            "text": "Гениальный водитель к вашим услугам! С<n>моими\nсупер-навыками вождения грузовиков<n>доставить эту\nкрошку к месту назначения<n>будет проще простого!"
         },
         {
             "name": "Токай Тэйо",
-            "text": "We worked our asses off to get this thing running. I'm not \nletting anything break up this chain of dreams and wishes!"
+            "text": "Мы вкалывали как ненормальные, чтобы<n>сдвинуть\nэту штуку с места. Нельзя<n>допустить, чтобы труды\nкаждого пропали<n>даром!"
         },
         {
             "name": "Токай Тэйо",
-            "text": "And I can't let Double Turbo take all the credit!"
+            "text": "Я выдам кое-что покруче, чем Дабл Турбо!"
         },
         {
             "name": "Твин Турбо",
@@ -99,7 +99,7 @@
         },
         {
             "name": "Токай Тэйо",
-            "text": "Hold on everyone, we're blasting off!"
+            "text": "Так, девчонки! Нажимаем газ <i>в пол!</i>"
         },
         {
             "name": "???",
@@ -107,91 +107,91 @@
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "…… Hmm? Was that a voice? \n………Ahh!"
+            "text": "Хм? Мне показалось, я слышала чей-то<n>голос...\nОй!"
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "<i>This is Ticket! A car's approaching Teio! \nI think they're trying to say something!</i>"
+            "text": "Тикет на связи! Сзади вас догоняет ещё<n>одна\nмашина! Водитель что-то кричит!"
         },
         {
             "name": "Токай Тэйо",
-            "text": "Car……? Oh, it's true! They're coming at us real fast."
+            "text": "Машина? О! Да, вижу! Она несётся на нас<n>на\nсупер-скорости!"
         },
         {
             "name": "???",
-            "text": "Waaaiit uuuup! Give it baaaack! Plane thiieeeves!"
+            "text": "Погодите-е-е! Верните-е-е! Чёртовы воры<n>\nсамолёто-о-ов!"
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "P-plane thieves!? Pull over for a minute!"
+            "text": "В-воры самолётов?! Останови грузовик!"
         },
         {
             "name": "???",
-            "text": "―I see. You people work for the owner of this craft, yes? \nOk, I understand."
+            "text": "Понимаю. Вы перевозите самолёт от имени<n>его\nвладельца. Ясно."
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "I'm glad we cleared up that thief misunderstanding. \nAnd you are? What do you want with us… no, this plane?"
+            "text": "Рада, что мы смогли уладить это<n>недоразумение.\nОднако кто вы? Почему вы<n>преследовали нас —\nвернее, самолёт?"
         },
         {
-            "name": "Metal Researcher",
-            "text": "Studying metals is my calling. I've been coming here to \nresearch this abandoned craft, and I'd appreciate if you \ndidn't take away my research subject!"
+            "name": "Исследовательница металлообработки",
+            "text": "Я зарабатываю на жизнь изучением металлов<n>и\nсовершала поездки сюда, чтобы<n>исследовать\nобломки. Была бы признательна,<n>если бы вы не\nувозили мой драгоценный<n>образец!"
         },
         {
             "name": "Нарита Таисин",
-            "text": "It's ours though?"
+            "text": "Извините, конечно, но этот самолёт<n>принадлежит\nнам."
         },
         {
-            "name": "Metal Researcher",
-            "text": "Well yes, it would seem that way. \nSo hand it over please!"
+            "name": "Исследовательница металлообработки",
+            "text": "Да, похоже на то. Вот почему я и прошу<n>вас\nотдать его мне!"
         },
         {
             "name": "Бива Хаяхидэ",
-            "text": "We cannot do that. As you can see, we are \nrecovering this aircraft. The technology it holds \nmust be incorporated into a new model."
+            "text": "Боюсь, это невозможно. Как видите, мы уже\n<n>забрали самолёт. Мы хотим использовать<n>его\nтехнологии как трамплин для следующей<n>тестовой\nмодели."
         },
         {
-            "name": "Metal Researcher",
-            "text": "Oho, now that's great news! You see, I've been \nso very impressed looking at this engine!"
+            "name": "Исследовательница металлообработки",
+            "text": "Что ж, это великолепные новости! На самом<n>деле я\nкак раз изучала двигатель этого<n>летательного\nаппарата, и его<n>характеристики меня чрезвычайно<n>\nвпечатлили!"
         },
         {
-            "name": "Metal Researcher",
-            "text": "To try and make a box of metal fly, oh the madness! \nBut this craft holds the potential to make it reality!"
+            "name": "Исследовательница металлообработки",
+            "text": "Мне было интересно, что за эксцентрик<n>попытался\nполететь на этой куче металла,<n>но в её\nконструкции более чем достаточно<n>деталей,\nубеждающих меня в том, что это<n>вполне реально!"
         },
         {
-            "name": "Metal Researcher",
-            "text": "Wouldn't it fly if you changed the material of the fuselage…? \nWith the iron-based alloy I came up with!!"
+            "name": "Исследовательница металлообработки",
+            "text": "Сможет ли самолёт взлететь, если<n>использовать\nдругой металл? Вдруг если мы<n>применим стальной\nсплав моего собственного<n>состава!"
         },
         {
-            "name": "Metal Researcher",
-            "text": "That's been on my mind, you see. \nI want a plane to fly by using my alloy!!"
-        },
-        {
-            "name": "Уиннинг Тикит",
-            "text": "You found a dream upon seeing this plane too!?"
+            "name": "Исследовательница металлообработки",
+            "text": "Я бы с удовольствием посмотрела, как<n>самолёт из\nмоего стального сплава<n>поднимется в небо! Видите\nли, я весьма<n>заинтересована."
         },
         {
             "name": "Уиннинг Тикит",
-            "text": "She's just like her!! They're connected through this plane! \nOoooh the dramaaa! Owwooooohh!!"
+            "text": "Так ты хочешь сказать, что этот самолёт<n>\nвдохновил и твою мечту тоже?!"
+        },
+        {
+            "name": "Уиннинг Тикит",
+            "text": "Ты прямо как наша подруга! Этот самолёт —<n>общая\nнить, которая связывает вас! Ка-ак<n>же это\n<i>трогательно!</i> Уа-а-агх!"
         },
         {
             "name": "Нарита Таисин",
-            "text": "… The old mentor's plane drew in this researcher……"
+            "text": "...Самолёт старого инженера призвал эту\n<n>исследовательницу."
         },
         {
             "name": "Нарита Таисин",
-            "text": "(Without going through the failures… and coming to retrieve \nthem now… we would've never met this researcher.)"
+            "text": "(Если бы самолёт не разбился... Если бы<n>мы не\nпришли забрали его... То никогда бы<n>не встретили\nэтого человека.)"
         },
         {
             "name": "Нарита Таисин",
-            "text": "(Hayahide said failures are part of a history…… \nIs this what she meant?)"
+            "text": "(Хаяхидэ сказала, что ошибки — это часть<n>истории\nданного проекта... Возможно,<n>именно это она и\nимела в виду.)"
         },
         {
             "name": "Нарита Таисин",
-            "text": "(… I'm here because of what I've gone through as well. \nIf I'd won all my races easily…)"
+            "text": "(Я ведь тоже здесь в результате своей<n>личной\nистории. Если бы я с лёгкостью<n>выигрывала\nабсолютно каждый забег...)"
         },
         {
             "name": "Нарита Таисин",
-            "text": "(… Things could be very different now.)"
+            "text": "(...Мои отношения со всеми, вероятно,<n>сложились\nбы совсем по-другому.)"
         },
         {
             "name": "Нарита Таисин",
@@ -199,19 +199,19 @@
         },
         {
             "name": "Нарита Таисин",
-            "text": "Would you…… mind maybe…… lending us a hand?"
+            "text": "Послушайте... Не могли бы вы... оказать нам\n<n>помощь?"
         },
         {
             "name": "Нарита Таисин",
-            "text": "We have… another researcher for you to meet. \nCome with us."
+            "text": "Понимаете... У нас есть кое-кто, кто<n>работает в\nосновном над исследовательской<n>частью. Мы бы\nхотели, чтобы вы пошли с<n>нами и помогли ей."
         },
         {
             "name": "Уиннинг Тикит",
             "text": "Taishin……!"
         },
         {
-            "name": "Metal Researcher",
-            "text": "―Ohoho, you were a step ahead of me, huh. \nBut a joint research project is music to my ears!"
+            "name": "Исследовательница металлообработки",
+            "text": "Хи-хи-хи. Опередила меня. Для меня будет<n>честью\nприсоединиться к исследовательской<n>группе!"
         }
     ]
 }

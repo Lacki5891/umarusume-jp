@@ -10,12 +10,15 @@
             "name": "Монолог"
         },
         {
-            "text": "She tries to figure out what that\n\"something\"\nmight be and concludes\nthat she lacks what they\npossess—an iron\nwill to succeed.",
+            "text": "Пытаясь понять, что это за<n> «что-то», Хаяхиде\nприходит к<n> выводу: ей недостаёт их железной<n>\nволи к успеху.",
             "name": "Монолог"
         },
         {
-            "text": "Upon reaching this conclusion, she asks\nme to\nincrease her training intensity so\nshe won't lose at\nthe Kikuka Sho.",
-            "name": "Монолог"
+            "text": "Поэтому она просит меня повысить<n> нагрузку на\nтренировках, чтобы<n> не проиграть на Кикка Сё.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Кикка Сё"
+            ]
         }
     ]
 }

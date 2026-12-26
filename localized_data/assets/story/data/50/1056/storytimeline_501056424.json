@@ -6,15 +6,18 @@
             "name": "Монолог"
         },
         {
-            "text": "She breathes a sigh of relief, thinking\nher next\nrace will not be as difficult,\nbut...",
+            "text": "Она вздыхает с облегчением, думая,<n>что её\nследующий забег не будет таким<n>трудным, но...",
             "name": "Монолог"
         },
         {
-            "text": "Fate decides her next challenge will be\nthe\nKikuka Sho.",
-            "name": "Монолог"
+            "text": "Судьба решает, что её следующим<n>вызовом\nстанет Kikuka Sho.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Kikuka Sho"
+            ]
         },
         {
-            "text": "The thought of another large-scale\nchallenge has\nMatikanefukukitaru\nshrieking with dismay.",
+            "text": "Мысль о ещё одном масштабном<n> испытании\nзаставляет Матиканэфукукитару<n> визжать от\nиспуга.",
             "name": "Монолог"
         }
     ]

@@ -2,38 +2,38 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "As a reward for her working so hard\nevery day, we\ngo to a popular cake shop\non our way back after\na day out.",
+            "text": "В награду за её ежедневные<n>усердные старания\nна обратном пути<n>после прогулки мы заходим в\nпопулярную<n>кондитерскую.",
             "name": "Монолог"
         },
         {
-            "text": "A thirty-minute wait... I should've\nexpected as\nmuch, seeing how popular\nthis place is. But we've\nfinally reached\nthe front.",
+            "text": "Тридцать минут ожидания... Стоило<n>ожидать\nчего-то подобного, учитывая<n>популярность этого\nзаведения. Но мы<n>наконец добрались до начала\nочереди.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "What an insanely popular shop!"
             ]
         },
         {
-            "text": "Yes, the cake is extremely popular, and\nonly a\nlimited number are sold each day!\nEvery time I go\nby this place, I yearn\nfor—",
+            "text": "Да, этот торт невероятно<n>популярен, и в день\nпродаётся лишь<n>ограниченное количество! Всякий\nраз,<n>проходя мимо этого места, я так<n>жаждала...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ahem... I mean, it has caught my eye and\nI've\nbeen slightly curious.",
+            "text": "Кхм... То есть, я хотела сказать,<n>он привлёк\nмоё внимание и вызвал лёгкое<n>любопытство.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Oh! It's finally our turn! I'm feeling kinda\nguilty\nabout this though.",
-            "name": "Girl with Hair Tied Back"
+            "text": "О! Наконец-то наша очередь!<n>Правда, меня\nнемного гложет чувство<n>вины.",
+            "name": "Девушка с собранными волосами"
         },
         {
-            "text": "I know! It has as many calories as three\nbowls of\nramen! Good thing I planned\nahead and lost some\nweight beforehand!",
-            "name": "Girl with Short Hair"
+            "text": "Понимаю! В нём калорий как в трёх<n>мисках\nрамэна! Хорошо, что я заранее<n>всё спланировала и\nсбросила немного<n>веса!",
+            "name": "Девушка с короткой стрижкой"
         },
         {
             "text": "Huh?!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Wh-wh-wh-what should I do?! I was\ntotally and\nutterly unprepared for this!",
+            "text": "Ч-ч-ч-что же мне делать?! Я<n>совершенно,\nабсолютно к такому не<n>готова!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Don't worry, your weight is well under control!",
@@ -41,7 +41,7 @@
             ]
         },
         {
-            "text": "Wh-wh-wh-what should I do?! I was\ntotally and\nutterly unprepared for this!",
+            "text": "Ч-ч-ч-что же мне делать?! Я<n>совершенно,\nабсолютно к такому не<n>готова!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Don't worry, your weight is well under control!",
@@ -53,43 +53,43 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Color me impressed! To think you have\nsuch an\nexcellent grasp of my physical\ncondition.",
+            "text": "Я поражена! Подумать только, ты<n>настолько\nпревосходно осведомлён о моём<n>физическом состоянии.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "A-although, when I think about it. That\nin itself is rather\nembarrassing.",
+            "text": "Х-хотя, если подумать... Это само<n>по себе\nдовольно смущает.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Oh! N-never mind me. I'm merely talking\nto\nmyself.",
+            "text": "Ох! Н-не обращай внимания. Я<n>просто говорю\nсама с собой.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Anyhow, now I can relax and enjoy the\ncake.\nHehe. ♪ I've waited a long time\nfor this!",
+            "text": "Как бы то ни было, теперь я могу<n>расслабиться\nи насладиться тортом. Хи-<n>хи. ♪ Я так долго этого\nждала!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Gasp!</i> Y-yes, of course. If I run after I\neat, I should\nbe able to burn it off\nbefore it's too late!",
+            "text": "Мы с Мэджиро МакКуин вместе<n>наслаждаемся\nвосхитительным тортом.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Three servings of noodles would be\naround 1,030\ncalories. Therefore, if I\nrun for two hours...",
+            "text": "<i>Ах!</i> Д-да, конечно. Если я<n>побегаю\nпосле еды, то смогу всё сжечь,<n>пока не стало\nслишком поздно!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "No. I would need to include the broth in\nthat\ncalculation as well, I'll add an\nincline dash to my\ntraining too.",
+            "text": "Три порции лапши — это около 1030<n>калорий.\nСтало быть, если я буду бегать<n>два часа...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "And then I can do three pork slices'\nworth of\njogging as a cooldown. My plan\nis flawless!",
+            "text": "Нет. Мне нужно включить в эти<n>расчёты ещё и\nбульон, так что я добавлю<n>к тренировке рывки в\nгору.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "With that, I can relax and enjoy the\ncake. I shall\nthoroughly savor it and then\nproperly execute my\nplan.",
+            "text": "А в качестве заминки пробегусь<n>трусцой на три\nкусочка свинины. Мой<n>план безупречен!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Three ramen bowls' worth of running!",
+            "text": "Вот теперь я могу со спокойной<n>душой\nнасладиться тортом. Я посмакую<n>его от всего\nсердца, а затем как<n>следует приведу свой план в\nдействие.",
             "name": "Мэдзиро МакКуин"
         },
         {

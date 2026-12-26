@@ -2,55 +2,58 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "With the autumn Tenno Sho soon\napproaching,\nan unexpected visitor\ncomes looking for\nMatikanefukukitaru.",
-            "name": "Монолог"
+            "text": "В преддверии осеннего Tenno Sho\nк<n>Матиканэфукукитару приходит неожиданный<n>гость.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "осеннего Tenno Sho"
+            ]
         },
         {
-            "text": "Excuse me, but... is Fukukitaru here?",
+            "text": "Извини, но... Фукукитару здесь?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Suzuka?! Is it really you?! What are you\ndoing\nhere?!",
+            "text": "Сузука?! Это правда ты?! Что ты<n>здесь\nделаешь?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's been ages, or maybe it hasn't...",
+            "text": "Целая вечность прошла, а может и<n>нет...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's one of those... or maybe in between.\nUm, do\nyou have a minute? I'd like to\ntalk with you and\nyour trainer.",
+            "text": "Что-то из этого... или, может<n>быть, что-то\nсреднее. Эм, у тебя есть<n>минутка? Я бы хотела\nпоговорить с тобой<n>и твоим тренером.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oh, wow! It really feels like autumn\noutside. The\ntaste of steamy, roasted\nsweet potatoes and\nchestnuts makes this\nseason such a happy time!",
+            "text": "Ох, вау! На улице и правда<n> чувствуется осень.\nВкус дымящегося<n> жареного батата и каштанов\nделает этот<n> сезон таким счастливым временем!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Happy, huh? Hey, Fukukitaru... Are you\nhappy\nnow?",
+            "text": "Счастливым, да? Эй, Фукукитару...<n>Ты теперь\nсчастлива?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Huh? Why do you ask?",
+            "text": "А? Почему ты спрашиваешь?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I was wondering if things have changed\nfor you.\nAt one point, you seemed\npretty lost.",
+            "text": "Мне было интересно, изменилось ли<n> что-нибудь\nдля тебя. В какой-то момент<n> ты казалась\nдовольно потерянной.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oh, right... I'm so sorry about what\nhappened\nback at the Kinko Sho. I've\nbeen wanting to\napologize to you\nagain...",
+            "text": "Ох, точно... Мне так жаль из-за<n> того, что\nпроизошло тогда на Kinko Sho.<n> Я хотела\nизвиниться перед тобой ещё<n> раз...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But if I had to say one way or the other, I\nthink I\nreally am happy these days.\nProbably!",
+            "text": "Но если бы мне пришлось дать<n>однозначный\nответ, я думаю, что в эти<n>дни я действительно\nсчастлива. Наверное!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I have so many precious people in my\nlife now,\nlike my trainer and my fans!",
+            "text": "Теперь в моей жизни столько<n>дорогих мне\nлюдей, например, мой тренер<n>и мои фанаты!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm having so much fun giving my best in\nmy\nraces—experiencing the ups and\ndowns of running\nwith everyone.",
+            "text": "Мне так весело выкладываться на<n> полную в своих\nзабегах — переживать<n> взлёты и падения, бегая\nвместе со всеми.",
             "name": "Матиканэфукукитару"
         },
         {
@@ -58,7 +61,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But even more than that, I found the way\nto\nbecome happy on a\n\nsuper-ultra-mega-great-blessing level!",
+            "text": "Но даже больше этого, я нашла<n> способ стать\nсчастливой на уровне супер-<n>\nультра-мега-огромного- благословения!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -66,51 +69,51 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The secret is... not dying!",
+            "text": "Секрет в том... чтобы не умирать!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I mean, if you want to keep spending\ntime with\nthe people important to you,\nyou've got to live as\nlong as you can,\nright?",
+            "text": "В смысле, если ты хочешь<n> продолжать проводить\nвремя с важными<n> для тебя людьми, ты должна\nпрожить как<n> можно дольше, верно?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "A hundred years is better than fifty! Two\nhundred\nis even better! Just think about\nall that extra time!\nLong live long life!",
+            "text": "Сто лет лучше, чем пятьдесят! А<n> двести — ещё\nлучше! Только подумай обо<n> всём этом\nдополнительном времени! Да<n> здравствует долгая\nжизнь!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Long life... I'm so happy to hear that you\nfound\nwhat makes you happy,\nFukukitaru.",
+            "text": "Долгая жизнь... Я так рада<n> слышать, что ты\nнашла то, что делает<n> тебя счастливой,\nФукукитару.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "What about you, Suzuka? Are you\nhappy?",
+            "text": "А как насчёт тебя, Сузука? Ты<n>счастлива?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hmm... I guess I'm okay. But there is still\n\nsomething holding me back...",
+            "text": "Хм-м... Думаю, я в порядке. Но всё<n>ещё есть\nчто-то, что сдерживает меня...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I haven't reached it yet—the other side\nof speed.",
+            "text": "Я ещё не достигла её — обратной<n>стороны\nскорости.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Right, you told me about that before.\nDo you\nthink you'll get there?",
+            "text": "Точно, ты говорила мне об этом<n>раньше. Как\nдумаешь, ты туда доберёшься?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm getting close, I think. I get the\nfeeling that's\nwhere my happiness lies.",
+            "text": "Думаю, я уже близко. У меня такое<n>чувство,\nчто именно там кроется моё<n>счастье.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It may only last for a moment, but I'm\ngoing to\nfind a way to be just as happy\nas you.",
+            "text": "Возможно, это продлится лишь<n> мгновение, но я\nнайду способ стать<n> такой же счастливой, как и\nты.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Oh, I have to get going now. I still\nhaven't\nfinished all the race entry\npaperwork.",
+            "text": "Ох, мне пора идти. Я всё ещё не<n>закончила со\nвсеми бумагами для участия<n>в забеге.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Okay! See you later, Suzuka!",
+            "text": "Окей! Увидимся позже, Сузука!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Suzuka!"
@@ -124,11 +127,11 @@
             ]
         },
         {
-            "text": "Thank you very much. I'm doing very\nwell right\nnow, so I think I'll be just fine.",
+            "text": "Большое спасибо. Прямо сейчас у<n>меня всё\nочень хорошо, так что думаю, я<n>буду в полном\nпорядке.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "They both see happiness in completely\ndifferent\nways, and both of them have\nfound their own\npaths.",
+            "text": "Они обе видят счастье совершенно<n>по-разному,\nи обе нашли свои<n>собственные пути.",
             "name": "Монолог"
         },
         {

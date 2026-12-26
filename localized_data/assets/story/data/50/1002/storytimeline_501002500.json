@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Today I'm conducting time trials with\nSilence\nSuzuka to measure her progress.",
+            "text": "Сегодня я провожу контрольные<n>забеги на время\nс Сайленс Сузукой,<n>чтобы оценить её прогресс.",
             "name": "Монолог"
         },
         {
@@ -17,7 +17,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "<i>Huff... Huff...</i> How was my... time?",
+            "text": "<i>Хаа... Хаа...</i> Как... моё<n>время?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "You've gotten even faster!"
@@ -28,11 +28,11 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "My legs were tingling with each stride,\nand I just\ncouldn't stop them.",
+            "text": "С каждым шагом в ногах ощущалось<n>приятное\nпокалывание, и я просто не<n>могла остановиться.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "And what used to be distant scenery\nseemed so\nclear. It felt amazing.",
+            "text": "А пейзаж, который раньше казался<n>далёким, был\nвиден так чётко. Это<n>потрясающее ощущение.",
             "name": "Сайленс Судзука"
         },
         {

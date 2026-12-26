@@ -2,38 +2,38 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "On my lunch break, I look for Mejiro\nMcQueen to\ndiscuss her training\nschedule.",
+            "text": "В обеденный перерыв я ищу Мэджиро<n>МакКуин,\nчтобы обсудить график её<n>тренировок.",
             "name": "Монолог"
         },
         {
-            "text": "One, two, three... H-huh?",
+            "text": "Раз, два, три... А-а?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Sigh...</i> It seems I can't do it after all...",
+            "text": "<i>Вздох...</i> Похоже, у меня всё-<n>таки\nничего не выходит...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...Ahh! Trainer! How long have you been\nstanding\nthere?!",
+            "text": "...Ах! Тренер! И давно ты здесь<n>стоишь?!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Not very long."
             ]
         },
         {
-            "text": "<i>Gulp!</i> But still... you s-saw my... terrible\ndancing?",
+            "text": "<i>Ох!..</i> Но всё же... ты в-<n>видел мой...\nужасный танец?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Please know I don't usually dance this\npoorly! I'm\njust... unaccustomed to pop\nmusic.",
+            "text": "Пожалуйста, знай, обычно я танцую<n>вовсе не\nтак плохо! Просто я... не<n>привыкла к поп-музыке.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Be that as it may, I must live up to\nexpectations\natop the stage as well as\non the racecourse. That\nis a mark of a\ntrue Mejiro.",
+            "text": "Как бы то ни было, я должна<n>оправдать\nожидания как на сцене, так и<n>на ипподроме. Это\nпризнак истинной<n>представительницы семьи Мэджиро.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "No need to worry. I will be dancing like\na star in\nno time!",
+            "text": "Не стоит беспокоиться. Совсем<n>скоро я буду\nтанцевать не хуже звезды!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I can help you with your practice if you'd like.",
@@ -41,7 +41,7 @@
             ]
         },
         {
-            "text": "No need to worry. I will be dancing like\na star in\nno time!",
+            "text": "Не стоит беспокоиться. Совсем<n>скоро я буду\nтанцевать не хуже звезды!",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I can help you with your practice if you'd like.",
@@ -49,23 +49,23 @@
             ]
         },
         {
-            "text": "N-no, that's quite all right!",
+            "text": "Н-нет, что ты, право, не стоит!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Sigh...</i> But that look on your face... I can\nsee that\nnothing I say will sway you.\nGood grief, you are\nquite the worrywart.",
+            "text": "<i>Вздох...</i> Но по твоему<n>лицу... я вижу,\nчто мои слова тебя не<n>переубедят. Боже мой, какой\nже ты всё-<n>таки беспокойный.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "W-well then... Um... If I make a fool of\nmyself,\nplease don't laugh at me.",
+            "text": "Н-ну хорошо... Эм... Если я<n>выставлю себя\nдурочкой, пожалуйста, не<n>смейся надо мной.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Well... it's true I've been focused solely\non the\nchoreography. Perhaps that's why\nI'm not getting\nit quite right.",
+            "text": "Я присоединяюсь к тренировке<n>Мэджиро МакКуин\nи помогаю ей освоить<n>танец.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I'm grateful for your advice. I shall start\nby\nreading the lyrics of the song!",
+            "text": "Что ж... правда, я сосредоточилась<n>исключитель\nно на хореографии. Возможно,<n>именно поэтому у\nменя не всё получается<n>как надо.",
             "name": "Мэдзиро МакКуин"
         },
         {

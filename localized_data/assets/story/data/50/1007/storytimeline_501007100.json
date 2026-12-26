@@ -2,77 +2,83 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "<i>Fsshhh... Fsshhh...</i>",
+            "text": "<i>Ш-ш-шух... Ш-ш-шух...</i>",
             "name": "Монолог"
         },
         {
-            "text": "A gentle breeze swirls by the beach at\nnight, and\nthe air is awash with the\nsoothing lull of the\nwaves...",
+            "text": "Ночной пляж обдувает лёгкий<n>ветерок, и воздух\nнапоён убаюкивающим<n>шумом волн...",
             "name": "Монолог"
         },
         {
-            "text": "The tranquility is far removed from the\nchaos of\nthe city. What in the world am I\ndoing here?",
+            "text": "Это умиротворение так далеко от<n>городской\nсуеты. Что я вообще здесь<n>делаю?",
             "name": "Монолог"
         },
         {
-            "text": "It's the... OCEEEAAAN!",
+            "text": "Это же... МООООРЕ!",
             "name": "Голд Шип"
         },
         {
-            "text": "Hey, hey, hey! This is no time to be a\nzombie,\nTrainer!",
+            "text": "Эй, эй, эй! Не время прикидываться<n>зомби,\nТренер!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Aaaaah!"
             ]
         },
         {
-            "text": "All right! On your feet! The time for you\nto\nawaken has come!",
+            "text": "Так, подъём на ноги! Пришло время<n>пробудиться\nото сна!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Wh-what's going on?!"
             ]
         },
         {
-            "text": "What? Seriously? You don't remember?",
+            "text": "Чего? Серьёзно? Ты ничегошеньки не<n>помнишь?",
             "name": "Голд Шип"
         },
         {
-            "text": "One fateful day, the sky turned black,\nand all\nhope disappeared from the\nworld... or did it?",
+            "text": "В один роковой день небо<n>почернело, и всякая\nнадежда покинула<n>этот мир... или нет?",
             "name": "Голд Шип"
         },
         {
             "text": "Fortunately, the universe has me, the\ngreat savior\nof the world, Голд Шип, on\ntheir side!",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "Голд Шип"
+            ]
+        },
+        {
+            "text": "Я пересекала океаны и взбиралась<n>на горы в\nпоисках Эдема, и всё ради<n>спасения этого мира!",
             "name": "Голд Шип"
         },
         {
-            "text": "I've crossed oceans and climbed\nmountains in\nsearch of Eden, all so I\ncould save the world!",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "Hearing the word \"Eden\" brings back\nsome hazy\nmemories...",
+            "text": "Слово «Эдем» всколыхнуло в голове<n>смутные\nвоспоминания...",
             "name": "Монолог"
         },
         {
-            "text": "...That's right. It all started a few days\nago.",
+            "text": "...Точно. Всё началось несколько<n>дней назад.",
             "name": "Монолог"
         },
         {
-            "text": "I was walking along thinking about the\nupcoming\nTwinkle Series when...",
-            "name": "Монолог"
+            "text": "Я шёл по улице, размышляя о<n>предстоящей\nTwinkle Series, как вдруг...",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Twinkle Series"
+            ]
         },
         {
-            "text": "Hey, Trainer! Lend me an ear!",
+            "text": "Эй, Тренер! Слушай сюда!",
             "name": "Голд Шип"
         },
         {
-            "text": "I was digging in a field to investigate the\nbedrock\nwhen guess what?",
+            "text": "Копалась я тут в поле, исследовала<n>горные\nпороды, и угадай что?",
             "name": "Голд Шип"
         },
         {
-            "text": "I found the Book of Secrets!",
+            "text": "Я откопала Книгу тайн!",
             "name": "Голд Шип"
         },
         {
-            "text": "\"The land of Eden is a utopia that can\nonly be\nreached by the Umamusume who\nwields the\nultimate power...\"",
+            "text": "«Земля Эдема — это утопия, достичь<n>которой\nпод силу лишь Уме, обладающей<n>абсолютной силой...»",
             "name": "Голд Шип"
         },
         {
@@ -80,64 +86,67 @@
             "name": "Голд Шип"
         },
         {
-            "text": "This means I'm the chosen Umamusume,\nright?\nRight?",
+            "text": "Это значит, что я избранная Ума,<n>сечёшь? Ну\nскажи!",
             "name": "Голд Шип"
         },
         {
-            "text": "Oooh! I'm pumped!",
+            "text": "У-у-ух! Как же я заряжена!",
             "name": "Голд Шип"
         },
         {
-            "text": "Wait, would the real Book of Secrets\nsign off with\na \"yours truly\"?",
+            "text": "Постой, разве настоящая Книга\nтайн<n>подписалась бы «искренне твоя»?",
             "name": "Монолог",
             "choice_data_list": [
                 "Seems fishy..."
             ]
         },
         {
-            "text": "You're doubting the veracity of this\nbook?! The\nvery land of Eden yearns for\nme! Clearly, you\ndon't understand how\nimportant I am!",
+            "text": "Ты что, сомневаешься в подлинности<n>этой\nкниги?! Да сам Эдем жаждет меня!<n>Ты явно не\nпонимаешь, насколько важна<n>такая ★★★ персона, как\nя!",
+            "name": "Голд Шип",
+            "color_text_info_list": [
+                "★★★"
+            ]
+        },
+        {
+            "text": "Не хотелось распускать руки, но ты<n>сам не\nоставил мне выбора...",
             "name": "Голд Шип"
         },
         {
-            "text": "I didn't want to get rough, but you leave\nme no\nchoice...",
-            "name": "Голд Шип"
-        },
-        {
-            "text": "In you go!",
+            "text": "Полезай внутрь!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "Gaaah! Somebody, help!"
             ]
         },
         {
-            "text": "There, there. You're okay. It's not like\nI'm gonna\nchop you up and make a\ncroquette out of you or\nanything.",
+            "text": "Ну-ну, успокойся. Я же не<n>собираюсь пустить\nтебя на фарш и<n>пожарить крокеты.",
             "name": "Голд Шип"
         },
         {
-            "text": "I must have been dragged off to this\nplace after\nthat...",
+            "text": "Должно быть, именно после этого<n>меня сюда и\nприволокли...",
             "name": "Монолог"
         },
         {
-            "text": "Anyway. Now that we're here, let's go\nover what\nwe have to do.",
+            "text": "Короче. Раз уж мы на месте, давай<n>разберёмся,\nчё нам делать.",
             "name": "Голд Шип"
         },
         {
-            "text": "Say, you wouldn't happen to have a\ncompass on\nyou, would you?",
+            "text": "Слушай, а у тебя случайно компаса<n>с собой нет?",
             "name": "Голд Шип",
             "choice_data_list": [
                 "...Come again?"
             ]
         },
         {
-            "text": "I mean, we lost everything from our\nphones to our\nfood while swimming here.",
+            "text": "Ну мы же растеряли всё, от<n>телефонов до\nжратвы, пока плыли сюда.",
             "name": "Голд Шип"
         },
         {
-            "text": "So now I don't even know which way\nhome is,\nmuch less Eden.",
+            "text": "Так что теперь я даже не знаю, в<n>какой\nстороне дом, не говоря уже об<n>Эдеме.",
             "name": "Голд Шип"
         },
         {
-            "text": "Not gonna lie—I'm not super pumped\nabout living\nthe rest of our lives here.",
+            "text": "Не буду врать — перспектива<n>торчать тут до\nконца наших дней меня не<n>особо вдохновляет.",
             "name": "Голд Шип"
         },
         {
@@ -145,7 +154,7 @@
             "name": "Монолог"
         },
         {
-            "text": "How did things come to this?!",
+            "text": "Как всё вообще докатилось до<n>такого?!",
             "name": "Монолог"
         }
     ]

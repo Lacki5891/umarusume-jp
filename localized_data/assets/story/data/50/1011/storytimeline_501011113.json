@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, not long before Grass\nWonder's debut\nrace...",
+            "text": "В один прекрасный день, незадолго<n>до\nдебютного забега Грасс Вандер...",
             "name": "Монолог"
         },
         {
@@ -10,23 +10,26 @@
             "name": "Монолог"
         },
         {
-            "text": "Whew... That'll do.",
+            "text": "Уф... Сойдёт.",
             "name": "Марузенски"
         },
         {
-            "text": "All warmed up and ready! ♪",
+            "text": "Полностью разогрелась и готова! ♪",
             "name": "Марузенски"
         },
         {
-            "text": "Okay... let's do this!",
+            "text": "Ладно... сделаем это!",
             "name": "Марузенски"
         },
         {
             "text": "Dashing off with a seemingly effortless\nburst of\nblinding speed is Марузенски,\nan Umamusume\nwho has earned herself\ncountless epithets.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Марузенски"
+            ]
         },
         {
-            "text": "I've seen her on TV, in magazines, and\nonline\nplenty of times before, but seeing\nher run in\nperson... Her form is\n<i>breathtaking.</i>",
+            "text": "Я много раз видел её по<n>телевизору, в\nжурналах и в интернете,<n>но увидеть её бег\nвживую... Её техника<n><i>захватывает дух.</i>",
             "name": "Монолог"
         },
         {
@@ -34,7 +37,7 @@
             "name": "Марузенски"
         },
         {
-            "text": "Hehe! That was fantabulous!",
+            "text": "Хе-хе! Это было просто потрясно!",
             "name": "Марузенски"
         },
         {
@@ -42,33 +45,36 @@
             "name": "Монолог"
         },
         {
-            "text": "But it seems like less of a conscious\nstrategy, and\nmore that she's so\nimpossibly fast, no one else\ncan get\nahead of her.",
+            "text": "Но это кажется не столько<n>осознанной\nстратегией, сколько тем, что<n>она настолько\nневероятно быстра, что<n>никто другой не может её\nобогнать.",
             "name": "Монолог"
         },
         {
-            "text": "All revved up... so now I floor it!",
+            "text": "Обороты набраны... а теперь я жму<n>на газ!",
             "name": "Марузенски",
             "choice_data_list": [
                 "(She has so much power!)"
             ]
         },
         {
-            "text": "A fearsome \"Beast,\" through and\nthrough. She's\nwell-deserving of the\nnickname.",
+            "text": "Наводящий ужас «Зверь», во всех<n>смыслах. Она\nвполне заслуживает этого<n>прозвища.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Grass! I didn't know you were here."
+            ],
+            "color_text_info_list": [
+                "Зверь"
             ]
         },
         {
-            "text": "I just arrived, actually. I'm ready to begin\nat your\nearliest convenience.",
+            "text": "Вообще-то, я только что пришла. Я<n>готова\nначать, как только тебе будет<n>удобно.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "We don't have time to waste on gazing\nin\nadmiration.",
+            "text": "У нас нет времени тратить его на<n>восхищённые\nвзгляды.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Let us focus squarely on our own efforts.",
+            "text": "Давай сосредоточимся исключительно<n>на наших\nсобственных усилиях.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "For sure!"
@@ -79,11 +85,11 @@
             "name": "Монолог"
         },
         {
-            "text": "I conduct her training with a\nstrengthened sense\nof purpose to help\nget her to the very top.",
+            "text": "Я провожу её тренировку с<n> усиленным чувством\nцели, чтобы помочь<n> ей добраться до самой\nвершины.",
             "name": "Монолог"
         },
         {
-            "text": "On another day...",
+            "text": "В другой день...",
             "name": "Монолог"
         },
         {
@@ -95,23 +101,23 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "W-wow... Grass's acceleration is\nincredible!",
+            "text": "В-вау... Ускорение Грасс просто<n>невероятно!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Talk about scary.",
+            "text": "Сказать, что это пугает — ничего<n>не сказать.",
             "name": "Сэйун Скай"
         },
         {
-            "text": "When she gets that \"gotcha!\" look in her\neyes,\nGrass is the last person I want to\nbe up against...",
+            "text": "Когда у неё в глазах появляется<n> этот взгляд\n«попалась!», Грасс —<n> последняя, против кого я\nбы хотела<n> выступить...",
             "name": "Сэйун Скай"
         },
         {
-            "text": "Really? That look gets me fired up!",
+            "text": "Правда? Этот взгляд меня заводит!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Well, most of us aren't masochists,\nunlike you.",
+            "text": "Ну, большинство из нас не<n>мазохисты, в\nотличие от тебя.",
             "name": "Сэйун Скай"
         },
         {
@@ -119,11 +125,11 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Only 200 left! Grass is leading!",
+            "text": "Осталось всего 200 метров! Грасс<n>лидирует!",
             "name": "Спешл Уик"
         },
         {
-            "text": "<i>Huff... huff... huff...</i>",
+            "text": "<i>Пых... пых... пых...</i>",
             "name": "Грасс Вандер"
         },
         {
@@ -131,15 +137,18 @@
             "name": "Монолог"
         },
         {
-            "text": "1,600 meters of turf in just a minute and\n\nthirty-four seconds... It's hard to believe\nthis is\nthe work of a junior-year racer!",
+            "text": "1600 метров по газону всего за<n>минуту и\nтридцать четыре секунды...<n>Трудно поверить, что\nэто результат<n>первокурсницы!",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "первокурсницы"
+            ]
+        },
+        {
+            "text": "Репортёры, пришедшие на<n>тренировочный забег,\nтакже обращают<n>внимание на Грасс Вандер.",
             "name": "Монолог"
         },
         {
-            "text": "The reporters who came to the\nscrimmage also\ntake notice of Grass\nWonder.",
-            "name": "Монолог"
-        },
-        {
-            "text": "Hooooly moly... Fantastic! What was her\nname\nagain?",
+            "text": "Обалде-е-еть... Фантастика! Как,<n>говоришь, её\nзовут?",
             "name": "Репортёр A"
         },
         {
@@ -147,19 +156,22 @@
             "name": "Симболи Рудольф"
         },
         {
-            "text": "I couldn't be happier seeing you enjoy\nthis\nscrimmage between the\nup-and-coming\nUmamusume.",
+            "text": "Я безумно рада видеть, как вам<n>нравится этот\nтренировочный забег<n>многообещающих Ум.",
             "name": "Симболи Рудольф"
         },
         {
             "text": "Oh, Симболи Рудольф! I was able to\ncapture so\nmany great pictures today!\nEspecially of that last\nrunner!",
+            "name": "Репортёр A",
+            "color_text_info_list": [
+                "Симболи Рудольф"
+            ]
+        },
+        {
+            "text": "У кого из этого поколения самый<n>большой\nпотенциал, на ваш взгляд?",
             "name": "Репортёр A"
         },
         {
-            "text": "Who in this generation has the most\npotential in\nyour eyes?",
-            "name": "Репортёр A"
-        },
-        {
-            "text": "Well, it goes without saying that every\n\nUmamusume has a great deal of\npotential.",
+            "text": "Ну, само собой разумеется, что у<n>каждой Умы\nогромный потенциал.",
             "name": "Симболи Рудольф"
         },
         {
@@ -175,43 +187,49 @@
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Mhm! Right, right! Those names have all\ncome up\na lot recently!",
+            "text": "Угу! Верно, верно! Эти имена в<n>последнее\nвремя часто всплывают!",
             "name": "Репортёр A"
         },
         {
-            "text": "I'm sure they have. But let's not forget\nGrass\nWonder.",
+            "text": "Не сомневаюсь. Но давайте не будем<n>забывать и\nо Грасс Вандер.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Oh! The Umamusume from the race just\nnow!\nWhich reminds me...",
+            "text": "О! Ума из того забега только что!<n>Что\nнапоминает мне...",
             "name": "Репортёр A"
         },
         {
-            "text": "One minute and thirty-four seconds over\na\ndistance of 1600 meters... That's the\nsame as a\ncertain record performance at\nthe Asahi Hai F.S.!",
-            "name": "Репортёр A"
+            "text": "Одна минута и тридцать четыре<n>секунды на\nдистанции 1600 метров... Это<n>точь-в-точь как то\nрекордное<n>выступление на Asahi Hai F.S.!",
+            "name": "Репортёр A",
+            "color_text_info_list": [
+                "Asahi Hai F.S."
+            ]
         },
         {
             "text": "Surely nobody could see that time and\nnot be\nreminded of the legendary Beast,\nМарузенски!",
             "name": "Репортёр A"
         },
         {
-            "text": "Yes... Now that you mention it, the\nsimilarities are\nquite the remarkable\ncoincidence.",
+            "text": "Да... Теперь, когда вы об этом<n> заговорили,\nсходство и правда является<n> весьма\nпримечательным совпадением.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Yeah, yeah! And you know what that\nmeans?",
+            "text": "Да, да! И знаете, что это значит?",
             "name": "Репортёр A"
         },
         {
             "text": "Грасс Вандер could be the next\nМарузенски! You\ncould even go so far as\nto call her the \"Beast's\nSuccessor\"!",
-            "name": "Репортёр A"
+            "name": "Репортёр A",
+            "color_text_info_list": [
+                "Преемницей Зверя"
+            ]
         },
         {
             "text": "...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Graaass! Great race! Your time was\namazing!",
+            "text": "Гра-а-асс! Отличный забег! Твоё<n>время было\nпотрясающим!",
             "name": "Спешл Уик"
         },
         {
@@ -223,15 +241,15 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Thank you, Spe.",
+            "text": "Спасибо, Спе.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "The... \"Beast's Successor,\" you say?",
+            "text": "«Преемница Зверя», говорите?",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "I sure do! Everyone in the media booth\nwas saying\nso after seeing her race\ntoday! She's got what it\ntakes to live up\nto those expectations!",
+            "text": "Уверен в этом! Все в будке прессы<n> говорили об\nэтом после того, как<n> увидели её сегодняшний\nзабег! У неё<n> есть всё необходимое, чтобы\nоправдать<n> эти ожидания!",
             "name": "Репортёр A"
         },
         {
@@ -239,19 +257,22 @@
             "name": "Репортёр A"
         },
         {
-            "text": "And just between us, it was precisely\nthat \"Hot\nRod\" who inspired me to\nbecome a huge\nUmamusume fan!",
-            "name": "Репортёр A"
+            "text": "И, только между нами, именно этот<n>«Хот-род»\nвдохновил меня стать огромным<n>фанатом Ум!",
+            "name": "Репортёр A",
+            "color_text_info_list": [
+                "Хот-род"
+            ]
         },
         {
-            "text": "Quite understandable.",
+            "text": "Вполне понятно.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Not only is she undefeated, but in just\neight races\nsince her debut, she\nachieved an unprecedented\nsum of 61\nlengths in their combined margins of\n\nvictory.",
+            "text": "Мало того, что она непобедима, так<n>ещё и\nвсего за восемь забегов с момента<n>дебюта она\nдобилась беспрецедентной<n>суммы в 61 корпус в их\nсовокупном<n>отрыве от соперниц.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "That commanding lead has inspired\npeople to\nrefer to her races as \"solo\njourneys,\" giving her\nsuch an intimidating\nreputation...",
+            "text": "Это внушительное преимущество<n>побудило людей\nназывать её забеги<n>«сольными путешествиями»,\nсоздав ей<n>такую пугающую репутацию...",
             "name": "Симболи Рудольф"
         },
         {
@@ -259,15 +280,15 @@
             "name": "Симболи Рудольф"
         },
         {
-            "text": "I know, right?! I heard they almost had\nto cancel a\nrace 'cause there weren't\nenough participants!",
+            "text": "Да, я знаю! Я слышал, им чуть не<n> пришлось\nотменить забег, потому что не<n> набралось\nдостаточно участниц!",
             "name": "Репортёр A"
         },
         {
-            "text": "It's good that it didn't come to that, but\neven so...\nThe fact that she's never found\nherself in a race\nwith a double-digit\nracer count is a crazy feat in\nits own\nright!",
+            "text": "Хорошо, что до этого не дошло, но<n> тем не\nменее... Тот факт, что она<n> никогда не\nучаствовала в забегах с<n> двузначным числом\nучастниц — это<n> безумный подвиг сам по себе!",
             "name": "Репортёр A"
         },
         {
-            "text": "That's why people started calling her the\nBeast in\nthe first place... But now, Grass\nWonder has\nentered the picture!",
+            "text": "Именно поэтому её изначально стали<n>называть\nЗверем... Но теперь на сцене<n>появилась Грасс\nВандер!",
             "name": "Репортёр A"
         },
         {
@@ -275,11 +296,11 @@
             "name": "Симболи Рудольф"
         },
         {
-            "text": "She's already this strong, and she hasn't\neven\ndebuted yet! Heck, she hasn't even\nbeen <i>scouted\nyet!</i>",
+            "text": "Она уже такая сильная, а ведь ещё<n>даже не\nдебютировала! Чёрт возьми, её<n>даже <i>ещё не\nзаметили скауты!</i>",
             "name": "Репортёр A"
         },
         {
-            "text": "And what's more, she's got that\nunshakable\nserene confidence! She\nmakes her wins look so\neffortless, other\nracers can't hope to compete!",
+            "text": "И более того, у неё есть эта<n>непоколебимая\nспокойная уверенность!<n>Она делает свои победы\nтакими лёгкими<n>на вид, что другие участницы не\nмогут и<n>надеяться составить ей конкуренцию!",
             "name": "Репортёр A"
         },
         {
@@ -287,35 +308,35 @@
             "name": "Репортёр A"
         },
         {
-            "text": "You make an intriguing point.",
+            "text": "Вы делаете весьма интригующее<n>замечание.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "As you might surmise from my naming\nher as an\nexample, I also have high\nhopes for Grass\nWonder.",
+            "text": "Как вы могли догадаться по тому,<n>что я\nпривела её в качестве примера, я<n>тоже возлагаю\nбольшие надежды на Грасс<n>Вандер.",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "But I say that because...",
+            "text": "Но я говорю так, потому что...",
             "name": "Симболи Рудольф"
         },
         {
-            "text": "Hey Grass, are you going back to the\ndorm after\nthis? We could go togeth—",
+            "text": "Эй, Грасс, ты пойдёшь после этого<n>обратно в\nобщежитие? Мы могли бы пойти<n>вмест—",
             "name": "Спешл Уик"
         },
         {
-            "text": "Sorry, Spe, but I can't.",
+            "text": "Извини, Спе, но я не могу.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'm going to drop by the gym, so please\ngo on\nahead without me.",
+            "text": "Я собираюсь заскочить в спортзал,<n>так что,\nпожалуйста, иди вперёд без<n>меня.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "H... huh?! You're going to the gym at\nthis hour?!",
+            "text": "А... чего?! Ты собираешься в<n>спортзал в такое\nвремя?!",
             "name": "Спешл Уик"
         },
         {
-            "text": "But I say that because...",
+            "text": "Но я говорю так, потому что...",
             "name": "Симболи Рудольф"
         },
         {
@@ -323,19 +344,19 @@
             "name": "Симболи Рудольф"
         },
         {
-            "text": "...The Beast's Successor.",
+            "text": "...Преемница Зверя.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I should feel honored to be mentioned in\nthe\nsame breath as her. But...",
+            "text": "Я должна была бы чувствовать себя<n> польщённой,\nкогда обо мне упоминают в<n> одном ряду с ней.\nНо...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "The title of \"Successor\" isn't suitable for\none who\nstands at the top.",
+            "text": "Титул «Преемницы» не подходит<n>тому, кто стоит\nна вершине.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I could never be content with it.",
+            "text": "Я бы никогда не смогла<n>довольствоваться им.",
             "name": "Грасс Вандер"
         }
     ]

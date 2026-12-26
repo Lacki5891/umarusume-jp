@@ -13,31 +13,34 @@
             ]
         },
         {
-            "text": "Hmm... That I get to run lots and lots this\nyear.",
+            "text": "Хм-м... О том, чтобы в этом году<n>бегать очень-\nочень много.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I also want to repay Spe for looking up\nto me.",
+            "text": "А ещё я хочу отплатить Спе за то,<n>что она так\nравняется на меня.",
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "Спе"
+            ]
+        },
+        {
+            "text": "Поэтому в этом году я хотела бы<n>бегать с\nполной уверенностью.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "That's why I'd like to run with confidence\nthis\nyear.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "It sounds like her resolutions haven't\nchanged\nmuch from last year, but still, I\ncan tell she's\ngrown a lot since then.",
+            "text": "Кажется, её новогодние желания<n> почти не\nизменились с прошлого года, но<n> я всё равно\nвижу, как сильно она<n> выросла с тех пор.",
             "name": "Монолог"
         },
         {
-            "text": "Hello! Happy New Year, you two!",
+            "text": "Привет! С Новым годом вас обоих!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh, Fukukitaru. Happy New Year.",
+            "text": "О, Фукукитару. С Новым годом.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "You've got quite the display there.\nWhat's it for?",
+            "text": "У тебя тут целый праздничный<n>прилавок. Для\nчего всё это?",
             "name": "Сайленс Судзука"
         },
         {
@@ -45,35 +48,35 @@
             "name": "Монолог"
         },
         {
-            "text": "Ha ha ha. In my first dream of the year, I\nbeheld\nthe miraculous secrets of New\nYear's divination!",
+            "text": "Ха-ха-ха! В своём первом сне в<n>новом году я\nузрела чудесные тайны<n>новогодних гаданий!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So feast your eyes! Here before you, I\nhave\nprepared three means of\ndivination—red bean\nsoup tasting,\nfortune slips, and, last but not least,\n\nfukuwarai!",
+            "text": "Усладите же свои взоры! Перед вами<n> я\nприготовила три способа узнать судьбу<n> —\nдегустация супа из красной фасоли,<n> бумажные\nпредсказания и, наконец,<n> фукувараи!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Red bean soup tasting?",
+            "text": "Дегустация супа из красной фасоли?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Yes! Drink only the broth and the\nleftover beans\nwill shape your fortune!",
+            "text": "Да! Выпейте только бульон, и<n>оставшиеся бобы\nсложатся в знак вашей<n>судьбы!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "As for fukuwarai, simply create a face by\nsetting\nthese facial features on the blank\nhead... while\nblindfolded. The results will\nimpart your fortune!",
+            "text": "Что касается фукувараи: просто<n>составьте\nлицо, расставляя черты на<n>чистом овале... с\nзавязанными глазами.<n>Результат откроет ваше\nбудущее!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "And finally, the fortune slip! Pull a slip\nfrom the\nbox and I will divine your\nfortune from the results.",
+            "text": "И наконец, омикудзи! Вытяните<n>свиток из\nкоробки, и я истолкую вашу<n>судьбу!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Aren't the fortunes written on the slips?\nWhat's\nthere to left to divine?",
+            "text": "Но разве предсказание не написано<n>прямо на\nсвитке? Что тут ещё толковать?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Don't you want to start the new year off\nwith\nsome extra good luck? Now's your\nchance,\nSuzuka!",
+            "text": "Неужели тебе не хочется начать<n> новый год с\nдвойной порцией удачи?<n> Хватай свой шанс,\nСузука!",
             "name": "Матиканэфукукитару"
         },
         {
@@ -86,103 +89,103 @@
             ]
         },
         {
-            "text": "The red bean soup? Okay!",
+            "text": "Суп из красной фасоли? Хорошо!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe. Coincidentally, I'm actually a little\nhungry\nat the moment. Nice choice,\nTrainer.",
+            "text": "Хе-хе. По совпадению, я как раз<n>немного\nпроголодалась. Отличный выбор,<n>Тренер.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "That was tasty.",
+            "text": "Было очень вкусно.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Now let's see what the beans have to say\nabout\nyour future!",
+            "text": "А теперь посмотрим, что бобы<n>скажут о твоём\nбудущем!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Woiya, haiya! Beans in the bowl! Show us\nyour\nshape, and may the future be\nknown!",
+            "text": "Войя, хайя! Бобы в чаше! Явите<n>свой узор и\nоткройте грядущее!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Behold! The shape of a cleat has <i>bean</i>\nrevealed! If\nyou run, good luck will come\nto you!",
+            "text": "Узрите! Бобы сложились в форму<n>шиповки! Если\nбудешь бежать, к тебе<n>придёт великая удача!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Oh, that sounds like good news. Thank\nyou,\nFukukitaru.",
+            "text": "О, звучит как хорошая новость.<n>Спасибо,\nФукукитару.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The fortune slip? Okay.",
+            "text": "Она, должно быть, особенно рада<n> этому\nпредсказанию, так как на<n> следующий день на\nтренировке<n> выкладывается с ещё большим<n>\nвоодушевле нием.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I suppose I am a little curious to know\nhow she'll\nuse it to read my fortune.",
+            "text": "Предсказание? Хорошо.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Very well. See the box over there?\nReach inside\nand pull one out, if you\nwould!",
+            "text": "Пожалуй, мне немного любопытно<n>узнать, как\nона будет его толковать.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hehe. It says, \"great fortune.\"",
+            "text": "Превосходно. Видишь вон ту<n>коробку? Опусти\nруку и вытяни один<n>свиток!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Great fortune?! How wonderful! You're\ngoing to\nhave the best year ever!",
+            "text": "Хе-хе. Тут написано: «Великая<n>удача».",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ah, so it's exactly what I was expecting.\nHehe.",
+            "text": "Великая удача?! Как чудесно! Это<n>будет твой\nлучший год в жизни!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Fukuwarai? Okay.",
+            "text": "А, значит, всё в точности так, как<n>я и\nожидала. Хе-хе.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Very well. First... the blindfold!",
+            "text": "Похоже, гадание Матиканэфукукитару<n>подняло\nнастроение Сайленс Сузуке. Мы<n>проводим остаток\nновогоднего дня,<n>отдыхая и наслаждаясь покоем.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Um... Is this piece the mouth? No... The\neyes?",
+            "text": "Фукувараи? Хорошо.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe. Oh, Suzuka. Kekekekeke!",
+            "text": "Отлично. Сперва... повязка на<n>глаза!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Don't laugh like that! You sound so\ndevious!\nHehe.",
+            "text": "Эм... Эта деталь — рот? Нет...<n>Глаза?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "No way! I only got the nose right!",
+            "text": "Хе-хе. Ох, Сузука. Ке-ке-ке-ке!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Ahahaha! Good heavens! How did you\nthink the\neyebrows were the mouth and\neyes? Oh, Suzuka,\nyou're too much!",
+            "text": "Не смейся так! Звучит коварно! Хе-<n>хе.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Hehe. Well, time to get serious. I have\n\nfortune-telling to do!",
+            "text": "Да ладно! Я только с носом угадала!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Woiya, haiya! Poor misshapen face! Tell\nus what\nSuzuka's future holds!",
+            "text": "Аха-ха-ха! Силы небесные! Как ты<n>умудрилась\nпринять брови за рот и<n>глаза? Ох, Сузука, ты\nпросто нечто!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I have your fortune! And clear as crystal,\nthe\nkeyword—Connection!",
+            "text": "Хе-хе. Ну всё, пора стать<n>серьёзной. Время\nпредсказывать судьбу!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Connections will lead you through a\ndifficult\ndecision. Be prepared, for it will\nhappen soon!",
+            "text": "Войя, хайя! Забавное кривое<n>личико! Поведай\nнам, что ждёт Сузуку<n>впереди!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "My connections...",
+            "text": "Я вижу твою судьбу! И ключевое<n>слово ясно как\nдень — Связи!",
             "name": "Сайленс Судзука"
         },
         {
@@ -190,11 +193,11 @@
             "name": "Монолог"
         },
         {
-            "text": "While she seems skeptical, perhaps\nbecause the\nfortune is surprisingly\nstraightforward, Silence\nSuzuka seems to\ntake it a bit more seriously than I\n\nexpected.",
+            "text": "Мои связи...",
             "name": "Монолог"
         },
         {
-            "text": "She must be particularly happy about\nthis\nfortune, as the next day she's even\nmore\nmotivated at training.",
+            "text": "Хоть она и выглядит слегка<n>озадаченной —\nвозможно, потому что<n>предсказание оказалось на\nудивление<n>прямолинейным, — Сайленс\nСузука<n>воспринимает его немного серьёзнее, чем<n>я\nожидал.",
             "name": "Монолог"
         }
     ]

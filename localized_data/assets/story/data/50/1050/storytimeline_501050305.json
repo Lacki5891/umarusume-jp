@@ -14,7 +14,7 @@
             "name": "Комментатор"
         },
         {
-            "text": "They're... They're calling my name...",
+            "text": "Они... называют моё имя...",
             "name": "Нарита Таисин"
         },
         {
@@ -26,15 +26,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Taishin!\nTaishin, you were amazing!",
+            "text": "Тайшин! Тайшин, ты была великолепна!",
             "name": "Spectators"
         },
         {
-            "text": "(They're all...)",
+            "text": "(Они все...)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "(They're all looking at me!)",
+            "text": "(Все смотрят на меня!)",
             "name": "Нарита Таисин"
         },
         {
@@ -42,14 +42,15 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "It's as if all her pent up rage comes out\nin that\nscream."
+            "text": "В этом крике словно вырывается наружу вся её<n>\nнакопившаяся ярость.",
+            "name": "Монолог"
         },
         {
-            "text": "Do you see me now?! Do you?!",
+            "text": "Теперь видите меня?! Видите?!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "What did I tell you?! <i>This</i> is where I\nbelong!",
+            "text": "Что я говорила?! <i>Здесь</i> моё<n> место!",
             "name": "Нарита Таисин"
         },
         {
@@ -68,58 +69,62 @@
             ]
         },
         {
-            "text": "I want to heap a mountain of praise on\nher for\nhow well she did, but the only\nthing that comes\nfrom my mouth is a\nsimple greeting."
+            "text": "Хочется осыпать её похвалами за<n> блестящее\nвыступление. Но изо<n> рта вырывается лишь\nпростое<n> приветствие.",
+            "name": "Монолог"
         },
         {
-            "text": "I feel a little frustrated with myself, but\nshe stops\nme before I can try again."
+            "text": "Я досадую на себя, однако прежде, чем удаётся<n>\nпопробовать снова, она меня останавливает.",
+            "name": "Монолог"
         },
         {
-            "text": "I get the feeling you wanna say more.\nSave it.",
+            "text": "Чувствую, хочешь ещё что-то сказать.<n> Не надо.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I can pretty much tell just by the look on\nyour\nface.",
+            "text": "По лицу почти всё<n> понятно.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "That's good enough.",
+            "text": "Этого хватит.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "Taishin—"
             ]
         },
         {
-            "text": "What did I say?!",
+            "text": "Что я сказала?!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ugh, forget it! Come on, it's time to\nhead out.\nLet's go!",
+            "text": "Ух, забудь! Давай,<n> пора. Пойдём!",
             "name": "Нарита Таисин"
         },
         {
             "text": "Taishin...",
-            "name": "Red-haired Girl"
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "You were so amazing! If you can do it,\nthen\nmaybe... just maybe...",
-            "name": "Red-haired Girl"
+            "text": "Ты была невероятная! Если у тебя получилось,<n>\nто, может... может...",
+            "name": "Рыжеволосая девушка"
         },
         {
-            "text": "Oh my! Are you all right? Why are you\ncrying?",
+            "text": "Ох! Ты в порядке? Почему<n> плачешь?",
             "name": "Fan A"
         },
         {
-            "text": "Нарита Таисин wins the Satsuki Sho.\nHowever, this\nis just the start of the\nTriple Crown tour."
+            "text": "Нарита Таисин wins the Satsuki Sho.\nHowever, this\nis just the start of the\nTriple Crown tour.",
+            "name": "Монолог"
         },
         {
-            "text": "It's time to start training for the second\ncrown,\nthe Japanese Derby."
+            "text": "Пора готовиться ко второй короне<n> — Японскому\nдерби.",
+            "name": "Монолог"
         },
         {
             "text": "Hey, Taishin.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You were so fast! So, so, SO fast!\nGaaaah! I can't\ntake it!",
+            "text": "Как же ты быстро бегала! Так, так, ТАК<n> быстро!\nГа-а-а! Не могу!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -127,11 +132,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "There's one race I'll never let you have!",
+            "text": "Один забег я тебе ни за что не отдам!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "And that's the Japanese Deeerbyyy!",
+            "text": "Японское де-е-ерби!",
             "name": "Уиннинг Тикит"
         }
     ]

@@ -3,107 +3,107 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "As Oguri Cap enters more and more races, her \nfanbase continues to grow—and that's not the \nonly kind of attention she's attracting."
+            "text": "По мере того как Огури Кап<n>побеждает во всё\nбольшем числе забегов,<n>растёт и число её\nпоклонников — и это<n>далеко не единственное\nвнимание,<n>которое она к себе привлекает."
         },
         {
             "name": "Oguri Cap",
-            "text": "...I see. Interviews, huh?"
+            "text": "...Вот как. Интервью, значит?"
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap's recent exploits seem to have caught \nthe attention of reporters—many of whom have \nrequested an interview with the up-and-coming \nUmamusume."
+            "text": "Недавние подвиги Огури Кап<n> привлекли внимание\nжурналистов — многие<n> издания запросили\nинтервью с восходящей<n> звездой."
         },
         {
             "name": "Monologue",
-            "text": "This is a chance to boost her popularity, so I can't \nrisk letting it slip away."
+            "text": "Это отличный шанс укрепить её<n>популярность, и\nя не могу позволить<n>себе упустить его."
         },
         {
             "name": "Oguri Cap",
-            "text": "It's been a while since I've been interviewed. \nReporters always used to speak to me after my \nraces back home.",
+            "text": "У меня уже давненько никто не брал<n>интервью.\nДома репортёры подходили ко<n>мне после каждого\nзабега.",
             "choice_data_list": [
                 "You must be a real pro, then."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "I wish. You know I'm not very good at speaking.",
+            "text": "Если бы. Ты же знаешь, я не очень<n>сильна в\nразговорах.",
             "choice_data_list": [
                 "You're always free to turn the interviews down."
             ]
         },
         {
             "name": "Monologue",
-            "text": "If this is something she struggles with, there's no \nneed for her to push herself. But when I say as \nmuch...."
+            "text": "Если ей это в тягость, не стоит<n>себя\nпринуждать. Но когда я говорю об<n>этом..."
         },
         {
             "name": "Oguri Cap",
-            "text": "No. I wanna speak to them."
+            "text": "Нет. Я хочу поговорить с ними."
         },
         {
             "name": "Oguri Cap",
-            "text": "If I learn how to express myself better, people \nmight start taking me more seriously."
+            "text": "Если я научусь лучше выражать свои<n>мысли,\nлюди начнут воспринимать меня<n>серьёзнее."
         },
         {
             "name": "Oguri Cap",
-            "text": "This feels like a crucial moment for me, so... yeah, \nI wanna do the interviews."
+            "text": "Мне кажется, это важный переломный<n>момент для\nменя, так что... да, я<n>согласна на интервью."
         },
         {
             "name": "Monologue",
-            "text": "I can't help but feel worried seeing Oguri Cap so \nanxious. But since she's also clearly determined, \nwe accept all the interviews."
+            "text": "Я невольно переживаю, видя её<n>тревогу. Но\nпоскольку Огури Кап полна<n>решимости, мы\nсоглашаемся на все<n>предложенные интервью."
         },
         {
             "name": "Reporter A",
-            "text": "Oguri Cap! Can you sum up how you feel about \nthis race in a few brief words?"
+            "text": "Огури Кап! Опишите в двух словах,<n>какой у вас\nнастрой перед этим забегом?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Uhhh... I'm going to... be the bestest runner there \nis."
+            "text": "Э-э-э... Я собираюсь... бежать<n>быстрее всех\nна свете."
         },
         {
             "name": "Reporter A",
-            "text": "...Okay, that wraps up today's interview. Thank \nyou very much."
+            "text": "...Что ж, на этом наше интервью<n>окончено.\nПремного благодарен."
         },
         {
             "name": "Oguri Cap",
-            "text": "Thank you too. <i>...Sigh.</i>",
+            "text": "Вам тоже спасибо. <i>...Эх.</i>",
             "choice_data_list": [
                 "Do you want to take a breather?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "No, I'm just a little tired. I'm not used to speaking \nthis much. You can call over the next reporter."
+            "text": "Нет, я просто немного устала. Я не<n>привыкла\nстолько говорить. Зови<n>следующего репортёра."
         },
         {
             "name": "Monologue",
-            "text": "Since she has time to spare, Oguri Cap takes on \ninterview after interview. I can tell that she's \ntired, but she's done great so far."
+            "text": "Пока есть время, Огури Кап даёт<n> одно интервью\nза другим. Я вижу, что<n> она утомлена, но пока\nвсё идёт отлично."
         },
         {
             "name": "Monologue",
-            "text": "All the talking is clearly taking a toll on her, but \nwith the way things are going, I'm confident she'll \nbe able to wrap these interviews up without a \nhitch. No sooner does the thought cross my mind \nthan..."
+            "text": "Постоянные разговоры явно<n>выматывают её, но,\nглядя на её<n>старания, я верю, что она справится\nбез<n>сучка и задоринки. И только эта\nмысль<n>мелькает у меня в голове, как..."
         },
         {
             "name": "Reporter B",
-            "text": "...Hi. You're Oguri Cap, right? I'm from the Racer \nTimes.",
+            "text": "...Здрасьте. Вы ведь Огури Кап? Я<n>из «Racer\nTimes».",
             "choice_data_list": [
                 "Right this way, please."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Nice to meet you."
+            "text": "Приятно познакомиться."
         },
         {
             "name": "Reporter B",
-            "text": "Hm, let's see... So I've heard on the grapevine \nthat the residents of your hometown are a source \nof inspiration for you."
+            "text": "Так, посмотрим... До меня дошли<n>слухи, что\nглавным источником<n>вдохновения для вас служат\nжители<n>вашего родного города."
         },
         {
             "name": "Oguri Cap",
-            "text": "Uhh, yes. I... want the folks back home to see how \nhard I work."
+            "text": "Э-э, да. Я... хочу, чтобы земляки<n>видели, как\nусердно я стараюсь."
         },
         {
             "name": "Reporter B",
-            "text": "...So, what's your ultimate goal? What kind of \nrace do you want to run in?"
+            "text": "...И какова же ваша конечная цель?<n>В каких\nзабегах вы мечтаете выступать?"
         },
         {
             "name": "Oguri Cap",
@@ -111,19 +111,19 @@
         },
         {
             "name": "Reporter B",
-            "text": "...Right, I see. Let's go ahead and call it here."
+            "text": "...Ясно, понятно. Пожалуй, на этом<n>и закончим."
         },
         {
             "name": "Oguri Cap",
-            "text": "R-really? Are you sure?"
+            "text": "П-правда? Вы уверены?"
         },
         {
             "name": "Reporter B",
-            "text": "Yes, I think I've heard more than enough. I can \nsee that you aren't a very driven individual."
+            "text": "Да, я услышал более чем<n>достаточно. Вижу, что\nособых амбиций у<n>вас нет."
         },
         {
             "name": "Reporter B",
-            "text": "Let me give you one piece of advice. You'll need \nmore than just hard work if you want any chance \nof coming out on top in the central races."
+            "text": "Дам вам один совет: одного лишь<n>трудолюбия\nмало, если вы рассчитываете<n>занять вершину в\nцентральных забегах."
         },
         {
             "name": "Oguri Cap",
@@ -139,11 +139,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah, I'm fine. I'm not upset or anything. It's just..."
+            "text": "Да, всё нормально. Я не<n>расстроилась.\nПросто..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hey, I saw that! What the heck's goin' on?"
+            "text": "Эй, я всё видела! Что за дела тут<n>творятся?!"
         },
         {
             "name": "Oguri Cap",
@@ -151,23 +151,23 @@
         },
         {
             "name": "Monologue",
-            "text": "It's Tamamo Cross, Oguri Cap's roommate. I hear \nthey're really close friends."
+            "text": "Это Тамамо Кросс, соседка Огури<n>Кап по\nкомнате. Я знаю, что они очень<n>близкие подруги."
         },
         {
             "name": "Tamamo Cross",
-            "text": "That reporter back there was a nasty piece of \nwork, huh? Talk about givin' unwanted advice!"
+            "text": "Ну и фрукт этот журналюга, а? Тоже<n>мне,\nбесплатный советчик выискался!"
         },
         {
             "name": "Oguri Cap",
-            "text": "...I guess I didn't sound committed enough."
+            "text": "...Наверное, в моих словах не<n>чувствовалось\nдостаточной уверенности."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Geez, Oguri, pull yourself together! Ya really just \ngonna let people speak to ya like that?"
+            "text": "Да очнись ты, Огури! Ты правда<n>позволишь\nвсяким умникам так с собой<n>разговаривать?!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Bein' underestimated is the worst! Gets ya real \nriled up, don't it? I bet you're itchin' to prove 'em \nwrong!"
+            "text": "Когда тебя ни во что не ставят —<n>это же хуже\nвсего! Разве тебя это не<n>бесит? Небось руки\nчешутся доказать<n>ему, как он неправ?!"
         },
         {
             "name": "Oguri Cap",
@@ -175,19 +175,19 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "The heck? Cat got your tongue? Bein' a Goody \nTwo-shoes isn't gonna get ya the credit that ya \ndeserve!"
+            "text": "Ты чё, язык проглотила? Строя из<n>себя\nпаиньку, ты никогда не добьёшься<n>заслуженного\nпризнания!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ya need to be true to yourself and keep winnin'! \nThat's the only way you can make people see ya \nfor who you are."
+            "text": "Будь верна себе и побеждай снова и<n> снова!\nТолько так ты заставишь людей<n> увидеть, кто ты\nесть на самом деле."
         },
         {
             "name": "Tamamo Cross",
-            "text": "That's da secret to my success too!"
+            "text": "В этом и весь секрет моего успеха!"
         },
         {
             "name": "Monologue",
-            "text": "Tamamo Cross managed to debut even earlier \nthan Oguri Cap. She must have gone through her \nown fair share of trials and tribulations in order to \ndo so."
+            "text": "Тамамо Кросс дебютировала раньше<n> Огури Кап, и\nна этом пути ей явно<n> пришлось пройти через\nогонь, воду и<n> медные трубы."
         },
         {
             "name": "Oguri Cap",
@@ -195,42 +195,42 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "You're pretty lousy at talkin' to begin with, and \nwhen ya try to sound good, it's even worse!"
+            "text": "Ты и так говоришь из рук вон<n>плохо, а когда\nпытаешься казаться умнее<n>— получается ещё хуже!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "So why bother? Just shut ya trap and train \ninstead! Anyway, see ya."
+            "text": "Так на кой чёрт пыжиться? Заткнись<n>и иди\nтренируйся! Ладно, бывай."
         },
         {
             "name": "Monologue",
-            "text": "With that, Tamamo Cross leaves just as quickly as \nshe appeared."
+            "text": "С этими словами Тамамо Кросс<n>исчезает так же\nстремительно, как и<n>появилась."
         },
         {
             "name": "Oguri Cap",
-            "text": "Tama's right. Part of me was trying really hard to \nsay the right thing."
+            "text": "Тама права. Я изо всех сил<n>пыталась сказать\nто, что от меня хотели<n>услышать."
         },
         {
             "name": "Oguri Cap",
-            "text": "But that's no way to get my feelings across. That \nreporter probably just had enough of it."
+            "text": "Но так свои настоящие чувства не<n>донести.\nРепортёру просто надоело это<n>слушать."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Trainer, there's something I want you to do for \nme. Will you hear me out?",
+            "text": "...Тренер, у меня к тебе есть одна<n>просьба.\nВыслушаешь меня?",
             "choice_data_list": [
                 "Of course!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Thank you. Well..."
+            "text": "Спасибо. Дело в том..."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap asks me to invite all the reporters who \ninterviewed her to a press conference."
+            "text": "Огури Кап просит меня собрать всех<n>бравших у\nнеё интервью журналистов на<n>пресс-конференцию."
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks for coming, everyone. There's something I \nwant to say to you all."
+            "text": "Спасибо, что пришли. Я хочу<n>сказать вам кое-\nчто важное."
         },
         {
             "name": "Oguri Cap",
@@ -241,51 +241,51 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I... want you all to watch me race. I want you to \nsee for yourselves how strong I am."
+            "text": "Я... хочу, чтобы вы все смотрели<n>мои забеги.\nЧтобы вы своими глазами<n>увидели, насколько я\nсильна."
         },
         {
             "name": "Oguri Cap",
-            "text": "I promise I'll live up to your expectations—I'm \nstrong like that."
+            "text": "Обещаю, я оправдаю ваши ожидания —<n>ведь я\nдействительно сильна."
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm stronger than anyone else in the Twinkle \nSeries."
+            "text": "Я сильнее любого в Twinkle Series."
         },
         {
             "name": "Oguri Cap",
-            "text": "...That's all. Thank you for your time."
+            "text": "...Это всё. Спасибо за уделённое<n>время."
         },
         {
             "name": "Monologue",
-            "text": "The atmosphere is noticeably different after her \nspeech."
+            "text": "После её речи атмосфера в зале<n>мгновенно\nпеременилась."
         },
         {
             "name": "Reporter C",
-            "text": "Was that a declaration of war? This Oguri Cap \nsure is a force to be reckoned with!"
+            "text": "Это что, объявление войны? А эта<n>Огури Кап не\nпромах, с ней придётся<n>считаться!"
         },
         {
             "name": "Reporter A",
-            "text": "I need to get back and upload this article right \naway! It's <i>definitely</i> going to go viral!"
+            "text": "Мне нужно срочно бежать и<n>выкладывать статью!\nЭто<n><i>стопроцентная</i> сенсация!"
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap's sincerity has certainly moved a few \nhearts today."
+            "text": "Искренность Огури Кап сегодня<n>покорила немало\nсердец."
         },
         {
             "name": "Reporter B",
-            "text": "...Geez, guess I have to revise that article. I \nalready know what the headline should be."
+            "text": "...Мда, придётся переписать<n>статью. И\nзаголовок я уже знаю."
         },
         {
             "name": "Monologue",
-            "text": "The next day, the headline \"I Am Strong\" is on the \nfront page of almost every newspaper."
+            "text": "На следующий день заголовок «Я<n>сильна»\nкрасуется на первых полосах<n>почти всех газет."
         },
         {
             "name": "Monologue",
-            "text": "Winning alone didn't do much to bring her into \nthe spotlight, but now, all eyes are on Oguri Cap."
+            "text": "Одни лишь победы не привлекали к<n> ней столько\nвнимания, но теперь все<n> взгляды прикованы к\nОгури Кап."
         },
         {
             "name": "Monologue",
-            "text": "Knowing how she is, I'm sure she'll leverage this \nmoment in the limelight to pull off a big victory! I \ncan't wait for her next race!"
+            "text": "Зная её характер, я уверен, что<n>она\nиспользует этот звёздный миг, чтобы<n>одержать\nсокрушительную победу! С<n>нетерпением жду её\nследующего забега!"
         }
     ],
     "title": "Spread the Word"

@@ -11,7 +11,10 @@
         },
         {
             "text": "As if to fan the flames, Грасс Вандер\ndeclares\nher intentions to run in the\nAsahi Hai F.S., where\nМарузенски set an\nall-time record.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Asahi Hai F.S."
+            ]
         }
     ]
 }

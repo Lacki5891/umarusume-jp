@@ -2,53 +2,53 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm relaxing in my room on a day off. I'm\nabout to\neat breakfast, when...",
+            "text": "В свой выходной я отдыхаю в<n>комнате. Я как\nраз собираюсь<n>позавтракать, как вдруг...",
             "name": "Монолог"
         },
         {
-            "text": "Ding-dong! Open up, Train—",
+            "text": "Динь-дон! Открывай, трен—",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "<i>Rattle! Craaaash!</i>",
+            "text": "<i>Грохот! Бабах!</i>",
             "name": "Монолог"
         },
         {
-            "text": "Okay, I'm coming in! And...",
+            "text": "Ладно, я вхожу! И...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "(I've got a bad feeling about this!)"
             ]
         },
         {
-            "text": "Thank you so much for everything!",
+            "text": "Огромное тебе спасибо за всё!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Uh..."
             ]
         },
         {
-            "text": "You've taught me so much since we first\nmet!\nLike... um... so many new things!",
+            "text": "Ты так многому научил меня с нашей<n> первой\nвстречи! Например... эм...<n> стольким новым\nвещам!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Thanks to you, my divinations are now a\nthousand\npercent accurate! And my\nrunning has only gotten\nbetter too!",
+            "text": "Благодаря тебе мои гадания теперь<n>точны на\nтысячу процентов! И бегать я<n>тоже стала только\nлучше!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "The goddess of victory isn't just on my\nside, she's\nthis close to being my best\nfriend too!",
+            "text": "Богиня победы не просто на моей<n>стороне, она\nуже почти моя лучшая<n>подруга!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "It's all thanks to you and the great\nShiraoki! I give\nthanks! Oh, how grateful\nI am!",
+            "text": "Это всё благодаря тебе и великой<n>Шираоки! Я\nвозношу благодарность! О,<n>как же я благодарна!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Now, I bid you adieu! I have expressed\nmy\ninnermost feelings, compelled to do\nso as I was in\nmy dreams. Time to go\nhome!",
+            "text": "А теперь я прощаюсь с тобой! Я<n>выразила свои\nсамые сокровенные<n>чувства, ведь меня к этому\nпобудили во<n>сне. Пора домой!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I don't quite grasp what she's saying...\nbut I think\nshe's satisfied with my\nguidance so far!",
+            "text": "Я не совсем понимаю, о чём она<n>говорит... Но\nдумаю, она довольна моим<n>руководством!",
             "name": "Монолог"
         }
     ]

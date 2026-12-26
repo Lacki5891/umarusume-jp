@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Aaargggh! I can't believe I got injured\nthis baaad!",
+            "text": "А-а-а-а-аргх! Поверить не могу,<n>что получила\nтакую серьёзную травму!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Shiraoki, why have you forsaken meeee!",
+            "text": "Шираоки, почему ты покинула меня-а-<n>а-а!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "I feel like you're exaggerating a little."
             ]
         },
         {
-            "text": "You say that, but it's such a serious\ninjury... This is\ndecisive proof that the\ngreat Shiraoki is no longer\nlooking out\nfor me!",
+            "text": "Ты так говоришь, но это такая<n>серьёзная\nтравма... Это решающее<n>доказательство того, что\nвеликая<n>Шираоки больше не приглядывает за мной!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Urk... Who even am I without the grace\nof\nShiraoki?",
+            "text": "Урк... Да и кто я вообще такая\nбез<n>благословения Шираоки?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm a fried egg with no yolk!",
+            "text": "Я как яичница без желтка!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Let's pay a visit to the shrine, then.",
@@ -29,19 +29,19 @@
             ]
         },
         {
-            "text": "<i>Hic...</i> We should... I'd like to plead to my\ncase to\nShiraoki.",
+            "text": "<i>Ик...</i> Нам стоит... Я бы<n>хотела\nизложить своё дело Шираоки.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'll say that I still have more potential in\nme...\nThat I'll work really hard... So\nplease... don't\nabandon my pitiful,\nno-good self.",
+            "text": "Я скажу, что во мне всё ещё есть<n> потенциал...\nЧто я буду очень усердно<n> работать... Так что,\nпожалуйста... не<n> бросай моё жалкое, никчёмное\n«я».",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But should my plea go ignored, I'll...",
+            "text": "Но если моя мольба останется без<n>ответа, я...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm w-willing to give my precious\n5,000-yen bill\nas an offering...",
+            "text": "Я г-готова отдать свою драгоценную<n>купюру в\n5000 иен в качестве<n>подношения...",
             "name": "Матиканэфукукитару"
         },
         {
@@ -49,19 +49,19 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Urk... I think it's amazing how you're able\nto say\nstuff like that so confidently.",
+            "text": "Чего?! Т-тренер...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm so wishy-washy in comparison. We're\nlike\napples and oranges. Except I'm just\na crab apple\nand you're an... orange.",
+            "text": "Урк... Я считаю удивительным, как<n> тебе удаётся\nговорить такие вещи с<n> такой уверенностью.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Just a sad little craaab apple.",
+            "text": "Я такая нерешительная по сравнению<n>с тобой.\nМы как яблоки и апельсины.<n>Разве что я просто\nлесное яблочко, а<n>ты... апельсин.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But... I have no one left. I'm all alone...",
+            "text": "Просто грустное маленькое лесное<n>яблочко.",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You still have me."
@@ -72,19 +72,23 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Waaah! Thank you so much!",
+            "text": "Но... у меня никого не осталось. Я<n>совсем\nодна...",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "У тебя всё ещё есть я.",
+                "У тебя всё ещё есть я."
+            ]
+        },
+        {
+            "text": "О-о-ох... тренер!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'll work really hard... I promise!",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "Being miserable doesn't help with\nhealing\ninjuries... It takes a long time for\nher to make a\nfull recovery.",
+            "text": "Уа-а-а-а! Огромное тебе спасибо!",
             "name": "Монолог"
         },
         {
-            "text": "We go to a nearby shrine together, but\nneither\nMatikanefukukitaru's spirits nor\nher motivation\nshow much sign of\nreturning. This situation has\nreally\ndampened her mood.",
+            "text": "Я буду работать очень усердно...<n>Обещаю!",
             "name": "Монолог"
         },
         {

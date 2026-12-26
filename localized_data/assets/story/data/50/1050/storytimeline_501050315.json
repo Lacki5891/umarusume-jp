@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Argh! What the crap! I couldn't beat\nyou!",
+            "text": "Ар-р! Да что за чёрт! Не смогла тебя<n> победить!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Dammit, dammit, dammit! Hayahide,\nyou're <i>such</i>\na pain in the butt!",
+            "text": "Чёрт, чёрт, чёрт! Хаяхиде, какая<n> же ты <i>заноза!</i>",
             "name": "Нарита Таисин"
         },
         {
@@ -18,11 +18,11 @@
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Yes, you're right! I most certainly am!",
+            "text": "Да, ты права! Ещё какая!",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "That's no fair!",
+            "text": "Так нечестно!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -30,18 +30,19 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "They suddenly hear Уиннинг Тикит\nyelling as\nthey're on the way back to the\nacademy."
+            "text": "They suddenly hear Уиннинг Тикит\nyelling as\nthey're on the way back to the\nacademy.",
+            "name": "Монолог"
         },
         {
-            "text": "No fair, no fair, no fair, no <i>faaair!</i> It's not\ncool\nhow well you two are getting along!",
+            "text": "Нечестно, нечестно, нечестно, <i>нечестно!</i> Нельзя<n>\nтак хорошо ладить без меня!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I wanna race with you guys toooo!",
+            "text": "Я тоже хочу с вами бега-а-ать!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Uh, you've only got yourself to blame\nfor getting\ninjured.",
+            "text": "Вообще-то сама виновата, что<n> травмировалась.",
             "name": "Нарита Таисин"
         },
         {
@@ -49,19 +50,19 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Now, now. No need to cry.",
+            "text": "Ну-ну, не нужно плакать.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "The three of us are still in the Twinkle\nSeries.",
+            "text": "Мы все трое всё ещё участвуем в серии<n>\n«Твинкл».",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Which means we can race against each\nother as\noften as we wish to.",
+            "text": "Значит, можем бегать наперегонки<n> сколько\nпожелаем.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Isn't that right?",
+            "text": "Разве не так?",
             "name": "Бива Хаяхидэ"
         },
         {
@@ -69,23 +70,27 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Waaaah! That <i>is</i> right!",
+            "text": "Уа-а-а! <i>И правда!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Oooh, I know! Let's all race in the\nautumn Tenno\nSho!",
+            "text": "О-о, знаю! Давайте все на<n> осенний Тэнно Сё!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It'll be a BNW reunion!",
+            "text": "Будет воссоединение BNW!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Are you seriously not embarrassed using\nthat\nname?",
+            "text": "Тебе серьёзно не стыдно это название<n>\nиспользовать?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "The three of them vow to race together\nat the\nautumn Tenno Sho before parting\nways."
+            "text": "Перед расставанием троица обещает снова<n>\nвстретиться на трассе осеннего Тэнно<n> Сё.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "осеннего Тэнно Сё"
+            ]
         }
     ]
 }

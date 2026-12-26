@@ -10,41 +10,41 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Everyone... is so fast!",
+            "text": "Все... такие быстрые!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Especially Taishin... Her running was\namazing...",
+            "text": "Особенно Тайшин... Она потрясающе<n>бежала...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>Huff... huff...</i> Oh... Trainer...",
+            "text": "<i>Ха... ха...</i> А... тренер...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Good job! You almost had it."
             ]
         },
         {
-            "text": "Heheh... I guess first place wasn't in the\ncards.",
+            "text": "Хе-хе... Видимо, не судьба было прийти<n>первой.",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But to be honest, I'm kinda surprised I\nmanaged\nto rank as high as I did.\nEveryone was so strong...\nPhew...",
+            "text": "Но, честно говоря, я даже удивлена, что<n> смогла\nзанять такое высокое место.<n> Все были такими\nсильными... Фух...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Are you okay?"
             ]
         },
         {
-            "text": "Yeah... but Taishin's energy today was,\nlike,\n<i>wow</i>... It was really, really intense...",
+            "text": "Ага... Но от Тайшин сегодня такая сила шла —<n>\nпросто <i>ух</i>... Очень, очень мощно...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It makes me wanna work harder!",
+            "text": "Так и хочется стараться ещё больше!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Hey, did you pick my next race yet? We\ngotta\nmake it a big one!",
+            "text": "Слушай, мой следующий забег уже выбрали?\nОбязательно<n> нужен какой-нибудь большой!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -52,27 +52,33 @@
             "name": "Монолог"
         },
         {
-            "text": "So for our next challenge, I think we\nshould aim\nfor the big race that tops off\nthe first half of the\nTwinkle Series year...",
+            "text": "Поэтому следующей целью стоит<n> выбрать крупный\nзабег, завершающий<n> первую половину года в\nсерии «Твинкл»...",
             "name": "Монолог",
             "choice_data_list": [
                 "Let's enter the Takarazuka Kinen!"
             ]
         },
         {
-            "text": "Whoa! A Grand Prix race! I bet a lot of\nBIG\ncompetitors will show up there!",
+            "text": "Ух ты! Забег Гран-при! Наверняка там<n> соберётся\nкуча СИЛЬНЕЙШИХ соперниц!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Гран-при"
+            ]
+        },
+        {
+            "text": "А если Тайшин и Хаяхиде тоже примут участие?<n>\nПолучится такой же жаркий поединок,<n> как на\nДерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "What if Taishin and Hayahide enter too,\nand it\nbecomes a super hot match like\nthe Derby?!",
+            "text": "Все эти крики! Все эти улыбки!<n> Только подумаю\n— и уже хочется...<n> <i>пла-а-акать!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All the cheers! All the smiles! Just\nthinking about\nit makes me wanna...\n<i>cryyyy!</i>",
-            "name": "Уиннинг Тикит"
-        },
-        {
-            "text": "All right! I'm gonna go full blast for the\n\nTakarazuka Kinen!",
-            "name": "Уиннинг Тикит"
+            "text": "Та-а-ак! На Такарадзука Кинэн выложусь<n> на\nполную!",
+            "name": "Уиннинг Тикит",
+            "color_text_info_list": [
+                "Такарадзука Кинэн"
+            ]
         }
     ]
 }

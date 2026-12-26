@@ -6,16 +6,19 @@
             "name": "Монолог"
         },
         {
-            "text": "Frustrated at letting her dream slip\nthrough her\nfingers, she bursts into tears.",
+            "text": "Мечта ускользает из рук. От<n> горечи она не\nможет сдержать слёз.",
             "name": "Монолог"
         },
         {
-            "text": "Once she calms down, she comes to the\nhappy\nrealization that even though she\nlost, she still\ngave her fans the thrill of\nan incredible race.",
+            "text": "Успокоившись, она с радостью<n> понимает: хотя\nпобеды и нет, ей всё<n> же удалось подарить\nболельщикам<n> захватывающий забег.",
             "name": "Монолог"
         },
         {
-            "text": "With a smile, she tells me that she'll\nshow them\nanother amazing race at the\nKikuka Sho.",
-            "name": "Монолог"
+            "text": "С улыбкой она говорит мне, что на<n> Кикка Сё\nпокажет им ещё один потрясающий<n> забег.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Кикка Сё"
+            ]
         }
     ]
 }

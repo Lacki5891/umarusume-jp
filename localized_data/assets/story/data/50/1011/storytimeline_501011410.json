@@ -3,10 +3,13 @@
     "text_block_list": [
         {
             "text": "It's the day of the Japan Cup. Grass\nWonder\nlearns that both she and\nМарузенски are\npredicted to earn places\nin the Arima Kinen.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Arima Kinen"
+            ]
         },
         {
-            "text": "The prospect of finally facing the Beast\nin a\ndecisive showdown looms large in\nher mind.",
+            "text": "Перспектива наконец-то встретиться<n>со Зверем\nв решающей схватке занимает<n>всё её внимание.",
             "name": "Монолог"
         },
         {

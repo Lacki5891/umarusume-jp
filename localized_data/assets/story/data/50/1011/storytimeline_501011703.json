@@ -2,54 +2,54 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "On the way back from our outing, Grass\nWonder\ntells me there's somewhere she\nwants to visit, so\nwe stop by an inn.",
+            "text": "На обратном пути с нашей прогулки<n> Грасс Вандер\nговорит мне, что есть одно<n> место, которое она\nхочет посетить,<n> поэтому мы останавливаемся в\nрёкане.",
             "name": "Монолог"
         },
         {
-            "text": "Hello, everyone. It's been a while.",
+            "text": "Всем здравствуйте. Давненько не<n>виделись.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hey, it's Grass! Long time no see!",
+            "text": "Эй, это Грасс! Давно не виделись!",
             "name": "Boy"
         },
         {
-            "text": "Hi, Grass! What are we gonna play\ntoday?",
+            "text": "Привет, Грасс! Во что мы сегодня<n>будем играть?",
             "name": "Girl"
         },
         {
-            "text": "A warm smile grows across Grass\nWonder's face as\nthe excited children\nflock around her.",
+            "text": "На лице Грасс Вандер появляется<n> тёплая улыбка,\nкогда вокруг неё<n> собираются взволнованные\nдети.",
             "name": "Монолог",
             "choice_data_list": [
                 "So you know these kids?"
             ]
         },
         {
-            "text": "Yes, they're the children of this inn's\nproprietors.\nThey're very knowledgeable\nabout traditional\nJapanese games.",
+            "text": "Да, они дети владельцев этого<n> рёкана. Они\nочень много знают о<n> традиционных японских\nиграх.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "We bonded over a game of otedama the\nlast time\nI visited.",
+            "text": "Мы сблизились за игрой в отэдама<n>во время\nмоего прошлого визита.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "We played lots and lots! We did ohajiki,\nayatori,\nkaruta, and tons more.",
+            "text": "Мы играли много-много! Мы играли в<n>охадзики,\nаятори, каруту и ещё в кучу<n>всего.",
             "name": "Girl"
         },
         {
-            "text": "We sure did. Learning so many new\nthings was fun\nfor me, as well.",
+            "text": "Конечно. Узнавать столько нового<n>было весело\nи для меня.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "So, what shall we do today?",
+            "text": "Итак, чем мы займёмся сегодня?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hmm... I think we probably showed you\nall the\ngames we know already.",
+            "text": "Хмм... Думаю, мы, наверное, уже<n>показали тебе\nвсе игры, которые знаем.",
             "name": "Boy"
         },
         {
-            "text": "I've got it! Why don't you teach us a\ngame you\nplayed when you were little?",
+            "text": "Придумала! Почему бы тебе не<n> научить нас игре,\nв которую ты играла,<n> когда была маленькой?",
             "name": "Girl"
         },
         {
@@ -57,22 +57,22 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "But... I didn't really get to play any\nJapanese\ngames when I was young. What\nto do?",
+            "text": "Но... в детстве я вообще не играла<n>ни в какие\nяпонские игры. Что же делать?",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "What types of games did you play in the\nStates?"
             ]
         },
         {
-            "text": "What types? Well... it's just that I'm not\nsure if\nthese children would really\nenjoy—",
+            "text": "В какие? Ну... просто я не<n>уверена, что этим\nдетям действительно<n>понравится—",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Oh, I forgot! You're from America! That's\nso cool!",
+            "text": "Ой, я забыл! Ты же из Америки! Это<n>так круто!",
             "name": "Boy"
         },
         {
-            "text": "That's right! I wanna know what you play\nin\nAmerica!",
+            "text": "Точно! Я хочу знать, во что вы<n>играете в\nАмерике!",
             "name": "Girl"
         },
         {
@@ -80,19 +80,19 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Very well... I guess I do know a game\ncalled Simon\nSays.",
+            "text": "Очень хорошо... Кажется, я знаю<n>одну игру под\nназванием «Саймон<n>говорит».",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Simon?! What a cool name!",
+            "text": "Саймон?! Какое крутое имя!",
             "name": "Boy"
         },
         {
-            "text": "Hehe. I guess it would have some flair\nfor being\nforeign.",
+            "text": "Хе-хе. Полагаю, у неё есть<n>некоторый\nиностранный колорит.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "America and Japan. I wouldn't be who I\nam today\nwithout them both.",
+            "text": "Америка и Япония. Я бы не стала<n>той, кем\nявляюсь сегодня, без них обеих.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Well, let's get it started!",
@@ -100,7 +100,7 @@
             ]
         },
         {
-            "text": "America and Japan. I wouldn't be who I\nam today\nwithout them both.",
+            "text": "Америка и Япония. Я бы не стала<n>той, кем\nявляюсь сегодня, без них обеих.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Well, let's get it started!",
@@ -108,22 +108,22 @@
             ]
         },
         {
-            "text": "Sure. So, in this game, one person plays\nthe role\nof \"Simon,\" and everyone else\nhas to do what\nSimon says.",
+            "text": "Конечно. Итак, в этой игре один<n>человек\nиграет роль «Саймона», а все<n>остальные должны\nделать то, что говорит<n>Саймон.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Experience is the best teacher. I'll start,\nand you\ncan follow my lead.",
+            "text": "Опыт — лучший учитель. Я начну, а<n>вы можете\nповторять за мной.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Let's see... Oh yes. <i>Simon says, right\nhand up...</i>",
+            "text": "Посмотрим... Ах да. <i>Simon says,<n>right hand\nup...</i>",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "English?!"
             ]
         },
         {
-            "text": "But I don't know English!",
+            "text": "Но я не знаю английского!",
             "name": "Girl"
         },
         {
@@ -131,46 +131,50 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I guess I got too excited about sharing\nsomething\nfrom back home...",
+            "text": "Наверное, я слишком разволновалась<n>из-за\nвозможности поделиться чем-то из<n>дома...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Gladly. There's so much I could tell you.",
+            "text": "Мы вчетвером играем вместе до<n> захода солнца, и\nя узнаю много нового о<n> чувствах Грасс Вандер к\nеё родной<n> стране.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "My father fits the typical image of a\nconfident,\nrough-around-the-edges\nAmerican, but he loves\nJapan dearly.",
+            "text": "С радостью. Я могу вам столько<n>всего\nрассказать.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Meanwhile my mother is the polar\n\nopposite—unfailingly gentle and polite.\nShe's\nsomething of a role model for me,\nactually.",
+            "text": "Мой отец соответствует типичному<n> образу\nуверенного в себе, грубоватого<n> американца, но\nон горячо любит Японию.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You take after both of them."
             ]
         },
         {
-            "text": "Hehe. Perhaps I do.",
-            "name": "Грасс Вандер"
+            "text": "Тем временем моя мама — полная<n> противоположнос\nть: неизменно нежная и<n> вежливая. На самом деле\nона для меня<n> своего рода образец для\nподражания.",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Ты пошла в них обоих.",
+                "Ты пошла в них обоих."
+            ]
         },
         {
-            "text": "Hey! Can we play now?",
+            "text": "Хе-хе. Возможно.",
             "name": "Girl"
         },
         {
-            "text": "Oh, sorry. Yes, let's get started.",
+            "text": "Эй! А теперь мы можем поиграть?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Trainer, I can tell you more on the way\nback to\nthe academy. ♪",
+            "text": "Ох, прости. Да, давайте начнём.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "We play until the sun goes down. Later,\nas we're\nreturning to the academy, she\ntells me all about\nher happy memories\nfrom back home.",
+            "text": "Тренер, я могу рассказать тебе<n>больше на\nобратном пути в академию. ♪",
             "name": "Монолог"
         },
         {
-            "text": "The four of us play together until the\nsun goes\ndown, and I get to learn a lot\nabout Grass\nWonder's feelings toward\nher home country.",
+            "text": "Мы играем до захода солнца. Позже,<n> когда мы\nвозвращаемся в академию, она<n> рассказывает мне\nвсё о своих счастливых<n> воспоминаниях из дома.",
             "name": "Монолог"
         }
     ]

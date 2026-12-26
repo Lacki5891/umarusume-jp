@@ -10,11 +10,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Geez, you're loud! Are you <i>trying</i> to\ndestroy my\neardrums?",
+            "text": "Да сколько можно орать! Ты <i>специально</i> мне<n>\nперепонки рвёшь?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "B-b-but... I m-mean! <i>Sob...</i> The three of\nus have\nfinally... finally...",
+            "text": "Н-но... Н-ну! <i>Хнык...</i> Мы втроём<n> наконец...\nнаконец...",
             "name": "Уиннинг Тикит"
         },
         {
@@ -22,47 +22,57 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Calm down, Ticket.",
-            "name": "Бива Хаяхидэ"
+            "text": "Успокойся, Тикет.",
+            "name": "Бива Хаяхидэ",
+            "color_text_info_list": [
+                "Тикет"
+            ]
         },
         {
-            "text": "Are you planning to cry out all of the\ncarrot juice\nyou just drank for our toast?",
+            "text": "Ты собираешься выплакать весь морковный сок,<n>\nкоторым мы только что отметили это событие?",
             "name": "Бива Хаяхидэ"
         },
         {
             "text": "During lunchtime, my attention is drawn\nto a\nsudden burst of noise and activity. I\nlook over to\nsee Нарита Таисин, Biwa\nHayahide, and Winning\nTicket together.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Бива Хаяхиде",
+                "Уиннинг Тикет"
+            ]
         },
         {
             "text": "Уиннинг Тикит is honest, full of energy,\nand\nwears her heart on her sleeve. She's\ndetermined\nto become a Derby\nchampion.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "дерби"
+            ]
         },
         {
             "text": "Бива Хаяхидэ bases her running on a\nwinning\nequation she personally\ncalculated and boasts an\noverwhelming\nrecord of consecutive victories.",
             "name": "Монолог"
         },
         {
-            "text": "They both appear to be great friends\nwith Narita\nTaishin.",
+            "text": "Похоже, обе они очень дружны с<n> Наритой Тайшин.",
             "name": "Монолог"
         },
         {
-            "text": "But I do understand where your joy is\ncoming\nfrom, Ticket. I'm happy too.",
+            "text": "Но я понимаю твою радость,<n> Тикет. Мне тоже\nприятно.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "After all, the three of us have all finally\ndebuted.",
+            "text": "Ведь теперь мы все трое наконец<n> дебютировали.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Uh-huh! That's right! And I... I...",
+            "text": "Угу! Именно! А я... я...",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Waaaah! I want us to keep racing against\neach\nother foreveeerrr!",
+            "text": "Уа-а-а! Хочу, чтобы мы вечно<n> бегали\nнаперегонки!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I'd rather not. You're way too noisy.",
+            "text": "Я бы предпочла без этого. Ты слишком шумная.",
             "name": "Нарита Таисин"
         },
         {
@@ -70,58 +80,58 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "But come on! You're going for the Triple\nCrown,\nright?! That's my goal too!",
+            "text": "Ну же! Ты ведь идёшь за Тройной<n> короной?! Это\nи моя цель!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "<i>I'm</i> gonna be a Derby champiooon!",
+            "text": "<i>Я</i> стану чемпионкой де-е-ерби!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Heh. While I do understand just how\ncapable you\ntwo are...",
+            "text": "Хех. Я прекрасно понимаю, на что<n> вы обе\nспособны...",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "I won't let that stop me from emerging\nvictorious.\nI'll be the one who claims the\nthrone of the Triple\nCrown champion.",
+            "text": "Но это не помешает мне<n> победить. Трон\nобладательницы Тройной<n> короны достанется мне.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Hah. Says you.",
+            "text": "Ха. Ну-ну.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "During afternoon training...",
+            "text": "На дневной тренировке...",
             "name": "Монолог"
         },
         {
-            "text": "Ugh, my ears still hurt... It's all Ticket's\nfault.",
+            "text": "Ух, уши до сих пор болят... Всё из-за<n> Тикет.",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "You three looked like you were having a blast."
             ]
         },
         {
-            "text": "Huh? You were watching us? Wait, <i>that's</i>\nwhat\nyou think it looked like?",
+            "text": "А? Ты нас видел? Погоди, <i>так</i><n> это выглядело,\nпо-твоему?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "It's not like we're good friends or\nanything. It's\njust...",
+            "text": "Не то чтобы мы были хорошими<n> подругами.\nПросто...",
             "name": "Нарита Таисин"
         },
         {
-            "text": "When you're new at the academy, they\nstart you\ndoing 1,000-meter runs to get\nused to racing.",
+            "text": "Когда только поступаешь в академию,<n> начинают с\nтысячи метров, чтобы привыкнуть<n> к забегам.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I didn't have the patience to take it\nslow, so I\ndecided to run 2,400 instead.",
+            "text": "Мне было некогда раскачиваться, и я<n> решила\nсразу пробежать две тысячи четыреста.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But then those two said they'd run the\nsame for\nsome reason.",
+            "text": "А потом эти двое почему-то сказали, что<n>\nпобегут столько же.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Anyway, that's how the three of us\nended up as\nrivals.",
+            "text": "В общем, так мы и стали<n> соперницами.",
             "name": "Нарита Таисин"
         },
         {
@@ -137,23 +147,23 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Ticket's pretty impressive too! Her\nexplosive\npower is out of this world!",
+            "text": "Тикет тоже впечатляет!<n> Её взрывная мощь —\nнечто!",
             "name": "Умамусумэ Б"
         },
         {
-            "text": "(Ugh, damn those two!)",
+            "text": "(Ух, чтоб вас обеих!)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "I'm not gonna lose to theeem!",
+            "text": "Я вам не проигра-а-аю!",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Of course, I wasn't used to running the\nclassic\ndistances then, and in normal\ncircumstances, I\nwouldn't have been able\nto put up much of a\nfight.",
+            "text": "Конечно, тогда я ещё не привыкла<n> к\nклассическим дистанциям.<n> Обычно даже толком\nпобороться<n> бы не смогла.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But for some reason, I managed to\nsummon up\nenough strength.",
+            "text": "Но почему-то сумела найти<n> достаточно сил.",
             "name": "Нарита Таисин"
         },
         {
@@ -161,19 +171,19 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "(Dang, it's still too much for me to run\nthe whole\n2,400 meters well...)",
+            "text": "(Чёрт, всё ещё тяжело хорошо пройти все<n> две\nтысячи четыреста метров...)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "(But I managed to get a better time than\nusual.)",
+            "text": "(Но время получилось лучше<n> обычного.)",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Wow, wow, wow, WOOOOW!",
+            "text": "Ого, ого, ого, ОГО-О-О!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Whoa! What the hell are you—",
+            "text": "Эй! Ты какого чёрта...",
             "name": "Нарита Таисин"
         },
         {
@@ -181,11 +191,11 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I got all shivery watching your final\nsprint! That\nwas <i>awesome!</i>",
+            "text": "От твоего последнего рывка у меня мурашки<n>\nпобежали! Это было <i>потрясающе!</i>",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "You're strong, so I claim you as my rival!\nRun\nanother race with me, pleeeaaase!",
+            "text": "Ты сильная, поэтому объявляю тебя своей\nсоперницей!<n> Побегай со мной ещё,\nпожа-а-алуйста!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -193,20 +203,23 @@
             "name": "Нарита Таисин"
         },
         {
-            "text": "Another race? That sounds like an\nentertaining\nidea you have there.",
+            "text": "Ещё один забег? Какая<n> занятная мысль.",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "Would it be alright if I join as well?",
+            "text": "Не возражаете, если я тоже присоединюсь?",
             "name": "Бива Хаяхидэ"
         },
         {
-            "text": "What the... What's with you two?",
+            "text": "Что за... Да что с вами обеими?",
             "name": "Нарита Таисин"
         },
         {
-            "text": "Ticket's been a pain in the butt since\nthen, and\nHayahide's just kinda been\naround too.",
-            "name": "Нарита Таисин"
+            "text": "С тех пор Тикет не даёт мне покоя.<n> И Хаяхиде\nтоже как-то всё время<n> рядом.",
+            "name": "Нарита Таисин",
+            "color_text_info_list": [
+                "Хаяхиде"
+            ]
         },
         {
             "text": "That's all.",
@@ -216,33 +229,33 @@
             ]
         },
         {
-            "text": "It wasn't the first time I raced one of\nthem,\nthough...",
+            "text": "Хотя с одной из них я бежала<n> ещё раньше...",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "What's that?"
             ]
         },
         {
-            "text": "Nothing. Anyway, the point is that we're\nnot good\nfriends or anything.",
+            "text": "Ничего. В общем, не то чтобы мы<n> были хорошими\nподругами.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "But... I do know just how good they are.",
+            "text": "Но... я знаю, насколько они сильны.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "That goes for both Ticket and Hayahide.\nI don't\nwanna admit it, but they're really\ngood.",
+            "text": "И Тикет, и Хаяхиде. Не хочется<n> признавать, но\nони правда<n> хороши.",
             "name": "Нарита Таисин"
         },
         {
-            "text": "They're both going for the Triple Crown\ntoo. You\nknow what that means, right?",
+            "text": "Они тоже идут за Тройной короной.<n> Понимаешь,\nчто это значит?",
             "name": "Нарита Таисин",
             "choice_data_list": [
                 "There's no way we can lose to them!"
             ]
         },
         {
-            "text": "Glad we're on the same page. Let's get\nto training\nalready.",
+            "text": "Рада, что мы друг друга поняли. Давай<n> уже\nтренироваться.",
             "name": "Нарита Таисин"
         },
         {

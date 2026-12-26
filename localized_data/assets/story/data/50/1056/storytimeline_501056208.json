@@ -2,26 +2,26 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "It's time for the Hakodate Kinen,\nTrainer!",
+            "text": "Настало время Hakodate Kinen,<n>тренер!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Nothing else will do but a winner's star\nnext to my\nname! It <i>is</i> Hakodate, after\nall!",
+            "text": "Ничто другое не подойдёт, кроме<n>звезды\nпобедительницы рядом с моим<n>именем! В конце\nконцов, это <i>же</i><n>Хакодате!",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "I don't follow..."
             ]
         },
         {
-            "text": "Do you see that moat over there? That's\nthe\nstar-shaped Goryokaku Fort!",
+            "text": "Видишь тот ров вон там? Это<n>крепость Горёкаку\nв форме звезды!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I want to earn a star that outshines even\n\nGoryokaku! What a sight that would be!",
+            "text": "Я хочу заработать звезду, которая<n>затмит даже\nГорёкаку! Какое бы это было<n>зрелище!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "So let's get going and have ourselves a\n\nstar-spangled extravaganza!",
+            "text": "Так что давай выдвигаться и<n>устроим себе\nфеерию, усыпанную звёздами!",
             "name": "Матиканэфукукитару"
         }
     ]

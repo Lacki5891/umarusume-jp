@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, during a meeting...",
+            "text": "Однажды во время нашей беседы...",
             "name": "Монолог"
         },
         {
@@ -13,19 +13,19 @@
             ]
         },
         {
-            "text": "No, it's just...There are so few clouds in\nthe sky\ntoday.",
+            "text": "Нет, просто... на небе сегодня<n>почти нет\nоблаков.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It looks so pretty.",
+            "text": "Это так красиво.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Um, could we continue our meeting\ntonight?",
+            "text": "Эм, мы могли бы продолжить нашу<n>беседу\nвечером?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Without giving me a second to respond,\nSilence\nSuzuka rushes out the door.",
+            "text": "Не дав мне и секунды на ответ,<n>Сайленс Сузука\nвыбегает за дверь.",
             "name": "Монолог"
         },
         {
@@ -33,19 +33,19 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Trainer, listen!",
+            "text": "Тренер, послушай!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I was looking up at the sky while I was\nrunning,\nand when the sun started going\ndown...",
+            "text": "Я смотрела на небо во время бега,<n>и когда\nсолнце начало садиться...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The whole sky turned a deep red. Then,\nall of a\nsudden, I could see the stars and\nthe moon...",
+            "text": "Всё небо окрасилось в багровый<n>цвет. А затем\nвдруг стали видны звёзды<n>и луна...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It was so wonderful. Hehehe.",
+            "text": "Это было так чудесно. Хе-хе-хе.",
             "name": "Сайленс Судзука"
         },
         {
@@ -56,15 +56,19 @@
             ]
         },
         {
-            "text": "No, it's just...",
+            "text": "Я вернулась. <i>Вздох...</i>",
+            "name": "Сайленс Судзука",
+            "choice_data_list": [
+                "Что-то не так?",
+                "Что-то не так?"
+            ]
+        },
+        {
+            "text": "Нет, просто...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It got cloudy as soon as I started\nrunning. I\ncouldn't see the sun at all.",
-            "name": "Сайленс Судзука"
-        },
-        {
-            "text": "It was so much prettier when I stepped\nout. If only\nI had left earlier...",
+            "text": "Как только я побежала, небо<n>заволокло тучами.\nСолнца совсем не было<n>видно.",
             "name": "Сайленс Судзука"
         },
         {

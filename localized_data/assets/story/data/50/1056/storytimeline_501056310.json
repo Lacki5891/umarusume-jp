@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Wait... I lost? How could that be?",
+            "text": "Погоди... Я проиграла? Но как это<n>возможно?",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "What could have happened? Wasn't luck\nworking\nin my favor? Just... what?!",
+            "text": "Что могло случиться? Разве удача<n>не была на\nмоей стороне? Просто... что?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "This can't be right. It has to be a trick. I\nmean,\nthis can't really be happening. I\nhave a destiny...",
+            "text": "Этого не может быть. Это какая-то<n> уловка. В\nсмысле, этого не может<n> происходить на самом\nделе. У меня же<n> есть предназначение...",
             "name": "Матиканэфукукитару"
         },
         {
@@ -21,23 +21,23 @@
             ]
         },
         {
-            "text": "It can't be real! I thought I'd been\nreborn... This\nmeans I haven't changed\none bit...",
+            "text": "Это не может быть реальностью! Я<n>думала, что\nпереродилась... А это<n>значит, что я ни капли не\nизменилась...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Where has my luck gone?! Is it in\nhibernation or\nsomething?!",
+            "text": "Куда делась моя удача?! Она что, в<n>спячке или\nтипа того?!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Wake up! Please, I'm begging you!",
+            "text": "Проснись! Пожалуйста, умоляю тебя!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "If the gods have deserted me, then what\nshould\nI... I... Waaaah!",
+            "text": "Если боги меня покинули, тогда что<n>мне...\nя... Уа-а-а-а!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Um... Fukukitaru?",
+            "text": "Эм... -Фукукитару?",
             "name": "Сайленс Судзука"
         },
         {
@@ -45,8 +45,11 @@
             "name": "Монолог"
         },
         {
-            "text": "I tell her that our next goal is the\nTakarazuka\nKinen. She doesn't respond.",
-            "name": "Монолог"
+            "text": "Я говорю ей, что наша следующая<n>цель —\nTakarazuka Kinen. Она не<n>отвечает.",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Takarazuka Kinen"
+            ]
         }
     ]
 }

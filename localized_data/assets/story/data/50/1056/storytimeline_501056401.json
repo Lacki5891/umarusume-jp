@@ -2,12 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Worried about the Japanese Derby,\n\nMatikanefukukitaru pays a visit to a\nshrine to ask\na favor of the gods.",
+            "text": "Беспокоясь о Японском Дерби,<n> Матиканэфукукитар\nу посещает храм, чтобы<n> попросить богов о\nпомощи.",
             "name": "Монолог"
         },
         {
             "text": "She happens to see Сайленс Судзука,\nanother\nentrant in the Japanese Derby,\nwhile she's there.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Сайленс Сузука"
+            ]
         },
         {
             "text": "Сайленс Судзука says she has come to\npray that she\nisn't overwhelmed by the\nmonster of a race that is\nthe Japanese\nDerby.",

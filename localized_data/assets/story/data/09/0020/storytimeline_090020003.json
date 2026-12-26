@@ -3,11 +3,11 @@
     "text_block_list": [
         {
             "name": "Дайва Скарлет",
-            "text": "――I can't believe I'm with you on Christmas too. \nI'm sick of it."
+            "text": "Поверить не могу, что застряла с тобой на<n>все\nпраздники. Хуже просто <i>не придумаешь.</i>"
         },
         {
             "name": "Водка",
-            "text": "That's my line. Ambassador… Don't hold me back, \nokay? I'm going to be cool."
+            "text": "Ой, а ты думаешь, я прямо в диком<n>восторге? Роль\nпосла сделает меня круче<n>некуда. Не вздумай мне\nвсё запороть."
         },
         {
             "name": "Дайва Скарлет",
@@ -15,30 +15,31 @@
         },
         {
             "name": "Дайва Скарлет",
-            "text": "(I can't help but complain, but…… I know she's \nthe one who decides when to do it. So―)"
+            "text": "(Наверное, со стороны я кажусь жуткой<n>занудой...\nно я же знаю: когда припрёт,<n>она не подведёт.\nТак что...)"
         },
         {
             "name": "Водка",
-            "text": "(Sometimes it pisses me off, but I'm really \ncounting on her. With her, I should be able to――)"
+            "text": "(Она вечно действует мне на нервы, но<n>положиться\nя могу только на неё. Если<n>объединить усилия...)"
         },
         {
             "name": "Both",
-            "text": "(It'll probably work…) (It'll work…)"
+            "text": "(Праздник пройдёт на ура.) (Событие<n>непременно\nувенчается успехом.)"
         },
         {
             "name": "Эйр Грув",
-            "text": "――We talked about performing before \nthe light-up ceremony. I'll have you \nguys dance 'Girls 'Legend U'."
+            "text": "Как я уже говорила, перед<n>непосредственным\nзажжением огней на башне<n>пройдёт шоу. Вы будете\nисполнять «Girls'<n>Legend U»."
         },
         {
             "name": "Водка",
-            "text": "Oh! That's great!"
+            "text": "Красоти-и-ища! Полный отпад!"
         },
         {
             "name": "Эйр Грув",
-            "text": "The teacher thought of a choreography and song \nfor the two of us to dance together. Brian and I \nwill demonstrate first. Please watch."
+            "text": "Хореограф любезно предоставила<n>аранжировку и\nдвижения, поэтому мы с Браян<n>покажем вам, как\nвсё устроено. Смотрите<n>внимательно."
         },
         {
-            "text": "(♪)"
+            "text": "(♪)",
+            "name": "Монолог"
         },
         {
             "name": "Водка",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Both",
-            "text": "Brian, you're so cool! You're so cool!"
+            "text": "Это было круче некуда, Браян! Это было<n>просто\nбесподобно, Эйр Грув!"
         },
         {
             "name": "Both",
@@ -54,107 +55,107 @@
         },
         {
             "name": "Эйр Грув",
-            "text": "Well, it's not that hard, is it? You'll learn \nsoon enough. Let's start practicing."
+            "text": "Вроде ничего сложного, верно? Вы вдвоём<n>освоите\nвсё в два счёта. Давайте сразу<n>перейдём к\nрепетиции."
         },
         {
-            "name": "Sakura Laurel",
+            "name": "Сакура Лорель",
             "text": "――Sorry I'm late! Водка and Scarlet-chan are……"
         },
         {
             "name": "Эйр Грув",
-            "text": "The stage. It's a sight to behold."
+            "text": "На сцене, устраивают форменное<n>представление."
         },
         {
-            "name": "Sakura Laurel",
+            "name": "Сакура Лорель",
             "text": "Huh? Oh…"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Hey, you're too forward! Get back a little more!"
+            "text": "Ты слишком сильно вылезаешь вперёд!<n>Отойди чуть\nназад!"
         },
         {
             "name": "Водка",
-            "text": "It'd be cooler if it was a little over the top \nhere! Come out more!"
+            "text": "В этой части будет куда круче, если<n>податься\nвперёд! Может, лучше <i>ты</i><n>последуешь за <i>мной</i>?!"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Aaah, geez…! It's always like this!!"
+            "text": "Ты просто невыносима, вечно выкидываешь<n>подобные\nфокусы!"
         },
         {
-            "name": "Sakura Laurel",
-            "text": "Amazing… Even though we're clearly fighting, the \nchoreography is so neat!"
+            "name": "Сакура Лорель",
+            "text": "Невероятно... Они ведь явно цапаются<n>прямо\nпосреди танца, но при этом<n>умудряются безупречно\nпопадать в<n>хореографию!"
         },
         {
             "name": "Нарита Брайан",
-            "text": "…It's almost creepy."
+            "text": "Хех, от этого даже оторопь берёт."
         },
         {
             "name": "Эйр Грув",
-            "text": "Don't say that. They match \neach other by competing."
+            "text": "Не ворчи. Благодаря постоянному<n>соперничеству\nони достигли идеальной<n>синхронности."
         },
         {
-            "name": "Sakura Laurel",
-            "text": "…Wow. So this is what it means to be unique."
+            "name": "Сакура Лорель",
+            "text": "...Просто чудо. Так вот что значит быть<n>\nзаклятыми соперницами."
         },
         {
             "name": "Эйр Грув",
-            "text": "That was a wonderful combination of the two. \nThere shouldn't be any problem with the lighting \nceremony now. I guess that's to be expected."
+            "text": "Вы потрясающий дуэт. Я уверена, что<n>церемония\nпройдёт без сучка и задоринки.<n>Вас выбрали\nпослами не просто так."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Thank you so much! ♪"
+            "text": "Ой! Большое вам спасибо! ♪"
         },
         {
             "name": "Водка",
-            "text": "I told you, it's better to overdo it!"
+            "text": "Я же говорила! Либо с размахом, либо<n>никак!"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "Don't get carried away!"
+            "text": "Ой, только нос не задирай!"
         },
         {
             "name": "Эйр Грув",
-            "text": "…I don't think there's any problem with the \nfight. Those two are fine, so I'll discuss the \ndetails of the day with them."
+            "text": "...Похоже, их склоки под контролем. Раз у<n>них\nвсё идёт как по маслу, мне остаётся<n>лишь\nобсудить детали с организаторами, и—"
         },
         {
             "name": "Нарита Брайан",
-            "text": "You're doing all the meetings with the \nmanagement on your own, aren't you? I practiced \nchoreography with them until late at night."
+            "text": "Послушай... Ты взяла на себя вообще все<n>встречи\nс руководством. Да ещё и<n>засиживаешься допоздна,\nдумая, как<n>разучить движения с нашими звёздами."
         },
         {
             "name": "Эйр Грув",
-            "text": "What is that?"
+            "text": "Есть какие-то возражения?"
         },
         {
             "name": "Нарита Брайан",
-            "text": "…No. Call me next time you have a meeting."
+            "text": "...Нет. Просто на следующую встречу<n>возьми меня\nс собой."
         },
         {
             "name": "Эйр Грув",
-            "text": "………What's with her?"
+            "text": "...К чему бы это?"
         },
         {
             "name": "Водка",
-            "text": "♪ What a wonderful combination…"
+            "text": "Хм, хм-хм, хм... ♪ Потря-я-ясающий<n>дуэт... ♪\n...А?"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "So, about the lighting… I thought it'd \nbe nice if there was a monitor so the \naudience could see everything."
+            "text": "Насчёт иллюминации для церемонии: мне<n>кажется,\nбыло бы здорово поставить экран,<n>чтобы всем\nснизу было хорошо видно."
         },
         {
             "name": "Эйр Грув",
-            "text": "Yes, I've already submitted a request for that. \nI'll arrange for a dedicated camera crew on the \nday of, and on that premise…"
+            "text": "Ты абсолютно права, и я уже подала заявку<n>на\nмонитор. Мы также выделим отдельную<n>съёмочную\nгруппу, так что—"
         },
         {
             "name": "Водка",
-            "text": "(Oh, she's talking about the \nevent? Then I should…)"
+            "text": "(О, они обсуждают праздник. Надо бы<n>вклиниться—)"
         },
         {
             "name": "Умамусумэ A",
-            "text": "*sigh* Scarlet-chan… You really are wonderful! \nYou're just too beautiful to be Airgrove-senpai!"
+            "text": "А-ах, это же Скарлет... Она такая<n>потрясающая! А\nрядом с Эйр Грув они<n>смотрятся до безумия\nкрасиво!"
         },
         {
             "name": "Умамусумэ B",
-            "text": "Yep, yep! They're both top-notch flowers, and \nthe vice president and honor student are the \nperfect combination."
+            "text": "Да! Они обе просто высший класс.<n>Вице-президент\nи круглая отличница...<n><i>Идеальное</i> сочетание,\nправда?"
         },
         {
             "name": "Водка",
@@ -162,23 +163,23 @@
         },
         {
             "name": "Водка",
-            "text": "(She's totally different from Airgrove-senpai! \nEveryone doesn't know what she really is, so I \ncan't say that……)"
+            "text": "(Да у неё с Эйр Грув вообще нет ничего<n>общего!\nНарод так говорит только потому,<n>что не знает её\nнастоящую!)"
         },
         {
             "name": "Водка",
-            "text": "……well, it might look good on you……I don't know."
+            "text": "...Хотя чёрт его знает. Может, они и<n>правда\nкак-то... неплохо смотрятся вместе."
         },
         {
             "name": "Нарита Брайан",
-            "text": "So this is where you were. It's \nabout time for the meeting."
+            "text": "Вот ты где. Решила опоздать на собрание?"
         },
         {
             "name": "Водка",
-            "text": "Oh, sorry! I was just thinking…"
+            "text": "А, прости! Я просто задумалась кое о<n>чём..."
         },
         {
             "name": "Нарита Брайан",
-            "text": "…I'll support you, but I don't intend to act as \na charm, either. Return that pained expression \nto normal in five minutes."
+            "text": "<i>Вздох...</i> Моё дело — помогать тебе, а не<n>спасать\nот провалов. У тебя есть пять<n>минут, чтобы\nстереть эту кислую мину с<n>лица."
         },
         {
             "name": "Водка",
@@ -186,23 +187,23 @@
         },
         {
             "name": "Дайва Скарлет",
-            "text": "(Wait, vodka? Don't tell me she's trying to \ncause Brian trouble?! I have to go!)"
+            "text": "(Водка? Только не говорите мне, что она<n>опять\nпристаёт к Браян со всякой ерундой!<n>Надо\nподойти—)"
         },
         {
             "name": "Умамусумэ C",
-            "text": "Hey, I've been thinking for a while, \nbut… seeing those two together is so \ncool. It's a little… outlawish!"
+            "text": "Зацени, мне всегда казалось, что вдвоём<n>они\nвыглядят жутко круто. Ну знаешь...<n>настоящие\nбунтарки!"
         },
         {
             "name": "Умамусумэ D",
-            "text": "Hey! Woolfe's with Bryan, so she's kinda \nworried… Maybe those two are the best pair."
+            "text": "Сто пудо-о-ов! От обеих так и веет аурой<n>\nзадумчивых волков-одиночек... Пожалуй,<n>это\nлучший дуэт на свете."
         },
         {
             "name": "Дайва Скарлет",
-            "text": "(…Huh?! She's not worried. \nShe's just not thinking!)"
+            "text": "(<i>Задумчивых?!</i> Да Водка в последнюю<n>очередь\nспособна о чём-то думать! В её<n>пустой башке\nотродясь ни одной умной мысли<n>не ночевало!)"
         },
         {
             "name": "Дайва Скарлет",
-            "text": "…It does look good, but…"
+            "text": "...Но в чём-то они, наверное, и правда<n>неплохо\nсмотрятся вдвоём."
         }
     ]
 }

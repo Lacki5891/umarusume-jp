@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Today's autumn Tenno Sho will go down\nin\nhistory.",
+            "text": "Сегодняшний осенний Tenno Sho<n>войдёт в\nисторию.",
             "name": "Монолог"
         },
         {
@@ -10,6 +10,9 @@
             "name": "Комментатор",
             "choice_data_list": [
                 "Suzukaaa!"
+            ],
+            "color_text_info_list": [
+                "ранговых забегах"
             ]
         },
         {
@@ -21,94 +24,94 @@
             "name": "Монолог"
         },
         {
-            "text": "The Otherworldly Front-Runner, who\nleaves all\nher opponents in the dust like\na flash of lightning,\nlooks rather\nsubdued as she approaches me.",
+            "text": "Потусторонняя фаворитка побега,<n> которая\nподобно вспышке молнии<n> оставляет соперниц\nдалеко позади,<n> подходит ко мне непривычно\nтихой.",
             "name": "Монолог"
         },
         {
-            "text": "Trainer... I'm really sorry for how\nunreasonable I\nwas about the race.",
+            "text": "Тренер... Мне очень жаль, что я<n>повела себя\nтак безрассудно перед<n>забегом.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I didn't mean to, but I essentially forced\nyou and\nSpe into letting me\nparticipate...",
+            "text": "Я этого не хотела, но я<n>практически вынудила\nтебя и Спе<n>разрешить мне участвовать...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But still—I'm so glad I was able to run in\nthe end!",
+            "text": "И всё же — какое счастье, что я<n>смогла\nпобежать сегодня!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The scenery was so, so beautiful. My\nheart is still\npounding just thinking\nabout it.",
+            "text": "Открывшийся простор был таким<n> невообразимо\nпрекрасным. Моё сердце до<n> сих пор бешено\nколотится при одной<n> мысли о нём.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She is unusually talkative, and almost\nbreathless\nwith excitement. Though I\ncan't help but smile at\nher, I am still\nconcerned about her leg.",
+            "text": "Она необычайно разговорчива и едва<n> переводит\nдух от волнения. Хотя я не<n> могу не улыбнуться\nей в ответ, я всё<n> ещё беспокоюсь о её ноге.",
             "name": "Монолог",
             "choice_data_list": [
                 "Suzuka, how's your leg?"
             ]
         },
         {
-            "text": "It's all right, don't worry. I can still do\nsome light\nrunning on it.",
+            "text": "Всё хорошо, не волнуйся. Я всё ещё<n>могу\nделать лёгкие пробежки.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But I think I should focus on recovering\nfor a\nwhile...",
+            "text": "Но думаю, мне стоит некоторое<n>время\nсосредоточиться на<n>восстановлении...",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "What?!"
             ]
         },
         {
-            "text": "Why are you so surprised?",
+            "text": "Почему ты так удивлён?",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I never thought I'd hear you prioritize rest."
             ]
         },
         {
-            "text": "Oh. I guess it is a bit out of character for\nme.",
+            "text": "О. Пожалуй, это действительно<n>немного не в\nмоём характере.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "What happened?"
             ]
         },
         {
-            "text": "It's kind of a long story, but...",
+            "text": "Это долгая история, но...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "When I was turning the third corner\nduring the\nrace, there was a split second\nwhere I couldn't\nmove my leg.",
+            "text": "Когда во время забега я проходила<n>третий\nповорот, на долю секунды я не<n>смогла пошевелить\nногой.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I'm sure it was because it was already\nweakened...",
+            "text": "Я уверена, это из-за того, что она<n>уже была\nослаблена...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But I was so afraid, I nearly lost all heart.",
+            "text": "Но мне стало так страшно, что я<n>едва не пала\nдухом.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I was so close to the scenery I wanted to\nsee so\nbadly. All I needed to do was\npush myself a bit\nlonger...",
+            "text": "Я была так близка к тому<n> прекрасному виду,\nкоторый так отчаянно<n> жаждала увидеть. Всё, что\nтребовалось —<n> продержаться ещё совсем\nчуть-чуть...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But I was scared. I thought about how\nthe next\nstep I took might be my last.\nHow I might never\nbe able to run again.",
+            "text": "Но я испугалась. Я подумала о том,<n> что\nследующий шаг может стать моим<n> последним. Что\nя, возможно, больше<n> никогда не смогу бегать.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "But then, I heard a voice call out my\nname—your\nvoice.",
+            "text": "Но затем я услышала голос, зовущий<n>меня по\nимени — твой голос.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Oh yeah, I think I was cheering for you..."
             ]
         },
         {
-            "text": "Your voice made me remember the\npromise we\nmade.",
+            "text": "Твой голос заставил меня вспомнить<n>данное\nнами обещание.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "No matter what happens, I'll come back\nto you. I\npromise.",
+            "text": "Что бы ни случилось, я обязательно<n>вернусь к\nтебе. Обещаю.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "I know you will. I'll be waiting for you at the\nfinish line."
@@ -119,31 +122,34 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Once I had, I found my stride again, and\nI was\nsprinting past the finish line before\nI realized it.",
+            "text": "Сделав его, я вновь поймала свой<n>ритм и,\nпрежде чем успела осознать, уже<n>пересекала\nфинишную черту.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "The scenery beyond the finish line was\n\nunbelievably beautiful...",
+            "text": "Пейзаж за финишной чертой был<n>неописуемо\nпрекрасен...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It was then that the thought crossed my\n\nmind—that, together, we can overcome\nanything\nthat stands in our way.",
+            "text": "И именно тогда меня озарила мысль:<n>вместе мы\nсможем преодолеть любые<n>преграды на нашем пути.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I thought the Tenno Sho would mark the\nend of\nmy athletic peak, but I realized\nit's far too early\nto decide something\nlike that!",
-            "name": "Сайленс Судзука"
+            "text": "Я думала, что Tenno Sho станет<n>концом моего\nатлетического пика, но<n>поняла, что ещё слишком\nрано решать<n>подобные вещи!",
+            "name": "Сайленс Судзука",
+            "color_text_info_list": [
+                "Tenno Sho"
+            ]
         },
         {
-            "text": "The glow of the setting sun makes her\nfervent\nexpression sparkle brilliantly.",
+            "text": "В лучах заходящего солнца её<n>одухотворённое\nлицо сияет ослепительным<n>светом.",
             "name": "Монолог"
         },
         {
-            "text": "Deep in my heart, I still want to see\nmore and\nmore beautiful scenery, and to\npush my limits\neven further.",
+            "text": "В глубине души я по-прежнему хочу<n>открывать\nвсё более и более прекрасные<n>горизонты и\nраздвигать границы своих<n>возможностей.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I know I can manage it, so long as I'm\nwith you.",
+            "text": "И я знаю, что смогу справиться с<n>этим, пока\nты рядом со мной.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "Is that why you want to take time off to\nrecover?"
@@ -154,22 +160,22 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Her soft smile betrays a rare sense of\n\nembarrassment.",
+            "text": "Её мягкая улыбка выдаёт редкое<n>чувство\nлёгкого смущения.",
             "name": "Монолог"
         },
         {
-            "text": "...Once my leg is healed, let's go out in\nsearch of\nmore beautiful scenery.",
+            "text": "...Как только моя нога заживёт,<n>давай\nотправимся на поиски ещё более<n>прекрасных\nпросторов.",
             "name": "Сайленс Судзука",
             "choice_data_list": [
                 "It's a deal!"
             ]
         },
         {
-            "text": "And so, the Tenno Sho becomes a\ncritical turning\npoint in our journey\ntogether.",
+            "text": "Так Tenno Sho стал ключевым<n>поворотным\nмоментом в нашем совместном<n>пути.",
             "name": "Монолог"
         },
         {
-            "text": "After focusing on her recovery, Silence\nSuzuka is\nback to full health, and we're\nready to challenge\nher limits again!",
+            "text": "Сосредоточившись на<n>восстановлении, Сайленс\nСузука<n>полностью вернула здоровье, и мы\nснова<n>готовы бросить вызов её пределам!",
             "name": "Монолог"
         }
     ]

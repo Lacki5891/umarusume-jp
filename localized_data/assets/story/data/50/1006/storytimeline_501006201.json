@@ -3,15 +3,15 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "So this is a G1 race... There's definitely a unique \natmosphere here."
+            "text": "Так вот какой он, забег G1...<n>Здесь царит\nсовершенно особая атмосфера."
         },
         {
             "name": "Oguri Cap",
-            "text": "I think I'll be fine though. We only had dirt tracks \nback in Kasamatsu, but I ran miles all the time."
+            "text": "Но думаю, я справлюсь. В Касамацу<n> у нас были\nтолько грунтовые дорожки, но<n> я постоянно\nбегала на милю."
         },
         {
             "name": "Oguri Cap",
-            "text": "I like short-distance races. It's nice not having to \nworry about anything other than running.",
+            "text": "Мне нравятся короткие дистанции.<n> Здорово,\nкогда можно не думать ни о<n> чём, кроме самого\nбега.",
             "choice_data_list": [
                 "Go enjoy yourself out there!",
                 "Go enjoy yourself out there!"
@@ -19,7 +19,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I will. Be back soon!"
+            "text": "Так и сделаю. Скоро вернусь!"
         }
     ],
     "title": "Before the NHK Mile C."

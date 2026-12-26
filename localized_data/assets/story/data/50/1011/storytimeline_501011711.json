@@ -6,7 +6,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "My apologies, but may I step outside for\nsome\nair? I need to feel the breeze.",
+            "text": "Прошу прощения, могу я выйти на<n> улицу подышать\nвоздухом? Мне нужно<n> почувствовать ветерок.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "I'll go with you.",
@@ -14,7 +14,7 @@
             ]
         },
         {
-            "text": "My apologies, but may I step outside for\nsome\nair? I need to feel the breeze.",
+            "text": "Прошу прощения, могу я выйти на<n> улицу подышать\nвоздухом? Мне нужно<n> почувствовать ветерок.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "I'll go with you.",
@@ -22,14 +22,14 @@
             ]
         },
         {
-            "text": "It's all right, Trainer. I don't want to\n\ninconvenience you.",
+            "text": "Всё в порядке, тренер. Я не хочу<n>тебя\nстеснять.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You shouldn't be alone."
             ]
         },
         {
-            "text": "Why is that? This loss was my fault and\nmine\nalone.",
+            "text": "Почему это? Этот проигрыш — только<n>моя вина,\nи ничья больше.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "It's a long journey to the top. Everyone needs a\nleg up now and then."
@@ -44,29 +44,32 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "...I would prefer to be somewhere else if\npossible.\nI know it's a selfish request.",
+            "text": "Волосы Грасс Вандер развеваются на<n>ветру,\nпока мы обсуждаем, что привело к<n>сегодняшнему\nпоражению.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "After all the times I've returned to this\nroom\nfollowing a loss... just the sight of\nit fills me with\nfrustration.",
+            "text": "...Я бы предпочла быть где-нибудь<n>в другом\nместе, если это возможно. Я<n>знаю, что это\nэгоистичная просьба.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "That's exactly why we should stay."
             ]
         },
         {
-            "text": "Could you explain?",
+            "text": "После всех тех случаев, когда я<n>возвращалась\nв эту комнату после<n>проигрыша... один только её\nвид<n>наполняет меня разочарованием.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You have to confront that feeling."
             ]
         },
         {
-            "text": "...I see. Not doing so would be running\naway.",
-            "name": "Грасс Вандер"
+            "text": "Не мог бы ты объяснить?",
+            "name": "Грасс Вандер",
+            "choice_data_list": [
+                "Ты должна встретиться с этим чувством лицом\nк лицу."
+            ]
         },
         {
-            "text": "Very well. I will face this frustration now\nso that I\nmay prevent it from befalling\nme again.",
+            "text": "...Понятно. Не сделать этого<n>означало бы\nсбежать.",
             "name": "Грасс Вандер"
         },
         {

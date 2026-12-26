@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "The Arima Kinen is looming, but first...",
+            "text": "Arima Kinen уже на носу, но сначала...",
             "name": "Монолог"
         },
         {
-            "text": "Trainer! Over here!",
+            "text": "Тренер! Иди сюда!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Geez! This is the only festive thing I\nmanaged to\nsqueeze into my schedule,\nso you'd better\nappreciate it!",
+            "text": "Боже! Это единственное праздничное<n>\nмероприятие, которое я смогла втиснуть<n> в своё\nрасписание, так что ты лучше<n> оцени его по\nдостоинству!",
             "name": "Дайва Скарлет"
         },
         {
@@ -18,15 +18,15 @@
             "name": "Монолог"
         },
         {
-            "text": "Her reason being...",
+            "text": "Её причина такова...",
             "name": "Монолог"
         },
         {
-            "text": "Ah! Look! It's starting!",
+            "text": "Ах! Смотри! Начинается!",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "It's going to be the race of the century\nat the\nNakayama Racecourse! Who will\nbe crowned this\nyear's strongest\nUmamusume?!",
+            "text": "На ипподроме Накаяма состоится забег<n>века! Кто\nбудет коронован как<n>сильнейшая Умамусумэ в этом\nгоду?!",
             "name": "Монолог"
         },
         {
@@ -34,56 +34,56 @@
             "name": "Монолог"
         },
         {
-            "text": "A special Arima Kinen commercial is\nairing today,\nin this town only.",
+            "text": "Сегодня в этом городе показывают<n>специальную\nрекламу Arima Kinen.",
             "name": "Монолог"
         },
         {
-            "text": "Top of the polls, huh...",
+            "text": "На первой строчке, значит...",
             "name": "Дайва Скарлет",
             "choice_data_list": [
                 "Feeling the pressure?"
             ]
         },
         {
-            "text": "Hehe. I haven't felt pressure for years.",
+            "text": "Хе-хе. Я уже годами не чувствовала<n>давления.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "I just want to set foot on the track\nalready. I'll\noutrun anyone there.",
+            "text": "Я просто хочу уже ступить на трек. Я<n>обгоню\nлюбую, кто там окажется.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "I'll burn myself into everyone's\nminds—Daiwa\nScarlet, the number one\nracer.",
+            "text": "Я врежусь в память каждого — Дайва<n>Скарлет,\nлучшая Ума.",
             "name": "Дайва Скарлет",
             "choice_data_list": [
                 "I know you can do it."
             ]
         },
         {
-            "text": "You're right. I've got this in the bag.",
+            "text": "Ты прав. У меня это в кармане.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Well, I don't have anything else\nplanned. I\nsuppose we should head back\nto the academy...",
+            "text": "Что ж, у меня больше ничего не<n>запланировано.\nПолагаю, нам стоит<n>вернуться в академию...",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Oh, that's right.",
+            "text": "Ах, точно.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "Can we stop by a flower shop?",
+            "text": "Можем зайти в цветочный магазин?",
             "name": "Дайва Скарлет",
             "choice_data_list": [
                 "A flower shop?"
             ]
         },
         {
-            "text": "Yeah. The winner always gets flowers,\nright?",
+            "text": "Да. Победительница всегда получает<n> цветы,\nверно?",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "So I figured I should tell you in advance\nwhat kind\nof flowers I like.",
+            "text": "Так что я подумала, что стоит заранее<n>сказать\nтебе, какие цветы я люблю.",
             "name": "Дайва Скарлет",
             "choice_data_list": [
                 "You want me to prepare flowers?"
@@ -94,19 +94,19 @@
             "name": "Дайва Скарлет"
         },
         {
-            "text": "...Hehe, I'm kidding. I won't get my\nhopes up.",
+            "text": "...Хе-хе, шучу. Я не буду строить<n>додумки.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "But just for the record, I like magnolias.\nThey're\nso beautiful and white.",
+            "text": "Но просто для сведения, мне нравятся<n>магнолии.\nОни такие красивые и белые.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "I love how they bloom skywards in\nspring. Higher\nand higher, as if reaching\ntoward the heavens.",
+            "text": "Мне нравится, как они расцветают<n> весной,\nтянутся к небу. Всё выше и<n> выше, словно\nдостигают небес.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "A lot like me, don't you think?",
+            "text": "Очень похоже на меня, не находишь?",
             "name": "Дайва Скарлет"
         },
         {
@@ -114,41 +114,48 @@
             "name": "Дайва Скарлет"
         },
         {
-            "text": "It's been pretty cold recently, so I got\nyou a scarf.",
+            "text": "...Держи.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "I went to the trouble of picking out a\nreally warm\none, so make sure you use it,\nokay?",
+            "text": "В последнее время стало довольно<n> холодно, так\nчто я купила тебе шарф.",
             "name": "Дайва Скарлет",
             "choice_data_list": [
                 "Is this a present? For me?"
             ]
         },
         {
-            "text": "It's just a precaution, idiot. Pre-cau-tion.",
+            "text": "Я потрудилась выбрать очень тёплый,<n>так что\nобязательно носи его, ладно?",
+            "name": "Дайва Скарлет",
+            "choice_data_list": [
+                "Это подарок? Для меня?"
+            ]
+        },
+        {
+            "text": "Это просто мера предосторожности,<n>идиот. Ме-ра\nпред-о-сто-рож-но-сти.",
             "name": "Дайва Скарлет"
         },
         {
-            "text": "What if you got sick on the day of the\nrace?\nYou'd be a laughing stock.",
-            "name": "Дайва Скарлет"
-        },
-        {
-            "text": "And you'd miss me taking first place at\nthe Arima\nKinen, too.",
+            "text": "Что, если ты заболеешь в день забега?<n> Ты\nстанешь посмешищем.",
             "name": "Дайва Скарлет",
             "choice_data_list": [
                 "I'll be careful."
             ]
         },
         {
-            "text": "Good. I don't want any trouble.",
-            "name": "Дайва Скарлет"
+            "text": "И пропустишь, как я займу первое место<n>на Arima\nKinen.",
+            "name": "Дайва Скарлет",
+            "choice_data_list": [
+                "Я буду осторожен.",
+                "Я буду осторожен."
+            ]
         },
         {
             "text": "I don't want to waste Дайва Скарлет's\ngift, so I put\nthe scarf on right away.",
             "name": "Монолог"
         },
         {
-            "text": "It keeps me warm all the way home.",
+            "text": "Я не хочу пренебрегать подарком Дайвы<n>Скарлет,\nпоэтому сразу надеваю шарф.",
             "name": "Монолог"
         },
         {

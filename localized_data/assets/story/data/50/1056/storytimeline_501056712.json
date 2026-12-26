@@ -6,7 +6,7 @@
             "name": "Монолог"
         },
         {
-            "text": "The omen to beware of lightning...\nagain?! But\nwhy? It's so sunny outside...",
+            "text": "Знамение беречься молнии...<n>снова?! Но\nпочему? На улице так<n>солнечно...",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "You're busy with divining, I see..."
@@ -17,7 +17,7 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Upon closer inspection... Th-those\nclouds look\nkind of menacing, right?",
+            "text": "Если присмотреться<n>повнимательнее... Т-те\nоблака выглядят<n>довольно угрожающе, правда?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Aren't you forgetting something? Starts with a <i>t,</i>\nends with a <i>raining...</i>"
@@ -28,15 +28,15 @@
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Ah... haha. Hahahaha...",
+            "text": "А... ха-ха. Ха-ха-ха...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm sooooo sorry!",
+            "text": "Мне та-а-а-ак жаль!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I give her a storm of a scolding so this\ndoesn't\nhappen again.",
+            "text": "Я устраиваю ей настоящий разнос,<n>чтобы такое\nбольше не повторялось.",
             "name": "Монолог"
         }
     ]

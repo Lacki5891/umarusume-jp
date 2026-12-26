@@ -3,11 +3,11 @@
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "...Don't worry, it's not <i>that</i> bad."
+            "text": "...Не переживай, всё вовсе не<n><i>настолько</i>\nплохо."
         },
         {
             "name": "Oguri Cap",
-            "text": "In fact, it's nothing. I can still run, no problem.",
+            "text": "Да и вообще, это сущий пустяк. Я<n>вполне могу\nбежать дальше, никаких<n>проблем.",
             "choice_data_list": [
                 "You need to rest up.",
                 "Are you sure?"
@@ -15,26 +15,26 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "But why? I just need to kiss it better and be on my \nway."
+            "text": "Но почему? Стоит только подуть на<n>ушиб, и\nможно снова в путь."
         },
         {
             "name": "Oguri Cap",
-            "text": "Things like this are a part of everyday life back in \nmy hometown.",
+            "text": "У нас дома такие ссадины — обычное<n>дело\nкаждый день.",
             "choice_data_list": [
                 "If you don't take care, it may come back to \nhaunt you later."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Hmph... Okay, if you insist. I wouldn't wanna have \nto miss a race."
+            "text": "Хм-м... Ладно, раз уж ты<n>настаиваешь.\nПропускать забеги мне<n>совсем не хочется."
         },
         {
             "name": "Monologue",
-            "text": "After tending to her injury, I give Oguri Cap the \nrest of the day off to recuperate."
+            "text": "Обработав её повреждение, я<n> отпускаю Огури Кап\nотдыхать до конца<n> дня, чтобы она восстановила\nсилы."
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah. I got hurt like this all the time back when I \nused to run in the woods."
+            "text": "Да. Раньше, когда я бегала по<n>лесу, я\nпостоянно так ушибалась."
         },
         {
             "name": "Oguri Cap",
@@ -46,34 +46,34 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Uh, well... maybe it does hurt a little, now that I \nthink of it."
+            "text": "Э-э, ну... если подумать, может,<n>оно и правда\nчуточку побаливает."
         },
         {
             "name": "Oguri Cap",
-            "text": "I didn't even notice it earlier. That's not a good \nsign."
+            "text": "Раньше я даже не замечала этого.<n>Нехороший\nпризнак."
         },
         {
             "name": "Monologue",
-            "text": "After tending to her injury, I give Oguri Cap the \nrest of the day off to recuperate."
+            "text": "Обработав её повреждение, я<n> отпускаю Огури Кап\nотдыхать до конца<n> дня, чтобы она восстановила\nсилы."
         },
         {
             "name": "Oguri Cap",
-            "text": "If you told me to leap up onto a cliff, I might \nstruggle a little, but still...",
+            "text": "Вот если бы ты велел мне<n>запрыгнуть на крутой\nутёс, мне пришлось<n>бы нелегко, но тут-то...",
             "choice_data_list": [
                 "What kind of example is that?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh, that's just the sort of solo training I used to \ndo back in the day. As long as I don't have to do \nthat, I should be okay to continue."
+            "text": "А, это просто одиночные<n>тренировки, которые я\nустраивала себе в<n>детстве. Если таких испытаний\nне<n>предвидится, то я вполне могу<n>продолжать."
         },
         {
             "name": "Oguri Cap",
-            "text": "Come on. Let's give it another go."
+            "text": "Ну давай же. Давай сделаем ещё<n>один заход."
         },
         {
             "name": "Monologue",
-            "text": "After tending to her injury, I comply with Oguri \nCap's request to resume training."
+            "text": "Обработав повреждение, я уступаю<n>настойчивой\nпросьбе Огури Кап и<n>разрешаю возобновить\nтренировку."
         }
     ],
     "title": "Get Well Soon!"

@@ -3,26 +3,26 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "In the spring Tenno Sho, Oguri Cap and Tamamo \nCross get the chance to go head-to-head.",
+            "text": "На весеннем забеге spring Tenno<n> Sho Огури Кап\nи Тамамо Кросс выпадает<n> шанс сойтись лицом к\nлицу.",
             "color_text_info_list": [
                 "spring Tenno Sho"
             ]
         },
         {
             "name": "Monologue",
-            "text": "Now for the results."
+            "text": "И вот объявлены результаты."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Argh, I lost! Dammit!"
+            "text": "А-а-а, я проиграла! Чёрт побери!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Tama... Did I just beat you?"
+            "text": "Тама... Я правда тебя обогнала?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Get your head outta the clouds, wouldja? Ya \ntook first place!"
+            "text": "Спустись с небес на землю, а? Ты<n>взяла первое\nместо!"
         },
         {
             "name": "Tamamo Cross",
@@ -30,7 +30,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Next time, I'm takin' the crown!"
+            "text": "В следующий раз корона будет моей!"
         },
         {
             "name": "Oguri Cap",
@@ -38,23 +38,23 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "You really are a great racer, Tama. You're just \namazing!"
+            "text": "Ты правда потрясающая спортсменка,<n>Тама. Ты\nпросто великолепна!"
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap seems frustrated yet genuinely happy \nat the same time."
+            "text": "Огури Кап выглядит<n>раздосадованной, но в то\nже время<n>искренне счастливой."
         },
         {
             "name": "Monologue",
-            "text": "I take it she's pleased to see how strong her friend \nis—and to have such a friend as a rival."
+            "text": "Я понимаю, что она рада видеть,<n>насколько\nсильна её подруга — и<n>счастлива иметь такого\nсоперника."
         },
         {
             "name": "Oguri Cap",
-            "text": "But I'm not gonna be chasing after you next time. \nYou'll be the one running behind me!"
+            "text": "Но в следующий раз я не буду<n>бежать позади\nтебя. Это ты будешь<n>догонять меня со спины!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Whew, talk about confidence! Do ya seriously \nthink ya can overtake me that easily?"
+            "text": "Ого, сколько самоуверенности! Ты<n>серьёзно\nдумаешь, что сможешь так легко<n>меня обойти?"
         },
         {
             "name": "Oguri Cap",
@@ -62,15 +62,15 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "I'm gonna beat ya next time too!"
+            "text": "В следующий раз я снова тебя<n>сделаю!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Our battle for the top is only just beginnin'!"
+            "text": "Наша битва за вершину только<n>начинается!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "See ya in the autumn Tenno Sho!"
+            "text": "Увидимся на autumn Tenno Sho!"
         },
         {
             "name": "Oguri Cap",
@@ -78,7 +78,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Heh... Looks like it's decided. Later!"
+            "text": "Хе-хе... Похоже, решено. До<n>встречи!"
         },
         {
             "name": "Oguri Cap",
@@ -86,26 +86,26 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Does this mean you're not coming back to the \ndorm until fall?!"
+            "text": "Это значит, что ты не вернёшься в<n>общежитие\nдо самой осени?!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Why da hell would it mean that?!"
+            "text": "С какого перепугу это должно<n>значить такое?!"
         },
         {
             "name": "Oguri Cap",
-            "text": "...Trainer. I need to enter the autumn Tenno Sho."
+            "text": "...Тренер. Мне нужно участвовать в<n>autumn\nTenno Sho."
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm going to settle things with Tama once and for \nall there. Is that okay by you?",
+            "text": "Я хочу расставить все точки над<n>«i» с Тамой\nименно там. Ты не против?",
             "choice_data_list": [
                 "Of course!"
             ]
         },
         {
             "name": "Monologue",
-            "text": "The Arima Kinen is still ahead of us, but Oguri \nCap has already found her next goal!"
+            "text": "Arima Kinen всё ещё впереди, но<n>Огури Кап уже\nнашла для себя следующую<n>великую цель!"
         }
     ],
     "title": "At the Tenno Sho (Весна)"

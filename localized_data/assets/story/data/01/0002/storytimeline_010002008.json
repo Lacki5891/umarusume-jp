@@ -2,32 +2,35 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Trainer, are you familiar with the Three\n\nGoddesses statue?",
+            "text": "Тренер, вы знакомы со статуей<n>Трех Богинь?",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "The Three Goddesses... The progenitors\n\nof all Umamusume, according to legend.",
+            "text": "Три Богини... Согласно легенде, они\n<n>являются прародительницами всех Умамусумэ.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "They are also described as deities who\n\nwatch over and guide the Umamusume.",
+            "text": "Их также описывают как божеств, которые\n<n>оберегают Умамусумэ и направляют их.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Traditionally, the students of Tracen\n\nAcademy come before this statue to\npass\non their ambition.",
+            "text": "По традиции, ученицы академии Трейсен<n>\nприходят к этой статуе, чтобы передать\n<n>свои стремления.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "The days spent running toward their\n\ndreams, the emotions experienced on\n\ntheir journeys... All of this is entrusted to\n\nthis statue.",
+            "text": "Дни, проведенные в беге навстречу<n>своим\nмечтам, эмоции, пережитые в<n>пути... Все это они\nвверяют этой статуе.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "Future generations of runners come here\n\nto inherit this ambition and, if they are\nso\nlucky, turn it into power.",
+            "text": "Будущие поколения Ум приходят сюда,<n>чтобы\nунаследовать эти стремления и, если<n>повезет,\nпревратить их в силу.",
             "name": "Тазуна Хаякава"
         },
         {
-            "text": "And so the legacy of one runner is\npassed\non to the next, and the next... It's\nquite\nmysterious, isn't it?",
-            "name": "Тазуна Хаякава"
+            "text": "Так наследие одной Умы передается<n>следующей, а\nзатем еще одной... Это<n>ведь так таинственно, правда?",
+            "name": "Тазуна Хаякава",
+            "color_text_info_list": [
+                "наследие"
+            ]
         }
     ]
 }

@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Whoa! That race was so fun!",
+            "text": "Ух ты! Какой весёлый был забег!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "The energy of the crowd! Everyone\nracing at full\nspeed!",
+            "text": "Азарт трибун! Все несутся на<n>полной скорости!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Just that is enough to make me happy,\nbut seeing\nmy name on the scoreboard is\nlike... whoa!",
+            "text": "Одного этого уже достаточно для счастья,<n> а тут\nещё своё имя на табло вижу и<n> прямо... ух!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -21,7 +21,7 @@
             ]
         },
         {
-            "text": "I just know if I'd been in first place, I'd\nbe even\nhappier right now!",
+            "text": "Но ведь если бы я заняла первое место, то\nсейчас<n> была бы ещё счастливее!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "For now, let's just be happy! You've earned it!",
@@ -29,7 +29,7 @@
             ]
         },
         {
-            "text": "I just know if I'd been in first place, I'd\nbe even\nhappier right now!",
+            "text": "Но ведь если бы я заняла первое место, то\nсейчас<n> была бы ещё счастливее!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "For now, let's just be happy! You've earned it!",
@@ -41,22 +41,22 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Okay! Then I'll just be happy!",
+            "text": "Ладно! Тогда просто порадуюсь!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yaaaay! I got a great result!",
+            "text": "Ура-а-а! У меня отличный результат!",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "Woohoo!"
             ]
         },
         {
-            "text": "Whoa! Trying to outdo me?",
+            "text": "Ого! Хочешь меня перекричать?",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "All right, then I gotta go louder!",
+            "text": "Ладно, тогда надо ещё громче!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -64,15 +64,15 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Yeah! I'll definitely place first!",
+            "text": "...А-А-А!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "I mean, if I were to get first in a fun race\nlike the\none we just had...",
+            "text": "Да! Обязательно стану первой!",
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "It'd make me happier than anything—I\nknow it\nwould!",
+            "text": "Ведь если в таком весёлом забеге, как сегодня,<n>\nещё и первое место занять...",
             "name": "Уиннинг Тикит",
             "choice_data_list": [
                 "We'll work hard for it until it's yours!"
@@ -80,10 +80,13 @@
         },
         {
             "text": "Right!",
-            "name": "Уиннинг Тикит"
+            "name": "Уиннинг Тикит",
+            "choice_data_list": [
+                "Будем стараться, пока не добьёмся победы!"
+            ]
         },
         {
-            "text": "I'll train lots and lots and go even harder\nthan I\ndid today!",
+            "text": "Ага!",
             "name": "Уиннинг Тикит"
         },
         {
@@ -91,7 +94,7 @@
             "name": "Уиннинг Тикит"
         },
         {
-            "text": "Then next time... I'll get that first place!\nWooo!",
+            "text": "И тогда в следующий раз... первое место моё!<n>\nУра-а-а!",
             "name": "Уиннинг Тикит"
         }
     ]

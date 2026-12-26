@@ -11,11 +11,18 @@
         },
         {
             "text": "She barely finishes her story when\nУиннинг Тикит\nand Нарита Таисин, her\nclassmates and rivals, join\nus.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Уиннинг Тикет",
+                "Нарита Тайшин"
+            ]
         },
         {
             "text": "They're going to compete in the Hopeful\nStakes,\nanother junior G1 race. It looks\nlike Нарита Брайан\nisn't the only tough\ncompetition around.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Хоупфул Стейкс"
+            ]
         }
     ]
 }

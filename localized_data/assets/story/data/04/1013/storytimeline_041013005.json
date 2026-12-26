@@ -7,74 +7,78 @@
         },
         {
             "name": "Monologue",
-            "text": "I come across Mejiro McQueen studying in the cafeteria late at night."
+            "text": "Я замечаю Мэджиро МакКуин, засидевшуюся за<n>\nучёбой в столовой поздно ночью."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "So if I were to substitute this formula here... That makes sense.",
+            "name": "Мэджиро МакКуин",
+            "text": "Значит, если я подставлю эту формулу<n> сюда...\nВсё сходится.",
             "choice_data_list": [
                 "Do you have a test coming up?",
                 "Do you have a test coming up?"
             ]
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Oh, Trainer! Yes, there's a short quiz tomorrow. I thought that I would\nconduct a quick review."
+            "name": "Мэджиро МакКуин",
+            "text": "О, Тренер! Да, завтра небольшой тест. Я<n>решила\nбыстренько всё повторить."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I was having a few difficulties, however, which is why I'm still here.",
+            "name": "Мэджиро МакКуин",
+            "text": "Однако у меня возникли кое-какие<n>сложности,\nпоэтому я всё ещё здесь.",
             "choice_data_list": [
                 "Maybe we should reduce the training load\ntomorrow?",
                 "Maybe we should reduce the training load\ntomorrow?"
             ]
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Oh no, there's no need to do that. As a Mejiro, I am accustomed to\nbalancing both mental and physical discipline."
+            "name": "Мэджиро МакКуин",
+            "text": "О нет, в этом нет необходимости. Как<n>Мэджиро, я\nпривыкла поддерживать<n> как умственную, так и\nфизическую<n>дисциплину."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Therefore, I expect the standard regimen at practice tomorrow."
+            "name": "Мэджиро МакКуин",
+            "text": "Поэтому завтра я рассчитываю на<n> стандартный\nрежим тренировок."
         },
         {
             "name": "Monologue",
-            "text": "As requested, we conduct our training regimen as usual the next day."
+            "text": "Как она и просила, на следующий день мы<n>\nпроводим тренировку в привычном<n> режиме."
         },
         {
             "name": "Monologue",
             "text": "However..."
         },
         {
-            "name": "Mejiro McQueen",
+            "name": "Мэджиро МакКуин",
             "text": "..."
         },
         {
             "name": "Monologue",
-            "text": "No doubt due to how late she was up studying last night, McQueen\nbegins to nod off during our post-training meeting.",
+            "text": "Несомненно, из-за того, что прошлой ночью<n>она\nзасиделась допоздна, МакКуин начинает<n>клевать\nносом во время нашего обсуждения<n>после\nтренировки.",
             "choice_data_list": [
                 "Are you awake?",
                 "Are you awake?"
             ]
         },
         {
-            "name": "Mejiro McQueen",
+            "name": "Мэджиро МакКуин",
             "text": "Eek!"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "O-of course I am! A Mejiro brings nothing but her full attention to\nevery interaction!"
+            "name": "Мэджиро МакКуин",
+            "text": "К-конечно же нет! Мэджиро всегда уделяет<n> всё\nсвоё внимание любому разговору!"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "We were reviewing all of today's training exercises, yes?"
+            "name": "Мэджиро МакКуин",
+            "text": "Мы обсуждали сегодняшние\nтренировочные<n>упражнения, верно?"
         },
         {
             "name": "Monologue",
-            "text": "Given her condition, I decide it would be best to start things over one\nmore time. But..."
+            "text": "Учитывая её состояние, я решаю, что лучше<n>всего\nначать всё сначала ещё один раз.<n>Но...",
+            "choice_data_list": [
+                "Ты не выспалась, да?",
+                "Ты не выспалась, да?"
+            ]
         },
         {
-            "name": "Mejiro McQueen",
+            "name": "Мэджиро МакКуин",
             "text": "...",
             "choice_data_list": [
                 "You didn't get enough sleep, did you?",
@@ -82,67 +86,67 @@
             ]
         },
         {
-            "name": "Mejiro McQueen",
+            "name": "Мэджиро МакКуин",
             "text": "<i>Gasp!</i>"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I-I really wasn't sleeping, dozing, or even dreaming! It must be your\nimagination."
+            "name": "Мэджиро МакКуин",
+            "text": "Я-я правда не спала, не дремала и даже не<n>\nвидела снов! Тебе, должно быть,<n> показалось."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Please continue. I'm all ears.",
+            "name": "Мэджиро МакКуин",
+            "text": "Пожалуйста, продолжай. Я внимательно<n>слушаю.",
             "choice_data_list": [
                 "Let's go ahead and call it a day."
             ]
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Huh? But we were in the middle of a meeting...",
+            "name": "Мэджиро МакКуин",
+            "text": "А? Но мы же на самом интересном месте<n>нашего\nобсуждения...",
             "choice_data_list": [
                 "I don't want to push you to the point of\ncollapsing again.",
                 "I don't want to push you to the point of\ncollapsing again."
             ]
         },
         {
-            "name": "Mejiro McQueen",
+            "name": "Мэджиро МакКуин",
             "text": "Oh... but..."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "It looks like I've exhibited cause for concern once again."
+            "name": "Мэджиро МакКуин",
+            "text": "Похоже, я снова заставила тебя<n>волноваться."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I don't want to cause you any more undue trouble, so let's wrap it up\nfor today."
+            "name": "Мэджиро МакКуин",
+            "text": "Я не хочу доставлять тебе лишних хлопот,<n> так\nчто давай на сегодня закругляться."
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "Thank you as always, Trainer.",
+            "name": "Мэджиро МакКуин",
+            "text": "Спасибо тебе за всё, Тренер.",
             "choice_data_list": [
                 "Just be sure to sleep properly, okay?",
                 "Just be sure to sleep properly, okay?"
             ]
         },
         {
-            "name": "Mejiro McQueen",
+            "name": "Мэджиро МакКуин",
             "text": "Huh?!"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I'll have you know that I am managing my sleep schedule perfectly\nfine!"
+            "name": "Мэджиро МакКуин",
+            "text": "К твоему сведению, я прекрасно справляюсь<n>со\nсвоим режимом сна!"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "<i>AND</i> I was actually paying proper attention back there!"
+            "name": "Мэджиро МакКуин",
+            "text": "<i>И вообще</i> я внимательно слушала тебя всё<n>\nэто<n>время!"
         },
         {
-            "name": "Mejiro McQueen",
-            "text": "I must ask that you believe me! I insist!"
+            "name": "Мэджиро МакКуин",
+            "text": "Прошу, поверь мне! Я настаиваю!"
         },
         {
             "name": "Monologue",
-            "text": "It seems much work remains to be done to persuade the prideful\nMcQueen to acknowledge her limits."
+            "text": "Похоже, предстоит ещё много работы, чтобы<n>\nубедить гордую МакКуин признать свои<n> пределы."
         }
     ]
 }

@@ -13,30 +13,30 @@
             ]
         },
         {
-            "text": "Soy beans, soy beans! SOOOY...\nBEEEAAAAANS!",
+            "text": "Соевые бобы, соевые бобы! СО-О-<n>ОЕВЫЕ... БОБЫ-\nЫ-Ы!",
             "name": "Голд Шип"
         },
         {
-            "text": "Are you eating your beans and getting\nswole on\nprotein?! Are you?!",
+            "text": "Ты ешь свои бобы и качаешься на<n>протеине?!\nАсь?!",
             "name": "Голд Шип"
         },
         {
-            "text": "You are what you eat, and I am <i>built</i> on\nsoy\nbeans!",
+            "text": "Ты то, что ты ешь, а я<n><i>соткана</i> из\nсоевых бобов!",
             "name": "Голд Шип"
         },
         {
-            "text": "Now show your respect and bow down to\nthe\nalmighty soy bean!",
+            "text": "А ну выкажи уважение и преклонись<n>перед\nвсемогущим соевым бобом!",
             "name": "Голд Шип",
             "choice_data_list": [
                 "O-okay..."
             ]
         },
         {
-            "text": "Good. Now, I'm gonna go whip up\ntoday's batch\nof soy milk!",
+            "text": "Вот и славно. А теперь я пойду<n>забацаю\nсегодняшнюю партию соевого<n>молока!",
             "name": "Голд Шип"
         },
         {
-            "text": "Soy beans, soy beans! Soooy beans!",
+            "text": "Соевые бобы, соевые бобы! Со-оевые<n>бобы!",
             "name": "Голд Шип"
         },
         {
@@ -54,28 +54,31 @@
             ]
         },
         {
-            "text": "Well, that came out of nowhere. What\nare you,\nQuirky Questions Quincy?",
+            "text": "Ну ты и выдал ни с того ни с сего.<n>Ты кто\nвообще, Квиз-Квинси с каверзными<n>вопросиками?",
             "name": "Голд Шип"
         },
         {
-            "text": "Anything is good, so long as it's hot!\n...But not as\nhot as curry udon right out\nof the pot.",
+            "text": "Любой сойдёт, главное, чтоб<n>погорячее! ...Но\nне настолько горячий,<n>как карри-удон прямо из\nкотелка.",
             "name": "Голд Шип"
         },
         {
-            "text": "Beyond that... I dunno. You're the pro\ntrainer, not\nme. Now go get'em, tiger.",
+            "text": "А дальше... не знаю. Ты у нас<n>профи-тренер,\nне я. Так что вперёд,<n>тигр, покажи класс.",
             "name": "Голд Шип"
         },
         {
-            "text": "I come out of the conversation with more\n\nquestions than answers, but she's\nalready long\ngone.",
+            "text": "Вопросов после этого разговора у<n>меня стало\nтолько больше, чем ответов,<n>но её уже и след\nпростыл.",
             "name": "Монолог"
         },
         {
-            "text": "Using my best judgment, I decide\nputting her in a\nrace where she can\nflaunt her long-distance\naptitude will\nfire her up.",
+            "text": "Поразмыслив как следует, я решаю,<n>что забег,\nгде она сможет блеснуть<n>талантом на длинных\nдистанциях,<n>разожжёт в ней азарт.",
             "name": "Монолог"
         },
         {
-            "text": "And for that, the Hopeful Stakes sounds\nlike a\ngood place to start!",
-            "name": "Монолог"
+            "text": "И для этого Hopeful Stakes кажется<n>отличным\nначалом!",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Hopeful Stakes"
+            ]
         }
     ]
 }

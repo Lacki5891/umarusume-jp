@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "We're in the middle of summer camp,\nand Mejiro\nMcQueen and I are training\non the beach.",
+            "text": "В разгар летнего лагеря мы с<n>Мэджиро МакКуин\nтренируемся на пляже.",
             "name": "Монолог"
         },
         {
-            "text": "...Phew. Why don't we take a break to\nrehydrate?",
+            "text": "...Фух. Не сделать ли нам перерыв,<n>чтобы\nпопить воды?",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -14,51 +14,64 @@
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Wh-whoa! Your serve is too fast! This is\n\nimpossible!",
+            "text": "О-ого! Твоя подача слишком<n>быстрая! Это\nпросто невозможно!",
             "name": "Мэдзиро Добер"
         },
         {
-            "text": "Eheheh, one point for me! At this rate,\nI'm gonna\nwin for sure!",
+            "text": "Хе-хе-хе, ещё очко мне! Такими<n>темпами я\nточно выиграю!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Is that... Ryan and Dober?",
+            "text": "Это... Райан и Добер?",
+            "name": "Мэдзиро МакКуин",
+            "color_text_info_list": [
+                "Райан",
+                "Добер"
+            ]
+        },
+        {
+            "text": "Они играют в пляжный волейбол.<n>Выглядит\nвесело.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "They're playing beach volleyball. That\nlooks fun.",
-            "name": "Мэдзиро МакКуин"
+            "text": "Что, правда?! Тебе тоже интересно,<n>МакКуин?",
+            "name": "Ines Fujin",
+            "color_text_info_list": [
+                "МакКуин"
+            ]
         },
         {
-            "text": "What, really?! Are you interested too,\nMcQueen?",
+            "text": "(Айнес Фуджин — заботливая Ума,<n>идеально\nподходящая на роль всеобщей<n>старшей сестры.)",
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Айнес Фуджин"
+            ]
+        },
+        {
+            "text": "Ох, Айнес! Ты пришла сюда с ними?",
+            "name": "Мэдзиро МакКуин",
+            "color_text_info_list": [
+                "Айнес"
+            ]
+        },
+        {
+            "text": "Ага. Я собиралась бросить вызов<n>Райан в\nследующей партии, но...",
             "name": "Ines Fujin"
         },
         {
-            "text": "(Ines Fujin—a caring Umamusume who\nperfectly\nfits the role of everyone's big\nsister.)",
-            "name": "Монолог"
-        },
-        {
-            "text": "Oh my, Ines! Did you come here with\nthem?",
-            "name": "Мэдзиро МакКуин"
-        },
-        {
-            "text": "Yeah. I was thinking I'd challenge Ryan\nin the\nnext game, but...",
+            "text": "Раз уж ты здесь, почему бы тебе\nне<n>присоединиться и не сыграть два на два?",
             "name": "Ines Fujin"
         },
         {
-            "text": "Since you're here, why don't you join\nand make it\na doubles match?",
-            "name": "Ines Fujin"
-        },
-        {
-            "text": "Are you sure?",
+            "text": "Вы не против?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Some beach volleyball does seem useful\nto help\nstrengthen my legs and core...\nAll right, then.",
+            "text": "Пляжный волейбол и впрямь может<n>быть полезен\nдля укрепления ног и<n>корпуса... Что ж, хорошо.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I would be happy to join. Trainer, I'll be\nback\nsoon.",
+            "text": "С удовольствием присоединюсь.<n>Тренер, я скоро\nвернусь.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Have fun!"
@@ -69,47 +82,47 @@
             "name": "Монолог"
         },
         {
-            "text": "An intense battle between the two pairs\nbegins!",
+            "text": "Жаркая битва между двумя парами<n>начинается!",
             "name": "Монолог"
         },
         {
-            "text": "Gah! McQueen, the ball!",
+            "text": "Ах! МакКуин, мяч!",
             "name": "Мэдзиро Добер"
         },
         {
-            "text": "Huh? Ahh! I won't make it in time!",
+            "text": "А? Ах! Я не успеваю!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Woo-hoo! We got another point!",
+            "text": "Ура-а! Ещё одно очко в нашу пользу!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Ryan, you're really something! You've\nscored so\nmany points all by yourself!",
+            "text": "Райан, ты невероятна! Набрала<n>столько очков в\nодиночку!",
             "name": "Ines Fujin"
         },
         {
-            "text": "The scorching summer sun beats down\non them as\nthe battle continues...",
+            "text": "Палящее летнее солнце безжалостно<n>припекает,\nпока битва продолжается...",
             "name": "Монолог"
         },
         {
-            "text": "<i>Pant, pant...</i> This is getting tougher by\nthe\nsecond.",
+            "text": "<i>Ха-а, ха-а...</i> С каждой<n>секундой\nстановится всё тяжелее.",
             "name": "Мэдзиро Добер"
         },
         {
-            "text": "Yes, the heat is wearing me out quicker\nthan\nusual.",
+            "text": "Да, из-за этой жары силы тают<n>быстрее\nобычного.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "On top of that, the posture volleyball\nrequires\nmakes it all the more taxing.",
+            "text": "К тому же стойка, необходимая в<n>волейболе,\nделает игру ещё более<n>изнурительной.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "<i>Pant, pant...</i> Yeah, it's definitely tiring...\nbut...",
+            "text": "<i>Ха-а, ха-а...</i> Да, это<n>определённо\nвыматывает... но...",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "This is precisely what gets me pumped!",
+            "text": "Именно это и заводит меня больше<n>всего!",
             "name": "Мэдзиро Райан"
         },
         {
@@ -117,7 +130,7 @@
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Working out is always my goal!",
+            "text": "Тренировки — это всегда моя цель!",
             "name": "Мэдзиро Райан"
         },
         {
@@ -125,30 +138,30 @@
             "name": "Монолог"
         },
         {
-            "text": "...Yes! Another point for me!",
+            "text": "...Есть! Ещё очко мне!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "What?! I can't believe you still have\nenergy to\nspend in these conditions!",
+            "text": "Что?! Не могу поверить, что у тебя<n>ещё\nостались силы в таких условиях!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "They continue to play until the sun\nfinally sets.",
+            "text": "Они продолжают играть, пока солнце<n>наконец не\nзаходит за горизонт.",
             "name": "Монолог"
         },
         {
-            "text": "<i>Sigh...</i> That was difficult.",
+            "text": "<i>Фух...</i> Это было непросто.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "It was certainly a fierce battle."
             ]
         },
         {
-            "text": "Yes. I should have known better than to\nplay a\nball game against Ryan.",
+            "text": "Да. Мне следовало помнить, что<n>играть против\nРайан в мяч — гиблое дело.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Still, where on earth does she get that\n\ncompetitive strength from?",
+            "text": "И всё же откуда у неё берётся\nэта<n>соревновательная мощь?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "From her physical strength, maybe?",
@@ -156,7 +169,7 @@
             ]
         },
         {
-            "text": "Still, where on earth does she get that\n\ncompetitive strength from?",
+            "text": "И всё же откуда у неё берётся\nэта<n>соревновательная мощь?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "From her physical strength, maybe?",
@@ -164,22 +177,22 @@
             ]
         },
         {
-            "text": "Her physical strength? Hmm...",
+            "text": "В её физической силе? Хм...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ryan's weight training certainly goes\nbeyond the\nnorm...",
+            "text": "Силовые тренировки Райан<n>безусловно выходят\nза рамки обычного...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "But if that's true, wouldn't some more\ntime in the\ngym help me improve my\ncompetitive strength as\nwell?",
+            "text": "Но если так, разве дополнительные<n>часы в\nтренажёрном зале не помогут и<n>мне развить такую же\nсоревновательную<n>мощь?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Should we intensify your weight training?"
             ]
         },
         {
-            "text": "Yes, it's certainly worth a try. Let's start\nfirst thing\ntomorrow!",
+            "text": "Да, попытаться определённо стоит.<n>Начнём\nзавтра с самого утра!",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -187,30 +200,33 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I see. Yes, that's what it all comes down\nto, isn't\nit?",
+            "text": "С-силе воли...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...All right, in that case, I shall learn from\nher\nexample and try to improve my own\nwillpower.",
+            "text": "Понятно. Да, в конечном счёте всё<n>сводится\nименно к этому, не так ли?",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "That said, I'm not sure how I should start.",
+            "text": "...Что ж, в таком случае я<n>последую её\nпримеру и постараюсь<n>укрепить собственную силу\nволи.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Why don't you start by banning yourself from\neating sweets?"
             ]
         },
         {
-            "text": "Wh-what?! It's true that would likely\nstrengthen\nmy fortitude, but...",
-            "name": "Мэдзиро МакКуин"
+            "text": "Вот только я не знаю, с чего мне<n>начать.",
+            "name": "Мэдзиро МакКуин",
+            "choice_data_list": [
+                "Почему бы для начала не запретить себе есть сладкое?"
+            ]
         },
         {
             "text": "The next day, I add more weight training\nto\nМэдзиро МакКуин's regimen, as she\nrequested.",
             "name": "Монолог"
         },
         {
-            "text": "Please, allow me some time to think!",
+            "text": "Пожалуйста, дай мне время подумать!",
             "name": "Мэдзиро МакКуин"
         }
     ]

@@ -6,64 +6,64 @@
             "name": "Монолог"
         },
         {
-            "text": "Oh, there you are, Trainer! ...Wait a\nmoment.",
+            "text": "О, вот и ты, Тренер! ...Погоди-ка.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I said you could wear your normal\nclothes. Don't\nyou have trouble\nbreathing in that restrictive\nsuit?",
+            "text": "Я же сказала, что ты можешь надеть<n>обычную\nодежду. Тебе разве не трудно<n>дышать в этом тесном\nкостюме?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I mean, this is a tea party with the renowned\nMejiro family, so..."
             ]
         },
         {
-            "text": "I see... What you're saying is that you're\nnervous.\nIn other words, this is an\nopportunity for me to\nexhibit my skills.",
+            "text": "Понимаю... Ты хочешь сказать,\nчто<n>нервничаешь. Иными словами, это мой<n>шанс\nблеснуть своими умениями.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Don't worry, Trainer. Simply follow my\nlead.",
+            "text": "Не волнуйся, Тренер. Просто следуй<n>за мной.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Thus, the tea party begins, but...",
+            "text": "Итак, чаепитие начинается, но...",
             "name": "Монолог"
         },
         {
-            "text": "Now, the next step is to use your knife\nto spread\nsome jam and clotted cream\nonto your scone.",
+            "text": "Теперь следующий шаг: намажь ножом<n>немного\nджема и топлёных сливок на<n>скоун.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "...L-like this?"
             ]
         },
         {
-            "text": "Hehe... The jam and cream are\nglistening! They\nlook delicious...",
+            "text": "Хе-хе... Джем и сливки так и<n>блестят!\nВыглядит очень аппетитно...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...Gah! N-now, take a bite.",
+            "text": "...Ох! Т-теперь откуси кусочек.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Quickly, now, before my stomach takes\ncharge.",
+            "text": "Ну же, скорее, пока мой желудок не<n>взял верх.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "You're not gonna eat any?"
             ]
         },
         {
-            "text": "I still have an important duty to fulfill!\nSo, I must\nrefrain...",
+            "text": "Мне ещё предстоит исполнить важный<n>долг! Так\nчто я обязана воздержаться...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Excuse me, miss. Is now an okay time?",
-            "name": "Mejiro Household Staff"
+            "text": "Прошу прощения, юная госпожа. Я не<n>помешаю?",
+            "name": "Служащий дома Мэджиро"
         },
         {
-            "text": "Oh my, it's been a while, hasn't it? Yes,\nby all\nmeans, allow me to introduce you\nto my trainer.",
+            "text": "О, как давно мы не виделись! Да,<n>конечно,\nпозвольте представить вам<n>моего тренера.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Trainer, state your name as you shake\nhands. There is\nnothing more important\nto good manners than a proper\ngreeting.",
+            "text": "Тренер, назови своё имя, когда<n>будешь\nпожимать руку. Для хороших манер<n>нет ничего важнее\nправильного<n>приветствия.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "O-okay!"
@@ -74,18 +74,18 @@
             "name": "Монолог"
         },
         {
-            "text": "<i>Phew...</i> You managed to do it correctly.",
+            "text": "<i>Фух...</i> У тебя всё<n>получилось как надо.",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "Thanks for the help."
             ]
         },
         {
-            "text": "There's no need to thank me. It was no\ntrouble.\nYou and I are a team, after all.",
+            "text": "Не стоит благодарности. Мне это<n>было совсем\nне в тягость. В конце<n>концов, мы ведь одна команда.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "...You're unusually silent, Trainer. Is\nsomething\nthe matter?",
+            "text": "...Ты необычайно молчалив, Тренер.<n>Что-то\nслучилось?",
             "name": "Мэдзиро МакКуин",
             "choice_data_list": [
                 "I was just thinking about how cool you are.",
@@ -97,35 +97,35 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Uh, I mean, of course. I am a proud\nMejiro, after\nall.",
+            "text": "Э-эм, то есть разумеется. Я ведь<n>гордая\nМэджиро, в конце концов.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "But... \"cool,\" you say? You really think\nso?\nHehehe...",
+            "text": "Но... «крутая», говоришь? Ты<n>правда так\nдумаешь? Хе-хе-хе...",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I suppose I must do my best and show\nyou just\nhow <i>cool</i> I really am.",
+            "text": "Полагаю, я должна постараться и<n>показать\nтебе, насколько я <i>крута</i><n>на самом деле.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Umm... I suppose there was nothing to\nworry\nabout, but... I probably should\nannounce my\npresence, eh?",
+            "text": "Эм-м... Похоже, причин для<n>беспокойства не\nбыло, но... мне,<n>наверное, стоит дать знать о\nсвоём<n>присутствии, а?",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "R-Ryan?! How long have you been\nstanding\nthere?!",
+            "text": "Р-Райан?! Как давно ты тут стоишь?!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Well... I caught that whole \"show you\nhow cool I\nreally am\" bit, if that's what\nyou mean.",
+            "text": "Ну... я застала ту фразу про<n>«показать,\nнасколько я крута на самом<n>деле», если ты об этом.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Ahaha... You really laid it on thick there.\nSheesh...",
+            "text": "Аха-ха... Ну ты и загнула. Ну и<n>ну...",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Y-you have it all wrong! Please don't\ntake that\nremark as me being arrogant! I\nj-just got a little\ncarried away!",
+            "text": "Т-ты всё неправильно поняла!<n>Пожалуйста, не\nдумай, будто я<n>зазналась! Я п-просто немного\nувлеклась!",
             "name": "Мэдзиро МакКуин"
         },
         {
@@ -133,39 +133,39 @@
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Hehe... I say you're good enough just the\nway you\nare. Although, I would expect\nsuch a notion from\nmy trainer all the\nsame.",
+            "text": "Ох!",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "I, as well, ought to respond in kind to\nthat spirit\nof yours.",
+            "text": "Хе-хе... По-моему, ты и так<n>прекрасно\nсправляешься. Хотя подобный<n>настрой вполне ожидаем\nот моего тренера.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Allow me to instruct you on a variety of\ntopics,\nfrom the proper way to drink tea\nto making polite\nintroductions.",
+            "text": "Я тоже обязана ответить<n>взаимностью на такой\nбоевой дух.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Today, <i>I</i> shall be the trainer!",
+            "text": "Позволь мне обучить тебя самым<n>разным вещам:\nот правил чаепития до<n>вежливых знакомств.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Ooh, you're in a good mood, McQueen.\nGuess I\ndidn't need to worry after all.",
+            "text": "Сегодня тренером буду <i>я</i>!",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Ryan! Yes, I am giving my trainer my full\nsupport.",
+            "text": "О-о, ты в отличном настроении,<n>МакКуин.\nПохоже, зря я волновалась.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "Uhuh, good job, good job. ♪ I'd like to\nhave a\nlittle chat with your trainer too, in\nthat case.",
+            "text": "Райан! Да, я оказываю своему<n>тренеру\nвсестороннюю поддержку.",
             "name": "Мэдзиро Райан"
         },
         {
-            "text": "Oh? Well, by all means.",
+            "text": "Ага, отличная работа. ♪ Тогда в<n>таком случае\nя бы тоже хотела немного<n>поболтать с твоим\nтренером.",
             "name": "Мэдзиро МакКуин"
         },
         {
-            "text": "The intensive training shall begin at\nonce!",
+            "text": "Вот как? Ну что ж, милости прошу.",
             "name": "Мэдзиро МакКуин"
         },
         {

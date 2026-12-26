@@ -3,11 +3,11 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "Oguri Cap appears to be in pain during training, \nso I take her to the infirmary."
+            "text": "Во время тренировки Огури Кап явно<n>терпит\nболь, поэтому я отвожу её в<n>медпункт."
         },
         {
             "name": "Oguri Cap",
-            "text": "...\"Take it easy for a few days,\" huh? I thought I \ncould push through the pain, but my poor \ndecision has come back to bite me...",
+            "text": "...«Пару дней поберечь себя»,<n>значит? Я\nдумала, что смогу перетерпеть<n>боль, но моё\nлегкомыслие вышло мне<n>боком...",
             "choice_data_list": [
                 "So you knew you were injured.",
                 "So you knew you were injured."
@@ -15,11 +15,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...I'm sorry. I didn't mean to hide it from you. I just \nthought I could handle it."
+            "text": "...Прости меня. Я не хотела ничего<n>от тебя\nскрывать. Просто подумала, что<n>справлюсь сама."
         },
         {
             "name": "Oguri Cap",
-            "text": "I didn't want to stop running over some minor \ninjury.",
+            "text": "Мне так не хотелось прекращать бег<n>из-за\nкакого-то пустякового ушиба.",
             "choice_data_list": [
                 "Let's not rush things. Take it easy for now.",
                 "Then heal up quick and get running!"
@@ -27,33 +27,33 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Aren't you angry at me?",
+            "text": "Ты... не сердишься на меня?",
             "choice_data_list": [
                 "No. I understand how much you love running."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks... Yeah, running means the world to me.",
+            "text": "Спасибо тебе... Да, бег для меня<n>дороже всего\nна свете.",
             "choice_data_list": [
                 "Then you should focus on your recovery."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Got it. I wanna get back on the track soon..."
+            "text": "Поняла. Я хочу поскорее вернуться<n>на\nдорожку..."
         },
         {
             "name": "Monologue",
-            "text": "Erring on the side of caution, I decide to give \nOguri Cap one final assignment for the day—to \nrest up."
+            "text": "Решив перестраховаться, я даю<n>Огури Кап\nпоследнее на сегодня задание —<n>хорошенько\nотдохнуть."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Yeah, good idea."
+            "text": "...Да, хорошая мысль."
         },
         {
             "name": "Oguri Cap",
-            "text": "I wanna get back to running as soon as possible..."
+            "text": "Я хочу как можно скорее вернуться<n>к бегу..."
         },
         {
             "name": "Oguri Cap",
@@ -61,30 +61,30 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "The doctor told me I should take it easy. Hmm, \nwho am I supposed to listen to?"
+            "text": "Доктор сказал поберечь себя. Хм, и<n>кого же\nмне теперь слушать?"
         },
         {
             "name": "Monologue",
-            "text": "My attempt at encouraging Oguri ends up \nconfusing her and ultimately prolongs her \nrecovery time..."
+            "text": "Моя попытка подбодрить Огури лишь<n>сбивает её\nс толку и в итоге только<n>затягивает её\nвосстановление..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Heal up quick? That means there's no time to \nwaste. Okay—I know what to do.",
+            "text": "Поправляться скорее? Значит,<n>нельзя терять ни\nсекунды. Отлично — я<n>знаю, что нужно делать.",
             "choice_data_list": [
                 "What's the plan?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "I just need to use the, uh, plabeco effect... to \nconvince myself I'm okay. Someone I met in the \nwoods once told me all about it."
+            "text": "Мне просто нужно использовать<n> этот... как\nего... эффект плабеко...<n> чтобы внушить себе,\nчто всё в порядке.<n> Мне о нём как-то рассказал\nодин человек<n> в лесу."
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm healing up quickly to get running... I'm healing \nup quick to get running... I'm healing up quickly, \nand I <i>will</i> get back to running soon!"
+            "text": "Я быстро поправляюсь, чтобы<n>бежать... Я\nбыстро поправляюсь, чтобы<n>бежать... Я мигом\nпоправлюсь и<n><i>обязательно</i> скоро снова побегу!"
         },
         {
             "name": "Monologue",
-            "text": "This strategy seems to work wonders, as the next \nday, Oguri Cap turns up to training looking fit as \na fiddle."
+            "text": "Этот метод срабатывает как по<n> волшебству: на\nследующий день Огури Кап<n> появляется на\nтренировке бодрая и<n> свежая как огурчик."
         }
     ],
     "title": "Don't Overdo It!"

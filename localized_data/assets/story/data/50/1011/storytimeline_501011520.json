@@ -2,15 +2,15 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, I head to the classroom\nsearching for\nGrass Wonder.",
+            "text": "Однажды я направляюсь в класс в<n>поисках Грасс\nВандер.",
             "name": "Монолог"
         },
         {
-            "text": "Ahem, here we go. \"I think upon you, as\nI—\"",
+            "text": "Кхм, поехали. «Я думаю о тебе,<n>пока я—»",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Outta the way, Spe! I GOT THIS!",
+            "text": "С дороги, Спе! Я БЕРУ ЭТО!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -18,78 +18,78 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "El, that isn't even close to the correct\ncard. You\njust earned yourself a penalty.",
+            "text": "Эль, это даже близко не та<n>карточка. Ты\nтолько что заработала себе<n>штраф.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Huh? I coulda sworn the poem went like\nthat.",
+            "text": "А? Я могла бы поклясться, что<n>стихотворение\nзвучит именно так.",
             "name": "Эль Кондор Паса",
             "choice_data_list": [
                 "What are you all doing?"
             ]
         },
         {
-            "text": "Oh, Trainer. The academy is holding a\nkaruta\ncontest soon, so we're practicing\nmatching poetry\nverses to their\ncontinuations.",
+            "text": "О, тренер. Скоро в академии<n>пройдёт конкурс\nкаруты, поэтому мы<n>тренируемся подбирать\nпродолжения к<n>стихотворным строкам.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "That's right! Grass is really, really good!",
+            "text": "Верно! Грасс очень, очень хороша!",
             "name": "Спешл Уик"
         },
         {
-            "text": "But, um... El is a little—",
+            "text": "Но, эм... Эль немного—",
             "name": "Спешл Уик"
         },
         {
-            "text": "A little what?! It's not like you're any\nbetter at\nthis, Spe!",
+            "text": "Немного что?! Не то чтобы у тебя<n>это\nполучается лучше, Спэ!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "How are we supposed to remember all\nthese\nso-called poems anyways? They all\njust sound like\nlazy run-on sentences to\nme!",
+            "text": "Как мы вообще должны запомнить все<n>эти так\nназываемые стихи? Для меня они<n>все звучат как\nленивые нескончаемые<n>предложения!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "You couldn't be more mistaken, El. Each\none tells\na unique story. This one, for\ninstance...",
+            "text": "Ты не могла бы ошибаться сильнее,<n>Эль. Каждое\nиз них рассказывает<n>уникальную историю. Это,\nнапример...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I think upon you, as I take to the\nspringtide\nfields, harvesting new greens.\nThe sleeve of my\nrobe collects its own\nshare of falling snow.",
+            "text": "Я думаю о тебе, пока я отправляюсь<n> на весенние\nполя собирать свежую<n> зелень. Рукав моего\nодеяния собирает<n> свою долю падающего снега.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "It paints a scene of someone gathering\nfresh\ngreens for the one they love as\nwinter fades into\nspring.",
+            "text": "Оно рисует сцену, где кто-то<n> собирает свежую\nзелень для того, кого<n> любит, в то время как\nзима сменяется<n> весной.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "There's something beautiful about how it\ndepicts\nnot the peak of spring, but the\nsubtle transition\nbetween seasons.",
+            "text": "Есть что-то прекрасное в том, как<n> оно\nизображает не разгар весны, а<n> тонкий переход\nмежду временами года.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Huh... I never would've guessed. If you\nask me,\nsnow during springtime sounds\nlike a pain...",
+            "text": "Ха... Я бы никогда не догадалась.<n>Как по мне,\nснег весной звучит как<n>проблема...",
             "name": "Спешл Уик"
         },
         {
-            "text": "What's beautiful about pickin' veggies? I\nmean I\ncould maaaybe see it if they were\nred-hot\npeppers or something fun, but\nc'mon...",
+            "text": "Что красивого в сборе овощей? То<n>есть я бы\n<i>моооожет</i> быть поняла<n>это, если бы это был\nжгуче-красный<n>перец или что-то прикольное, но\nда<n>ладно...",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Hehe. That <i>would</i> get you excited,\nwouldn't it?",
+            "text": "Хе-хе. <i>Это</i> бы тебя<n>взволновало, не так\nли?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Still, what I want to say is: visualizing\nwhat the\npoem depicts can make\nmemorizing it easier.",
+            "text": "Тем не менее, вот что я хочу<n>сказать:\nвизуализация того, что<n>описывает стихотворение,\nможет<n>облегчить его запоминание.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ah! You might be right! You're amazing,\nGrass!",
+            "text": "А! Возможно, ты права! Ты<n>потрясающая, Грасс!",
             "name": "Спешл Уик"
         },
         {
-            "text": "All right, Grass! Do another round! I'll\nsnag the\nright card for sure this time!",
+            "text": "Ладно, Грасс! Ещё один раунд! Уж в<n>этот раз я\nточно схвачу нужную карточку!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Hehe. Very well.",
+            "text": "Хе-хе. Очень хорошо.",
             "name": "Грасс Вандер"
         },
         {
@@ -101,71 +101,71 @@
             ]
         },
         {
-            "text": "Great. I'll continue as the reader, then.",
+            "text": "Отлично. Тогда я продолжу читать.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I hope you're good at this, Grass's\nTrainer!",
+            "text": "Надеюсь, ты хорош в этом, тренер<n>Грасс!",
             "name": "Спешл Уик"
         },
         {
-            "text": "Hehehe. Bet ya can't flip the cards faster\nthan me\nthough!",
+            "text": "Хе-хе-хе. Спорим, ты всё равно не<n>сможешь\nпереворачивать карточки быстрее<n>меня!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "And so, I join them all playing the\nverse-matching\ncard game.",
+            "text": "Итак, я присоединяюсь к ним всем в<n>карточной\nигре по подбору стихов.",
             "name": "Монолог"
         },
         {
-            "text": "Hehe. This one is absolutely exquisite,\nso please\ntry to visualize the story as you\nlisten.",
+            "text": "Хе-хе. Это просто восхитительно,<n> так что,\nпожалуйста, постарайтесь<n> представить себе\nисторию, пока слушаете.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "It portrays the traditional Japanese\nappreciation\nfor fleeting beauty,\nillustrated in the contrast\nbetween—",
+            "text": "Оно изображает традиционную<n>японскую оценку\nмимолётной красоты,<n>проиллюстрированную на\nконтрасте между—",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Graaass! It's awesome that you know so\nmuch,\nbut...",
+            "text": "Грааасс! Здорово, что ты так много<n>знаешь,\nно...",
             "name": "Спешл Уик"
         },
         {
-            "text": "This is gonna take forever if ya keep\nexplainin'\neach one before we start!",
+            "text": "Это займёт целую вечность, если ты<n>будешь\nобъяснять каждое, прежде чем мы<n>начнём!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Oh, good idea! After all that practice,\nwe might\nbe able to put up a fight\nagainst Grass!",
+            "text": "Игра длится дольше, чем все<n>предполагали, но\nГрасс Вандер всё это<n>время сияет от радости.",
             "name": "Спешл Уик"
         },
         {
-            "text": "Uh, S-Spe?! You probably don't wanna\ngo saying\nthings like—",
+            "text": "О, хорошая идея! После всей этой<n>практики мы\nмогли бы дать бой Грасс!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Well, isn't that an idea? Thank you,\nTrainer.",
+            "text": "Эм, С-Спэ?! Тебе, наверное, не<n>стоит говорить\nтакие вещи, как—",
             "name": "Грасс Вандер"
         },
         {
-            "text": "And of course, I'm sure nobody will mind\nif I give\nthis my all. ♪",
+            "text": "Ну, разве это не идея? Спасибо,<n>тренер.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Why does her smile look so scary?",
+            "text": "И конечно же, я уверена, что никто<n>не будет\nвозражать, если я выложусь на<n>полную. ♪",
             "name": "Спешл Уик"
         },
         {
-            "text": "And with that, the poem-matching card\ngame\nrecommences.",
+            "text": "Почему её улыбка выглядит такой<n>пугающей?",
             "name": "Монолог"
         },
         {
-            "text": "There—it seems like I've won. El, you\ndidn't even\nmanage to claim a single\ncard.",
+            "text": "С этими словами карточная игра с<n>подбором\nстихов возобновляется.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "NGGGHHH! One more round! We're\ndoin' this\nagain!",
+            "text": "Вот и всё — похоже, я выиграла.<n>Эль, тебе не\nудалось взять ни одной<n>карточки.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I knew Grass was gonna be good, but\n<i>this</i> good? I\ndon't think anyone could\nbeat her.",
+            "text": "НГГГХХХ! Ещё один раунд! Мы делаем<n>это снова!",
             "name": "Спешл Уик"
         },
         {

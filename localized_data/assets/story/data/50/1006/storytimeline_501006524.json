@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "An eating contest is being held at the academy. I \nspot Oguri Cap among the contestants.",
+            "text": "В академии проходит состязание<n>едоков. Среди\nучастников я замечаю<n>Огури Кап.",
             "choice_data_list": [
                 "Hold on, Oguri! You're going to gain weight \nagain!",
                 "Hold on, Oguri! You're going to gain weight \nagain!"
@@ -11,15 +11,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Don't get in my way! Now's not the time! I <i>have</i> to \nwin this contest."
+            "text": "Не мешай мне! Сейчас не время!\nЯ<n><i>обязана</i> победить в этом<n>состязании."
         },
         {
             "name": "Oguri Cap",
-            "text": "The winner gets a coupon for a supersize bowl of \nramen!"
+            "text": "Победитель получает купон на<n>гигантскую\nпорцию рамэна!"
         },
         {
             "name": "Monologue",
-            "text": "She has her mind set on this. There's only thing I \ncan say...",
+            "text": "Она настроена решительно. Мне<n>остаётся лишь\nсказать...",
             "choice_data_list": [
                 "Give it all you've got!",
                 "Give it all you've got!",
@@ -29,7 +29,7 @@
         },
         {
             "name": "Monologue",
-            "text": "She has her mind set on this. There's only thing I \ncan say...",
+            "text": "Она настроена решительно. Мне<n>остаётся лишь\nсказать...",
             "choice_data_list": [
                 "Give it all you've got!",
                 "Give it all you've got!",
@@ -39,43 +39,43 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...Thanks. You just sit right back and watch."
+            "text": "...Спасибо. Просто стой и смотри."
         },
         {
             "name": "Oguri Cap",
-            "text": "I'm gonna do whatever it takes to win that \nsupersize ramen coupon!"
+            "text": "Я сделаю всё, что потребуется,<n>чтобы выиграть\nкупон на этот гигантский<n>рамэн!"
         },
         {
             "name": "Monologue",
-            "text": "She speaks with bold, unwavering conviction. \nSeeing her like this reminds me of when she's \nracing."
+            "text": "Она говорит со смелой,<n>непоколебимой\nуверенностью. Глядя на<n>неё сейчас, я невольно\nвспоминаю её во<n>время забегов."
         },
         {
             "name": "Host",
-            "text": "Oguri Cap wins! Congratulations!"
+            "text": "Побеждает Огури Кап! Поздравляем!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Yes, I did it! The prize is mine!"
+            "text": "Да, получилось! Приз мой!"
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap's smile is even brighter than usual."
+            "text": "Улыбка Огури Кап сияет ещё ярче<n>обычного."
         },
         {
             "name": "Host",
-            "text": "Would you believe it? We have two \nwinners—Oguri Cap and Special Week!"
+            "text": "Вы только посмотрите! У нас две<n>победительницы\n— Огури Кап и Спешал Уик!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Argh, I tied with Special Week. I hope we both \nstill get the prize..."
+            "text": "Ох, ничья со Спешал Уик. Надеюсь,<n>мы обе\nполучим по призу..."
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap seems a little frustrated, but before I \ncan console her, I need to come up with some \nhealthy meal options to offset this major \ndisruption to her usual diet."
+            "text": "<size=32>Огури Кап выглядит немного<n> раздосадованной, но\nпрежде чем утешать<n> её, мне нужно придумать варианты<n>\nздорового рациона, чтобы<n> скомпенсировать такой\nмощный удар по её<n> обычной диете.</size>"
         },
         {
             "name": "Oguri Cap",
-            "text": "But this is an eating contest. You <i>have</i> to overdo \nit if you want a chance at winning.",
+            "text": "Но это же соревнование едоков.\nТут<n><i>необходимо</i> выходить за рамки,<n>если\nхочешь победить.",
             "choice_data_list": [
                 "I can buy you some ramen if you want it that \nbadly.",
                 "I can buy you some ramen if you want it that \nbadly."
@@ -83,55 +83,55 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Fine... I'll do what I can."
+            "text": "Ладно... Я сделаю то, что смогу."
         },
         {
             "name": "Host",
-            "text": "And the winner is Special Week! Congratulations!"
+            "text": "И побеждает Спешал Уик!<n>Поздравляем!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I lost... But I guess it doesn't matter. You're \ntreating me to some ramen anyway, right?"
+            "text": "Я проиграла... Но, полагаю, это<n> уже не важно.\nТы ведь всё равно<n> угостишь меня рамэном,\nправда?"
         },
         {
             "name": "Monologue",
-            "text": "Oguri Cap fixes me with a resolute stare. I make a \nmental note to find a place that serves healthy \nramen."
+            "text": "Огури Кап одаривает меня<n> решительным взглядом.\nЯ мысленно делаю<n> пометку подыскать заведение\nсо здоровым<n> и низкокалорийным рамэном."
         },
         {
             "name": "Oguri Cap",
-            "text": "Mm... You mean I shouldn't leave even a spot of \nsauce behind?"
+            "text": "М-м... Ты имеешь в виду, что я не<n>должна\nоставлять ни единой капли соуса?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Now that you mention it, I'm sure that would \nplease the people who made the food too. I'll do \nmy best."
+            "text": "Если подумать, поварам,<n>приготовившим эту\nеду, такое точно<n>придётся по душе. Я сделаю\nвсё<n>возможное."
         },
         {
             "name": "Host",
-            "text": "For the next round, our contestants have to \ndevour a pile of fried chicken the size of Mount \nFuji! I expect that even the most confident \ngluttons will be calling it quits!"
+            "text": "В следующем раунде нашим<n>участникам предстоит\nуничтожить гору<n>жареной курицы размером с гору\nФудзи!<n>Полагаю, даже самые заядлые\nобжоры<n>запросят пощады!"
         },
         {
             "name": "Umamusume A",
-            "text": "It's no good! I can't fit in even one more bite!"
+            "text": "Больше не могу! В меня ни кусочка<n>больше не\nвлезет!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Don't worry. I'll finish it for you."
+            "text": "Не переживай. Я доем за тебя."
         },
         {
             "name": "Umamusume A",
-            "text": "What? B-but why?"
+            "text": "Что? Н-но зачем?!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Phew... Not a crumb left. What a meal!"
+            "text": "Фух... Ни крошки не осталось.<n>Какая трапеза!"
         },
         {
             "name": "Host",
-            "text": "We have a winner! Oguri Cap—who, for some \nreason, even volunteered to eat another \ncompetitor's food! She's on a whole other level!"
+            "text": "У нас есть победитель! Огури Кап —<n>которая по\nкакой-то причине вызвалась<n>доесть даже за свою\nсоперницу! Она<n>просто на другом уровне!"
         },
         {
             "name": "Monologue",
-            "text": "Completely unrivaled, Oguri Cap has redefined \nwhat it means to win an eating contest... at the \ncost of a substantial caloric intake."
+            "text": "Оставшись абсолютно непобедимой,<n>Огури Кап\nпереписала само представление<n>о состязаниях\nедоков... ценой<n>колоссального количества\nпоглощённых<n>калорий."
         }
     ],
     "title": "Oguri's Gluttony Championship"

@@ -2,58 +2,58 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "A month before the Arima Kinen, I open\nmy mail\none morning to a letter from the\nacademy. Inside,\nI find midterm tallies\nfor the race's nominations.",
+            "text": "За месяц до Arima Kinen я однажды<n> утром\nоткрываю почту и вижу письмо из<n> академии.\nВнутри я нахожу промежуточные<n> результаты\nноминаций на забег.",
             "name": "Монолог"
         },
         {
-            "text": "For the second year in a row, I find Grass\n\nWonder's name on the list. Then, I check\nwhich of\nher rivals we're likely to see on\nthe big day.",
+            "text": "Второй год подряд я нахожу имя<n>Грасс Вандер в\nсписке. Затем я<n>проверяю, кого из её соперниц\nмы,<n>скорее всего, увидим в этот важный день.",
             "name": "Монолог"
         },
         {
-            "text": "There's one familiar name listed.",
+            "text": "Там значится одно знакомое имя.",
             "name": "Монолог",
             "choice_data_list": [
                 "(Спешл Уик!)"
             ]
         },
         {
-            "text": "I wonder if the racers themselves have\nseen these\ntallies yet.",
+            "text": "Интересно, видели ли уже эти<n>результаты сами\nУмы.",
             "name": "Монолог"
         },
         {
-            "text": "Thank you for a lovely meal!",
+            "text": "Спасибо за прекрасный обед!",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Nothin' beats a clean plate and a full\nbelly!",
+            "text": "Нет ничего лучше пустой тарелки и<n>полного\nживота!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Spe never did show up, though, did she?",
+            "text": "Но Спе так и не появилась, не так<n>ли?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Right? She just left that message sayin'\n\"start\nwithout me!\"",
+            "text": "Правда? Она просто оставила<n>сообщение со\nсловами «начинайте без<n>меня!»",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "But have ya noticed, Grass?",
+            "text": "Но ты заметила, Грасс?",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "There's somethin' different about Spe\nthese days.",
+            "text": "В последнее время в Спе что-то<n>изменилось.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I have noticed.",
+            "text": "Заметила.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "I suspect I'll be facing her in the Arima.",
+            "text": "Подозреваю, я встречусь с ней на<n>Arima.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Should it come to that—oh?",
+            "text": "Если до этого дойдёт—ох?",
             "name": "Грасс Вандер"
         },
         {
@@ -65,23 +65,23 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "It's Spe. She says she wants to speak\nwith me.",
+            "text": "Это Спе. Она пишет, что хочет<n>поговорить со\nмной.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "She said what?!",
+            "text": "Что она сказала?!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Hehe, and there's a rather spirited tone\nto her\nwriting. ...I can hardly wait to\nmeet her on the\nroof.",
+            "text": "Хе-хе, и в её послании чувствуется<n>довольно\nэнергичный тон. ...Я сгораю от<n>нетерпения\nвстретиться с ней на крыше.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Hmm... So, now Spe's the one gettin' all\nfired up.",
+            "text": "Хмм... Значит, теперь Спе та, кто<n>заводится.",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Is that envy I'm detecting?",
+            "text": "Уж не зависть ли я слышу?",
             "name": "Грасс Вандер"
         },
         {
@@ -89,11 +89,11 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "H-hold up! What makes you say that?!",
+            "text": "П-подожди-ка! С чего ты это взяла?!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I apologize for the wait, Spe.",
+            "text": "Извини, что заставила ждать, Спе.",
             "name": "Грасс Вандер"
         },
         {
@@ -101,11 +101,11 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "Sorry to call you up so suddenly. Thanks\nfor\ncoming though.",
+            "text": "Извини, что вызвала тебя так<n>внезапно. Но\nспасибо, что пришла.",
             "name": "Спешл Уик"
         },
         {
-            "text": "Have you seen the Arima tallies yet?",
+            "text": "Ты уже видела результаты Arima?",
             "name": "Спешл Уик"
         },
         {
@@ -113,7 +113,7 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "You'll be racing in the Arima Kinen, yes,\nSpe?",
+            "text": "Ты ведь будешь бежать в Arima<n>Kinen, да, Спе?",
             "name": "Грасс Вандер"
         },
         {
@@ -121,7 +121,7 @@
             "name": "Спешл Уик"
         },
         {
-            "text": "And... I'm gonna beat you, Grass.",
+            "text": "И... Я одержу над тобой победу,<n>Грасс.",
             "name": "Спешл Уик"
         },
         {
@@ -129,39 +129,39 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I saw the Mainichi Okan.",
+            "text": "Я видела Mainichi Okan.",
             "name": "Спешл Уик"
         },
         {
-            "text": "You, Suzuka, El... You were all amazing.",
+            "text": "Ты, Сузука, Эль... Вы все были<n>потрясающими.",
             "name": "Спешл Уик"
         },
         {
-            "text": "It was almost scary, seeing you three at\nfull force.\nYou were so powerful... so\nblindingly bright...",
+            "text": "Было почти страшно видеть вас<n>троих в полную\nсилу. Вы были такими<n>сильными... такими\nослепительно<n>яркими...",
             "name": "Спешл Уик"
         },
         {
-            "text": "...And so distant.",
+            "text": "...И такими далёкими.",
             "name": "Спешл Уик"
         },
         {
-            "text": "My friends... The people I admire...\nEveryone was\nout there giving their all\non the same track.",
+            "text": "Мои подруги... Люди, которыми я<n>восхищаюсь...\nВсе выкладывались на<n>одной дорожке.",
             "name": "Спешл Уик"
         },
         {
-            "text": "Except me! I'm the only one being left\nbehind!",
+            "text": "Кроме меня! Только я одна осталась<n>позади!",
             "name": "Спешл Уик"
         },
         {
-            "text": "I won't let it go on like this. I won't.",
+            "text": "Я не позволю, чтобы так<n>продолжалось. Не\nпозволю.",
             "name": "Спешл Уик"
         },
         {
-            "text": "I want to show you all what I can do! I'm\ngonna\ncompete right along with you.",
+            "text": "Я хочу показать вам всем, на что я<n>способна!\nЯ собираюсь соревноваться<n>наравне с вами.",
             "name": "Спешл Уик"
         },
         {
-            "text": "And I wanna win!",
+            "text": "И я хочу победить!",
             "name": "Спешл Уик"
         },
         {
@@ -169,11 +169,11 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "The Arima Kinen is mine.",
+            "text": "Arima Kinen будет моей.",
             "name": "Спешл Уик"
         },
         {
-            "text": "I'll make my moms proud... Because I'm\nSpecial\nWeek, the top Umamusume in\nall of Japan!",
+            "text": "Я заставлю своих мам гордиться...<n>Потому что\nя Спешл Уик, лучшая Ума во<n>всей Японии!",
             "name": "Спешл Уик"
         },
         {
@@ -181,22 +181,22 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "I'll face you with everything I have.",
+            "text": "Я встречу тебя со всем, что у меня<n>есть.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "...And that is the situation.",
+            "text": "...И вот такая ситуация.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "Things are getting more tense."
             ]
         },
         {
-            "text": "Spe is training especially hard. I'm\ncertain she'll\nbe almost unrecognizable\nin a month's time.",
+            "text": "Спе тренируется особенно усердно.<n>Я уверена,\nчто через месяц её будет<n>почти не узнать.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But I pledged my determination. I'll train\njust as\nhard and accomplish what I've set\nout to do.",
+            "text": "Но я поклялась в своей решимости.<n>Я буду\nтренироваться не менее усердно и<n>достигну того,\nчто задумала.",
             "name": "Грасс Вандер",
             "choice_data_list": [
                 "You're making great progress, Grass."
@@ -207,23 +207,23 @@
             "name": "Грасс Вандер"
         },
         {
-            "text": "Maruzen, Sei, El, Suzuka, and now Spe...",
+            "text": "Марузен, Сэй, Эль, Сузука, а<n>теперь и Спе...",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Each of them are truly strong.\nOvercoming them\nwill be no easy task.",
+            "text": "Каждая из них по-настоящему<n>сильна. Обойти их\nбудет нелёгкой<n>задачей.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "But overcome them I will—one by one.",
+            "text": "Но я их обойду — одну за другой.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Each time will affirm my progress, each\nstep\nbecoming a source of my strength.",
+            "text": "Каждый раз будет подтверждать мой<n>прогресс,\nкаждый шаг станет источником<n>моей силы.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "That is how I feel.",
+            "text": "Вот что я чувствую.",
             "name": "Грасс Вандер"
         },
         {
@@ -231,7 +231,7 @@
             "name": "Монолог"
         },
         {
-            "text": "But, hey. Grass will be fine. Just peachy.",
+            "text": "Но, эй. С Грасс всё будет в<n>порядке. Просто\nотлично.",
             "name": "Марузенски"
         },
         {
@@ -239,7 +239,7 @@
             "name": "Марузенски"
         },
         {
-            "text": "There's one important thing she's always\nhad tons\nand tons of. Something I never\nhad, no matter\nhow I longed for it!",
+            "text": "У неё всегда была в избытке одна<n> важная вещь.\nТо, чего у меня никогда не<n> было, как бы я\nэтого ни хотела!",
             "name": "Марузенски"
         },
         {
@@ -251,11 +251,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Well then, Trainer... shall we begin our\nmeeting?",
+            "text": "Что ж, тренер... начнём наше<n>собрание?",
             "name": "Грасс Вандер"
         },
         {
-            "text": "We still have so much training to do!",
+            "text": "Нам предстоит ещё столько<n>тренировок!",
             "name": "Грасс Вандер"
         },
         {

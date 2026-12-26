@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "One day, Oguri Cap calls me to the dance studio."
+            "text": "Однажды Огури Кап зовёт меня в<n>танцевальный\nзал."
         },
         {
             "name": "Oguri Cap",
@@ -15,26 +15,26 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I came up with some choreography during my \ndance lesson, but I can't figure out what to do for \nthe chorus."
+            "text": "На уроке танцев я придумала<n> движения, но никак\nне могу решить, что<n> делать во время припева."
         },
         {
             "name": "Oguri Cap",
-            "text": "I'll show you what I've come up with so far, so \nplease give me your honest opinion."
+            "text": "Я покажу тебе то, что уже есть, а<n>ты,\nпожалуйста, честно выскажи своё<n>мнение."
         },
         {
             "name": "Oguri Cap",
-            "text": "How was it?",
+            "text": "Ну как тебе?",
             "choice_data_list": [
                 "Great, but lacking in Oguri-ness."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Oguri-ness? Yeah, maybe that <i>is</i> what's missing."
+            "text": "Изюминки Огури? Да, пожалуй,<n>именно этого мне\n<i>и</i> не хватает."
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks for the advice. So... What do you think I \nshould do?",
+            "text": "Спасибо за совет. И... что же мне<n>тогда\nделать?",
             "choice_data_list": [
                 "Do you have a favorite dance move?",
                 "Do you have a favorite dance move?"
@@ -42,11 +42,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...Actually, I do. It's called the banana dance."
+            "text": "...Вообще-то есть. Он называется<n>танец банана."
         },
         {
             "name": "Monologue",
-            "text": "I search for \"banana dance\" online, and a video of \npeople dancing in festival coats comes up.",
+            "text": "Я ищу в сети «танец банана», и на<n> экране\nпоявляется видео, где люди<n> танцуют в\nпраздничных хаппи.",
             "choice_data_list": [
                 "Is this it?",
                 "Is this it?"
@@ -54,26 +54,26 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah. We'd do this dance at our festivals back \nhome."
+            "text": "Да. У нас на родине этот танец<n>всегда\nтанцевали на фестивалях."
         },
         {
             "name": "Oguri Cap",
-            "text": "Every time I watch them all dancing to the festival \nmusic, it cheers me up."
+            "text": "Каждый раз, когда я смотрю, как<n> они пляшут под\nфестивальную музыку, у<n> меня теплеет на душе."
         },
         {
             "name": "Oguri Cap",
-            "text": "It might be a little unconventional for a winning \nconcert, but I really like this dance.",
+            "text": "Для победного концерта это может<n>показаться\nчуточку необычным, но мне<n>правда очень нравится\nэтот танец.",
             "choice_data_list": [
                 "Why not incorporate a few of its elements?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Good idea! Okay, show me that clip again."
+            "text": "Хорошая идея! Так, покажи мне это<n>видео ещё\nраз."
         },
         {
             "name": "Oguri Cap",
-            "text": "Which part do you like? I'll try and incorporate it \ninto my choreography.",
+            "text": "Какая часть тебе больше нравится?<n>Я попробую\nвплести её в свою<n>хореографию.",
             "choice_data_list": [
                 "Their forceful steps.",
                 "Their fluid movements."
@@ -81,35 +81,35 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "You're right... Seeing them move like that is super \nenergizing."
+            "text": "Ты прав... От таких движений\nпрямо<n>заряжаешься энергией."
         },
         {
             "name": "Oguri Cap",
-            "text": "I like how they move after hitting the taiko drums \nas well. Maybe if we combine the two..."
+            "text": "А ещё мне нравится, как они<n>двигаются после\nударов в барабаны<n>тайко. Если соединить оба\nдвижения..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Okay, that's perfect. All that's left for me to do \nnow is practice."
+            "text": "Отлично, теперь просто идеально.<n>Осталось\nтолько как следует<n>отрепетировать."
         },
         {
             "name": "Monologue",
-            "text": "When Oguri Cap shows off her perfected \nchoreography, she captivates everybody \nwatching with her forceful movements."
+            "text": "Когда Огури Кап показывает<n>доведённую до\nсовершенства хореографию,<n>её мощные движения\nзавораживают всех<n>зрителей."
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah... It's hard to take your eyes off them."
+            "text": "Да... От них просто глаз не<n>отвести."
         },
         {
             "name": "Oguri Cap",
-            "text": "I like how they move after hitting the taiko drums \nas well. Maybe if we combine the two..."
+            "text": "А ещё мне нравится, как они<n>двигаются после\nударов в барабаны<n>тайко. Если соединить оба\nдвижения..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Okay, that's perfect. All that's left for me to do \nnow is practice."
+            "text": "Отлично, теперь просто идеально.<n>Осталось\nтолько как следует<n>отрепетировать."
         },
         {
             "name": "Monologue",
-            "text": "When Oguri Cap shows off her perfected \nchoreography, she captivates everybody \nwatching with her graceful movements."
+            "text": "Когда Огури Кап показывает<n> доведённую до\nсовершенства хореографию,<n> её грациозные\nдвижения завораживают<n> всех зрителей."
         }
     ],
     "title": "Dance Lesson"

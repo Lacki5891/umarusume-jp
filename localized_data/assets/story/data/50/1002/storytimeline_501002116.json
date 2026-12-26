@@ -2,26 +2,29 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "At the G1 Takarazuka Kinen, Silence\nSuzuka\nshowed the world her true\nprowess.",
+            "text": "На Takarazuka Kinen категории G1<n>Сайленс\nСузука показала всему миру своё<n>истинное\nмастерство.",
             "name": "Монолог"
         },
         {
-            "text": "It's only four months until the autumn\nTenno Sho!",
+            "text": "До осеннего Tenno Sho осталось<n>всего четыре\nмесяца!",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "To prepare, I'd like her to run in the\nMainichi\nOkan, which also takes place at\nthe Tokyo\nRacecourse.",
+            "text": "В качестве подготовки я хочу,<n> чтобы она\nпробежала Mainichi Okan,<n> который также\nпроходит на ипподроме<n> Токио.",
             "name": "Монолог",
             "choice_data_list": [
                 "I wanted to talk to you about the next race..."
+            ],
+            "color_text_info_list": [
+                "Mainichi Okan"
             ]
         },
         {
-            "text": "Are you thinking of the Mainichi Okan?",
+            "text": "Ты думаешь о Mainichi Okan?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "She already knows what's on my mind, so\nI simply\nnod in agreement. Winning the\nMainichi Okan will\ntake us one step\ncloser to the autumn Tenno Sho.",
+            "text": "Она уже догадывается, о чём я<n> думаю, поэтому я\nпросто киваю в знак<n> согласия. Победа на\nMainichi Okan<n> сделает нас ещё на шаг ближе к\nосеннему<n> Tenno Sho.",
             "name": "Монолог"
         },
         {
@@ -29,11 +32,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Ah... The weather is so nice...",
+            "text": "Ах... Погода такая замечательная...",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Suzuka! I challenge you! Do you accept?",
+            "text": "Сузука! Я вызываю тебя на<n>поединок! Ты\nпринимаешь вызов?",
             "name": "Эль Кондор Паса"
         },
         {
@@ -45,11 +48,11 @@
             "name": "Монолог"
         },
         {
-            "text": "Let's do a 2,200-meter clockwise race\non the turf\ntrack—no! A 1,800-meter\ncounterclockwise race\nis okay too!",
+            "text": "Давай устроим забег на 2200 метров<n>по часовой\nстрелке по газону — нет!<n>1800 метров против\nчасовой тоже сойдёт!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "You have five minutes! Prepare yourself\nto feel el\nfuego!",
+            "text": "У тебя есть пять минут!<n>Приготовься\nпочувствовать el fuego!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -57,27 +60,33 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Don't be a nuisance, El. Suzuka is in the\nmiddle of\ntraining.",
+            "text": "Не мешай, Эль. Сузука сейчас<n>тренируется.",
             "name": "Грасс Вандер"
         },
         {
             "text": "And here is Грасс Вандер, a refined\nUmamusume\nwith a serene heart and a\nmighty will. She's also\nСпешл Уик's\nclassmate.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Грасс Вандер"
+            ]
         },
         {
-            "text": "Aw, c'mon! I don't wanna wait until the\nMainichi\nOkan!",
+            "text": "Ну да ладно вам! Я не хочу ждать<n>до Mainichi\nOkan!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "There's no need to be impatient. It's not\nlike the\nrace is going to run off and\ndisappear.",
+            "text": "Не нужно торопить события. Забег<n>никуда от\nнас не убежит и не исчезнет.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Ugh! You're not fooling anyone by\nacting all calm\nand collected!",
-            "name": "Эль Кондор Паса"
+            "text": "Гр-р! Ты никого не проведёшь своим<n>напускным\nспокойствием и хладнокровием!",
+            "name": "Эль Кондор Паса",
+            "color_text_info_list": [
+                "★★★"
+            ]
         },
         {
-            "text": "Just yesterday, you looked so frustrated,\nit was\nlike you were about to cr—",
+            "text": "Ещё вчера ты выглядела такой<n>раздосадованной,\nбудто вот-вот запл—",
             "name": "Эль Кондор Паса"
         },
         {
@@ -85,27 +94,27 @@
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Suzuka, I look forward to racing you at\nthe\nMainichi Okan.",
+            "text": "Сузука, я с нетерпением жду нашей<n>встречи на\nMainichi Okan.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Come, El, let's take our leave. You can\nhave your\nbattle with her at the\nracecourse.",
+            "text": "Пойдём, Эль, не будем мешать.<n>Сразишься с ней\nна ипподроме.",
             "name": "Грасс Вандер"
         },
         {
-            "text": "Argh! I <i>said</i> I don't wanna wait till then!",
+            "text": "Гр-р! Я же <i>сказала</i>, что не<n>хочу ждать\nдо тех пор!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "...But Grass is right. What's a win if you\ndon't have\nan audience to witness it?",
+            "text": "...Но Грасс права. Какая радость в<n> победе,\nесли нет зрителей, готовых её<n>\nзасвидетельствовать?",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "Suzuka, nos vemos at the Mainichi Okan!",
+            "text": "Сузука, nos vemos на Mainichi Okan!",
             "name": "Эль Кондор Паса"
         },
         {
-            "text": "I have to beat you first if I'm gonna\nprove I'm the\nworld's strongest racer!",
+            "text": "Я должна сначала победить тебя,<n>чтобы\nдоказать, что я сильнейшая в мире!",
             "name": "Эль Кондор Паса"
         },
         {
@@ -117,7 +126,7 @@
             "name": "Монолог"
         },
         {
-            "text": "All she can do is watch bewilderedly as\nEl dashes\noff.",
+            "text": "Всё, что ей остаётся — озадаченно<n>смотреть\nвслед убегающей Эль.",
             "name": "Монолог"
         },
         {
@@ -125,7 +134,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Hehe. Don't look so puzzled.",
+            "text": "Хе-хе. Не будь такой озадаченной.",
             "name": "Эйр Грув"
         },
         {
@@ -133,7 +142,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Apologies. I couldn't help but overhear\nyour\nconversation.",
+            "text": "Прошу прощения. Я невольно<n>услышала ваш\nразговор.",
             "name": "Эйр Грув"
         },
         {
@@ -141,27 +150,27 @@
             "name": "Монолог"
         },
         {
-            "text": "It appears the Takarazuka Kinen left a\ndeep\nimpression on them.",
+            "text": "Похоже, Takarazuka Kinen произвёл<n>на них\nнеизгладимое впечатление.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Yes... It was a very special day for me\ntoo.",
+            "text": "Да... Для меня это тоже был очень<n>особенный\nдень.",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "I just wonder why <i>they're</i> so passionate,\nthough.",
+            "text": "Только вот почему <i>они</i> так<n>горят этим?",
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Haha, oh my. You're something else. Do\nyou\nreally not know?",
+            "text": "Ха-ха, боже мой. Ты просто нечто.<n>Неужели ты\nправда не понимаешь?",
             "name": "Эйр Грув"
         },
         {
-            "text": "You've become an entity of ambition for\nthem,\nSuzuka. You're a foe they must\ndefeat if they're\nto continue forward on\ntheir journeys.",
+            "text": "Ты стала для них воплощением<n> мечты, Сузука. Ты\n— тот соперник,<n> которого они обязаны одолеть,\nчтобы<n> двигаться дальше по своему пути.",
             "name": "Эйр Грув"
         },
         {
-            "text": "In other words, you've become the light\nthey now\nstrive toward.",
+            "text": "Иными словами, ты стала тем<n>светом, к\nкоторому они теперь стремятся.",
             "name": "Эйр Грув"
         },
         {
@@ -169,7 +178,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Indeed. Not only do you illuminate their\npath to\nsuccess, you also act as the\nhurdle they must\novercome.",
+            "text": "Именно. Ты не только освещаешь их<n> путь к\nвершине, но и служишь главной<n> преградой,\nкоторую им необходимо<n> преодолеть.",
             "name": "Эйр Грув"
         },
         {
@@ -181,15 +190,15 @@
             "name": "Монолог"
         },
         {
-            "text": "But it's the first time she's realized it.",
+            "text": "Но она впервые по-настоящему<n>осознала это.",
             "name": "Монолог"
         },
         {
-            "text": "Heh. I'm glad you understand.",
+            "text": "Хех. Я рада, что ты понимаешь.",
             "name": "Эйр Грув"
         },
         {
-            "text": "Still... It's like you've taken it all from\nme...",
+            "text": "И всё же... такое чувство, словно<n>ты забрала\nу меня абсолютно всё...",
             "name": "Эйр Грув"
         },
         {
@@ -197,7 +206,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "It's nothing. I was just thinking how you\nare\nexactly what I aspire to be. That's\nall.",
+            "text": "Ничего. Я просто подумала о том,<n>что ты — в\nточности то, к чему я<n>стремлюсь. Вот и всё.",
             "name": "Эйр Грув"
         },
         {
@@ -205,15 +214,15 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Don't worry. I've already finished making\npeace\nwith what happened.",
+            "text": "Не волнуйся. Я уже смирилась с<n>тем, что\nпроизошло.",
             "name": "Эйр Грув"
         },
         {
-            "text": "I'll do what I must. You should do the\nsame.",
+            "text": "Я сделаю то, что должна. И ты<n>сделай то же\nсамое.",
             "name": "Эйр Грув"
         },
         {
-            "text": "You'd better not lose the Mainichi Okan.",
+            "text": "Смотри не проиграй на Mainichi<n>Okan.",
             "name": "Эйр Грув"
         },
         {
@@ -221,7 +230,7 @@
             "name": "Сайленс Судзука"
         },
         {
-            "text": "Very well. I'll let you get back to your\ntraining.",
+            "text": "Вот и отлично. Не буду больше<n>отвлекать тебя\nот тренировки.",
             "name": "Эйр Грув"
         },
         {
@@ -233,7 +242,7 @@
             "name": "Монолог"
         },
         {
-            "text": "And so, the first steps toward the\nMainichi Okan,\na battle that transcends\ngenerations, have been\ntaken.",
+            "text": "И так были сделаны первые шаги<n>навстречу\nMainichi Okan — битве,<n>которая объединяет\nпоколения.",
             "name": "Монолог"
         }
     ]

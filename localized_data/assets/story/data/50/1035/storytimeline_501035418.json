@@ -11,7 +11,10 @@
         },
         {
             "text": "Our next goal is the Yayoi Sho, where\nWinning\nTicket will face off against\nНарита Таисин.",
-            "name": "Монолог"
+            "name": "Монолог",
+            "color_text_info_list": [
+                "Яёй Сё"
+            ]
         }
     ]
 }

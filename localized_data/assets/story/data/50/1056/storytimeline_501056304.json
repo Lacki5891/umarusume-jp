@@ -2,11 +2,11 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I burst right through the spring hurdle!\nHi-yah!\nCall me\nMatikan-enter-the-dragon!",
+            "text": "Я прорвалась прямо сквозь весеннее<n>препятствие\n! Хай-я! Называй меня<n>Матикан-выход-дракона!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "...Actually, on second thought, don't.",
+            "text": "...Хотя нет, если подумать, не<n>называй.",
             "name": "Матиканэфукукитару"
         },
         {
@@ -17,68 +17,75 @@
             ]
         },
         {
-            "text": "Thank you! With a race as important as\nthis, I\ngave it my all—is what I <i>would</i> say\nif the gods\nhadn't already done the hard\nwork for me!",
+            "text": "Спасибо! В таком важном забеге я<n>выложилась\nна полную — так <i>бы</i> я<n>сказала, если бы боги\nуже не проделали<n>за меня всю тяжёлую работу!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Now it's time to see what fate has to say\nabout\nmy next race! Not that it should\nbe much of a\nsurprise.",
+            "text": "А теперь пришло время узнать, что<n>судьба\nскажет о моём следующем забеге!<n>Не то чтобы это\nбыло большим сюрпризом.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Next up is the first stage of the Classics,\nso it's\npretty obvious... But anyway, let's\nstart up those\ndivinations!",
+            "text": "Дальше у нас первый этап Классики,<n>так что\nвсё довольно очевидно... Но в<n>любом случае,\nдавайте начнём наши<n>гадания!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I'm gonna snatch a fortune slip quick this\ntime. I\nwonder what it'll be... Drumroll,\nplease!",
+            "text": "На этот раз я быстренько вытяну<n> предсказание.\nИнтересно, что же это<n> будет... Барабанную\nдробь, пожалуйста!",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "And the result is...",
+            "text": "И результат таков...",
             "name": "Монолог"
         },
         {
-            "text": "What in the what?! The Japanese\nDerby?!\nWhazzat now?",
-            "name": "Матиканэфукукитару"
-        },
-        {
-            "text": "Am I really supposed to just skip the\nSatsuki Sho\nand dive straight into the\nDerby?! O gods,\nenlighten me!",
+            "text": "Какого чёрта?! Японское Дерби?!<n>Это ещё что\nтакое?",
             "name": "Матиканэфукукитару",
-            "choice_data_list": [
-                "This might be a challenge sent by the heavens."
+            "color_text_info_list": [
+                "Японское Дерби"
             ]
         },
         {
-            "text": "A challenge... Yes, that must be it. The\nrace that\nevery Umamusume dreams\nof—the very pinnacle\nof the Classics...",
+            "text": "Я правда должна просто пропустить<n>Satsuki Sho\nи нырнуть прямиком в<n>Дерби?! О боги, просветите\nменя!",
+            "name": "Матиканэфукукитару",
+            "choice_data_list": [
+                "This might be a challenge sent by the heavens."
+            ],
+            "color_text_info_list": [
+                "Satsuki Sho",
+                "Дерби"
+            ]
+        },
+        {
+            "text": "Вызов... Да, должно быть, так оно<n>и есть.\nЗабег, о котором мечтает каждая<n>Ума — самая\nвершина Классики...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Fine. If this is my destiny, I'll accept it\nwith open\narms! Can I ask for your\nassistance?",
+            "text": "Хорошо. Если такова моя судьба, я<n> приму её с\nраспростёртыми объятиями!<n> Могу я попросить о\nтвоём содействии?",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "Of course!"
             ]
         },
         {
-            "text": "Thank yooouuu! If you're with me, I can\nat least\ntry.",
+            "text": "Спаси-и-и-ибо! Если ты со мной, я<n>хотя бы\nсмогу попытаться.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "Now let's hurry and buy up some lucky\ncharms to\ncommemorate my new destiny.\nOoh, and I can get\nthem to stamp my\nshrine passport while we're\nthere!",
+            "text": "<size=32>А теперь давай поспешим и накупим<n> амулетов на\nудачу, чтобы отпраздновать<n> мою новую судьбу. О-о-\nо, а ещё я смогу<n> попросить их поставить печать в\nмой<n> храмовый паспорт, пока мы будем там!</size>",
             "name": "Матиканэфукукитару",
             "choice_data_list": [
                 "...What about training?"
             ]
         },
         {
-            "text": "O-of course I'm going to train too. I'm\nsure you're\naware that <i>my</i> efforts won't\ndo much to change\nthings...",
+            "text": "К-конечно, я тоже буду<n>тренироваться.\nУверена, ты понимаешь,<n>что <i>мои</i> усилия мало\nчто<n>изменят...",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "But fret not... That doesn't mean I won't\nput all\nmy strength into this. After all,\nthe Derby is a big\ndeal.",
+            "text": "Но не волнуйся... Это не значит,<n> что я не\nвложу в это все свои силы. В<n> конце концов,\nДерби — это большое дело.",
             "name": "Матиканэфукукитару"
         },
         {
-            "text": "I shan't mar that sunny day! I'd like to\nhang a\nfortune right from one of Fuchu's\ngiant zelkova\ntrees while in good spirits!",
+            "text": "Я не испорчу этот солнечный день!<n> Я бы хотела\nповесить предсказание прямо<n> на одно из\nгигантских деревьев дзельквы<n> в Футю, будучи в\nхорошем расположении<n> духа!",
             "name": "Матиканэфукукитару"
         }
     ]
