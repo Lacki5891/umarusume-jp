@@ -1,24 +1,24 @@
 {
-    "no_wrap": true,
-    "text_block_list": [
-        {
-            "text": "Сайленс Судзука keeps training for the\nautumn\nTenno Sho.",
-            "name": "Монолог"
-        },
-        {
-            "text": "Однако её тело оказывается не<n> готово к\nпостоянному бегу на предельной<n> скорости, и у\nнеё начинает болеть нога.",
-            "name": "Монолог"
-        },
-        {
-            "text": "Беспокоясь о её состоянии, Спешл<n> Уик\nпредполагает, что разумнее всего<n> было бы\nсняться с предстоящего Tenno<n> Sho.",
-            "name": "Монолог",
-            "color_text_info_list": [
-                "Tenno Sho"
-            ]
-        },
-        {
-            "text": "However, Сайленс Судзука doesn't give in\nto\nСпешл Уик's plea, unyielding in her\n\ndetermination to run.",
-            "name": "Монолог"
-        }
-    ]
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "text": "Сайленс Судзука keeps training for the\nautumn\nTenno Sho.",
+      "name": "Монолог"
+    },
+    {
+      "text": "Однако её тело оказывается не<n> готово к\nпостоянному бегу на предельной<n> скорости, и у\nнеё начинает болеть нога.",
+      "name": "Монолог"
+    },
+    {
+      "text": "Беспокоясь о её состоянии, Спешл<n> Уик\nпредполагает, что разумнее всего<n> было бы\nсняться с предстоящего Tenno<n> Sho.",
+      "name": "Монолог",
+      "color_text_info_list": [
+        "Tenno Sho"
+      ]
+    },
+    {
+      "text": "However, Сайленс Судзука doesn't give in\nto\nСпешал Уик's plea, unyielding in her\n\ndetermination to run.",
+      "name": "Монолог"
+    }
+  ]
 }
