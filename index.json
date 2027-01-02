@@ -1,6 +1,6 @@
 {
-  "base_url": "https://raw.githubusercontent.com/Lacki5891/umarusume-jp/main/localized_data",
-  "zip_url": "https://codeload.github.com/Lacki5891/umarusume-jp/zip/refs/heads/main",
+  "base_url": "https://beta-download.lackiboryna.workers.dev",
+  "zip_url": "https://beta-download.lackiboryna.workers.dev",
   "zip_dir": "umarusume-jp-main/localized_data",
   "files": [
     {
@@ -6335,8 +6335,8 @@
     },
     {
       "path": "assets/story/data/08/0000/storytimeline_080000015.json",
-      "hash": "763090bed7c29b7546ad4df116416fee8bf52dab9bcdf80da605ebedaf94b91d",
-      "size": 2278
+      "hash": "6da04c17b3ffda92026c7d7559b5cabd5587a77a64227555dff9d1c06e6e06d2",
+      "size": 2246
     },
     {
       "path": "assets/story/data/09/0005/storytimeline_090005001.json",
@@ -10310,18 +10310,18 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015000.json",
-      "hash": "7901326839ae0ea09894b419c06fde0f01db7bc8dce8fcf1cc8abb452fcf2fb9",
-      "size": 16398
+      "hash": "758d420e7e032221ffb8f14fb394795388e89524fccedcc7e58532be94b0c00a",
+      "size": 16190
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015001.json",
-      "hash": "3603776dedee516f229fcc7c3e703696684655ace13f7d215eb21fec5f99eb65",
-      "size": 17217
+      "hash": "97b23077f82c1a9a23017e1a050c2f83a1b20394ad67c640d5cf30e4f5ff5a11",
+      "size": 17153
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015002.json",
-      "hash": "333386f9e6bbddd60af1ec1669229a580e9d81c68bf73b5452bc11b02f14fc41",
-      "size": 12160
+      "hash": "7ec4ac6e7b70e7ba2ad5b183c9d15e6193e942ce7bf34bfae1b16046cac5eeaa",
+      "size": 12096
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015003.json",
@@ -10330,13 +10330,13 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015004.json",
-      "hash": "b2d14aaada227970dc03125e4227a13e54e152924c96b3d2de1e5df808b6ac55",
-      "size": 3797
+      "hash": "9634902ef96b525f430e46451114a3099e8e5b36c6a8cebd076cd27ef6cd3751",
+      "size": 3781
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015005.json",
-      "hash": "0ad90d35d6e21dc649c3c724fc4c3d4d080794b89e47d4bee2deda2e5ea24dae",
-      "size": 14553
+      "hash": "9d5654edc804478667e44b8b6855e0365b0862c3c85ef2b64751221eb3e2a7a9",
+      "size": 14537
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015006.json",
@@ -10345,8 +10345,8 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015007.json",
-      "hash": "c2fdddb08c120668722e973828c2405ad2fb75159ace465702f5a0f4a12064ab",
-      "size": 5396
+      "hash": "3df17204f08ab234a21f1c775649a9a5865d1b25343c74e99123b841cc0ce2b3",
+      "size": 5348
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015008.json",
@@ -10365,13 +10365,13 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015011.json",
-      "hash": "0d78f80cb281443cafed23a19761ef77f8c6612feb72323dfd88a31109fa86c9",
-      "size": 12633
+      "hash": "58e453c1046a11e46f15aad645e32daf621c7155cd1a1340e1b0cc8805c08a72",
+      "size": 12585
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015012.json",
-      "hash": "9c183997caae5d2a23d7a7975caac9a86c22097a00e96ac726cdd2d934906f50",
-      "size": 13776
+      "hash": "2ed07c9316143b6b99a75694ac32bd1e0603daee29150c2aa296449f37d9a906",
+      "size": 13744
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015013.json",
@@ -10380,13 +10380,13 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015014.json",
-      "hash": "cb1644af9da2229217758d82a0cb5d53bbd1a2540fe77ee6913fab901f7b9485",
-      "size": 1980
+      "hash": "d62d7b7082a0635f4da47cf733516c0feeb99ba1365623424ebc389bd0a4ed2b",
+      "size": 1964
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015015.json",
-      "hash": "55b93fb432460ae25b409ec2a9928f081a4f6699e15d197ad3d4e6d3e0ce70b6",
-      "size": 13231
+      "hash": "b7f14a297cc88efa095cae95174a55955267b1b9b33b444e55692fa3cec9e7f6",
+      "size": 13199
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015016.json",
@@ -10395,8 +10395,8 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015017.json",
-      "hash": "02fe8a6ce00536a7d3e2e33292d0da5f5fb4b08f72d5ebdbe3477aedc52c6748",
-      "size": 24696
+      "hash": "73f11c28b5b025ff0bdaa22d86845d3aa0e829551c7615e8922f1884c3271c4b",
+      "size": 24664
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015018.json",
@@ -10410,33 +10410,33 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015020.json",
-      "hash": "18c0af2d63b1e5ef57bec4a0cc8762c343c021bc835c29c09fb36fa2dd140844",
-      "size": 6223
+      "hash": "c6798134a35188ac335e562354aa5d0b970568e51b453a8d78eb8a771f0c1130",
+      "size": 6191
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015021.json",
-      "hash": "44fed700cf09edf352f217e072eff7514e7df3af6bf771e36bda913a01191ed5",
-      "size": 4843
+      "hash": "bb24d2228e9566150a8f1bc101629f235b8253c36f3d4343e84e5a793bed5067",
+      "size": 4827
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015022.json",
-      "hash": "d8af42535b152b4885396198ee2251cd89317c3a2752a90b0b90619dd96e29dc",
-      "size": 15677
+      "hash": "fbf5601abdbf1633150bf828b28753e894408866d656197edda8e20b74d8b1a3",
+      "size": 15661
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015023.json",
-      "hash": "e75093e41794b2df6593384108dc361afebfaf6ffd0c7b210d79912e350da2e2",
-      "size": 3445
+      "hash": "a7b8678348b79b5a1019154e7751bf3d6f75eb40d598f1095b6302ba3e7471c1",
+      "size": 3413
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015024.json",
-      "hash": "18b12e3440d33eee730ba1640c0d98a07a8f27cf0336a3bd759091efdac1ec26",
-      "size": 12898
+      "hash": "2073bb6a8a2205ee381519b6653b29f29773df3cc10f35551d96f230ad7c3ef5",
+      "size": 12850
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015025.json",
-      "hash": "0998c9bbb5765b94bccdb15adadae64c75950ed8a01b24f32c5d8f329fabac2f",
-      "size": 1618
+      "hash": "d91da141c4ca03f8493ed6b806de4ad2b7fd54a260816b7a58560ee9a546f382",
+      "size": 1554
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015026.json",
@@ -10445,28 +10445,28 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015027.json",
-      "hash": "a807747c6f50483638faff2872d133d8534483bc455ccb051fb352623e93342e",
-      "size": 4792
+      "hash": "398df4144eae7ec908fb0b47119a17889f01f37b24690d8b78c89d1f8aa93169",
+      "size": 4760
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015028.json",
-      "hash": "7cdb4978459a1d4c8028394cdabf9a0e97cab9e078b2c931c027bf58983d6d25",
-      "size": 1367
+      "hash": "41a65b8cfd9a5c1b33257e7ebf7e3334f4cbf98a183df183230ee596d471cb8e",
+      "size": 1335
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015029.json",
-      "hash": "bf1dc82bfa78e8d4401501b7b12ca8d58f68f0da1dd5bfe323488ebea3b5a6c1",
-      "size": 2073
+      "hash": "25cbbe83a0cca03a263646a21c8ff5e2e0512c8db8cc6472c14523f2a98d2fde",
+      "size": 2041
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015030.json",
-      "hash": "cbd20847da62ac8e099b0f564f49a4f31c2bf64bc8ef31ab7f7d9749bc3aeb19",
-      "size": 7797
+      "hash": "85e337dba0d437ba697f5e10845bc86ebdc5d13f0595ff42d7bb08f55b41ec57",
+      "size": 7733
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015031.json",
-      "hash": "03b38104e4a617daf80d8d611788553cbd5855ad877446270fb7ee9d2171279c",
-      "size": 4882
+      "hash": "cfb3f8d80d1362fa2c4831a827953453ee693ba20e3b05ebfd5a6cf55faee247",
+      "size": 4850
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015100.json",
@@ -10500,8 +10500,8 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015106.json",
-      "hash": "fd32803def78a867e9a5695c6a8623ceb4b3ec5b5a4fe2bd0fcfec761ce69142",
-      "size": 1315
+      "hash": "bd11638c1f3055daa97ecdcebf251679bf7989a33759d7b5bf384a7c4cf6846d",
+      "size": 1299
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015107.json",
@@ -10525,18 +10525,18 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015300.json",
-      "hash": "45e35f09c8b76e49bbc8574357380f901ebc2cec271824036f75077729c3a10f",
-      "size": 7677
+      "hash": "da5d7ed0f0d0f416800a1a0db5b0a6ade0498ac64533e5782eb917aa0ecb827a",
+      "size": 7661
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015301.json",
-      "hash": "37567cd2f86d446377fcd51b6d8001a1c70f218d6588279cc2ef758a90e98dce",
-      "size": 8310
+      "hash": "6f2853881ce21b6efa76dbea5c30e71808b2d65166db6af50680f99594bb2fa4",
+      "size": 8278
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015302.json",
-      "hash": "ec4791f7dcafa95aa8c1a06ac24ea70eae2360945c29773e3d7dd26422efd606",
-      "size": 8675
+      "hash": "0da9bee21925efc8c54c363e27e29f279eaac6b5a7d7449e25a1b5972c803a65",
+      "size": 8643
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015303.json",
@@ -10545,13 +10545,13 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015304.json",
-      "hash": "f541edbd63fbc04ec5090d6842fb83ecfe240a3be6bbd940734f55c513c7ec53",
-      "size": 7210
+      "hash": "c3bc13a97d5162b8a4b928c94f14ac2d903674dc639d1ae34f0dc6b18dba4673",
+      "size": 7194
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015305.json",
-      "hash": "b1e8cccc96a32c5970bed71ae42f8fc6e6044ca7487b14b8faadc67dced4dbd8",
-      "size": 10466
+      "hash": "86df6e012a069b4bb1036a968c903d392255e34198a03b6b7fe14dfb6c59bdfb",
+      "size": 10450
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015306.json",
@@ -10570,8 +10570,8 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015309.json",
-      "hash": "05548beb5f15d71fa82793826e033c60a4631c40ccd2ff5c5c93da498ef5dae6",
-      "size": 9488
+      "hash": "3dd084be28dac09a5d873b81f0dfba4241f7a6e978ac0bfb51f429ac5566909c",
+      "size": 9472
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015310.json",
@@ -10580,8 +10580,8 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015311.json",
-      "hash": "62e71404da4c7a395af9107803cb504e88ed2e74afc3d17606c5d1cbbec49d63",
-      "size": 7523
+      "hash": "fd7c563513fed34268d6124012045662468d22f61cf1f9a98a8c864b4ce4b798",
+      "size": 7491
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015312.json",
@@ -10595,8 +10595,8 @@
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015314.json",
-      "hash": "b1611d8c2385accdb955e2076baf4467048e21e035abd5445a129d385235d90d",
-      "size": 8774
+      "hash": "814551da90aca14924e297a6abfcd553632554f001ef9d7ade92a8254864ce30",
+      "size": 8742
     },
     {
       "path": "assets/story/data/40/0015/storytimeline_400015315.json",
@@ -31165,8 +31165,8 @@
     },
     {
       "path": "character_system_text_dict.json",
-      "hash": "3266701f09d83f4dfa34556a16a47f3703afedbf7121d7837c9ddc637c4d09ba",
-      "size": 3573262
+      "hash": "8fd880134ef46ab8346083f33e993893cb40b23c126fbfdbcbbe3616605bd9eb",
+      "size": 3787164
     },
     {
       "path": "config.json",
